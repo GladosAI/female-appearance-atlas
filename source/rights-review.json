@@ -3514,64 +3514,6 @@
       "generation_tool": "built-in image_gen"
     },
     {
-      "path": "images/sheet-art-v62-4-fullbody.png",
-      "kind": "ai-catalog-declaration",
-      "sha256": "19e4624b7bee04d66815c9ba5b00b741a73733244b9a966e648d37e3a11b7fef",
-      "status": "cleared",
-      "license": "CC-BY-NC-4.0",
-      "generation_job": "art-v62-4-fullbody",
-      "model": null,
-      "generated_at": null,
-      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
-      "reviewed_at": "2026-11-03",
-      "evidence_ids": [
-        "E-GENERATED-FILES-20261103",
-        "E-OPENAI-INDIVIDUAL-2026",
-        "E-OPENAI-BUSINESS-2026",
-        "E-OWNER-NONCOMMERCIAL-20261103",
-        "E-NC-GRANT-c74f7ac30e25b10a"
-      ],
-      "provenance": {
-        "observed_sha256": "19e4624b7bee04d66815c9ba5b00b741a73733244b9a966e648d37e3a11b7fef",
-        "status": "generated-file-match",
-        "board_id": "art-v62-4-fullbody",
-        "prompt_sources": [
-          "source/image-jobs.json#/620/prompt"
-        ],
-        "declared_inputs": []
-      },
-      "generation_tool": "built-in image_gen"
-    },
-    {
-      "path": "images/sheet-art-v62-4-portrait.png",
-      "kind": "ai-catalog-declaration",
-      "sha256": "741cf182bdee03317e9d96b95f1105de333ce671b7f606bbf4aa3b0105cb2e5e",
-      "status": "cleared",
-      "license": "CC-BY-NC-4.0",
-      "generation_job": "art-v62-4-portrait",
-      "model": null,
-      "generated_at": null,
-      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
-      "reviewed_at": "2026-11-03",
-      "evidence_ids": [
-        "E-GENERATED-FILES-20261103",
-        "E-OPENAI-INDIVIDUAL-2026",
-        "E-OPENAI-BUSINESS-2026",
-        "E-OWNER-NONCOMMERCIAL-20261103",
-        "E-NC-GRANT-744c32511ee3d1c0"
-      ],
-      "provenance": {
-        "observed_sha256": "741cf182bdee03317e9d96b95f1105de333ce671b7f606bbf4aa3b0105cb2e5e",
-        "status": "generated-file-match",
-        "board_id": "art-v62-4-portrait",
-        "prompt_sources": [
-          "source/image-jobs.json#/619/prompt"
-        ],
-        "declared_inputs": []
-      },
-      "generation_tool": "built-in image_gen"
-    },
-    {
       "path": "images/sheet-at001-at016.png",
       "kind": "ai-catalog-declaration",
       "sha256": "ff02be4e42c19710b964e17b7b404d49a484aa6bf13af0f2671391fabc121910",
@@ -4316,35 +4258,6 @@
         "board_id": "sheet-bo009-bo014",
         "prompt_sources": [
           "source/image-jobs.json#/20/prompt"
-        ],
-        "declared_inputs": []
-      },
-      "generation_tool": "built-in image_gen"
-    },
-    {
-      "path": "images/sheet-bo015-bo026.png",
-      "kind": "ai-catalog-declaration",
-      "sha256": "df77fd449cfb486d23433c3239af62df64f086c6c9d1a66e785ed16f49759eff",
-      "status": "cleared",
-      "license": "CC-BY-NC-4.0",
-      "generation_job": "sheet-bo015-bo026",
-      "model": null,
-      "generated_at": null,
-      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
-      "reviewed_at": "2026-11-03",
-      "evidence_ids": [
-        "E-GENERATED-FILES-20261103",
-        "E-OPENAI-INDIVIDUAL-2026",
-        "E-OPENAI-BUSINESS-2026",
-        "E-OWNER-NONCOMMERCIAL-20261103",
-        "E-NC-GRANT-ade507f0d295ce29"
-      ],
-      "provenance": {
-        "observed_sha256": "df77fd449cfb486d23433c3239af62df64f086c6c9d1a66e785ed16f49759eff",
-        "status": "generated-file-match",
-        "board_id": "sheet-bo015-bo026",
-        "prompt_sources": [
-          "source/image-jobs.json#/21/prompt"
         ],
         "declared_inputs": []
       },
