@@ -1,0 +1,60 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-11-30-suspender-stockings-so053-inset",
+  "catalog_version": "81.0",
+  "date": "2026-11-30",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 1,
+    "visuals": 1,
+    "categories": [
+      "hosiery"
+    ]
+  },
+  "method": "Reviewed the drawn and photographic rear fitting insets for opaque full seat coverage and visible rear clips. Compared every pixel outside the inset.",
+  "issues": [
+    {
+      "id": "Q-SO053-REAR-INSET-COVERAGE",
+      "type": "image-content",
+      "status": "fixed",
+      "entries": [
+        "SO053"
+      ]
+    }
+  ],
+  "changed_entries": [
+    "SO053"
+  ],
+  "export_representatives": [
+    "SO053"
+  ],
+  "records": [
+    {
+      "entry_id": "SO053",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v5.png",
+      "image_sha256": "3ea604c4b8c5531ef9bfc398a667a6e5d199355b928ddc3b44248c0c6dca393f",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v5.png",
+        "column": 0,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO053",
+        "aspect": 0.9690402476780186,
+        "crop": {
+          "x": 0,
+          "y": 316,
+          "width": 313,
+          "height": 323,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed inset assembly"
+    }
+  ]
+}

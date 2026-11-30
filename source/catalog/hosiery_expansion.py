@@ -16,26 +16,29 @@ def block(dimension,text):
 
 start=len(CATALOG)
 block('丝袜D数与透感参考','''
-6D丝袜纱线参考|6 denier hosiery reference|同尺度中性灰小腿模上极轻的黑色薄袜示意，袜口和脚尖完整，附小袜料片。
-8D丝袜纱线参考|8 denier hosiery reference|同尺度灰腿模上很薄的黑色细袜示意，灰底仍明显，薄袜边缘清楚。
-10D丝袜纱线参考|10 denier hosiery reference|同尺度灰腿模上轻薄黑色丝感袜，薄膜色感可见，小袜料片显示细密织纹。
-12D丝袜纱线参考|12 denier hosiery reference|同尺度灰腿模上轻薄黑色袜料，袜口与趾端薄边清楚，作为12D纱线视觉例。
-15D丝袜纱线参考|15 denier hosiery reference|同尺度灰腿模上黑色薄丝袜，浅灰底仍可见，脚背与踝弯连续包覆。
-20D丝袜纱线参考|20 denier hosiery reference|同尺度灰腿模上黑色丝袜有较清楚覆盖色，膝下袜口、足跟和足尖完整。
-25D丝袜纱线参考|25 denier hosiery reference|同尺度灰腿模上黑色细袜有轻柔遮盖，配小幅织纹片；透感是创作示意。
-30D丝袜纱线参考|30 denier hosiery reference|同尺度灰腿模上黑色半透袜料，踝部体积仍读得出，小袜料片边完整。
-40D丝袜纱线参考|40 denier hosiery reference|同尺度灰腿模上黑色袜料覆盖更浓，足背有克制浅高光，观察过渡与袜口。
-50D丝袜纱线参考|50 denier hosiery reference|同尺度灰腿模上偏密黑色丝感袜，整体覆盖深，配织纹片显示连续细织面。
-60D丝袜纱线参考|60 denier hosiery reference|同尺度灰腿模上较密黑色袜料，平滑表面与细袜口清楚，脚形以阴影表现。
-80D丝袜纱线参考|80 denier hosiery reference|同尺度灰腿模上黑色不透明风格袜，平整覆盖面，足跟和脚尖弧面完整。
-100D丝袜纱线参考|100 denier hosiery reference|同尺度灰腿模上密实黑色丝感袜，较厚袜口和均匀细织面；不标称绝对透光率。
-120D丝感袜料参考|120 denier silky hosiery reference|同尺度灰腿模上密实深黑袜料，袜口、脚尖及小织纹片展示细密外观。
-150D丝感袜料参考|150 denier silky hosiery reference|同尺度灰腿模上高D深黑袜料，厚实边缘与柔和面光，具体透感由织法另定。
-200D丝感袜料参考|200 denier silky hosiery reference|同尺度灰腿模上高D密实袜料，轮廓靠面光和折线区分，附独立小织纹片。
+6D 黑色过膝丝袜|6 denier black over-the-knee stockings|极薄黑色织面略带烟灰，膝部和足背肤色仍清楚。
+8D 黑色过膝丝袜|8 denier black over-the-knee stockings|淡烟灰透感，膝上双侧袜口平齐。
+10D 黑色过膝丝袜|10 denier black over-the-knee stockings|轻薄黑色在小腿形成柔和阴影，脚尖仍透出肤色。
+12D 黑色过膝丝袜|12 denier black over-the-knee stockings|细薄黑色织面从膝上连续包到脚尖，膝盖起伏清晰。
+15D 黑色过膝丝袜|15 denier black over-the-knee stockings|黑色袜面呈柔和炭灰，膝盖和脚踝仍有透肤感。
+20D 黑色过膝丝袜|20 denier black over-the-knee stockings|黑色遮盖更显眼，小腿和脚背保留自然光影。
+25D 黑色过膝丝袜|25 denier black over-the-knee stockings|观察两只黑色袜筒的细密织面和膝上窄袜口。
+30D 黑色过膝丝袜|30 denier black over-the-knee stockings|偏深的半透黑色，袜面保留膝与踝部明暗。
+40D 黑色过膝丝袜|40 denier black over-the-knee stockings|黑色覆盖加深，可观察膝部到脚背的连续过渡。
+50D 黑色过膝丝袜|50 denier black over-the-knee stockings|较深的黑色织面，脚背和包趾边仍可辨认。
+60D 黑色过膝丝袜|60 denier black over-the-knee stockings|黑色织面覆盖较强，柔和明暗表现两腿轮廓。
+80D 黑色过膝丝袜|80 denier black over-the-knee stockings|均匀的高覆盖黑色，膝上袜口和包足轮廓完整。
+100D 黑色过膝丝袜|100 denier black over-the-knee stockings|密织哑光黑色，脚踝和脚尖靠轮廓与光影区分。
+120D 黑色过膝丝袜|120 denier black over-the-knee stockings|深黑织面覆盖均匀，保留窄袜口与脚背柔光。
+150D 黑色过膝丝袜|150 denier black over-the-knee stockings|密实深黑袜面连续包覆，可看袜口、踝弯和脚尖。
+200D 黑色过膝丝袜|200 denier black over-the-knee stockings|近黑色高覆盖织面，从膝上袜口连续包到完整脚尖。
 ''')
-for e,d in zip(CATALOG[start:],DENIERS):
-    e.update(denier=d,note=DENIER_NOTE)
-    e['aliases']+=['丝袜','丝感袜',f'{d}D',f'{d} D',f'{d}den',f'{d} denier','丹尼尔','denier']
+for index,(e,d) in enumerate(zip(CATALOG[start:],DENIERS),1):
+    e.update(stable_id=f'SO{index:03}',denier=d,note=DENIER_NOTE)
+    legacy_name=f'{d}D丝袜纱线参考' if d<120 else f'{d}D丝感袜料参考'
+    legacy_en=f'{d} denier hosiery reference' if d<120 else f'{d} denier silky hosiery reference'
+    e['aliases']+=['丝袜','丝感袜',f'{d}D',f'{d} D',f'{d}den',f'{d} denier','丹尼尔','denier',
+                   '过膝丝袜','黑色丝袜','over-the-knee stockings',legacy_name,legacy_en]
 
 block('袜长与趾部轮廓','''
 浅口隐形船袜|shallow no-show liner socks|一对完整低口船袜产品，袜口绕脚背低处，脚尖与足跟袋连成一体，附灰脚模位置小图。

@@ -2,6 +2,8 @@
   "schema": "female-appearance-i18n/v1",
   "locale": "en",
   "messages": {
+    "跳到词条列表": "Jump to reference entries",
+    "参考词条": "Reference entries",
     "1. 先找近似词条": "1. Find similar terms first",
     "1. 外观组合": "1. Appearance references",
     "12套成年原创音乐人搭配，涵盖主唱、吉他、贝斯、鼓手、键盘、弦乐、电子组合、不同音乐风格与排练状态；乐器用于辨认角色，不是演奏姿势教程。": "12 sets of adult original musician combinations, covering lead singer, guitar, bass, drummer, keyboard, strings, electronic combination, different music styles and rehearsal status; the instruments are used to identify the characters, not to teach playing postures.",
@@ -1589,7 +1591,7 @@
     "区分牧场工作、骑行、城镇旅行与舞台西部风；这里的牛仔指cowgirl身份，不只是丹宁面料。": "Distinguish between ranch work, riding, town travel and stage western style; denim here refers to cowgirl status, not just denim fabrics.",
     "区分眼影、眼线、完整眼妆和全脸妆容参考。": "Distinguish between eye shadow, eyeliner, complete eye makeup and full face makeup reference.",
     "区分耳钉、垂耳链、吊坠和整体首饰构造。": "Distinguish between stud earrings, dangle chains, pendants and overall jewelry construction.",
-    "区分角色自然兽化部件、幻想形态，以及可穿脱的角色扮演装备。": "Distinguish between natural animalistic parts of the character, fantasy forms, and wearable and removable role-playing equipment.",
+    "收录兽化部件、机械义肢、机械拟人与其他幻想形态，以及可穿脱的角色扮演装备。": "Animal features, mechanical prosthetics, personified machines, other fantasy forms, and wearable cosplay gear.",
     "医生与就诊者的位置、视线及桌面交流关系清楚，设备仅作环境识别。": "The position, line of sight and desktop communication relationship between the doctor and the patient are clear, and the device only performs environmental recognition.",
     "千金": "daughter",
     "千金与女管家分别用礼裙、执事服和手部饰物表达身份。": "The daughter and the housekeeper express their status with formal dresses, deacon uniforms and hand accessories respectively.",
@@ -2359,7 +2361,7 @@
     "向远离镜头方向迈出小步，头与肩回转，一手轻扶腰侧衣摆，双脚接地": "Take a small step away from the camera, turn your head and shoulders, hold your waist and clothes lightly with one hand, and keep your feet grounded.",
     "吟游诗人": "bard",
     "含蓄": "implicit",
-    "含蓄勾引与暧昧邀约": "Implicit seduction and ambiguous invitation",
+    "含蓄示好与暧昧邀约": "Subtle interest and flirtatious invitations",
     "吸血鬼": "vampire",
     "吸血鬼与夜行礼装": "Vampires and Night Costumes",
     "呆": "Stay",
@@ -4055,7 +4057,7 @@
     "打开来源 ↗": "Open source ↗",
     "打开素材反馈 ↗": "Open material feedback ↗",
     "打开详情可并排查看两张图": "Open the details to view the two images side by side",
-    "打开详情可并排查看近景与全身": "Open the details to view the close-up and full body side by side",
+    "提供两种视图的词条可在详情并排查看": "Entries with both views show them side by side in the details.",
     "打挂与系带小袖的区别，先看外层是否被束腰": "The difference between hanging kimono and lace-up kimono sleeves depends on whether the outer layer is tied around the waist.",
     "托压挠与佩戴动作": "Supporting, pressing and wearing movements",
     "托特包": "tote bag",
@@ -4156,7 +4158,7 @@
     "按发饰看完整发型": "Click on hair accessories to see the complete hairstyle",
     "按吻部长度、鼻垫、耳形、颊毛和面部毛纹比较；保留成年角色头部与完整耳根。": "Compare based on snout length, nose pads, ear shape, cheek hair and facial hair lines; retain the adult character's head and intact ear roots.",
     "按实物常见的弹力圈、布褶圈、电话线圈和独立结绳结构设计。主图保留完整发型，局部放大图显示同一束根或辫尾：圈体真正环绕发束，发束在固定点收拢，再向外自然展开。布褶包在弹性圈外，螺旋线圈保持连续，不以饰物遮住不合理连接。左右双尾分别固定。": "Designed according to the common elastic loops, pleated loops, telephone coils and independent knotted rope structures. The main picture retains the complete hairstyle, and the partial enlarged picture shows the roots or tail of the same bundle: the circle truly surrounds the hair bundle, and the hair bundle is gathered at a fixed point, and then naturally unfolds outwards. The pleats are wrapped outside the elastic loop, the spiral coil remains continuous, and unreasonable connections are not covered with decorations. The left and right tails are fixed separately.",
-    "按年龄顺序并排比较正面与侧身，观察完整衣着下的躯干、四肢和姿态变化。16个阶段各有两种视角；站姿使用统一示意标尺与脚底基线，婴幼儿卧姿另组。原有面容、全身与尺寸设定可切换到全部词条查看。": "Compare front and side views side by side in order of age and observe changes in torso, limbs and posture under full clothing. Each of the 16 stages has two viewing angles; the standing position uses a unified schematic ruler and the base line of the soles of the feet, while the lying position of infants and young children is set separately. The original face, body and size settings can be switched to view all entries.",
+    "站姿使用同一标尺比较正面和侧身，婴幼儿卧姿单独呈现。下方可浏览各年龄段的面容、全身轮廓与比例。": "Compare standing front and side views at the same scale. Reclining infant poses have a separate comparison. Browse facial features, silhouettes, and proportions by age below.",
     "按戏衣、行当与舞台用途组织；行头具有舞台程式，不等同于对应朝代的日常服装。": "Organized according to costumes, trades and stage purposes; the costumes have stage formulas and are not equivalent to the daily clothing of the corresponding dynasty.",
     "按指型、长度、袖口、开合和材质区分；产品图观察五指、掌背和接缝。": "Distinguish by finger shape, length, cuffs, opening and closing and material; observe the five fingers, back of the palm and seams in the product picture.",
     "按环身结构、开口、戒面与镶嵌轮廓区分，展示完整指环及侧面高度。": "It is distinguished by the ring body structure, opening, ring surface and inlay outline, showing the complete ring and side height.",
@@ -4989,7 +4991,7 @@
     "水蓝立领壳外套带橘色抽绳扣": "Aqua blue stand-up collar shell jacket with orange drawstring buckle",
     "汇报者、听众视线与屏幕方向一致，桌面透视保持连续。": "The line of sight of the presenter and the audience is in the same direction as the screen, and the desktop perspective remains continuous.",
     "汇集96项新增及6项基础袜类；按D数、袜长、织法、吊带与自持结构、袜裤版型和网眼花纹比较。D是纱线线密度，透感还受织法、颜色和拉伸影响；图例用于创作，不是透光率标定。搜索20D可精确定位。": "A collection of 96 new and 6 basic socks; compared according to D number, sock length, weave method, suspender and self-sustaining structure, sock pattern and mesh pattern. D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the legend is for creation, not for calibration of light transmittance. Search 20D for precise location.",
-    "汇集潮红、轻度挑逗、魅惑与含蓄勾引，以及困惑、眩晕、困倦病容、其他情绪、口部动作与手势，以及脸型、五官、眼部、面部标记、妆面与兽脸毛纹；先保留角色结构，再组合眉眼、口型、手势和状态。病中轻重为表演强度标签，冷冻与机械改造为幻想造型。": "Collect flushing, mild teasing, charm and implicit seduction, as well as confusion, dizziness, sleepy and sick looks, other emotions, oral movements and gestures, as well as face shape, facial features, eyes, facial marks, makeup and animal facial hair patterns; first retain the character structure, and then combine eyebrows, mouth shapes, gestures and states. The severity of the illness is labeled as performance intensity, and freezing and mechanical transformation are labeled as fantasy shapes.",
+    "汇集潮红、轻度挑逗、魅惑与含蓄示好，以及困惑、眩晕、困倦病容、其他情绪、口部动作与手势，以及脸型、五官、眼部、面部标记、妆面与兽脸毛纹；先保留角色结构，再组合眉眼、口型、手势和状态。病中轻重为表演强度标签，冷冻与机械改造为幻想造型。": "Collect flushing, mild teasing, charm and subtle signs of interest, as well as confusion, dizziness, sleepy and sick looks, other emotions, oral movements and gestures, as well as face shape, facial features, eyes, facial marks, makeup and animal facial hair patterns; first retain the character structure, and then combine eyebrows, mouth shapes, gestures and states. The severity of the illness is labeled as performance intensity, and freezing and mechanical transformation are labeled as fantasy shapes.",
     "汇集相关内容的快捷入口。": "Shortcuts to related reference collections.",
     "汇集相关服装单件与整套穿搭。": "A collection of related clothing items and complete outfits.",
     "汉代至1930年代；选取汉族女服及清代满族女服的代表样式": "From the Han Dynasty to the 1930s; select representative styles of Han women's clothing and Manchu women's clothing in the Qing Dynasty",
@@ -5010,7 +5012,7 @@
     "沙色长袖上衣与长裤": "Sand color long-sleeved top and trousers",
     "沙色靴": "Sand boots",
     "没有匹配图页": "No matching image page",
-    "没有匹配的尺寸案例。清除搜索，或切换“全部参考词条”查看轮廓与姿态。": "There are no matching size cases. Clear the search, or toggle \"All References\" to view silhouettes and postures.",
+    "暂无可用的尺寸案例。": "No measurement examples are available.",
     "没有匹配的年龄阶段，可清除搜索后查看完整对照。": "There are no matching age groups, clear the search and view the complete comparison.",
     "没有头套在画面内": "No headgear in the frame",
     "没有找到这张卡": "No matching card",
@@ -6953,7 +6955,7 @@
     "忍者装扮 忍者·布装与行动装备": "Ninja outfits Ninja·Clothes and Action Equipment",
     "忍者装扮 忍者·环境与幻想改编": "Ninja outfits Ninja·Environment and Fantasy Adaptation",
     "急停、躲闪与低位移动 · 4项": "Emergency stop, dodge and low movement · 4 items",
-    "情绪与眉眼联动 含蓄勾引与暧昧邀约": "Emotion through brows and eyes Implicit seduction and ambiguous invitation",
+    "情绪与眉眼联动 含蓄示好与暧昧邀约": "Emotion through brows and eyes Subtle interest and flirtatious invitations",
     "情绪与眉眼联动 困惑疑问与不解反应": "Emotion through brows and eyes Confused questions and confused reactions",
     "情绪与眉眼联动 惊讶惊吓与空白反应": "Emotion through brows and eyes Surprise, fright and blank reaction",
     "情绪与眉眼联动 挑逗逗趣与轻度调情": "Emotion through brows and eyes Tease and light flirting",
@@ -7094,7 +7096,6 @@
     "衣物图案与排列 植物花果与自然题材": "Clothing motifs and pattern layouts Plants, flowers, fruits and natural themes",
     "表情与妆容 妆容": "Expressions and makeup Makeup",
     "表情与妆容 表情": "Expressions and makeup Expression",
-    "袜类与袜裤 丝袜D数与透感参考": "Socks, stockings and tights Stockings D number and sheer feel reference",
     "袜类与袜裤 吊带袜与自持袜结构": "Socks, stockings and tights Garter and self-sustaining sock construction",
     "裙装与裤装 工装与复合下装": "Skirts and trousers Work wear and composite bottoms",
     "角色头饰与面部道具 冠帽耳角与面部框饰": "Character headpieces and face props Crown, hat, ear corners and face frame decoration",
@@ -9569,7 +9570,7 @@
     "黑雨靴与白手套，无文字或徽章": "Black rain boots and white gloves, without text or badges",
     "黑靴": "Black boots",
     "黑鞋露出，无伤痕": "Black shoes visible, without injury marks",
-    "默认并排比较成年角色的正面与侧身，切换罩杯、身高、肩宽、腰围与臀围，所有数值以厘米标明；尺寸是虚构角色设定，罩杯采用注明来源的日系华歌尔参考表。全部词条保留健身型、梨形、高低肩等轮廓与体态参考。": "Adult front and side views are compared side by side by default. Switch cup size, height, shoulder width, waist and hip circumference; all numerical measurements use centimeters. Sizes are fictional character settings, and cups follow an attributed Japanese Wacoal reference chart. All entries retain fitness, pear-shaped, uneven-shoulder and other silhouette and posture references.",
+    "并排比较虚构成年角色的身高、肩宽、胸围、腰围和臀围。罩杯采用日系华歌尔参考表。下方可浏览体型、比例和体态词条。": "Compare the height, shoulder width, and bust, waist, and hip measurements of fictional adult characters. Cup sizes follow the Japanese Wacoal reference chart. Browse build, proportion, and posture references below.",
     "黛娜·兰斯 / Dinah Lance": "Dinah Lance",
     "鼻嘴耳": "Nose, mouth and ears",
     "鼻小柱、鼻孔与鼻翼连接": "Columella, nostrils and nasal-wing connections",
@@ -9690,7 +9691,89 @@
     "AI 生成的原创脚宽对照图": "AI-generated original foot width studies",
     "足弓高度": "Foot arch height",
     "足弓高度侧面对照": "Medial side view comparison of foot arch heights",
-    "AI 生成的原创足弓高度对照图": "AI-generated original foot arch height comparison"
+    "AI 生成的原创足弓高度对照图": "AI-generated original foot arch height comparison",
+    "全球地区女性参考": "Women in regions around the world",
+    "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story.",
+    "地区人物": "Regional portraits",
+    "体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。": "Body and leg shapes, age comparisons, regional portraits, movement and prop handling, and details of hands, feet, nails, and skin.",
+    "亚洲": "Asia",
+    "东亚城市": "East Asian cities",
+    "南亚与东南亚": "South and Southeast Asia",
+    "亚洲高原、草原与海湾": "Asian plateaus, steppe and Gulf",
+    "非洲": "Africa",
+    "北非、西非与中非": "North, West and Central Africa",
+    "东非、印度洋与南部非洲": "East Africa, Indian Ocean and Southern Africa",
+    "欧洲": "Europe",
+    "北欧、北大西洋与波罗的海": "Northern Europe, North Atlantic and Baltic",
+    "伊比利亚、亚速尔、巴尔干与喀尔巴阡": "Iberia, Azores, Balkans and Carpathians",
+    "北美及加勒比": "North America and Caribbean",
+    "南美": "South America",
+    "高原、河流与南美沿海": "Highlands, rivers and South American coasts",
+    "大洋洲": "Oceania",
+    "澳大利亚北部与太平洋岛屿": "Northern Australia and Pacific islands",
+    "按地区浏览以年轻成年女性为主的虚构写实肖像，观察日常穿着和生活环境。同一国家或地区可有多种人物外貌和生活方式。": "Browse fictional portraits focused on young adult women, their everyday clothing and surroundings. Each country or region has many appearances and ways of life.",
+    "东亚日常人物": "Everyday portraits of East Asia",
+    "北美、中美与加勒比日常人物": "Everyday portraits of North America, Central America and the Caribbean",
+    "亚洲日常人物补充": "Everyday portraits of Asia",
+    "非洲日常人物补充": "Everyday portraits of Africa",
+    "欧洲日常人物补充": "Everyday portraits of Europe",
+    "南美日常人物补充": "Everyday portraits of South America",
+    "澳大利亚与太平洋日常人物": "Everyday portraits of Australia and the Pacific",
+    "机娘": "Mecha women",
+    "机娘与机械拟人": "Mecha and mechanical personification",
+    "按仿生机体、穿戴式装甲、载具拟人和复古异形机构对照原创全身造型。观察硬质外壳、可动部位和外挂连接。": "Compare original full-body concepts for bionic bodies, wearable armor, vehicle personification, and retro or unconventional frames. Look for hard shells, articulated parts and attachment points.",
+    "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body.",
+    "仿生与机器人机体": "Bionic and robotic bodies",
+    "机娘 · 仿生与机器人机体": "Mecha women · Bionic and robotic bodies",
+    "穿戴式装甲": "Wearable armor",
+    "机娘 · 穿戴式装甲": "Mecha women · Wearable armor",
+    "载具与设施拟人": "Vehicle and equipment personification",
+    "机娘 · 载具与设施拟人": "Mecha women · Vehicle and equipment personification",
+    "复古与异形机构": "Retro and unconventional frames",
+    "机娘 · 复古与异形机构": "Mecha women · Retro and unconventional frames",
+    "异头造型": "Object-head designs",
+    "复古电视屏幕异头": "Retro CRT television object head",
+    "动漫脸头套Cosplay": "Animegao Kigurumi Cosplay",
+    "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume.",
+    "甜系、女仆与哥特": "Sweet, maid, and gothic looks",
+    "舞台、自然与祭典": "Stage, woodland, and festival looks",
+    "动漫脸头套Cosplay · 全身图例": "Animegao Kigurumi Cosplay · Full-body references",
+    "全身图例": "Full-body references",
+    "比较D数、袜长、织法、袜口固定、连裤结构与花纹。每个D数分别提供一双黑色和一双肉色过膝丝袜图例。": "Compare denier, length, knit, cuff construction, tights structure, and patterns. Each denier has separate black and nude over-the-knee stocking examples.",
+    "过膝丝袜D数与透感 · 黑色": "Over-the-knee stocking denier and sheerness · Black",
+    "过膝丝袜D数与透感 · 肉色": "Over-the-knee stocking denier and sheerness · Nude",
+    "比较复古电视与桌面显示器的外壳、屏幕表情和颈部连接方式。": "Compare the cases, screen expressions, and neck attachments of a retro television and desktop monitor.",
+    "电视与显示器": "Televisions and monitors",
+    "桌面显示器电脑助手 · 全身图例": "Desktop monitor assistant · Full-body reference",
+    "特殊种族女性": "Women of fantasy peoples",
+    "以原创成年角色展示水生人形、异星虫裔、兽裔与精灵，比较耳鳍、甲壳、四肢、面部和服装轮廓。": "Original adult women show aquatic humanoids, alien insectfolk, orc kin, and elves. Compare fins, shells, limbs, faces, and clothing silhouettes.",
+    "水生人形": "Aquatic humanoids",
+    "水生人形 · 原创全身图例": "Aquatic humanoids · Full-body concepts",
+    "异星虫裔与虫巢女王": "Alien insectfolk and hive queens",
+    "异星虫裔与虫巢女王 · 原创全身图例": "Alien insectfolk and hive queens · Full-body concepts",
+    "兽裔、巨魔与岩民": "Orc kin, trolls, and stonefolk",
+    "兽裔、巨魔与岩民 · 原创全身图例": "Orc kin, trolls, and stonefolk · Full-body concepts",
+    "精灵诸族": "Elven peoples",
+    "精灵诸族 · 原创全身图例": "Elven peoples · Full-body concepts",
+    "女性人物绘画过程": "Drawing women: the figure drawing process",
+    "人物作画基础": "Figure drawing fundamentals",
+    "先看动态和承重，再搭体块、定位骨点、处理线条与透视。随后画五官、衣褶和明暗，最后用同一位拿书人物练习从草图到上色。词条详情包含观察要点和动手练习。": "Start with gesture and weight, then build the masses, locate the landmarks and work on linework and perspective. Study the features, folds and values, then draw the same figure holding a book from sketch to color. Each entry includes observations and an exercise.",
+    "动态与重心": "Gesture & balance",
+    "女性人物绘画过程 · 动态与重心": "Drawing women · Gesture & balance",
+    "体块与比例": "Masses & proportions",
+    "女性人物绘画过程 · 体块与比例": "Drawing women · Masses & proportions",
+    "骨点与肌肉": "Bony landmarks & muscles",
+    "女性人物绘画过程 · 骨点与肌肉": "Drawing women · Bony landmarks & muscles",
+    "线条与透视": "Linework & perspective",
+    "女性人物绘画过程 · 线条与透视": "Drawing women · Linework & perspective",
+    "头脸、头发与手脚": "Head, hair, hands & feet",
+    "女性人物绘画过程 · 头脸、头发与手脚": "Drawing women · Head, hair, hands & feet",
+    "明暗、边缘与衣褶": "Values, edges & folds",
+    "女性人物绘画过程 · 明暗、边缘与衣褶": "Drawing women · Values, edges & folds",
+    "局部结构、色彩与风格化": "Form, color & stylization",
+    "女性人物绘画过程 · 局部结构、色彩与风格化": "Drawing women · Form, color & stylization",
+    "同一人物四步练习": "Four-step figure study",
+    "女性人物绘画过程 · 同一人物四步练习": "Drawing women · Four-step figure study"
   },
   "entries": {
     "HC001": {
@@ -10852,26 +10935,6 @@
       "name": "broad skeletal frame",
       "design_tip": "Height, skeletal frame, muscle mass, soft tissue and head-to-body ratio are independent axes; silhouette labels do not assess health.",
       "description": "Shoulders, hips and joints have wider spans; muscle mass may vary."
-    },
-    "BO015": {
-      "name": "five to six head stylization",
-      "description": "The head is larger than the body, which is the proportion setting of the painting style.",
-      "design_tip": "Height, skeletal frame, muscle mass, soft tissue and head-to-body ratio are independent axes; silhouette labels do not assess health."
-    },
-    "BO016": {
-      "name": "six to seven head stylization",
-      "description": "Often used for simpler characters, the actual proportions need to be fixed in three views.",
-      "design_tip": "Height, skeletal frame, muscle mass, soft tissue and head-to-body ratio are independent axes; silhouette labels do not assess health."
-    },
-    "BO017": {
-      "name": "seven to eight head stylization",
-      "description": "The head is relatively small and suitable for regular adult style settings.",
-      "design_tip": "Height, skeletal frame, muscle mass, soft tissue and head-to-body ratio are independent axes; silhouette labels do not assess health."
-    },
-    "BO018": {
-      "name": "elongated fashion proportions",
-      "design_tip": "Height, skeletal frame, muscle mass, soft tissue and head-to-body ratio are independent axes; silhouette labels do not assess health.",
-      "description": "Moderately lengthening the torso or limbs is a stylistic choice."
     },
     "BO019": {
       "name": "long-leg proportions",
@@ -28479,83 +28542,83 @@
       "design_tip": "Compare emotions by eyebrow peak, eyelids, line of sight, mouth corners and head direction; the name is a character performance label."
     },
     "SO001": {
-      "name": "6 denier hosiery reference",
-      "description": "The very light black thin socks are shown on the neutral gray calf mold of the same size. The sock openings and toes are complete, and small sock pieces are attached.",
+      "name": "6 denier black over-the-knee stockings",
+      "description": "The ultra-sheer black knit adds a faint smoky tint over the knees and insteps.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO002": {
-      "name": "8 denier hosiery reference",
-      "description": "The very thin black socks on the gray leg mold of the same size show that the gray bottom is still obvious and the edges of the thin socks are clear.",
+      "name": "8 denier black over-the-knee stockings",
+      "description": "A pale smoky sheer finish with both cuffs aligned above the knees.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO003": {
-      "name": "10 denier hosiery reference",
-      "description": "The thin black silk stockings are on the gray leg mold of the same size. The film color is visible, and the small sock pieces show fine texture.",
+      "name": "10 denier black over-the-knee stockings",
+      "description": "Sheer black casts a soft shadow on the calves and leaves the skin tone visible at the toes.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO004": {
-      "name": "12 denier hosiery reference",
-      "description": "The thin black sock material on the gray leg mold of the same size, with clear thin edges at the sock opening and toe end, serves as a visual example of 12D yarn.",
+      "name": "12 denier black over-the-knee stockings",
+      "description": "Fine sheer black knit extends from above the knees to the toes, leaving the knee contours clear.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO005": {
-      "name": "15 denier hosiery reference",
-      "description": "The gray leg mold of the same size is put on black thin stockings, the light gray bottom is still visible, and the instep and ankle curve are continuously covered.",
+      "name": "15 denier black over-the-knee stockings",
+      "description": "Soft charcoal black remains sheer around the knees and ankles.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO006": {
-      "name": "20 denier hosiery reference",
-      "description": "The black stockings on the gray leg mold of the same size have a clear covering color, and the socks below the knee, heels and toes are complete.",
+      "name": "20 denier black over-the-knee stockings",
+      "description": "More pronounced black coverage keeps the natural shading of the calves and insteps visible.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO007": {
-      "name": "25 denier hosiery reference",
-      "description": "The black thin socks on the gray leg mold of the same size are lightly covered and equipped with a small textured piece; the sense of transparency is a creative hint.",
+      "name": "25 denier black over-the-knee stockings",
+      "description": "Both black stockings show a fine-knit surface and narrow cuffs above the knees.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO008": {
-      "name": "30 denier hosiery reference",
-      "description": "The black semi-transparent sock material is put on the gray leg mold of the same size. The volume of the ankle can still be read, and the edges of the small sock material are intact.",
+      "name": "30 denier black over-the-knee stockings",
+      "description": "Deep semi-sheer black preserves light and shade around the knees and ankles.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO009": {
-      "name": "40 denier hosiery reference",
-      "description": "The black sock material on the gray leg mold of the same size is more densely covered, and there are restrained light highlights on the instep. Observe the transition and sock opening.",
+      "name": "40 denier black over-the-knee stockings",
+      "description": "Deeper black coverage gives a continuous transition from the knees to the insteps.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO010": {
-      "name": "50 denier hosiery reference",
-      "description": "The gray leg molding of the same size features dense black stockings with deep overall coverage and textured panels showing a continuous fine texture.",
+      "name": "50 denier black over-the-knee stockings",
+      "description": "The darker black knit keeps the instep and covered toe edge readable.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO011": {
-      "name": "60 denier hosiery reference",
-      "description": "The gray leg mold of the same size is made of denser black stocking material. The smooth surface and thin sock opening are clearly visible, and the shape of the foot is represented by shadows.",
+      "name": "60 denier black over-the-knee stockings",
+      "description": "Substantial black coverage with soft shading to define the legs.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO012": {
-      "name": "80 denier hosiery reference",
-      "description": "Black opaque style socks are worn on the gray leg mold of the same size, with flat coverage and complete arcs on the heels and toes.",
+      "name": "80 denier black over-the-knee stockings",
+      "description": "Even high-coverage black with the above-knee cuffs and foot shapes fully visible.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO013": {
-      "name": "100 denier hosiery reference",
-      "description": "Dense black stockings on a gray leg mold of the same size, with thicker cuffs and uniform fine texture; absolute transmittance not specified.",
+      "name": "100 denier black over-the-knee stockings",
+      "description": "Dense matte black with ankles and toes defined by contour and light.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO014": {
-      "name": "120 denier silky hosiery reference",
-      "description": "The gray leg mold of the same size is made of dense dark black sock material, with the sock cuffs, toes and small textured pieces showing a fine appearance.",
+      "name": "120 denier black over-the-knee stockings",
+      "description": "Even deep-black coverage with narrow cuffs and soft light across the insteps.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO015": {
-      "name": "150 denier silky hosiery reference",
-      "description": "The high-D dark black stocking material on the gray leg mold of the same size has thick edges and a soft surface finish. The specific translucency will be determined by the weaving method.",
+      "name": "150 denier black over-the-knee stockings",
+      "description": "Dense deep-black knit gives continuous coverage over the cuffs, ankles, and toes.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO016": {
-      "name": "200 denier silky hosiery reference",
-      "description": "The high-D dense socks are made of high-D dense socks on the gray leg mold of the same size. The outline is distinguished by surface light and fold lines, and is attached with independent small textured pieces.",
+      "name": "200 denier black over-the-knee stockings",
+      "description": "High-coverage near-black knit extends from the above-knee cuffs to the toes.",
       "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
     },
     "SO017": {
@@ -44075,7 +44138,7 @@
     },
     "XA015": {
       "name": "eight head tall realistic character proportions",
-      "description": "The head is relatively small, the limbs are slender, and the body of about eight heads represents idealized and realistic proportions.",
+      "description": "A slightly smaller head gives the figure a height of about eight heads. The torso stays naturally proportioned, with the crotch near mid-height and the knees in a natural standing position.",
       "design_tip": "The illustration is an approximate head-to-body comparison of a stylized adult character, not a human development or age standard; the Q version of the head-to-body is more intuitive in the full-body diagram."
     },
     "SV065": {
@@ -46637,6 +46700,776 @@
       "name": "flat foot silhouette",
       "description": "In this standing side view, the inner underside of the midfoot is nearly level with the floor, with little visible gap.",
       "design_tip": "Draw the heel, midfoot and forefoot along a shared floor line, keeping their natural contour changes."
+    },
+    "GR001": {
+      "name": "China · Neighborhood commute",
+      "description": "A graphic designer in a tree-lined neighborhood, with a straight bob, a narrow chin, a white blouse and navy trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR002": {
+      "name": "South Korea",
+      "description": "A neighborhood librarian with long narrow eyes and a side-parted low ponytail, in a light gray cardigan.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR003": {
+      "name": "Japan",
+      "description": "A bookstore worker in a rain-washed lane, with round cheeks, shoulder-length black hair and a moss-green jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR004": {
+      "name": "China · Market day",
+      "description": "A resident returning from the market, with a warm complexion, lightly wavy hair and a breathable linen-cotton shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR005": {
+      "name": "Vietnam",
+      "description": "A woman resting by the lake after a morning walk, with a warm complexion, soft cheeks and a light teal cotton jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR006": {
+      "name": "Indonesia",
+      "description": "A community craft instructor with a smiling round face, in a plain headscarf and an everyday batik skirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR007": {
+      "name": "India",
+      "description": "A coastal city resident at the ferry landing, with dark curly hair tied low, a navy long tunic and a light scarf.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR008": {
+      "name": "Nepal",
+      "description": "A commuter in a brick-built neighborhood, with a strong face outline and a burgundy sweater under a gray jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR009": {
+      "name": "China · Tibetan Plateau",
+      "description": "A walker on the edge of the plateau city, with warm brown skin, defined cheekbones and a brick-red windbreaker.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR010": {
+      "name": "Mongolia",
+      "description": "A woman leaving work in the steppe city, with straight brows, thick black hair and a dark wool coat.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR011": {
+      "name": "Kazakhstan",
+      "description": "An engineer from the foothill city with almond-shaped eyes and shoulder-length dark brown hair, in a dusty blue shirt and brown jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR012": {
+      "name": "Oman",
+      "description": "A resident of the coastal mountain city with a longer face outline, a sand-colored long outer layer and a blue-gray headscarf.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR013": {
+      "name": "Morocco · Amazigh",
+      "description": "A community worker in a mountain town, with curls tucked into a simple scarf and a heavy knit for the cooler air.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR014": {
+      "name": "Egypt",
+      "description": "A woman walking near the waterfront with a warm olive complexion, dark curls and a loose blue shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR015": {
+      "name": "Senegal",
+      "description": "A coastal shopkeeper with deep skin, short twists and a muted mustard cotton shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR016": {
+      "name": "Democratic Republic of the Congo",
+      "description": "A designer living by the river, with a long face and a high braided bun, in a blue blazer over a light shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR017": {
+      "name": "Ethiopia",
+      "description": "A highland-city café owner with tight curls, wearing an off-white wrap over a green shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR018": {
+      "name": "Kenya · Swahili Coast",
+      "description": "A coastal editor with deep brown skin, a plain scarf and a lightweight sea-blue tunic.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR019": {
+      "name": "Madagascar",
+      "description": "A highland-city photographer with short waves and warm brown skin, in a light knit layer for the morning.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR020": {
+      "name": "South Africa",
+      "description": "An illustrator commuting between the mountain and the sea, with medium-deep skin, voluminous natural curls and a light work jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR021": {
+      "name": "Northern Europe · Sámi",
+      "description": "A library worker in the Inari area, with light brown hair, freckles across her nose and a modern windproof jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR022": {
+      "name": "Iceland",
+      "description": "A harbor-district designer with short dark-blond hair and a narrow face, wearing a chunky knit and a windbreaker.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR023": {
+      "name": "Ireland",
+      "description": "A bookseller near the bay, with curly chestnut hair, light freckles and a short moss-green raincoat.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR024": {
+      "name": "Latvia",
+      "description": "A Baltic city architect with ash-brown shoulder-length hair and a straight face outline, in a light camel coat.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR025": {
+      "name": "Spain",
+      "description": "A translator commuting through whitewashed lanes, with olive skin, dark curls and a loose crimson blouse.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR026": {
+      "name": "Portugal · Azores",
+      "description": "A flower shop owner on a volcanic island with a chestnut ponytail, a warm-neutral complexion and a practical denim work shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR027": {
+      "name": "Bosnia and Herzegovina",
+      "description": "A young documentary worker in a valley city, with side-parted dark hair, defined brows and an olive work jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR028": {
+      "name": "Romania",
+      "description": "A horticulturist in the mountain town, with fair skin, short ash-brown hair, a chestnut sweater and an outdoor work jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR029": {
+      "name": "Canada · Arctic Inuit",
+      "description": "A community radio producer in Iqaluit, with straight black hair, warm brown skin and modern cold-weather layers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR030": {
+      "name": "Canada",
+      "description": "A transit commuter in a rainy coastal city, with curls, freckles and a bright waterproof jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR031": {
+      "name": "Mexico · Zapotec",
+      "description": "A ceramics teacher in the valley city, with deep brown skin, braided hair pinned up, a plain blouse and a work apron.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR032": {
+      "name": "Jamaica",
+      "description": "A community music organizer in Kingston with deep skin, slender locs and a light mint cotton overshirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR033": {
+      "name": "Peru · Andean Quechua",
+      "description": "A Quechua woman in the highland city with thick dark braids, a deep-green jacket and a warm woven wrap.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR034": {
+      "name": "Brazil · Amazon basin",
+      "description": "A river transport coordinator with natural curls tied up, wearing a breathable light-blue work shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR035": {
+      "name": "Brazil · Northeastern coast",
+      "description": "An Afro-Brazilian woman in Bahia with deep skin, short natural curls and a rust-orange linen shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR036": {
+      "name": "Chile · Patagonia",
+      "description": "A weather observer in a southern port, with shoulder-length chestnut hair and a substantial blue-gray windproof jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR037": {
+      "name": "Australia · Torres Strait Islander",
+      "description": "A marine-environment worker on Thursday Island with short natural curls, deep brown skin and an indigo field shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR038": {
+      "name": "New Zealand · Māori",
+      "description": "A Wellington librarian with shoulder-length dark hair, warm brown skin and a dark teal coat for windy days.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR039": {
+      "name": "Fiji",
+      "description": "A Suva interior designer with deep skin, natural curls gathered up and a loose white blouse.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR040": {
+      "name": "Samoa",
+      "description": "A community gardening volunteer in Apia, with warm brown skin, thick dark waves and a light patterned shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR041": {
+      "name": "United States · Neighborhood life",
+      "description": "A neighborhood bookseller with loosely gathered natural curls and a denim overshirt, looking through a book outside the shop.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR042": {
+      "name": "United States · Outdoor leisure",
+      "description": "A young woman taking a break on a foothill hike, wearing a sage windbreaker with her dark hair in a ponytail.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR043": {
+      "name": "Guatemala",
+      "description": "A stationery shop assistant in a hillside neighborhood, with shoulder-length dark waves, a navy cotton shirt and loose trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR044": {
+      "name": "Cuba",
+      "description": "A sound-editing student with short black curls and a pale coral linen overshirt over a plain tee.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR045": {
+      "name": "Thailand",
+      "description": "A neighborhood florist’s assistant with tied-back dark hair, a white cotton shirt and a muted green apron.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR046": {
+      "name": "Philippines",
+      "description": "A young audio producer on a waterfront walk, wearing a light-blue shirt and pale trousers with her dark waves tied low.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR047": {
+      "name": "Pakistan",
+      "description": "An architecture graduate with dark waves, a dusty-lavender kurta and a light scarf draped loosely over her shoulder.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR048": {
+      "name": "Türkiye",
+      "description": "A ceramics studio worker with a dark curly bob, a sand-colored work shirt and an indigo apron.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR049": {
+      "name": "Nigeria",
+      "description": "A young recording engineer at a rehearsal space, with short natural twists, an indigo work jacket and a pale tee.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR050": {
+      "name": "Ghana",
+      "description": "A print shop production assistant with shoulder-length braids, an indigo cotton blouse and pale trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR051": {
+      "name": "Tunisia",
+      "description": "A young bicycle commuter with short dark waves, a pale-blue collared shirt and charcoal trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR052": {
+      "name": "Botswana",
+      "description": "A nursery assistant with natural coils tied up, wearing a khaki utility shirt and olive trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR053": {
+      "name": "United Kingdom",
+      "description": "A postgraduate library worker with a dark low ponytail, a navy rain jacket and a finely striped knit.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR054": {
+      "name": "France",
+      "description": "A textile-restoration trainee with a loose dark-brown bun and a navy work apron over a pale-blue shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR055": {
+      "name": "Germany",
+      "description": "A bicycle mechanic with short chestnut hair and freckles, wearing a dark-green canvas work jacket.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR056": {
+      "name": "Italy",
+      "description": "An architecture assistant with a black curly bob, a sand linen jacket and dark trousers in a stone arcade.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR057": {
+      "name": "Argentina",
+      "description": "An instrument repair apprentice with chestnut waves, a cotton shirt and light-brown trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR058": {
+      "name": "Colombia",
+      "description": "A landscape-design assistant with dark curls tied high, a cream utility shirt and muted blue trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR059": {
+      "name": "Ecuador",
+      "description": "A neighborhood café worker with dark braided hair, a rust cardigan and a blue cotton top.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR060": {
+      "name": "Uruguay",
+      "description": "A young printmaking student with a light-brown bob and a navy canvas coat outside her studio.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR061": {
+      "name": "Australia",
+      "description": "A park worker on a coastal boardwalk, with freckles, an auburn ponytail and an olive field shirt.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR062": {
+      "name": "Papua New Guinea",
+      "description": "A community library worker with short natural coils, a pale-green cotton blouse and dark trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR063": {
+      "name": "Vanuatu",
+      "description": "A market gardener with short natural curls, a raspberry cotton shirt and pale trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "GR064": {
+      "name": "Palau",
+      "description": "A marine education worker with tied-back dark hair, a faded teal long-sleeve shirt and gray utility trousers.",
+      "design_tip": "Use this character’s facial features, complexion, hairstyle and clothing as design references. Her home and cultural background are part of her fictional story."
+    },
+    "JN001": {
+      "name": "porcelain-shell android woman",
+      "description": "A human face and short hair meet a porcelain-white body. Fine seams and dark flexible joints separate the shoulder and knee shells.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN002": {
+      "name": "open-frame maintenance android",
+      "description": "The forearms, shins and waist expose a structural frame, with orange guards clustered over shoulders, chest and outer hips.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN003": {
+      "name": "round-headed service robot woman",
+      "description": "A rounded shell carries a face display. Bulbous shoulders and shins taper into dark joint bands.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN004": {
+      "name": "swappable-backpack android woman",
+      "description": "A three-quarter rear view reveals a removable pack, its back rail and two shoulder mounts.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN005": {
+      "name": "lightweight mobility exosuit woman",
+      "description": "A slim frame follows the waist, knees and soles over a full dark bodysuit.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN006": {
+      "name": "heavy rescue exosuit woman",
+      "description": "Broad shoulder, forearm and shin shells, load-bearing soles and yellow markings define a heavy rescue suit.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN007": {
+      "name": "sealed exploration suit woman",
+      "description": "A clear visor, a compact sealed back unit and flexible collars link the helmet, rigid torso and boots.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN008": {
+      "name": "deployable shoulder armor woman",
+      "description": "Shoulder plates hinge outward from the back frame while the forearm and leg guards stay close to the body.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN009": {
+      "name": "jet-wing mecha woman",
+      "description": "Swept wings attach to a shoulder-back frame. Short nozzle shapes finish the calves, with the wing tips and feet visible.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN010": {
+      "name": "twin-float maritime mecha woman",
+      "description": "Two streamlined floats extend behind the hips. Blue-white shells and orange edging establish a maritime palette.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN011": {
+      "name": "tracked engineering mecha woman",
+      "description": "Two broad tracks integrate with the lower-leg shells beneath an upright humanoid torso, creating a low center of gravity.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN012": {
+      "name": "solar-array satellite mecha woman",
+      "description": "Rectangular gridded solar panels pivot on the back frame. Slim antenna forms sit beside the head.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN013": {
+      "name": "brass clockwork automaton woman",
+      "description": "Brass joints alternate with ceramic guards. A wind-up key and round decorative caps give the limbs a clockwork rhythm.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN014": {
+      "name": "vacuum-tube retro android woman",
+      "description": "Coral enameled shells and cream inlays surround amber glass tubes mounted in an external spine frame.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN015": {
+      "name": "quadruped-platform mecha woman",
+      "description": "A humanoid upper body connects to a low mechanism with four staggered mechanical legs clearly visible from an oblique angle.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "JN016": {
+      "name": "ring-core hovering mecha woman",
+      "description": "Below the waist, a ring surrounds a central luminous core. A gap and soft shadow establish the hovering pose.",
+      "design_tip": "Compare how shells, joints and external modules shape the silhouette and how each attaches to the main body."
+    },
+    "OH001": {
+      "name": "CRT television object head",
+      "description": "Cream retro TV housing with a blue pixel smile, paired with a powder-blue and white ruffled dress and bead accessories.",
+      "design_tip": "Compare the cases, screen expressions, and neck attachments of a retro television and desktop monitor."
+    },
+    "OH003": {
+      "name": "Desktop monitor assistant",
+      "description": "An off-white retro monitor expresses emotion with geometric symbols, paired with mint workwear and a handheld terminal.",
+      "design_tip": "Compare the cases, screen expressions, and neck attachments of a retro television and desktop monitor."
+    },
+    "KIG001": {
+      "name": "white-and-gold magical-girl anime mask cosplay",
+      "description": "A wide-eyed anime mask with long honey-blond hair and a white beret, paired with a tiered gold-trimmed dress and a star wand.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "KIG002": {
+      "name": "blue-and-white ocean maid anime mask cosplay",
+      "description": "A long blue wig with a scalloped shell headband, a small white apron, and wave trim at the skirt hem.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "KIG003": {
+      "name": "peach café attendant anime mask cosplay",
+      "description": "A warm brown bob and a downturned-eye anime mask, with a pastry brooch on a peach café apron.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "KIG004": {
+      "name": "black-and-red gothic doll anime mask cosplay",
+      "description": "A long straight black wig and narrow painted eyes give a doll-like look, echoed by a black lace collar and wine-red skirt layers.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "KIG005": {
+      "name": "mint electronic idol anime mask cosplay",
+      "description": "An asymmetrical mint bob and a square earcup frame the anime mask above a silver-white jacket and charcoal balloon trousers.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "KIG006": {
+      "name": "woodland bunny anime mask cosplay",
+      "description": "Chestnut braids and soft fabric rabbit ears frame an oval anime mask, paired with a moss capelet and a cream long skirt.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "KIG007": {
+      "name": "two-tone jester anime mask cosplay",
+      "description": "A short purple wig, almond-shaped eyes, and a two-tone bell cap form the headpiece. Puff sleeves and diamond panels shape the stage costume.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "KIG008": {
+      "name": "lantern festival yukata anime mask cosplay",
+      "description": "Dark brown pinned-up hair, an orange flower pin, and crescent-shaped eyes pair with a deep-teal yukata. The illustration shows a fan and the photoreal version shows a lantern.",
+      "design_tip": "Original adult cosplay references pair rigid anime-face headpieces and wigs with complete outfits. Compare the edge of the shell, the neck covering, and the silhouette of each costume."
+    },
+    "SO161": {
+      "name": "6 denier nude over-the-knee stockings",
+      "description": "Ultra-sheer warm beige with narrow above-knee cuffs and a visible covered toe edge.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO162": {
+      "name": "8 denier nude over-the-knee stockings",
+      "description": "The nude shade sits close to the skin tone, with slightly darker cuffs showing the stocking height.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO163": {
+      "name": "10 denier nude over-the-knee stockings",
+      "description": "Sheer warm-beige knit lets the skin tone show at the knees and insteps.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO164": {
+      "name": "12 denier nude over-the-knee stockings",
+      "description": "Pale nude extends from above the knees to the toes while remaining visibly sheer.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO165": {
+      "name": "15 denier nude over-the-knee stockings",
+      "description": "Warm-beige knit contrasts slightly with the skin above the cuffs.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO166": {
+      "name": "20 denier nude over-the-knee stockings",
+      "description": "The nude knit gives even coverage with sheerness around the knees and ankles.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO167": {
+      "name": "25 denier nude over-the-knee stockings",
+      "description": "Warm nude has light coverage with plain cuffs above the knees and covered toes.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO168": {
+      "name": "30 denier nude over-the-knee stockings",
+      "description": "The nude knit differs slightly from the skin above the cuffs, with natural knee and ankle shading.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO169": {
+      "name": "40 denier nude over-the-knee stockings",
+      "description": "The warm sand shade gives more noticeable coverage, with shading from knee to ankle.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO170": {
+      "name": "50 denier nude over-the-knee stockings",
+      "description": "The warm nude knit has an even finish, with readable instep curves and toe edges.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO171": {
+      "name": "60 denier nude over-the-knee stockings",
+      "description": "Warm beige gives substantial coverage, with soft shading over knees, ankles, and insteps.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO172": {
+      "name": "80 denier nude over-the-knee stockings",
+      "description": "High-coverage nude with clearly defined narrow cuffs above both knees.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO173": {
+      "name": "100 denier nude over-the-knee stockings",
+      "description": "Dense matte warm beige uses soft light to define the ankles and toes.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO174": {
+      "name": "120 denier nude over-the-knee stockings",
+      "description": "Warm nude covers evenly, with straight cuffs and smooth instep shading.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO175": {
+      "name": "150 denier nude over-the-knee stockings",
+      "description": "Dense warm sand extends to the toes, with clear cuffs and ankle contours.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SO176": {
+      "name": "200 denier nude over-the-knee stockings",
+      "description": "High-coverage warm beige gives an even finish from the cuffs to the toes.",
+      "design_tip": "D is the linear density of the yarn, and the transparency is also affected by the weave, color and stretch; the illustration is a design illustration, not an optical or thickness calibration."
+    },
+    "SRW001": {
+      "name": "Reef-gill people · Reef ranger",
+      "description": "Turquoise scales continue from neck to limbs, and a coral sail runs from the crown to the nape. Curved gill covers, forearm fins, and broad webbed feet define the reef ranger.",
+      "design_tip": "Use the side contour to see how cranial fins, gill covers, and the nape connect. Observe how fin membranes and webbed toes change the limb silhouette."
+    },
+    "SRW002": {
+      "name": "Deep-current lantern-gill people · Observer",
+      "description": "Two large fins sweep back from the indigo-violet head. Cyan lights trace the fins, gill edges, and limbs, and an observation lens hangs at the hip.",
+      "design_tip": "Use the side contour to see how cranial fins, gill covers, and the nape connect. Observe how fin membranes and webbed toes change the limb silhouette."
+    },
+    "SRW003": {
+      "name": "Estuary webfolk · Ferrier",
+      "description": "A wide river-fish snout has fine barbels, with short bony fins running down the crown and nape. Overlapping olive-gold scales, broad arm fins, and wide webbed feet give the ferrier a sturdy silhouette.",
+      "design_tip": "Use the side contour to see how cranial fins, gill covers, and the nape connect. Observe how fin membranes and webbed toes change the limb silhouette."
+    },
+    "SRW004": {
+      "name": "Polar fin-eared people · Passage guide",
+      "description": "Silver-blue scales carry dark mottling beneath long swept-back cranial fins and pleated gill covers. Pale translucent fins on the forearms and calves echo the wide webbed feet.",
+      "design_tip": "Use the side contour to see how cranial fins, gill covers, and the nape connect. Observe how fin membranes and webbed toes change the limb silhouette."
+    },
+    "SRW005": {
+      "name": "Amber elytra queen",
+      "description": "Short antennae and closed amber elytra define the outline, while segmented shell plates shape the torso.",
+      "design_tip": "Compare antennae, carapace, and how supporting limbs attach. Distinguish biological structures from added garments."
+    },
+    "SRW006": {
+      "name": "Crystal-spined swarm queen",
+      "description": "Flat crystalline spines project from the back armor, while a hard high collar frames the recognizably humanoid face.",
+      "design_tip": "Compare antennae, carapace, and how supporting limbs attach. Distinguish biological structures from added garments."
+    },
+    "SRW007": {
+      "name": "Brood-nest matriarch",
+      "description": "A humanoid face sits above an oval abdomen supported by six jointed legs. Regular luminous spots line the sides.",
+      "design_tip": "Compare antennae, carapace, and how supporting limbs attach. Distinguish biological structures from added garments."
+    },
+    "SRW008": {
+      "name": "Silk-gland insectfolk · Weaving keeper",
+      "description": "Mothlike shoulder fuzz and silk-gland-shaped folds contrast with segmented forearms and antennae.",
+      "design_tip": "Compare antennae, carapace, and how supporting limbs attach. Distinguish biological structures from added garments."
+    },
+    "SRW009": {
+      "name": "Inkspring orc kin · Smith",
+      "description": "Broad shoulders, sturdy hands, and short lower tusks define the orc-kin shape. Olive-green skin pairs with a heavy apron and work sleeves.",
+      "design_tip": "Compare tusks, ear direction, limb lengths, hooves, and build to see how anatomy shapes clothing cuts."
+    },
+    "SRW010": {
+      "name": "Red-canyon troll kin · Trail guide",
+      "description": "Long forearms and outward-pointing ears broaden the silhouette. Ochre-brown skin pairs with short tusks and a rough cloak.",
+      "design_tip": "Compare tusks, ear direction, limb lengths, hooves, and build to see how anatomy shapes clothing cuts."
+    },
+    "SRW011": {
+      "name": "Basalt hoofkin · Terrace guard",
+      "description": "Curved horns frame limestone-gray skin. Bent leg silhouettes and split hooves define the stance.",
+      "design_tip": "Compare tusks, ear direction, limb lengths, hooves, and build to see how anatomy shapes clothing cuts."
+    },
+    "SRW012": {
+      "name": "Stone-skin dwarf · Vein reader",
+      "description": "A compact adult dwarf with broad hands and fine sandstone skin, wearing a multi-pocket work outfit.",
+      "design_tip": "Compare tusks, ear direction, limb lengths, hooves, and build to see how anatomy shapes clothing cuts."
+    },
+    "SRW013": {
+      "name": "Oldwood elf · Seed-garden keeper",
+      "description": "Warm deep skin, upturned pointed ears, and long fingers pair with pine-toned textiles and a wooden seed box.",
+      "design_tip": "Compare the length and direction of pointed ears and the hairstyles around them, then see how environment and occupation shape clothing."
+    },
+    "SRW014": {
+      "name": "Twilight elf · Stargazer",
+      "description": "Deep plum-gray skin, short silver hair, and outward pointed ears pair with a long indigo coat.",
+      "design_tip": "Compare the length and direction of pointed ears and the hairstyles around them, then see how environment and occupation shape clothing."
+    },
+    "SRW015": {
+      "name": "Sunlit elf · Optical artisan",
+      "description": "Golden-brown skin and short pointed ears pair with brass goggles, a warm-white work outfit, and durable sleeve guards.",
+      "design_tip": "Compare the length and direction of pointed ears and the hairstyles around them, then see how environment and occupation shape clothing."
+    },
+    "SRW016": {
+      "name": "Frostplain elf · Frontier courier",
+      "description": "Blue-gray skin and low swept-back ears pair with a pale fur collar, layered coat, and strapped boots for the cold.",
+      "design_tip": "Compare the length and direction of pointed ears and the hairstyles around them, then see how environment and occupation shape clothing."
+    },
+    "FDP001": {
+      "name": "Line of action and gesture sketch",
+      "description": "Use one sweeping line for the reach, then place the head, shoulders, pelvis and feet with shorter marks. The gesture can run outside the back contour.",
+      "design_tip": "Give yourself thirty seconds for the large motion and both feet. Hide the details and see if the direction of the reach still reads."
+    },
+    "FDP002": {
+      "name": "One-leg balance and the plumb line",
+      "description": "Watch the pelvis shift over the supporting leg while the other foot only touches down at the toe. Use a plumb line to check whether the weight falls within the base of support.",
+      "design_tip": "Draw the ground and planted sole first. Drop a vertical from near the torso and cover the relaxed leg to check whether the stance still looks balanced."
+    },
+    "FDP003": {
+      "name": "Contact and support in sitting",
+      "description": "Locate the seat, the contact along the hip and thigh and the shoes on the ground. The seat carries most of the weight in this pose.",
+      "design_tip": "Set the seat height and mark the contact, knees and soles. Check that the thighs stay above the seat and the shoes do not float."
+    },
+    "FDP004": {
+      "name": "Walk cycle contact and passing poses",
+      "description": "The feet are spread front to back at contact. In the passing pose, the swinging leg gathers under the hips near the support leg.",
+      "design_tip": "Use a common floor line. Place the supporting foot, then the pelvis and swinging knee. Check the silhouette and keep the figure’s build and height consistent."
+    },
+    "FDP005": {
+      "name": "Rib cage and pelvis as masses",
+      "description": "Block in the rib cage as an ovoid and the pelvis as a short box. Each mass gets its own centerline and side plane, especially when the torso twists.",
+      "design_tip": "Trace both masses on a three-quarter figure. Check the overlap from underarm to hip, then add the limbs and check that the waist still connects."
+    },
+    "FDP006": {
+      "name": "Head units and body segments",
+      "description": "Compare a larger-head design with an observed adult proportion from a common floor line. The figures differ in total height, so convert each figure to its own head units and check the shoulders, hips and knees.",
+      "design_tip": "Measure in head units, then compare shoulder to hip, hip to knee and knee to floor. Rebalance the torso and limbs whenever you change the head-to-height ratio."
+    },
+    "FDP007": {
+      "name": "Shoulder breadth, torso and build",
+      "description": "Compare figures at a similar drawn height. Shoulder breadth, torso length and soft tissue all affect the silhouette.",
+      "design_tip": "Draw three silhouettes in one pose and emphasize one variable per sketch. Check that each knee and ankle still aligns with its skeleton."
+    },
+    "FDP008": {
+      "name": "Compression and stretch in a side bend",
+      "description": "The lower ribs approach the pelvis on the compressed flank. The opposite flank opens into a longer contour.",
+      "design_tip": "Mark the lower rib cage and upper pelvis and compare the gaps. Correct the big masses before placing creases or sharp turns."
+    },
+    "FDP009": {
+      "name": "Locating joints with bony landmarks",
+      "description": "Use the collarbone ends, elbow, kneecap and ankle as landmarks. Thick clothes can conceal landmarks, so use the neighboring forms as clues.",
+      "design_tip": "Mark landmarks with dots or short strokes, then trace the chain from shoulder to wrist or hip to ankle to check how adjacent forms connect."
+    },
+    "FDP010": {
+      "name": "Muscles during elbow extension and flexion",
+      "description": "Compare the front of the upper arm in the extended and bent poses. The muscle belly can read more clearly in flexion while the elbow still connects both segments.",
+      "design_tip": "Set the shoulder, elbow and wrist before tracing the silhouette. Keep the elbow turn visible and use a small amount of shading to describe the muscle."
+    },
+    "FDP011": {
+      "name": "Shoulder and elbow in a bracing arm",
+      "description": "When the palm presses down on a bench, observe how the palm, wrist, elbow and shoulder line up and how the shoulder contour changes.",
+      "design_tip": "Draw the contact between palm and bench, then work back to wrist, elbow and shoulder. Check that the hand sits on the surface."
+    },
+    "FDP012": {
+      "name": "Soft-tissue compression in sitting",
+      "description": "Where the thigh loads the seat, the contact plane reshapes the contour and fabric. A contact shadow helps show the point of support.",
+      "design_tip": "Draw the plane where the thigh meets the seat before refining the silhouette. Match the amount of compression to the pose and firmness of the seat."
+    },
+    "FDP013": {
+      "name": "Line weight at overlaps",
+      "description": "Use a heavier line where the arm overlaps the torso. A plane turning toward the light or a shallow change in form can take a lighter edge.",
+      "design_tip": "Start with thin lines throughout, then strengthen three important overlaps. Shrink the drawing to see whether the depth reads clearly."
+    },
+    "FDP014": {
+      "name": "Straight and curved contour rhythm",
+      "description": "Read the shoulder, hip, knee and calf as a series of direction changes. Broad curves describe full forms, while short straights or corners can mark a joint or a fabric break.",
+      "design_tip": "Redraw the silhouette with as few segments as you can. Keep the turns that explain the structure when you enlarge the sketch."
+    },
+    "FDP015": {
+      "name": "Forearm foreshortening toward the viewer",
+      "description": "The reaching hand is closer than the far shoulder, and the forearm projects to a shorter length on the page. Overlaps at the hand and wrist make the depth visible.",
+      "design_tip": "Set the palm angle and the forearm axis, then connect the elbow. Let the near masses overlap the far ones and check the wrist connection."
+    },
+    "FDP016": {
+      "name": "Three views of the same character",
+      "description": "Compare the front, three-quarter and profile views. Follow the eye level, base of the nose, jaw and ears as the face turns.",
+      "design_tip": "Align the crown and eye level across the three views. Set each centerline, then check the skull size, hairline and chin as you rotate the head."
+    },
+    "FDP017": {
+      "name": "Head centerline and eye line",
+      "description": "Wrap the centerline and eye line around a turned head. The nose and chin follow the centerline, and the far features occupy less visible width.",
+      "design_tip": "Build a ball and jaw. Place the two guide lines before adding features, then check the far eye, cheekbone and mouth corner together."
+    },
+    "FDP018": {
+      "name": "How the features work in a subtle smile",
+      "description": "Compare a neutral face with a soft closed-mouth smile. Observe the mouth corners, the lift of the cheeks and the slight change in the lower eyelids.",
+      "design_tip": "Keep the same head and angle. Adjust only the cheek, lower lid and mouth corner, then compare the results as tiny portraits."
+    },
+    "FDP019": {
+      "name": "Hair masses and lock direction",
+      "description": "Read the overall hair volume and the largest groups of locks. Trace their direction from root to tip and use stray strands sparingly.",
+      "design_tip": "Reduce the hair to three to five masses. Place the part, map the overlaps and add only a few lines to show flow and smaller strands around the face."
+    },
+    "FDP020": {
+      "name": "Palm block and shoe last",
+      "description": "Block in the palm and lay out the fingers along the knuckle arc. Use a wedge for the forefoot and a block for the heel to set the sole and toe direction.",
+      "design_tip": "Study one hand and one shoe separately. Place the thumb root and the sole plane first, then indicate the joints and flex points."
+    },
+    "FDP021": {
+      "name": "Three-value grouping and light direction",
+      "description": "Reduce the upper body and face to light, midtone and dark. Cast shadows from the nose and chin help locate the light source.",
+      "design_tip": "Make a thumbnail in three grays. Group the large light and shadow masses before deciding where each small detail belongs."
+    },
+    "FDP022": {
+      "name": "Hard and soft edges in shading",
+      "description": "The short nose shadow and collar overlap can have a hard edge. The cheek typically turns into shadow with a softer transition.",
+      "design_tip": "Identify the two or three hardest edges at thumbnail size. Group the cheek, jaw and nearby background into broader, softer transitions."
+    },
+    "FDP023": {
+      "name": "Fabric anchors and elbow folds",
+      "description": "The shoulder seam and cuff anchor the sleeve. At a bent elbow, fabric gathers into short compressed folds on the inside and stretches across the outside.",
+      "design_tip": "Mark the seam, cuff and elbow before drawing folds. Establish the fabric flow, then add only the clearest compression creases."
+    },
+    "FDP024": {
+      "name": "Drape in light and heavy fabrics",
+      "description": "Compare two skirts in a similar pose. Light cloth tends to form finer hangs, while heavy wool usually reads as broader, fuller folds.",
+      "design_tip": "Keep the waistband, skirt length and light fixed. Use the hem shape, fold scale and shadow depth to distinguish the two fabrics."
+    },
+    "FDP025": {
+      "name": "Rib-cage turn and drape at the chest",
+      "description": "Compare three-quarter and side views. Establish the rib cage’s orientation first, then see where an opaque top follows or hangs away from the form. Support and garment ease change the silhouette.",
+      "design_tip": "Sketch a fitted and a loose shirt in the same pose. Start with the rib cage in perspective, then look for where the collar, shoulder seam and fabric leave the body."
+    },
+    "FDP026": {
+      "name": "Shoulder girdle and fabric when raising an arm",
+      "description": "The scapula and upper arm move together during an overhead reach. Follow the direction from neck and shoulder to elbow, and watch the contour change at the underarm and shoulder seam.",
+      "design_tip": "Place the hand, elbow and shoulder first. Indicate the shoulder girdle with a short arc, then compare the hem and underarm on the raised and relaxed sides."
+    },
+    "FDP027": {
+      "name": "Checking color masses in grayscale",
+      "description": "Compare a subdued color portrait with a grayscale reduction. The temperature of the colors can change while the main light and dark groups stay consistent.",
+      "design_tip": "Make a grayscale thumbnail first. Convert the color pass to grayscale and check whether the shadows are grouped and the face separates from the background."
+    },
+    "FDP028": {
+      "name": "One pose in observational and anime styles",
+      "description": "Draw the same stance as an observational study and as an anime character. Simplify the head and features while retaining the supporting foot, joint directions and major changes in the fabric.",
+      "design_tip": "Start both versions from the same construction drawing. Change one thing at a time, such as head size or line count. Compare the silhouettes to check the pose."
+    },
+    "FDP029": {
+      "name": "Same figure 1 · Gesture sketch",
+      "description": "Capture the weight-bearing leg, stance and book. Sketch the relationship among the head, shoulders, hips and feet so the figure feels grounded.",
+      "design_tip": "Start with FDP001–FDP003. Keep this sketch beside the rest and return to the placement of the book, head and supporting foot."
+    },
+    "FDP030": {
+      "name": "Same figure 2 · Construction drawing",
+      "description": "Build on the pose in the previous panel. Set the rib-cage and pelvis directions, then locate the elbows, knees, ankles and book-holding hand.",
+      "design_tip": "Compare FDP029 and FDP005. Establish the joints and book contact, then lighten the construction lines that the clean drawing will replace."
+    },
+    "FDP031": {
+      "name": "Same figure 3 · Clean lines and folds",
+      "description": "Keep the balance and book position while refining the hair, jacket, trousers and shoes. Strengthen the most important overlaps and contacts.",
+      "design_tip": "Compare FDP013 and FDP023. Check the collar, cuffs and grip on the book, then remove any construction marks that no longer explain the form."
+    },
+    "FDP032": {
+      "name": "Same figure 4 · Values and color",
+      "description": "Finish the same figure with simple color masses in the green jacket, trousers and book. One light from the upper left ties the cast shadows together.",
+      "design_tip": "Revisit FDP021–FDP022 and reduce the finish to three values to check the light. Shrink the image to check the silhouette, stance, book and face."
     }
   },
   "source_hashes": {
@@ -47799,26 +48632,6 @@
       "name": "0f512caf8ca04a6c462e307b6e31ec2801c2ea6504e505e1d453b418fdf1b6c5",
       "design_tip": "841165f4170be3013de8c600eede546b82b8783a837696964b5a8f0d5d215d12",
       "description": "a07f104a80a29b325471f666cef184fc8374a640382343f1210e5f0c508b26d8"
-    },
-    "BO015": {
-      "name": "059f3cbc57bc30a5624677dc8510946070403557b25669f878a1103cb70d248b",
-      "description": "5a67dcfb56a957d93315052ace40c547b2ed8d3053e7c484049b49a4b078809c",
-      "design_tip": "841165f4170be3013de8c600eede546b82b8783a837696964b5a8f0d5d215d12"
-    },
-    "BO016": {
-      "name": "29624eed378a4bf2085e449353e1f66d9200da6e527fa5dab2006071824027db",
-      "description": "d4b9cef74744b1887c6840c077522afcd4f35c845ea11d16be9a4db10ab12b6d",
-      "design_tip": "841165f4170be3013de8c600eede546b82b8783a837696964b5a8f0d5d215d12"
-    },
-    "BO017": {
-      "name": "48a8d4a35d2b95690079fc0ddc43a48788f64af836c1cabfb33211cd94657c4c",
-      "description": "e106f0bfdd7532350beced81020d6e2c5d7fda1886bd93b28fb74d16b6e47bc8",
-      "design_tip": "841165f4170be3013de8c600eede546b82b8783a837696964b5a8f0d5d215d12"
-    },
-    "BO018": {
-      "name": "1f33bf2db466e14482cd615312489e97ecabd18f5936380fae6c64897997de0e",
-      "design_tip": "841165f4170be3013de8c600eede546b82b8783a837696964b5a8f0d5d215d12",
-      "description": "ab000ffed72b25425139e7e0fcb2468162f1fda0add491f7754efbdbd6806693"
     },
     "BO019": {
       "name": "247f6f937266e8a895d45a971ba2509e78909201e7c14d15f59f58c02ae19f7a",
@@ -65346,163 +66159,163 @@
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM113": {
-      "name": "459e79d43a28db40f0331d8ed93c9567e270633a2b6fb71caaed6b477839c52e",
+      "name": "529d386097bd9d7ecffd568cdb02a9f1f2784cc8049c5917f1937a163e645f89",
       "description": "2f5f52ffab7f4552df6ce7b10ac5eae63dd0527b20eb03bfccaf439f836b62e4",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM114": {
-      "name": "2cacb4c7df8e13e326c4562483f665cda558f109410c06d4a89878d86a6ec5ca",
+      "name": "e610312cf03492dda6dcb672f434e54bbe8cd7c93dd1871cf6373ed5a924f242",
       "description": "a6848ed8bc9e0ea0f1d43cc1bc21437aad2e1d8e8ad4d425df42ba8a36e496b6",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM115": {
-      "name": "ad23f782c9bfef90c9368d0348e47a116f3bb92691bcbf4ee8930a930e3017dd",
+      "name": "0ee313d8b92ea7be628320d73ce126ecc032ea7935604bd012ce5b4240eefd8a",
       "description": "fdedfe07d1c1fb00ef2e2f71dcd8f1f531a46e32ed567a1854b6ea6fee1e934f",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM116": {
-      "name": "2c01a76357f48dd731023ca690efc771e6c959c498eef62fa0992613437fcc55",
+      "name": "471a545ea9ac2ddf06510f476585a03f80a5331523d4f70c9969a0188fc9ed82",
       "description": "cde8d856c0836312348e672cd7e0494a1eb307ed55afe88edb83acd89bc6f6a8",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM117": {
-      "name": "412382ad17f5df1364b87d900fad477cb8ab061998fd5f913d3f87dd8cc0e1e7",
+      "name": "7b326122093401064aad8e8679f34e6fc2920a974c3a744bdc8cfbce534019e8",
       "description": "30bbed18918d5785f54ce19f3f6833c1d8e5b3e0760309f28611669c995825ee",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM118": {
-      "name": "653fefd783b6925fc27c27dcfc4a423ab4aea4b71731fcd65bbd3e5dd5ec0994",
+      "name": "516f7dba46c56a87f1f114c1d8c69ee4c4d001a23be613ff05a39c22e3e57396",
       "description": "fb6aaf6e26a92866b31b16a9e0de90068355dd8324081fc5e5a534c5c42db6b8",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM119": {
-      "name": "598dee4c8b0bcd78fac0a3353c72ba6ef119cdee373b4805c752d4d4b10d0455",
+      "name": "6226cff54ded4c11e692dcde52567b3828b83aa102dc4f338a2fcaa6dc0c84af",
       "description": "b924ccd1721f2e5f15e883c4d8e905fb1ca2dfa3794f86db1600235cd1a53b13",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM120": {
-      "name": "4ee8bab3d754f3df39a23a74a4ab2e3ba580a880559dbdc46bb4360979328fc8",
+      "name": "b36945f3545560cdd085fc83cf34c5c750cffc72d189aacf1a7979cf4e48bc0d",
       "description": "cab792a82afd890d7c8a7fad4fe45cd992170738c0970f684f7020c00a01a182",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM121": {
-      "name": "3f68ee660dc7ca317268632d21084e54920317178be686824f6996cb26ec6967",
+      "name": "c2ace7aa41cc27128414c6001b11a3e75069a91419212cd3f6dbc51ecd3820fb",
       "description": "dfcfd63f2f6d91c6b6fef391caf055e2696350817375e1cb9e7e0e7e0a131096",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM122": {
-      "name": "74527e8ef41a843dc9d443fddf7860184b88d9aadb6c4e5a6027cca97580c38b",
+      "name": "966f1833fd528f8b2ac4781b4deeb9ccbe55780660affbcf24ea1cb83642f263",
       "description": "a6aa5876b6d822200e8ca5876a68a4e7cc8d0404506890afdbf932b3c4ee99a0",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM123": {
-      "name": "7408526bcd363a216a4f462c7dbba78b01c6153412e950afeb1e111efcb679db",
+      "name": "74e64fb0d59018d0d0e3c035beba4723fc575580976fbceb1bb96ac09a1daaad",
       "description": "93411c6bed7384619335632d2e32dd360ebe06cda69fa4090daec690ef0f20a5",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM124": {
-      "name": "feff68c2f2a02c4e6c843b9e4f7b269cbe7fcb250300d9b095384e647ff4fe49",
+      "name": "e29aa7f85cb65793af7e969139cad565e954462af7ca2206e63cb9b5a5b95e7b",
       "description": "d61886951d111e90ad5a412ecbecc42c9644e41bb9a015cd61636fc8652987e6",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM125": {
-      "name": "7da04a7afe454e2088c9e5006d055c3152706dc4cd981da0c99844d86de0599f",
+      "name": "b8f2f03a2755d2d26851e669bdee5080a4fd569189e3e0705e40aed4401d3034",
       "description": "4e72369a99fbf43fdc30ddbeccbda6adc10aeb50997f35e85e474fc969b02071",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM126": {
-      "name": "27e76801989ddfbce38a62b2c6d41309e0120c970777f42e55e7557b867bf62d",
+      "name": "1a15744a78de2dfa2ea1072562cad1a57f0a65d0f42ad037a9014db02b04c901",
       "description": "102de18a6d66842b08baf0c0dbe4270bc0262ab7511415c35511111d11f6a62a",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM127": {
-      "name": "c3d94daed89185a398ce3055d3da007454ee8465396960f34a485d566df18380",
+      "name": "50b33f1d1b129a64d3f8bf7ac95b78caab2b05f8b84ebfb06fb9c613580e02e8",
       "description": "ded56de01855caea1e07c2e1631336d676feb2fa7a796461826107aa66316ab8",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "EM128": {
-      "name": "c14e4f21fe7bd2bbf1dcebcc72aac4bc809c20bae270e9fa440226cb7738fb21",
+      "name": "ce1ad02254c9dff77cf020f2c277994a3a1ba681097867415f494cd10707f046",
       "description": "9c016688dbe2d34d6d093796e8af73467d8b14d184e396b255d55d3463fe8b89",
       "design_tip": "6df62fcf639a6affd92727a4b73d18191d96beaf8e6d62ab3dbd5e161f9ae020"
     },
     "SO001": {
-      "name": "b8e5f2402003d846df75f4b38ec554c8ca37ce82a8049cc46a33d04dae57c11e",
-      "description": "78c111aada91b31c3d5cb5ec32415e9da9d2fbb287912c18a9402979aaf84327",
+      "name": "d72a690f1c92d6fb0a57cd76a202a896b597de6b4edd96dc0505da904ff585ee",
+      "description": "03b79890a92827d4ce156cac41699fab3d0dc2022a10409d148746febda25ddc",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO002": {
-      "name": "eebd7bd3590b2374d860708556c930a79d0010eb843e111897a77d438da9f575",
-      "description": "6b831bf6fa2fb0d336aaa8ba0b50a0da11070fc31285c9635b50c51ca33ca761",
+      "name": "95cb466b6f26c36f87db7f8adde6060d1e489c9252183e75f2cfeeb99ac185d7",
+      "description": "0372e0965aa5f54477668ce4bb19396d92bcf5baaa0b2552b66dce4584bbfb74",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO003": {
-      "name": "22a521e1a2469c1f593a8eb6cd32fa7b58b4425881044aae58376a5385c60c15",
-      "description": "ad63f40994742bdd8df1c8a2ba10df81ea8464bc0bd4cbfe5a5366aea310f067",
+      "name": "3aa75ca9664a0b70ddb231c12b8e235e7b5090129f4df3d17090fc8dc42a0f1e",
+      "description": "5c57e9cf9c26a0e3c74933b1c8a316fa79a4b364796b271b968c2fff24059f2b",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO004": {
-      "name": "bc1d452bf958a1bd6c805760e8a9188a21229c4e89085331e09a391bdfdde5a1",
-      "description": "f731d8701c2ea5ef0046063ffbf1bb8a4a351d0e5a1152108af2919e22281acc",
+      "name": "9466cf898e4d3f2f3b9d90860187b3b587e5494dd2f39591d8f4652dba892cd3",
+      "description": "ad79ffd48769bc19964031526039679ff2f723981f48d34db112a2807ab3ff75",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO005": {
-      "name": "6c4eb5a751f271486c510a38e76e207977b4030476e8e7b6798a918a3d920a95",
-      "description": "451c6b6dec431131153c610825d0a917f8b3deada4860b54cda1d1a4f8f8ea4a",
+      "name": "34741db5f921ece0198cb32a845fe9662468f708067ed9ec696d6c12c90b9bb6",
+      "description": "a43050d76e18f3922ec978ac01d52d4c0ef669c1f2c9b9e2a4dc9f4297e99b5d",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO006": {
-      "name": "f1fceaf26ad4bd92aa002bccaa1971aaedf5a6b5c9025efd0f475276678f9404",
-      "description": "1714bf87761763b8de1b9a452d94ee3384356db7731c2c1e921dbfd2231ae38f",
+      "name": "e30ccd10c22ee69e6e43ae911f5ae10bd9f13c55a5c9ad4ef49557e9b92d6a2f",
+      "description": "6ddb6a87951e39ce8066352755a3861318188fcb2248c70fce59f2e5ec629267",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO007": {
-      "name": "cda9641d1ee15b5aca62cd4965266a207dc7925995e377d5efbac9d752fe1b45",
-      "description": "05be9f4e77b6a3523760a16c429e456c3d64c6a95ca88b550e99f85b2dfa3eed",
+      "name": "356cc1b7b64fab8388ab20f0d8cc7369fd76a6a13f3fd06f54b53cce7c363817",
+      "description": "4251f6296e99e1db2228ee525db5c81c4b1df806cd7b438d960208358c5a3e06",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO008": {
-      "name": "66f6864ebf0bd06701516765a2b6d9df04e74f722c634d068c0c257eb2fa2d5e",
-      "description": "30e0f60ac0f4840395fd191dbac0c7ab5407b388370df0947d525e147d6e803b",
+      "name": "c0383898338cdc42890515a8c5116562a3d3ba7cc31b87eb0fb4bfc9b498f6ed",
+      "description": "8916cdd039b284d41b2133d20488dfe41956bd4613e66cad3bbc708f7ab08c00",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO009": {
-      "name": "307c7050f434168a1797aa582a91c7797019029a6e5a45d3dc3c2ef35d2ee395",
-      "description": "189e98397b2b8ef4116f6918d8c45859ab6a27841f7f798333a1ab513578d6b3",
+      "name": "c403a8b7a7e18bdcc5b81cead64639542d2606438193e9ac0383b3c12f25872e",
+      "description": "65a61c314220a29bdaf2c3e7c5efaa850af739d53720420f653b6375be6cf67f",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO010": {
-      "name": "5131454df13cdb3cc6a2bc35cd7994d7ffd47c2d08719528158e8576e596420e",
-      "description": "d5d0927f202ca92888d894243172fdbc1117f132b174994b684426725a7168fe",
+      "name": "f70c6176dc5424274d6ace9ca665bfd915d3c6b9d5d5c76eefa80732d2e7af42",
+      "description": "402b0e1f579973183c9e7647527c89a9dc8e26e57cbba8f166183743d52a2644",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO011": {
-      "name": "26334b7807f718176b7576769b3b5fed102e48d5211a75b3031b4712399417e3",
-      "description": "345c08d78db4112a83b0a36fa8917bba3698b145a2fb6cbe8e390ec1a0bc94c4",
+      "name": "ba23ba5e2a4b88dc1890f07daed736c02b4d9391d0a248d26d6397a9f3a63b3d",
+      "description": "4955634e57b835d5e04b72fe32b7ab81ed3e3553f1cf014bee31ebcf68521bcd",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO012": {
-      "name": "ecb393d0365ea2ff3b192595c7dcd70bd64857851c1b538010b817d9dfb99021",
-      "description": "a2a2beeaec0e73b5ce559db56322796b5f8d49d77c76ce3f12efcb4e0e225d06",
+      "name": "efa9ee697e7dbb2126e24da5ae60ea37d3e123ae956eb30853e8670c6876cf59",
+      "description": "98af0a083c284f980337fe0aa98794a54c184ccec50c69f5bb16a5d1cc41a12a",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO013": {
-      "name": "653997e04d643b6be2875dfb7d578fa88ba575308692d0da8efe189f0b8ae32a",
-      "description": "b22dd764b77fcac05d91c4adb6824dd0e18e8e3613723dbbfd8c5684197620dc",
+      "name": "826ce87d1b4ddb9c3448ba2a1ebc455ec9a232d1c6bdd5748dd057ed8d614ed9",
+      "description": "e31ce4cc4428f5c9646bc95f9127b119273ad9d5e43c8a64601e26d716e3f7b7",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO014": {
-      "name": "5b1e458c628008c2a69709ffffe25b8b02278d543a25b7fb8539084c27e6d9ee",
-      "description": "04be2ee516cfd0cb3137f7c5ba174b906d8118025f155b1d657a939b1897a2d9",
+      "name": "35635ecef891c96c36ba61653d19f43bd18b797cc6e1764939c7467299be4d56",
+      "description": "21989d9b1ca2319ac033756b4386a1c77bf418ea8ee47e51d2d75ec6405e0c6a",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO015": {
-      "name": "7291fcaf4a892b8da96402e2017eea73f5e195a3cf9debd149c875aff4d10b80",
-      "description": "512bf9c840cb3b952cc9430f6e091834ec37d7ce4576d0d74359d03805dc2249",
+      "name": "dc6b451c51936d727cdeaf7c69845bccd1c5a4fa564d2230b4b2fb64124fac2b",
+      "description": "1b6dce72a153fa200b9ab3ca3265dae2f705d5863333397f54605ea72c819bd6",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO016": {
-      "name": "08b5cd0054bd74488c9d90ed5e61d5647bbeb1b8d19f773049dc24416cc692b4",
-      "description": "5b3f34d815dec5933c5bce6df38eb0170b4bf9c2b35dd6205f388f1231d0df47",
+      "name": "aa6924c5eaa20cd22dffe5ae4d6c6011afa7315c1b7088caddbb1005eaf2d310",
+      "description": "3acc0294425a47b935b6fa94c5a13e12635c0e5229ff301f06e532ac8ff348ed",
       "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
     },
     "SO017": {
@@ -81022,7 +81835,7 @@
     },
     "XA015": {
       "name": "64db3a8e83ea645db0eeca2b41743b3c859878b0763e9171afb5b967321a6b16",
-      "description": "189b86e34c07180a443e59edf04320a352057782144834dfb3d7aa157958d0d9",
+      "description": "8d4dc83598db26295e160d5eecf4fee6e0fcc0e9628a9c5b45c6082dcbb73faf",
       "design_tip": "b2b732b5c299a77eeb7fae6d2fa57cb7cc090e5c525e4406a2008298d8caaa40"
     },
     "SV065": {
@@ -83584,6 +84397,776 @@
       "name": "143444ec9ef2e3086d23311653b3f2332b22e6e18c41884e6050ead4dd6bb311",
       "description": "bece8ddd68c144d3451a067e38690e25c34030882e17abd0da2501a6ab939a0d",
       "design_tip": "b321bd7ff232c6d1792a6fc8ae2c4d9ab2f3d01c8561e3919b813c8fa76dee5f"
+    },
+    "GR001": {
+      "name": "ddc241ad45e48f93cffb79c17bb0ab3faf9cf23d1b5e4a811e5eafd120c8f3b8",
+      "description": "9d0da0882614a7988026018836d6887b9f99c8e3b37267b57a9e19e99ed7b932",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR002": {
+      "name": "963cd73004547f843e0530d76c31051b3617b094aba2a9680f4dc8600a9554f5",
+      "description": "2d7a1320dec297669159ab3c42f480e28ed96f05eef94344b92e0a825fae64cb",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR003": {
+      "name": "cf2abf0c5be326cb922a70f8163f91079c4d9aa8655c60ead89ad545c9de2e92",
+      "description": "cd52a0e7e4feb72261fd53b2cbbf3cb87daf3f732ac8ae3d1ded53046d5bf74d",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR004": {
+      "name": "59ef30c5ecf6ba975d5dc26d2c473dc4501fbd74f8fc6e1ee27bf1a3fbe764fc",
+      "description": "ff4e7acf69c0cb524fc5229858dbd871616758f7ad26fa932df7cfc61a54ae1f",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR005": {
+      "name": "193e6ef53d649254be0146d51baedc655bd5c0b792176f95dd2b2caee34f819b",
+      "description": "de47006f655ec8bcd5fcf1102e6358b0e5923435b866dd51a48fab780205e0c9",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR006": {
+      "name": "027121b0528b6bdb638c4ac53f3b800c65a7cd07fef7ba9437b61baad5d0a205",
+      "description": "44ae5912fcc797178c198e9d1aee6dd4a3b207922a0661a12333664a7ce10ac9",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR007": {
+      "name": "fd41ccf562904e20c2584e34893684ad032a2175b245991d11b96534a20d1b34",
+      "description": "081b72fed4579b9fe155eafaa3a947729a2f62b1ca1bfe4f531e92956b6f0ee2",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR008": {
+      "name": "5fde37fd6c46b218fdc572c81c2667a4329a4a0985e0b30a79d9777334ba3c67",
+      "description": "8635a39152ea5e79ad5c90e42af29079fa8188111bf678e71bd3c2651e0ae8f8",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR009": {
+      "name": "9af89e5fb01fad35cee04242721a0ef33e31b9fc01fcae6ef171ad5895200341",
+      "description": "2e94d451e687ee487a263d91e902957ddde48fd8eff040f172d903ea77514e79",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR010": {
+      "name": "661c248dc786fe3457eb20603a75392a15512a80fa06f287482ea165a9412a8c",
+      "description": "b96dc023a1ef219c4004ab9a6bbbdf36ad01aa054724fb68760c0645ddd32a08",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR011": {
+      "name": "25eb4860f7e31a2fade166cb6ab7d7d2adbbb9b66deb46e393cb0c3b65dec48c",
+      "description": "eab10175a8a1d68306cffb4f7034c9179d1968583ff4c725cf4bae2b8e50a069",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR012": {
+      "name": "e1b53e44d0e17f0c34910aea528cacb7a4c13d9d6d1dc97fdc3f1dc4dd56938d",
+      "description": "7d8c6d2a5e1a05be37dd67e00a8c29953632e2ff94d0553317f57022ba5a5c09",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR013": {
+      "name": "5716d0b33265677be3654ca0534cd9aacd881d02cbf55990745faf1970ce3ac9",
+      "description": "f28338c26c324b0893a750193833b49808c752328b3c3d85fa1f56610f6148c7",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR014": {
+      "name": "75fb1f4a2a987290c57304f5f4491c9e9c10b05b4e0ffcf4afb8a40cc2183867",
+      "description": "e8103dc975d15ad915753ce1da93e7bffe9b8ea261a8cf429415e8a153bbd832",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR015": {
+      "name": "7bd0ac48fc1eacbd94f951dcb1da6a239a2eeeb5fac8d12947701712564c237d",
+      "description": "52126a16fce4a5c8a5199384f68deaf99a3d022af6973058a28fa4551f275daa",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR016": {
+      "name": "e3ed8711302af8ff0998dd8c9dd6b96a427426787fa28085437b1c549be62e31",
+      "description": "7841ed357b725d76b34422c16e118bb7162d7cad79196298f92e31246c89f932",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR017": {
+      "name": "889be185c8b41c3020c2aae0dcc4607738023f4490d5c402e46a1295aa668cec",
+      "description": "bbab2a930d00d6704c6166b75e7440990659ce28106736bfc1fe85cfc08d137b",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR018": {
+      "name": "b026938bad0690803b20dc5a7e954ad640ecb86f157722ac0a933277e12a825d",
+      "description": "e36023c4c9c3c6e6d52d9713b6ece5720865509a73f1ae928616df819968046b",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR019": {
+      "name": "8c89cc74954a5d80a1712b1add8e2117e9b383c6514a17492094ad48b8e0403f",
+      "description": "d85576586965785ddc58c696e290d96ee63318782fc5609743da83e4ce10d062",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR020": {
+      "name": "54fc2b6c3b9bf718cabdfede18d5e5db0fe765ce39504ad2205900dac5e69bfd",
+      "description": "3f7fe735c1a2c84c0b097e1431d5fb0e59fda1dddea71986337a3979f9d0a5c6",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR021": {
+      "name": "d439f688f041bc01752cb61c124d85a5636204380208663d38846aed8c1af9b7",
+      "description": "cb41d9c06ff799c96299ba59bc99b2a41c381661082986e623def29fc0d96a2c",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR022": {
+      "name": "5343a979a17677f4955543dfdc64ba9b3c4dcc3ce012dfb61e3d4c339422a52d",
+      "description": "ffa20db94b082844401d7415b1697928112acd99842ffe57c96665ce73bcc53d",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR023": {
+      "name": "6f8eab9a291791e8608141b6582b4fa162e37a063c2665f9db49201e4b9a3fe0",
+      "description": "881a0831ef9f78b68242ca9f6a57b29b8f584a8566d42077fb817cba6c1beb96",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR024": {
+      "name": "14e9224f0e0e30e09937e2a67a7d36853a62661c2be340490856f9db046df56e",
+      "description": "0bbc1eb5686a7a6ad3ba2a6ec7fcbe1a38f95c3f0346b5a0baf8ec80e8055bfe",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR025": {
+      "name": "bde5cc5b7e1a7eb4d7bfa5436c286639b57a85a5e50b50734776f7d452f4b9db",
+      "description": "fecbfe5107c763b3d067b75c2235d36152f61da3fdd5e18278a55609a5bbf739",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR026": {
+      "name": "ea68ed974d56f65bbc22d510edfa2c25d9ca588004b9ab9c262d7973f572cd8e",
+      "description": "40a9aaf9cf4881a2bb280c75990e05b5efe70a5319a455f0ad2b09b4884924dd",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR027": {
+      "name": "60c0c56261d36804643cafa04289b3873779b2b52cadca5eadfeecd3c09bb27e",
+      "description": "b1ab53510c78dd0434024e1fd2fb09f52f370c1a2a71b6ee6ef9458ef7d72165",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR028": {
+      "name": "5b4868ec3760ba453563bce4cd14919dabc9f64ce6d61ef389628b54cc18abc1",
+      "description": "673060f2421fc6e113c32b3729b29ea4660e53c472b7fc9c58be30b1ff1ad6c1",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR029": {
+      "name": "681262b65ff3fec5c94df5392aef3c1eb14b2e2f5971fa203eddd0bad04eedd6",
+      "description": "afe73ccb8c076d9c06b66e2aade9afa4d6610ddbcd43626a1d1d4e1db262c9b5",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR030": {
+      "name": "6930e3f7dd59ab4d2f00e770a9e9ced0bef6c621d0692ba46a840598663b310a",
+      "description": "a3a0e29ddadcd4aa22e578e28c231b21bfebebe01528ab7eb17d688d59f74bd4",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR031": {
+      "name": "c33bca8381866cfd82fe493de64e941b00a6bd27b15f79634fcab8c68bb1523d",
+      "description": "e430b0548cc3e59ed1d67e4aac844fc306b82c811a06edb51cd692bee7f0d149",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR032": {
+      "name": "91de4cd92c77c67e7279df22125a45539067cf0637ad571275af330603a95fd0",
+      "description": "c31f14067c9a7433d42a5df71bd8d194cbda0974e645931dc8a45dafd2207b5e",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR033": {
+      "name": "323b2bb234d722bb4a82dfed976dc34d9f6526f436741d4dda55975771ca63c2",
+      "description": "1b119bdb369ce6436ef02724138650101c101344ec4c8ada2c2620ce6da4449d",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR034": {
+      "name": "c668bf2d3df7493a44303d36eed4a7e966920cb5a80e8b6bf811a75e33cfd1eb",
+      "description": "6b3a90efa876644b41bfc2a7ca525f2e310986009c67d3497159f8c0245ec951",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR035": {
+      "name": "bb68db766b31bf3e5d48cedfd1e4b9523f5d9f86e8ee3f85dd7c7bb1677ca7c2",
+      "description": "1b01c8d8ecf782eec9b658b024fc32bfd674a4d0143b57edad7ab4e0b59513a2",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR036": {
+      "name": "4c86ca326feff0d481c785e74ddd4b7e537a2c5b52b991aed6bb6f7e8baf828c",
+      "description": "d633fc910ecea0cc3f236f1712af2165bba77c0913ab79e4ba2bc38532b0fe88",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR037": {
+      "name": "39dbacdcc0a8224ebb1ebfe3099d37e89d8ea12fad740a6b9c1d45d6a0c6db95",
+      "description": "f362e183eec0f08335e88f046d44988673546535ff73a7b30d204b7a91b7051c",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR038": {
+      "name": "9fe3c97eda80909ea404c262e55834f99372cc93897158782e9a772e49725a76",
+      "description": "af6e1cbd77c886d8219e06ed20a968ae6be807f7adff4d132e18da58ab74b487",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR039": {
+      "name": "a44e8738bc2b086e5b47a354a3510316502c55622b29f2b1501abcf89b214454",
+      "description": "ba3ae5af95ec65cffb99db53ccd1b52ff02a1b44b83449772cf6a06522f4786c",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR040": {
+      "name": "ee176073cc7efe32d6c6709c4b9a4504a68c5fb9070ef3c5ed307fad8246405a",
+      "description": "a6073b80a7ad48a20a4ca05c3d3d7e32ebefb490095a5919e809903bdaa8d513",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR041": {
+      "name": "63e82ca120690329bc4690690b7bad62f50e5809a9a201799dc795b03d2ce426",
+      "description": "781ff38c2e67cd42ec4a53549ba5fad5f1edc3c0484ab40be882c796372c54bc",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR042": {
+      "name": "8b1650eaefdd8703d94ca870b490a34a9da5f19014e70e72d22875cf6b94c47e",
+      "description": "1f89a57f8904bdd130ee95d40195f83e09dea565d0e8e08470e4d7a98665f9ab",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR043": {
+      "name": "f567f0069dcb574197304c1f2147ca1e5af0f1c085adcac285219fbf464dc050",
+      "description": "8d5df9d4ebf85bd9802e65dd7d9577335c189763b72794ec4e164ab64eb92428",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR044": {
+      "name": "1d6711e3b498b24815d196a3f2d37595d921ea04b0c06e50c61d4aff3a66ac82",
+      "description": "74882ad4a233c681a341fdb0d06a0ae3ffd41dedc816ef3213db6d536930e0ac",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR045": {
+      "name": "8f6ee8c64166eba0e61a8a30442ec5422edbc6a5c52464de6bc3afd5ba33a262",
+      "description": "1ae84859be7e70904472241d9c77b11bfce0314baaf2e61363436e09ca692502",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR046": {
+      "name": "f1e3c16bbd633ea456f11c7c4d83292497a24e8b2163bf6a47bc285b01f1f84d",
+      "description": "cdef27b80276a302fc6b443a98d12d5a450fdfa0067090e31b6511a0c7e234af",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR047": {
+      "name": "0ae6df4762bc1de1958b987ce33fff8fa1ccd917d7e4268df491c0f6df76db8e",
+      "description": "4cf85e63eff444fc8808007c5c5fe370605ee0c5a0ce88a90830736f97a3efb7",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR048": {
+      "name": "f60603b48764ce214b7faff2173e31ca13099160ab30002cca6cd3ee1af7721a",
+      "description": "77ba28b9db6f3081e00eb9c2346623a59a75ea8925acd0c8d3284bfedd869176",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR049": {
+      "name": "f29d378e0e565012c2c1971470e36dbf46298bb0888fb5428346482c97f7f3c3",
+      "description": "dc141186b1385af43c7ba020a1bfc9fdecd0a21628fd938b648b04ac105b39e7",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR050": {
+      "name": "2dfc454b79eb38e0af82d4a602d5d735cc9919acc8b37cc54a9b67867585d855",
+      "description": "e8ab7311ed5b931ce83ec38d333d1624f6ab4100834fb8c2bdf4e0d79525e875",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR051": {
+      "name": "078b41879841e4390acc70cfa774f72da6ef9e0342ab31932f6d548c85b31fa7",
+      "description": "e1ebb5b00d9f6da3362d8e0c3f44cbdbf196ef5e803b31def81bf9adc06d0d60",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR052": {
+      "name": "e19ad42e9cc73f8ed4bc414da2a560d747b3674be8b2e2978f306765c6850038",
+      "description": "fd9cebdbf338c34d3669ec65e040131fc1e7f4de1092d554b351d42486dd6300",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR053": {
+      "name": "d055c3998f13e70ea26810e935dbb4bb44aa7edaeb42eea0ff5abbc2b9aa75f7",
+      "description": "cc88bf933632a7f910ad808fad8e6df12b7818fe1527a6e64e78de8238c7e2e3",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR054": {
+      "name": "81678972842d466307496150b434ae4bfe5b2dbad0f8064d55af16d4593e9385",
+      "description": "0cb647f0bebba52c5d48694e355f1aa4e685a878c3ca258faf732b2bdf16dfdf",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR055": {
+      "name": "0a7e404732db8f485b2658a1507ca2fea0dfa79b04c379eb510f40390f639d4f",
+      "description": "a33b0abf2eeff0d32064ca020bf1cf5d4eb937304292ec2fa4449da0cfe0fcd7",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR056": {
+      "name": "7d3566712e910adc6fec7507cc1c6858627a55d19c8fd6890474114ec637d44b",
+      "description": "9834e61b991f959ae9808e76f9b605e0bf115f23759cbf47e8424ab3eef18469",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR057": {
+      "name": "37eb14e4da69fc27b14c5c9416e22e45e95ff5f5dc02eef70141bc20582178ed",
+      "description": "c4b55496cb140cd68ab149748bc0f5a161ed42ea24278c2aae4d2ff08fdec828",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR058": {
+      "name": "4e0c49de814f4a6fdb29f0e49a4b8e847366267ab3abe65db93847ead54bd726",
+      "description": "225873112d776c401a9a9206ed9721e2934a07bdebe67594cb50159e6b42aafd",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR059": {
+      "name": "f288a9a34762349f5fceba0f5d2aebe76b074adf153b7b1a3714d57fc46649f1",
+      "description": "3ff0167ee49873cc1883bb7324d51218d3e0eebe9ca31e21f0b2e04e4dbeda77",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR060": {
+      "name": "4ea9616b52cc7bbf3db2aa800e1c9469f4973a6a9ca01414ee484284d23a5918",
+      "description": "c3e56077b5fc227a8ca3f41899d0341ef7e9a53089db6b63da6d5d8beb9d0287",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR061": {
+      "name": "0b1001a02c971a01ebc585b5cb04897b35e4cb4b8cb6f91bddd2b5c622064441",
+      "description": "699a9a4378cb28b9e27ef9e41ea10d654f15c5b4ca0b197b0b6e1b317228a224",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR062": {
+      "name": "ed5b5be3ead7400bb0ec5ed4ad94b9273765b6db111df52ac59a48ef92af827a",
+      "description": "fcb526e557c5fc496ca3d770532b49c261d0be0aff716501f49ac2cd01a2cd1c",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR063": {
+      "name": "e57c1f5cee1854768afa4b7ff13e8734282849db1763776d83ea63c2d4f89d12",
+      "description": "fd839f5b479d62e46368be52298fd5b7c247c5bb8ebd54befce331178bfbea0d",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "GR064": {
+      "name": "fe4266e73f4e34c0c977589c9627c8e18b1b098072acb152220de6f7ac6de825",
+      "description": "662f11af3a96cfa008b6b77171fae4f4dfda0dbd1e221cf365ad71ab5258dcca",
+      "design_tip": "71ba265528b7edbf138ef734f26312f51388d45b7a6630218a1122b99ff5e706"
+    },
+    "JN001": {
+      "name": "adb3c83395113ad65a5a078fa6fdf1275894c8f6dae7e4ee2ec090fbb832b51f",
+      "description": "5941cd01196a246042ebacc95f8d8a6422e85a04a25b113ec9753f911f32dc05",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN002": {
+      "name": "2751fb2aec17cd4b6520ca27d6606f111e49701979041cb79669c84925072819",
+      "description": "1b5b5642ce54996376d2bef37275b574ed2fbaa7bb122d89e007f4c4382df5a3",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN003": {
+      "name": "13366cdfec2108ab97b3d751dc4bbe79161b9aa241a5cbada3be07a5c73e326d",
+      "description": "aad0daaffe12947f15c8dd1bd104d1808d859781558e0233810e8357dcd34010",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN004": {
+      "name": "ff0e3b599a64f9f0c4e0848258e23a089ccbbefec02447e289f6262bfda82feb",
+      "description": "4a9cfd35e67eddc24496f8a8a178c6d857297782aa3c7b017571ba1ed46f2057",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN005": {
+      "name": "4a8cdbc5c53c48fa0b3f3f84a8478bec9ec12a53eb891693769ccf1073e8273d",
+      "description": "1821754dd447523cde1a420047f3e607423cef09e94a98d02a19e2f8bb32f3ff",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN006": {
+      "name": "d1da687b2142dc6c6057b97ec9004fed708cf01a6d0c93c0552b59a8c2159187",
+      "description": "462f142f683c4bfb21d8dc69100b5e1aa98ae0bd0e0a03babce3ba82f0a56b8b",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN007": {
+      "name": "378d81bcbda76109633197781cb2b25aef8ac118729a0011fe308b7b756fe9fb",
+      "description": "cd07ca51a76f579adf933f7a9178f69df708e9dccf554b09bcea5907f4926834",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN008": {
+      "name": "c8221f413658a3ef6ff09fb6c9e065bd64c9b075717a6c4c3a7ae27147e818f3",
+      "description": "24f6ded8bc7c4526684413a0c5dc67a2b732c96f4b40cc68f50dc8d22310dc79",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN009": {
+      "name": "2282502a2bfcb73d605f19a994e50906f6abe677d3744ac576ca83b3e6115c0c",
+      "description": "10990e33beec82546195fbb0f1a2d93490a07a103176c1f3913bea4062478809",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN010": {
+      "name": "07b6c6b3aaaf7ac3acf62d81c4e5c3f36a9a5cf5ea53b612014be5e266bd7f9a",
+      "description": "9381d57a863deb6d0949c34c75c6f64f7595719bf63cae3e96342eab8aa40416",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN011": {
+      "name": "c41ec72206e5e08f5c70a4649664771da71f8a96430b830d5497460994523dc1",
+      "description": "4212e055da847a14905b679cfb84e47a5fb3fd458aafc4542b3a9236320350b9",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN012": {
+      "name": "5022e4205224f34a3f7c4e2131410d1fa6f15981a86bc2bd3bc7a329eb5a7043",
+      "description": "52c004cf3e1322f1234e5534a7e8633b8e1082c7170a577ebb1ea28d1709774d",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN013": {
+      "name": "cedf7112c85d0fab211a3e39fa3f94bf74ab047158dbe4d185701f45a42e0754",
+      "description": "0a521dd4c6715240a9f96cd5e5734cd33b81402bac9d774d921a8048f1e170d6",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN014": {
+      "name": "88eab479e0718537c30495e7b4b0a8c77037f973ba35c52ddfb5abe860409edf",
+      "description": "ba13cc08de7588f24f9d14ab39d1407a1c4a77de7c2fcae86b298206000fbad0",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN015": {
+      "name": "02dd1710db55331ddebcda9f8dbe8e154dc7020a0de20a9341e3c8d0d4136dce",
+      "description": "2263c3dfdfe967e54abbb7326fe7fd7aa3d55dc4e45558e5d2d9f3b78914f5a9",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "JN016": {
+      "name": "3eb400f80f3ad58ff80934fb35f4e88df500d2fe75956e6e7099da8cb0255f0e",
+      "description": "7d93ccf43f98fb317afe2e859e78d031eaa8583eeee7c12759e4d98acf3a2a9b",
+      "design_tip": "19b734a0a502ee6a7c29678bb1282d01f14872ca83172b64f2ffac8e2508fe56"
+    },
+    "OH001": {
+      "name": "ae16696c8a9a6c33209697f7383f42cf5c2cd72daa8691efeea8f719a9d87286",
+      "description": "10bc151736099f1a3ccc3ad35244ce5ea51e2aad9aa36b5668a394d263ee5dec",
+      "design_tip": "8e5cc2bf19248b5448b6826617aa79651183d33d706d5229612e12bb2bc41765"
+    },
+    "OH003": {
+      "name": "fab517421a2ba83682ece03c06c474d8e4181b9c22b1aedc56f97f231a89baca",
+      "description": "461d55f0783970c6a5bc2d72ea888f72b4295f9d432610acd1c96c33ea92871d",
+      "design_tip": "8e5cc2bf19248b5448b6826617aa79651183d33d706d5229612e12bb2bc41765"
+    },
+    "KIG001": {
+      "name": "a2a8a1ea794f9d2844e0a669cca9cb4e16d8cd7af1aa85d5e6db4f00765443ab",
+      "description": "0f968f17ea69d22791992638cdf95cd476addcce5b15e204a18d08d753da9462",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "KIG002": {
+      "name": "f57f1c84e6016524be9166ee9073f44fe0bff999d093efc8e1c18c727e1a9fdc",
+      "description": "28771a6c4e869ff3948fa448f2deee2b94705eb4ec3109be976a775d2e5572c4",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "KIG003": {
+      "name": "52fadddfbfb0d93cf92e44a94867e8fe98ad6e0c45c70635fa446e96f3488cdf",
+      "description": "a4ba91029f0b82951eae2a9cd46e7a957ec90da70c4ecb2625264e27fd6dc8e5",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "KIG004": {
+      "name": "0a3b86ddbf84f7cbaa8cd7344a20d356937014c333a9626a635ab0fa891260f7",
+      "description": "d4bd12c49869ab92adf8ceadc63967de9c0081735b6d208c56c7da74fd6c7097",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "KIG005": {
+      "name": "aa9b1705d1c525ec097f828dd70b9f4fe9015a3a8e69a10c47d0ee8f322bee8c",
+      "description": "0003acbb22866cd9f894402716e77a5ebc3796731b751c4ac7c5616e6a6e1c82",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "KIG006": {
+      "name": "27dc4da16935072fc9bdcb62aca5de0effcf4be20845c59d1a6fd2f7c7d10166",
+      "description": "75ffff3662f686c8003ea9d0b3aac80cec1aa2477eb5c693298adc07cb70f935",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "KIG007": {
+      "name": "c8f191df0e8df219d5d2c42e3212e11e905cbbbe8ee33673ee74cfc6f7b6a94c",
+      "description": "ef24f74376ba9268552535e19671bc5431a269ebd27929bb3c5a86e6bc02360a",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "KIG008": {
+      "name": "97e6f2811592fe792768ebdc7eabb528834a8e632c6c47f5beedad44b51facb6",
+      "description": "4c0a143c3f498b51afad65284351ee1962e3b8f9bf3164a0314d44a5e741f303",
+      "design_tip": "d7fe29875689f37e903fbbcc69e4e92ebcd2e52dd8a57d24dbdbb9ca9017e896"
+    },
+    "SO161": {
+      "name": "1eacff9868ad75b8dc44a4d4b603e39c892bb28413bb7afc8239a70b48545554",
+      "description": "45c937701ec58200816e482b139a88013139f00da48b08c5be4fdcec2fda7371",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO162": {
+      "name": "965ddc65002e41290ca9ed93f727553140cd7529e7dbfabcc1e5197c91ff9900",
+      "description": "4c203c0a4f09813f381799e835fb8ad7c0a2b7e6bec851582eda9e30eaa5cbf5",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO163": {
+      "name": "b8a5e773849afbacc72727efdf199489ef7c565a67f2d973fa27faeb826682f5",
+      "description": "26a5460059158048c564a8b142bebd7b0b69787b828e09246c0a24795cc047c8",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO164": {
+      "name": "eacd0fed7278fcb87c8646822c003a79486860a798fa25e1b762b4716f128e80",
+      "description": "77749ca9849f53e15b58d1ce24cf221769430a003acdfaddc6934d45d43ba1ac",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO165": {
+      "name": "d8e73b7d90ede8b97b2ede5c8745ea788333c8443500573888d43fe8f15d556b",
+      "description": "ed12a5ce913146ce0f43802e586eeb9955a1d814b65cd697154ac0b7e571c540",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO166": {
+      "name": "8357c9a3b14ff5e7d7453614de44a16c40707b37d9f5c7813f157d987137e472",
+      "description": "38abfef345140add20d89b701039ec75784ee068bc36333807ba93de1f3c61e7",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO167": {
+      "name": "cf2e41451e93d43207a396991fa5a2415ecfd50c31a95269bda6036456a293ed",
+      "description": "2d8218c68914987e8ef90414e66e1668f693f4ed83641690769b9028961d2e41",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO168": {
+      "name": "85d8fd3eabb2ea6f00fabcf39f00a3334932ab080af0b10df2522ffebf76a241",
+      "description": "645a4afb3267cee1685c784ad11ff841bd32c9d46c1146b1b1df0d19b78f685c",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO169": {
+      "name": "102f5569a5cfa5c643a55a27a7306b4e60a1703a5f8ce737b7c7a78b05dedd77",
+      "description": "4523d565dd1efbe1d8f7389378aac42646997c540198a3ec398fdd054faf9c95",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO170": {
+      "name": "a0f989f16e917a25b5b6a51611a127ad55670883c1bb800b709b5d79286f9af7",
+      "description": "9ddeae75389df70781cbfa4adbec3f64828f768b36519d2daaebbc59e1546fe4",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO171": {
+      "name": "eed6b6acb91ec25fc032935fd2a9144ab2676be2a58c75645decbc10075d6d8b",
+      "description": "ee12964647305ce12ecb1752bfd9c9c3e5943b1a3f23294e6f0507f8c39675fa",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO172": {
+      "name": "9605b523b38ded4c80b906a1229adb182b23cc1cac071be22b5078bffc7f1dcb",
+      "description": "0e2eb6f9195f909e6659b9f6e82aad1084775e903a1afecc1d2319403cdf5ca7",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO173": {
+      "name": "2cae43bdb0c995f2b5840baee41eb69d8397bc96a2ba716432560b089cb3c2aa",
+      "description": "c5f5bfa2337c7d354e2b2fa136bb72122c519a4460ea1b05ce2f8f4770878326",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO174": {
+      "name": "be6418f4f34fa4d5f32f68d360c01dd2e712d3c66240aff2ef54174cb090ef68",
+      "description": "b71e7b3088f15286a9921fadf8946f1f4bb20ef82078c18a5ef1e423a1b5d2f3",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO175": {
+      "name": "ec48a21a183c47b5c60d44544ca5d5cb77d890fb8fcb47bdc43d209e0fe81d7a",
+      "description": "5714fe39362e1faab151008e125952f314eae7c2d4e5bf0a3aa6806a09a795af",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SO176": {
+      "name": "ea2c1466149b1a47655f5bab3a4b3846ab5b1c9a97a33a866dfb2220e0ef0907",
+      "description": "8dfcacfff3b18d2fddf70cc1f7b1a2b81f7d114ab4e9e3c7b1e085092b469fb5",
+      "design_tip": "9102e4e28d4612660acf6ab482722269842601a51c820229fe7709f952643a17"
+    },
+    "SRW001": {
+      "name": "4c2de05bdcbd9d15379e0c907266ce06b28f3aebd8ddf4ff8bff26ac6a979744",
+      "description": "fc77008071483e4aff023fb90971a115e11aa7615fd4f5e31413a11d9dbbd2be",
+      "design_tip": "eed44bdaf9a1a4131af5061aa054b4cc1734087101bfaba0208ba2ed4d640b81"
+    },
+    "SRW002": {
+      "name": "2e188ad23af47f612744dff6f21d47f880d2b53dae258fd6e5e30b81f72d758a",
+      "description": "d929292c779e7a508df1f225dc082649f9cad9eebc91f9feb0b0c827b06ded0b",
+      "design_tip": "eed44bdaf9a1a4131af5061aa054b4cc1734087101bfaba0208ba2ed4d640b81"
+    },
+    "SRW003": {
+      "name": "daa9534537f146de879e07b37caf1dd18b1fb1d0ffb4797241e0f5417e5361b2",
+      "description": "e161c184f26a5ac20f3f527999b9237207cadfd3e14498aaa7349207e09c9c87",
+      "design_tip": "eed44bdaf9a1a4131af5061aa054b4cc1734087101bfaba0208ba2ed4d640b81"
+    },
+    "SRW004": {
+      "name": "a09a6066f36d2994ba2aecf8df10e4dfa0d3723365047555432047f963e12169",
+      "description": "ccbc4a8072e4ece815eb4cec05cd2c1cddc887e20dd3cb604a5411e35cb8d7a7",
+      "design_tip": "eed44bdaf9a1a4131af5061aa054b4cc1734087101bfaba0208ba2ed4d640b81"
+    },
+    "SRW005": {
+      "name": "9d7f2816806cc4d60f564826b50fca15835eab82b1e1a11a55f48aa571f17463",
+      "description": "aa1619f19e4e88063ea40f727ff2c714e8dab4dee94c1605fa68b60c39dd1923",
+      "design_tip": "d26dafb3e6f299e1807db6cb94165f3ca49b21af0aa05ac4d06c14f01d38cd68"
+    },
+    "SRW006": {
+      "name": "71d7c73308f126dcbe702a4e7acda0d4c1f103df1fefa40b59593eba8f88d1b6",
+      "description": "70157ee85ef3fed8648a322f5363657b8a4d1fe1223c67f9f57b1fe78ea6cf94",
+      "design_tip": "d26dafb3e6f299e1807db6cb94165f3ca49b21af0aa05ac4d06c14f01d38cd68"
+    },
+    "SRW007": {
+      "name": "8ffb9e95aa725ee06201a130e9fc117215ed1d59572802071c9614fd5968abd8",
+      "description": "cb631e2def58af4a57f89a7f51c7a7110dc034642ddd9749ee1ab31e3749c382",
+      "design_tip": "d26dafb3e6f299e1807db6cb94165f3ca49b21af0aa05ac4d06c14f01d38cd68"
+    },
+    "SRW008": {
+      "name": "d6cb76dfebf3d12ba2a2a2553ec55c795f667fc295cb6741beaaffed2447d2b1",
+      "description": "8a60d637d54fadb6b13b925e8abd7baf0b49f43bd220b854a68d163a1b23e340",
+      "design_tip": "d26dafb3e6f299e1807db6cb94165f3ca49b21af0aa05ac4d06c14f01d38cd68"
+    },
+    "SRW009": {
+      "name": "28511c00a70ba9f7d4ed6304f7a239d39f6b3eeb469e8180afd7c19e54b7befd",
+      "description": "89b54e9ac45b9e52d613973a5fb09aec7d80a78cc52fed33a3fca662fd5a5d42",
+      "design_tip": "862b9f6086ce156166e0a4a2e7005ac472742b4e2e20a887989ed3dfc9380d29"
+    },
+    "SRW010": {
+      "name": "a9d351c16135b0b746967e80dd24e3edef8fc7ab3fd181de6c8e8a503ef1c939",
+      "description": "222b72eaef8aa8302eda23bcfc19a52fed0ebc4ae2252e78d76dbfba4c645212",
+      "design_tip": "862b9f6086ce156166e0a4a2e7005ac472742b4e2e20a887989ed3dfc9380d29"
+    },
+    "SRW011": {
+      "name": "ef341ca4023c8eb9454aee5bcd525e39612102f2c7024222278cc165f2f70505",
+      "description": "d68909394b35c74afc58edf1b5081aca7859f01c95cbe62e6cfe672e067a8a97",
+      "design_tip": "862b9f6086ce156166e0a4a2e7005ac472742b4e2e20a887989ed3dfc9380d29"
+    },
+    "SRW012": {
+      "name": "48f69d7018d0f570130c5b3bdccb618963b11ced77b56f76cf7c030256a4fbcf",
+      "description": "fe532373f95d93909158ced0c4571d0ca502d29576093206a470a883c224c038",
+      "design_tip": "862b9f6086ce156166e0a4a2e7005ac472742b4e2e20a887989ed3dfc9380d29"
+    },
+    "SRW013": {
+      "name": "146bb86d92a91ccbd0d3e064e107f789b4ea8ccec87948c423f0995d7bbb8f19",
+      "description": "9d086deff1ccbdfa5b8395d2205aa90517e789575c531952ca7404a0fb3dfe52",
+      "design_tip": "a47356ebef126175a5484252a851c632b17f3fa2d4d834a62c05ef08800e6621"
+    },
+    "SRW014": {
+      "name": "aac8ec766506d2f82c02ea1e7df333c9d1f6a4f81171b7b4604b2a1d273eaa3c",
+      "description": "84108d7fad839fb99f2b30a3d611abb33af779e7bed4d7385840f41e9db9fcbb",
+      "design_tip": "a47356ebef126175a5484252a851c632b17f3fa2d4d834a62c05ef08800e6621"
+    },
+    "SRW015": {
+      "name": "f2038dab2648f5c1de3674b1795fa1a3159bb8a755fab77ef78e943db7b27bcc",
+      "description": "e46466bb853aa44ea201a77a95259d93a351c8ea545ec5c11804a25ce951addd",
+      "design_tip": "a47356ebef126175a5484252a851c632b17f3fa2d4d834a62c05ef08800e6621"
+    },
+    "SRW016": {
+      "name": "72863214748007a16c43b1ac8661be09afb710e6a2f432cc82dd5c9b727fcd03",
+      "description": "c65b8af0b46a0cf1bb62a56011d0edc2d4a48f9d7ba0856d162b9b70117f2997",
+      "design_tip": "a47356ebef126175a5484252a851c632b17f3fa2d4d834a62c05ef08800e6621"
+    },
+    "FDP001": {
+      "name": "ef08e8fa842098f86de13e27f452c3b67f69242584624273f35cbecb8542bbe3",
+      "description": "f41dc65de2d25c07f415c51537d99c9dbd40229b64ec1979b8a90fe21c37fe5b",
+      "design_tip": "7bf5e12cdfe4de4d796a45f51c9409275f760b2b1b1f111bc2042155cced5fa1"
+    },
+    "FDP002": {
+      "name": "d7cfe095228950d66692cae3a1715e1953fc7943fb2c0f978660579820921b7a",
+      "description": "6411c64c3cac45884f6eae36f318aeac61a12ac80b30482b10f6e0c92b5817d1",
+      "design_tip": "0643fb64a307782baacb4bf9f7bded2afb0d7243430062472f80f02476f496d7"
+    },
+    "FDP003": {
+      "name": "c0ec39ebcc88e39d434e4384916a98ed29de5a298f5389407d92024c87f20341",
+      "description": "ab592b3ee50088a3839891058256894fa10084cdb67ef5fd277ff4aaa6d9fc0e",
+      "design_tip": "911d98c4d9b4593a350c4a576dc251bbd06aad60f40c9ab6f6c85d0d3324f896"
+    },
+    "FDP004": {
+      "name": "ade4251b2ee7420eb3bdfc8567a81f027f3ba617adca44df971dae24a6625f28",
+      "description": "6dbbf4c4e09daf4a013adbaa521f4bfce8f6c1b485532bfc3b75816c54af1104",
+      "design_tip": "a012f28438f5bf6cf0c82632b9f0612c8a80c64c95d835d9015dc717a9cf7f01"
+    },
+    "FDP005": {
+      "name": "c3281de14a7009d217de6759b295d91a337ec2276b8072d119560c9ee3e6d1fb",
+      "description": "9bb537234bb8c3c31a95fb1c189e1c5acc80e06ddc3520061153534e0bd3c8de",
+      "design_tip": "17acdae75b476abbaf8d9c79a2473bfaa008030753a716de8b2b4dd36cd28225"
+    },
+    "FDP006": {
+      "name": "fcf14c0c47632ef8f57be03ef0e3f5deb738fdfdc464d76cbe1234905b40fa03",
+      "description": "58ac1dbc7a52ec868dad83708f02430338550155b8c7ab57a1869dfc9d690ea1",
+      "design_tip": "cf8d03eed9d564e05f732090556e1cf6b0c569d99abf84b0b77d11ea98d354da"
+    },
+    "FDP007": {
+      "name": "d45d6b9bbe80e982fe7a4de6f70ae5253b59da8633af148e6802763a62b9693b",
+      "description": "daf1f495605bbd3ff0f8335662897d4ac71cb322274e466acb40ffcccd6696d2",
+      "design_tip": "9808cf866353c054bb678335c61aab0e48773a7978ce61e93b70fb42995537b3"
+    },
+    "FDP008": {
+      "name": "2be2ab43e3cb51b5b0a92a5eb0ed8f46ded64ae1f254e1f96b4df02a5def6e59",
+      "description": "6008a9dd22706c0ef315aa035d80b6cc60876610ee70cb587d8f7ec8146ad98e",
+      "design_tip": "7b7d6677e8edc3a8fd93035e35e01866258d27aa23319dcbf4791acbc2787ee2"
+    },
+    "FDP009": {
+      "name": "46b851f3134fb3be6858a0264d325a0e7b0523f9f5567a4b62ce345c5135e774",
+      "description": "8be61ddf00075853ac30b4f4dd0bf81a633afdac609734ada00ebe39375b1c58",
+      "design_tip": "c41428f63ad09dbc11213f993117e6e25316091c30ba8b318e6658566e3e2b3c"
+    },
+    "FDP010": {
+      "name": "cae5c026d3c901b5fbacf12c0bdf02d276f791b5d471b783618500dbf43d8808",
+      "description": "2c9e5360c4ebb714674ff8bb1c70af88e83ce1d091edb2512dafa5d8bdcd9606",
+      "design_tip": "6c8600277a7356b01efdd1d72e934108355e7bb2038bd4528f7610d77fb0deb3"
+    },
+    "FDP011": {
+      "name": "9d4e6bc5abcd4bce37db4e51c89c76e4beeaece1d4607aabb41c11624463c31f",
+      "description": "4b78597edc099e36f384b293e8b494038e9ab31e47d84d4b0116b303b78e9bf5",
+      "design_tip": "e0689ab7bd3a8df2ff1244eb0db7637f5cb788bf71835e09886d6e8e3c3240ee"
+    },
+    "FDP012": {
+      "name": "27ccd8e4a4cf47b6ccd0b91a59ac3119dc3f9a86cea465a3ffe9b607d56ff696",
+      "description": "b200b523153e77628061cde5ef0d2f28bafc9da9f5615a7396dbf141133be12d",
+      "design_tip": "2706e8e0af37191fabd3e0b5b06b37d9ffc5d6f157d97401459b626aea04ed37"
+    },
+    "FDP013": {
+      "name": "7843bc8cced402c155f1dc6ffdd9a43f3d4f6985447a06dceb098137b86ebb84",
+      "description": "b43714b7d0539d169f5ee83828030ccd22f893cd6d334c72d69411afe61ad422",
+      "design_tip": "c4af6718744c363c665eae87684ce31cd18f8793e7c3d8b141401cc8d98068a5"
+    },
+    "FDP014": {
+      "name": "8b17ab8366f6ece7bb67de4c7eba1d87c92e1b73285dbfde2a78dca988392b5a",
+      "description": "46994b9d51b35684a1508ae1110dec0e13322bf8912e82f3014c1a87e7b1a829",
+      "design_tip": "fb60846f92ddf1b321bd5b0f744af52b27526587572b82b30122c88ec3357d4d"
+    },
+    "FDP015": {
+      "name": "98d545049ba2c42989eea3e08e25baf3fb837f8784403e7e11edfcc9333dcc07",
+      "description": "85cd3ed95f55797a84eb693c48930eea0d37d8f408e59ffbb34e7ebd54137ea7",
+      "design_tip": "f2c6365fd154880476aae09809f955ad151048424d5d46f755d51c22f3eede48"
+    },
+    "FDP016": {
+      "name": "96007c7e49bf2c4d4dbe12c7bb4571409becab2023f29424386f3645c6a3e7d4",
+      "description": "c9866eee71c36e557e47e97ad1fb4861399cf55282818bbf42f3ff0c0cf3ea46",
+      "design_tip": "b09298670ce17aa2a793e2e8ce8757459b262f65a8c6efba8cad06c81dc05044"
+    },
+    "FDP017": {
+      "name": "dc336ba46a61f211b20a7adc11e5ab3fcafadfa88570baac1e38aeb598eb0825",
+      "description": "8629ce3662d67d56466273f4b43bc39088291e6704416e85abd217ea9995ab76",
+      "design_tip": "fa1cbb343822419315ac6897413d7511319591d8f1aa0477ce2dfb000650c8b2"
+    },
+    "FDP018": {
+      "name": "51f21902c368ceb550bd6be5df2a2336ee4d01f049c9dfa6a86d61c9c981b562",
+      "description": "5e9abc1dc4e4fdd4997843edc6032fba8d3f7c576ae79c08d507c7483b5abf95",
+      "design_tip": "81514f5e4597d7a3617630cf39b36eb877b34c277159c00ddf46b8c20780796d"
+    },
+    "FDP019": {
+      "name": "67e5fbd41ffd4b32b8a28b60828b8af763df75a17cddc01defacb1ba07d8baa5",
+      "description": "e82172b21cad5758def37895b27b3251347211a11549eef9e72096f8e68dbae9",
+      "design_tip": "865471cb7387c13f3122e661bb542d36697e352c1499e542162c6b41033fa818"
+    },
+    "FDP020": {
+      "name": "657180142e220aa304e1f10a39ed6cc3387cd17d7f1b94f70cbceb8bfc76c985",
+      "description": "b082daebcdac40a412849c4f7e025c9b2dcdd3b82430803add3536821b812325",
+      "design_tip": "d6fff059dd91dd73786870d5babcd29ea9fe9db2d043a837fccfd5fe76ee9a3f"
+    },
+    "FDP021": {
+      "name": "347447f59a8aec4228b3da328a8d279ee315a6cfaf189d0f306956871bba2aa6",
+      "description": "7eaeab1e98de7d49c5bf7a48df6f294ec872662e8cca5638ce775c786f665b60",
+      "design_tip": "6f16dd1d9ecb93c32dde41e329761c9f3dcf333a6bd8e17ee6e4a425e25a994f"
+    },
+    "FDP022": {
+      "name": "78efc79324b53360339e978b212509afad75be4970439276ac3ba72b507bf1f9",
+      "description": "cf4627716b91bbbceed2977cadf94940861d83c34504da5e2c401f40b428f309",
+      "design_tip": "bea5fde3000ffc6c007918f244ad942c07f655fa15f6d7e8d6749ccb95e25635"
+    },
+    "FDP023": {
+      "name": "8948ef3a5c975302e4d48e994daa6927e82f25fa0bd18a73f92608cecdfa340d",
+      "description": "aaa7e90562f834bc39f180ac6ba28d36d5fe02bb5b50e0cc649fd5b217547135",
+      "design_tip": "6cf1568e04dc3330896952f94dcf3a39e3015b3eb3a7d6033b2a2d84ad50a1f9"
+    },
+    "FDP024": {
+      "name": "84b7b67f8fd882fba86b60a3c1d722ca41944ccc63a4db0eb0615a72400679fa",
+      "description": "02b1d448e0efad953c5de29c14d47155dca30ec5eebf7c820bdd5e5c2a239383",
+      "design_tip": "532e950e3db71d082e7835a26e23e05843049529d9104c8a1a74c76655abcc2e"
+    },
+    "FDP025": {
+      "name": "e3a0018dac3b5d768289a1e578b1e8455663c18d440e8c635ce35719ba6b3c6d",
+      "description": "da7d3d4abceb9f57dd70a7bce323083940b4bb3cdfa9ae93eb6fa7e2e110b825",
+      "design_tip": "01857280b300d810dcf5f3ecf698b4aafdc1d0a5f26ed45ea9955076897df9a2"
+    },
+    "FDP026": {
+      "name": "6b4cc7553e08547413ad598c2441da990657367530d4ddda13fa2afc20ecc276",
+      "description": "4d8d500ef839aa85e24f24a480a9235c348a7ea70fcbefad8ef899f6f213bc0d",
+      "design_tip": "877ca99897ec7774a4eb9a589ca2ba3c0769754dba1269e71f513dd11bb726f6"
+    },
+    "FDP027": {
+      "name": "ee416ffb6decb712dc09e8fad82154ddade487764bdef80b052bc840cca655ab",
+      "description": "617d7849967216e393c73786b2c3505738029838dae300cb26ff15e6a3ac1e96",
+      "design_tip": "a7bc9fcddd77b2d25c365a94a0f2ecebb2b498344dab3af2ef6c76260d3317c2"
+    },
+    "FDP028": {
+      "name": "5424bd492a383ff1e4f348bb80173b2c14ea54582158c8ea8a38980e3bc84378",
+      "description": "b4803c5fdf3a60d83ad1b340fd650a7f219255fad01b46c0f3486d94d6b8ec9d",
+      "design_tip": "fea573c5b790c6c7c9b8a8411d03527362031164cd9829f15645e876eac83d3f"
+    },
+    "FDP029": {
+      "name": "0755f3f03991972328b711dd6c57058e9060168fd65d2165eedb62747eb3d263",
+      "description": "5e1f761078615f4b2e3ac22d59d40cb8e95f918801d70ae330c21013f54b4e25",
+      "design_tip": "da1f83e1cbd1f1c8b6bf7d2b0d48d32b6ee58afb909bef12e9b697c8a912a79f"
+    },
+    "FDP030": {
+      "name": "a53e8904ba7fde3a8761c3478d3c8caff69da3770d24fc1080c123c51166af2a",
+      "description": "c834c8e6a4d8a8fbb776bfe32d066501fc9faf33f6c25910e7a7a212c11336d4",
+      "design_tip": "23dd95d901c43b4dc9e5b23aa09563d6d739121a89d470feb6c1db47061a6752"
+    },
+    "FDP031": {
+      "name": "3f35e4dc9fdf09ce59bce802394c62fecacf020fc5d99caa25502f58abfeda8d",
+      "description": "515527e71eee6112090dce6e806283f8a2a4daf032dfa197ba0ebf85878f305e",
+      "design_tip": "4e742e248fa03034cb837edfa33beb005c82f6261133f7d3c1a98b318983e91b"
+    },
+    "FDP032": {
+      "name": "d17e63252e1362db4bc01d4679452cf513effd454329523f89eb5caee40c461c",
+      "description": "4f81c44c7ca70d1dc90592cadca0a9560c21db794f0a438847c8e7e1eeb27fe1",
+      "design_tip": "354dd87c27b2cbc9f15123b08d811690bc56accf2cb555b2dd1c5618719b45cf"
     }
   },
   "review": {
@@ -84743,26 +86326,6 @@
       "description": "draft"
     },
     "BO014": {
-      "name": "draft",
-      "design_tip": "draft",
-      "description": "draft"
-    },
-    "BO015": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
-    },
-    "BO016": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
-    },
-    "BO017": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
-    },
-    "BO018": {
       "name": "draft",
       "design_tip": "draft",
       "description": "draft"
@@ -102373,84 +103936,84 @@
       "design_tip": "draft"
     },
     "SO001": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO002": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO003": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO004": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO005": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO006": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO007": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO008": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO009": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO010": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO011": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO012": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO013": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO014": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO015": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO016": {
-      "name": "draft",
-      "description": "draft",
-      "design_tip": "draft"
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     },
     "SO017": {
       "name": "draft",
@@ -120531,6 +122094,776 @@
       "name": "draft",
       "description": "draft",
       "design_tip": "draft"
+    },
+    "GR001": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR002": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR003": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR004": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR005": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR006": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR007": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR008": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR009": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR010": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR011": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR012": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR013": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR014": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR015": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR016": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR017": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR018": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR019": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR020": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR021": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR022": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR023": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR024": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR025": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR026": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR027": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR028": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR029": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR030": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR031": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR032": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR033": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR034": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR035": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR036": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR037": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR038": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR039": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR040": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR041": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR042": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR043": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR044": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR045": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR046": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR047": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR048": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR049": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR050": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR051": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR052": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR053": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR054": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR055": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR056": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR057": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR058": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR059": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR060": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR061": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR062": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR063": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "GR064": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN001": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN002": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN003": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN004": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN005": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN006": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN007": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN008": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN009": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN010": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN011": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN012": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN013": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN014": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN015": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "JN016": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "OH001": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "OH003": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG001": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG002": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG003": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG004": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG005": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG006": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG007": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "KIG008": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO161": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO162": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO163": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO164": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO165": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO166": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO167": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO168": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO169": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO170": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO171": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO172": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO173": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO174": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO175": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SO176": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW001": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW002": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW003": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW004": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW005": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW006": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW007": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW008": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW009": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW010": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW011": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW012": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW013": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW014": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW015": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "SRW016": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP001": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP002": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP003": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP004": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP005": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP006": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP007": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP008": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP009": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP010": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP011": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP012": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP013": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP014": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP015": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP016": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP017": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP018": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP019": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP020": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP021": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP022": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP023": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP024": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP025": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP026": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP027": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP028": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP029": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP030": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP031": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
+    },
+    "FDP032": {
+      "name": "reviewed",
+      "description": "reviewed",
+      "design_tip": "reviewed"
     }
   },
   "translation_provenance": {
@@ -120546,6 +122879,8 @@
     "review_note": "draft does not imply professional or human linguistic review; selected terminology reviewed by AI agent; source hashes track future changes"
   },
   "message_review": {
+    "跳到词条列表": "reviewed",
+    "参考词条": "reviewed",
     "发长与剪裁": "reviewed",
     "刘海与分缝": "reviewed",
     "扎发与编发": "reviewed",
@@ -121296,6 +123631,89 @@
     "AI 生成的原创脚宽对照图": "draft",
     "足弓高度": "draft",
     "足弓高度侧面对照": "draft",
-    "AI 生成的原创足弓高度对照图": "draft"
+    "AI 生成的原创足弓高度对照图": "draft",
+    "全球地区女性参考": "reviewed",
+    "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。": "reviewed",
+    "地区人物": "reviewed",
+    "体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。": "reviewed",
+    "收录兽化部件、机械义肢、机械拟人与其他幻想形态，以及可穿脱的角色扮演装备。": "reviewed",
+    "亚洲": "reviewed",
+    "东亚城市": "reviewed",
+    "南亚与东南亚": "reviewed",
+    "亚洲高原、草原与海湾": "reviewed",
+    "非洲": "reviewed",
+    "北非、西非与中非": "reviewed",
+    "东非、印度洋与南部非洲": "reviewed",
+    "欧洲": "reviewed",
+    "北欧、北大西洋与波罗的海": "reviewed",
+    "伊比利亚、亚速尔、巴尔干与喀尔巴阡": "reviewed",
+    "北美及加勒比": "reviewed",
+    "南美": "reviewed",
+    "高原、河流与南美沿海": "reviewed",
+    "大洋洲": "reviewed",
+    "澳大利亚北部与太平洋岛屿": "reviewed",
+    "按地区浏览以年轻成年女性为主的虚构写实肖像，观察日常穿着和生活环境。同一国家或地区可有多种人物外貌和生活方式。": "reviewed",
+    "东亚日常人物": "reviewed",
+    "北美、中美与加勒比日常人物": "reviewed",
+    "亚洲日常人物补充": "reviewed",
+    "非洲日常人物补充": "reviewed",
+    "欧洲日常人物补充": "reviewed",
+    "南美日常人物补充": "reviewed",
+    "澳大利亚与太平洋日常人物": "reviewed",
+    "机娘": "reviewed",
+    "机娘与机械拟人": "reviewed",
+    "按仿生机体、穿戴式装甲、载具拟人和复古异形机构对照原创全身造型。观察硬质外壳、可动部位和外挂连接。": "reviewed",
+    "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。": "reviewed",
+    "仿生与机器人机体": "reviewed",
+    "机娘 · 仿生与机器人机体": "reviewed",
+    "穿戴式装甲": "reviewed",
+    "机娘 · 穿戴式装甲": "reviewed",
+    "载具与设施拟人": "reviewed",
+    "机娘 · 载具与设施拟人": "reviewed",
+    "复古与异形机构": "reviewed",
+    "机娘 · 复古与异形机构": "reviewed",
+    "异头造型": "reviewed",
+    "复古电视屏幕异头": "reviewed",
+    "动漫脸头套Cosplay": "reviewed",
+    "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。": "reviewed",
+    "甜系、女仆与哥特": "reviewed",
+    "舞台、自然与祭典": "reviewed",
+    "动漫脸头套Cosplay · 全身图例": "reviewed",
+    "全身图例": "reviewed",
+    "比较D数、袜长、织法、袜口固定、连裤结构与花纹。每个D数分别提供一双黑色和一双肉色过膝丝袜图例。": "reviewed",
+    "过膝丝袜D数与透感 · 黑色": "reviewed",
+    "过膝丝袜D数与透感 · 肉色": "reviewed",
+    "比较复古电视与桌面显示器的外壳、屏幕表情和颈部连接方式。": "reviewed",
+    "电视与显示器": "reviewed",
+    "桌面显示器电脑助手 · 全身图例": "reviewed",
+    "特殊种族女性": "reviewed",
+    "以原创成年角色展示水生人形、异星虫裔、兽裔与精灵，比较耳鳍、甲壳、四肢、面部和服装轮廓。": "reviewed",
+    "水生人形": "reviewed",
+    "水生人形 · 原创全身图例": "reviewed",
+    "异星虫裔与虫巢女王": "reviewed",
+    "异星虫裔与虫巢女王 · 原创全身图例": "reviewed",
+    "兽裔、巨魔与岩民": "reviewed",
+    "兽裔、巨魔与岩民 · 原创全身图例": "reviewed",
+    "精灵诸族": "reviewed",
+    "精灵诸族 · 原创全身图例": "reviewed",
+    "女性人物绘画过程": "reviewed",
+    "人物作画基础": "reviewed",
+    "先看动态和承重，再搭体块、定位骨点、处理线条与透视。随后画五官、衣褶和明暗，最后用同一位拿书人物练习从草图到上色。词条详情包含观察要点和动手练习。": "reviewed",
+    "动态与重心": "reviewed",
+    "女性人物绘画过程 · 动态与重心": "reviewed",
+    "体块与比例": "reviewed",
+    "女性人物绘画过程 · 体块与比例": "reviewed",
+    "骨点与肌肉": "reviewed",
+    "女性人物绘画过程 · 骨点与肌肉": "reviewed",
+    "线条与透视": "reviewed",
+    "女性人物绘画过程 · 线条与透视": "reviewed",
+    "头脸、头发与手脚": "reviewed",
+    "女性人物绘画过程 · 头脸、头发与手脚": "reviewed",
+    "明暗、边缘与衣褶": "reviewed",
+    "女性人物绘画过程 · 明暗、边缘与衣褶": "reviewed",
+    "局部结构、色彩与风格化": "reviewed",
+    "女性人物绘画过程 · 局部结构、色彩与风格化": "reviewed",
+    "同一人物四步练习": "reviewed",
+    "女性人物绘画过程 · 同一人物四步练习": "reviewed"
   }
 }

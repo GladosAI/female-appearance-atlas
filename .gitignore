@@ -1,5 +1,6 @@
 .work/
 dist/
+/index-photoreal.html
 node_modules/
 .venv/
 __pycache__/

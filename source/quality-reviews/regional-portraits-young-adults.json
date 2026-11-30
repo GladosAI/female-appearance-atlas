@@ -1,0 +1,2148 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-11-29-regional-portraits-young-adults",
+  "date": "2026-11-29",
+  "catalog_version": "81.0",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 64,
+    "visuals": 64,
+    "categories": [
+      "regional_portraits"
+    ],
+    "category_counts": {
+      "regional_portraits": 64
+    }
+  },
+  "method": "Reviewed each labeled portrait for subject, ordinary wardrobe, young-adult styling and composition. Measured divider bands and verified matching packed pixels.",
+  "issues": [
+    {
+      "entry_id": "GR004",
+      "problem": "City-level scope and age direction differed from the category brief.",
+      "fix": "Grouped the card with China and redrew it as a young adult market-day portrait."
+    }
+  ],
+  "changed_entries": [
+    "GR001",
+    "GR004",
+    "GR009",
+    "GR002",
+    "GR003",
+    "GR005",
+    "GR006",
+    "GR007",
+    "GR008",
+    "GR010",
+    "GR011",
+    "GR012",
+    "GR013",
+    "GR014",
+    "GR015",
+    "GR016",
+    "GR017",
+    "GR018",
+    "GR019",
+    "GR020",
+    "GR023",
+    "GR025",
+    "GR026",
+    "GR021",
+    "GR022",
+    "GR024",
+    "GR027",
+    "GR028",
+    "GR030",
+    "GR029",
+    "GR031",
+    "GR032",
+    "GR033",
+    "GR034",
+    "GR035",
+    "GR036",
+    "GR037",
+    "GR038",
+    "GR039",
+    "GR040"
+  ],
+  "added_entries": [
+    "GR045",
+    "GR046",
+    "GR047",
+    "GR048",
+    "GR051",
+    "GR050",
+    "GR049",
+    "GR052",
+    "GR053",
+    "GR054",
+    "GR055",
+    "GR056",
+    "GR041",
+    "GR042",
+    "GR043",
+    "GR044",
+    "GR057",
+    "GR058",
+    "GR059",
+    "GR060",
+    "GR061",
+    "GR062",
+    "GR063",
+    "GR064"
+  ],
+  "export_representatives": [
+    "GR001",
+    "GR041",
+    "GR064"
+  ],
+  "records": [
+    {
+      "entry_id": "GR001",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr001-gr004-v2.png",
+      "image_sha256": "a348cc00666d62de4a3510165ab638e083cd84bf2f6a0a57e6cfb898883415fc",
+      "visual_at_review": {
+        "board": "regional-portraits-east-asia",
+        "image": "images/sheet-gr001-gr004-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR001",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR004",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr001-gr004-v2.png",
+      "image_sha256": "a348cc00666d62de4a3510165ab638e083cd84bf2f6a0a57e6cfb898883415fc",
+      "visual_at_review": {
+        "board": "regional-portraits-east-asia",
+        "image": "images/sheet-gr001-gr004-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR004",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR009",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr009-gr012-v2.png",
+      "image_sha256": "792488c63994fa643e1ee686b933929f7edae40f3c36eef180adcab05e06dbb0",
+      "visual_at_review": {
+        "board": "regional-portraits-asian-highlands-steppe-gulf",
+        "image": "images/sheet-gr009-gr012-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR009",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR002",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr001-gr004-v2.png",
+      "image_sha256": "a348cc00666d62de4a3510165ab638e083cd84bf2f6a0a57e6cfb898883415fc",
+      "visual_at_review": {
+        "board": "regional-portraits-east-asia",
+        "image": "images/sheet-gr001-gr004-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR002",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR003",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr001-gr004-v2.png",
+      "image_sha256": "a348cc00666d62de4a3510165ab638e083cd84bf2f6a0a57e6cfb898883415fc",
+      "visual_at_review": {
+        "board": "regional-portraits-east-asia",
+        "image": "images/sheet-gr001-gr004-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR003",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR005",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr005-gr008-v2.png",
+      "image_sha256": "4305a7124a088a79dcddb5b6e45729201f1db7ccc2edbe8c4b6ff48d81383b8e",
+      "visual_at_review": {
+        "board": "regional-portraits-south-southeast-asia",
+        "image": "images/sheet-gr005-gr008-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR005",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR045",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr045-gr048.png",
+      "image_sha256": "57e3e592d5ef0d85457576fdc0f3860d6540647d2dbea0c8c5cc5ed56c3a1e49",
+      "visual_at_review": {
+        "board": "regional-portraits-asia-extensions",
+        "image": "images/sheet-gr045-gr048.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR045",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR046",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr045-gr048.png",
+      "image_sha256": "57e3e592d5ef0d85457576fdc0f3860d6540647d2dbea0c8c5cc5ed56c3a1e49",
+      "visual_at_review": {
+        "board": "regional-portraits-asia-extensions",
+        "image": "images/sheet-gr045-gr048.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR046",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR006",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr005-gr008-v2.png",
+      "image_sha256": "4305a7124a088a79dcddb5b6e45729201f1db7ccc2edbe8c4b6ff48d81383b8e",
+      "visual_at_review": {
+        "board": "regional-portraits-south-southeast-asia",
+        "image": "images/sheet-gr005-gr008-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR006",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR007",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr005-gr008-v2.png",
+      "image_sha256": "4305a7124a088a79dcddb5b6e45729201f1db7ccc2edbe8c4b6ff48d81383b8e",
+      "visual_at_review": {
+        "board": "regional-portraits-south-southeast-asia",
+        "image": "images/sheet-gr005-gr008-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR007",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR047",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr045-gr048.png",
+      "image_sha256": "57e3e592d5ef0d85457576fdc0f3860d6540647d2dbea0c8c5cc5ed56c3a1e49",
+      "visual_at_review": {
+        "board": "regional-portraits-asia-extensions",
+        "image": "images/sheet-gr045-gr048.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR047",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR008",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr005-gr008-v2.png",
+      "image_sha256": "4305a7124a088a79dcddb5b6e45729201f1db7ccc2edbe8c4b6ff48d81383b8e",
+      "visual_at_review": {
+        "board": "regional-portraits-south-southeast-asia",
+        "image": "images/sheet-gr005-gr008-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR008",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR010",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr009-gr012-v2.png",
+      "image_sha256": "792488c63994fa643e1ee686b933929f7edae40f3c36eef180adcab05e06dbb0",
+      "visual_at_review": {
+        "board": "regional-portraits-asian-highlands-steppe-gulf",
+        "image": "images/sheet-gr009-gr012-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR010",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR011",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr009-gr012-v2.png",
+      "image_sha256": "792488c63994fa643e1ee686b933929f7edae40f3c36eef180adcab05e06dbb0",
+      "visual_at_review": {
+        "board": "regional-portraits-asian-highlands-steppe-gulf",
+        "image": "images/sheet-gr009-gr012-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR011",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR012",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr009-gr012-v2.png",
+      "image_sha256": "792488c63994fa643e1ee686b933929f7edae40f3c36eef180adcab05e06dbb0",
+      "visual_at_review": {
+        "board": "regional-portraits-asian-highlands-steppe-gulf",
+        "image": "images/sheet-gr009-gr012-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR012",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR048",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr045-gr048.png",
+      "image_sha256": "57e3e592d5ef0d85457576fdc0f3860d6540647d2dbea0c8c5cc5ed56c3a1e49",
+      "visual_at_review": {
+        "board": "regional-portraits-asia-extensions",
+        "image": "images/sheet-gr045-gr048.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR048",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR013",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr013-gr016-v2.png",
+      "image_sha256": "72aa0e91f544092a9038d5af26a982c13f625bf01c14c5853ce4471a616dc6e8",
+      "visual_at_review": {
+        "board": "regional-portraits-north-west-central-africa",
+        "image": "images/sheet-gr013-gr016-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR013",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR014",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr013-gr016-v2.png",
+      "image_sha256": "72aa0e91f544092a9038d5af26a982c13f625bf01c14c5853ce4471a616dc6e8",
+      "visual_at_review": {
+        "board": "regional-portraits-north-west-central-africa",
+        "image": "images/sheet-gr013-gr016-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR014",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR051",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr049-gr052.png",
+      "image_sha256": "1b3d3982e0e3fb5831ddec9cbdf8a2990ede2e8a2e225b19c007ff18ea79b4bb",
+      "visual_at_review": {
+        "board": "regional-portraits-africa-extensions",
+        "image": "images/sheet-gr049-gr052.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR051",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR015",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr013-gr016-v2.png",
+      "image_sha256": "72aa0e91f544092a9038d5af26a982c13f625bf01c14c5853ce4471a616dc6e8",
+      "visual_at_review": {
+        "board": "regional-portraits-north-west-central-africa",
+        "image": "images/sheet-gr013-gr016-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR015",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR050",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr049-gr052.png",
+      "image_sha256": "1b3d3982e0e3fb5831ddec9cbdf8a2990ede2e8a2e225b19c007ff18ea79b4bb",
+      "visual_at_review": {
+        "board": "regional-portraits-africa-extensions",
+        "image": "images/sheet-gr049-gr052.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR050",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR049",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr049-gr052.png",
+      "image_sha256": "1b3d3982e0e3fb5831ddec9cbdf8a2990ede2e8a2e225b19c007ff18ea79b4bb",
+      "visual_at_review": {
+        "board": "regional-portraits-africa-extensions",
+        "image": "images/sheet-gr049-gr052.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR049",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR016",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr013-gr016-v2.png",
+      "image_sha256": "72aa0e91f544092a9038d5af26a982c13f625bf01c14c5853ce4471a616dc6e8",
+      "visual_at_review": {
+        "board": "regional-portraits-north-west-central-africa",
+        "image": "images/sheet-gr013-gr016-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR016",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR017",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr017-gr020-v2.png",
+      "image_sha256": "8fb9721ec11cb34dd8df1b43563ea531366273ce4bc949a2884950e92447e6bd",
+      "visual_at_review": {
+        "board": "regional-portraits-east-southern-africa",
+        "image": "images/sheet-gr017-gr020-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR017",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR018",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr017-gr020-v2.png",
+      "image_sha256": "8fb9721ec11cb34dd8df1b43563ea531366273ce4bc949a2884950e92447e6bd",
+      "visual_at_review": {
+        "board": "regional-portraits-east-southern-africa",
+        "image": "images/sheet-gr017-gr020-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR018",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR019",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr017-gr020-v2.png",
+      "image_sha256": "8fb9721ec11cb34dd8df1b43563ea531366273ce4bc949a2884950e92447e6bd",
+      "visual_at_review": {
+        "board": "regional-portraits-east-southern-africa",
+        "image": "images/sheet-gr017-gr020-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR019",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR052",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr049-gr052.png",
+      "image_sha256": "1b3d3982e0e3fb5831ddec9cbdf8a2990ede2e8a2e225b19c007ff18ea79b4bb",
+      "visual_at_review": {
+        "board": "regional-portraits-africa-extensions",
+        "image": "images/sheet-gr049-gr052.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR052",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR020",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr017-gr020-v2.png",
+      "image_sha256": "8fb9721ec11cb34dd8df1b43563ea531366273ce4bc949a2884950e92447e6bd",
+      "visual_at_review": {
+        "board": "regional-portraits-east-southern-africa",
+        "image": "images/sheet-gr017-gr020-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR020",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR053",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr053-gr056.png",
+      "image_sha256": "c9dbbb60e75f1a224dde225837b06bff3a2cf2df6b6a8571a30e1377d6f27a8d",
+      "visual_at_review": {
+        "board": "regional-portraits-europe-extensions",
+        "image": "images/sheet-gr053-gr056.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR053",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR023",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr021-gr024-v2.png",
+      "image_sha256": "a05c866c802d1053b4f3022cc7845092baa77b1de29fb682507ece99d3473dc1",
+      "visual_at_review": {
+        "board": "regional-portraits-northern-atlantic-europe",
+        "image": "images/sheet-gr021-gr024-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR023",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR054",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr053-gr056.png",
+      "image_sha256": "c9dbbb60e75f1a224dde225837b06bff3a2cf2df6b6a8571a30e1377d6f27a8d",
+      "visual_at_review": {
+        "board": "regional-portraits-europe-extensions",
+        "image": "images/sheet-gr053-gr056.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR054",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR055",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr053-gr056.png",
+      "image_sha256": "c9dbbb60e75f1a224dde225837b06bff3a2cf2df6b6a8571a30e1377d6f27a8d",
+      "visual_at_review": {
+        "board": "regional-portraits-europe-extensions",
+        "image": "images/sheet-gr053-gr056.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR055",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR056",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr053-gr056.png",
+      "image_sha256": "c9dbbb60e75f1a224dde225837b06bff3a2cf2df6b6a8571a30e1377d6f27a8d",
+      "visual_at_review": {
+        "board": "regional-portraits-europe-extensions",
+        "image": "images/sheet-gr053-gr056.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR056",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR025",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr025-gr028-v2.png",
+      "image_sha256": "9aa1d0df2259dbe2bd735b184baf24e6ffd14fdaf5ae214dc482700edac1fa67",
+      "visual_at_review": {
+        "board": "regional-portraits-southern-eastern-europe",
+        "image": "images/sheet-gr025-gr028-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR025",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR026",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr025-gr028-v2.png",
+      "image_sha256": "9aa1d0df2259dbe2bd735b184baf24e6ffd14fdaf5ae214dc482700edac1fa67",
+      "visual_at_review": {
+        "board": "regional-portraits-southern-eastern-europe",
+        "image": "images/sheet-gr025-gr028-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR026",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR021",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr021-gr024-v2.png",
+      "image_sha256": "a05c866c802d1053b4f3022cc7845092baa77b1de29fb682507ece99d3473dc1",
+      "visual_at_review": {
+        "board": "regional-portraits-northern-atlantic-europe",
+        "image": "images/sheet-gr021-gr024-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR021",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR022",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr021-gr024-v2.png",
+      "image_sha256": "a05c866c802d1053b4f3022cc7845092baa77b1de29fb682507ece99d3473dc1",
+      "visual_at_review": {
+        "board": "regional-portraits-northern-atlantic-europe",
+        "image": "images/sheet-gr021-gr024-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR022",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR024",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr021-gr024-v2.png",
+      "image_sha256": "a05c866c802d1053b4f3022cc7845092baa77b1de29fb682507ece99d3473dc1",
+      "visual_at_review": {
+        "board": "regional-portraits-northern-atlantic-europe",
+        "image": "images/sheet-gr021-gr024-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR024",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR027",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr025-gr028-v2.png",
+      "image_sha256": "9aa1d0df2259dbe2bd735b184baf24e6ffd14fdaf5ae214dc482700edac1fa67",
+      "visual_at_review": {
+        "board": "regional-portraits-southern-eastern-europe",
+        "image": "images/sheet-gr025-gr028-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR027",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR028",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr025-gr028-v2.png",
+      "image_sha256": "9aa1d0df2259dbe2bd735b184baf24e6ffd14fdaf5ae214dc482700edac1fa67",
+      "visual_at_review": {
+        "board": "regional-portraits-southern-eastern-europe",
+        "image": "images/sheet-gr025-gr028-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR028",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR041",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr041-gr044.png",
+      "image_sha256": "ee569366fc353082bf7fdfcc2ba8131bfc4176057a6eb45a0e240095ad61fb95",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-extensions",
+        "image": "images/sheet-gr041-gr044.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR041",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR042",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr041-gr044.png",
+      "image_sha256": "ee569366fc353082bf7fdfcc2ba8131bfc4176057a6eb45a0e240095ad61fb95",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-extensions",
+        "image": "images/sheet-gr041-gr044.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR042",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR030",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr029-gr032-v2.png",
+      "image_sha256": "10b545208b93a76f056a432ce3c915547ac0fdede78a6a01226c481a5fd3eef3",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-caribbean",
+        "image": "images/sheet-gr029-gr032-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR030",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR029",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr029-gr032-v2.png",
+      "image_sha256": "10b545208b93a76f056a432ce3c915547ac0fdede78a6a01226c481a5fd3eef3",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-caribbean",
+        "image": "images/sheet-gr029-gr032-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR029",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR031",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr029-gr032-v2.png",
+      "image_sha256": "10b545208b93a76f056a432ce3c915547ac0fdede78a6a01226c481a5fd3eef3",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-caribbean",
+        "image": "images/sheet-gr029-gr032-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR031",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR043",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr041-gr044.png",
+      "image_sha256": "ee569366fc353082bf7fdfcc2ba8131bfc4176057a6eb45a0e240095ad61fb95",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-extensions",
+        "image": "images/sheet-gr041-gr044.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR043",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR044",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr041-gr044.png",
+      "image_sha256": "ee569366fc353082bf7fdfcc2ba8131bfc4176057a6eb45a0e240095ad61fb95",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-extensions",
+        "image": "images/sheet-gr041-gr044.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR044",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR032",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr029-gr032-v2.png",
+      "image_sha256": "10b545208b93a76f056a432ce3c915547ac0fdede78a6a01226c481a5fd3eef3",
+      "visual_at_review": {
+        "board": "regional-portraits-north-america-caribbean",
+        "image": "images/sheet-gr029-gr032-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR032",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR057",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr057-gr060.png",
+      "image_sha256": "2d05f7bb9d99db4d23d0e5626c6fec54621465a58f168083825255ead2238aac",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america-extensions",
+        "image": "images/sheet-gr057-gr060.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR057",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR058",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr057-gr060.png",
+      "image_sha256": "2d05f7bb9d99db4d23d0e5626c6fec54621465a58f168083825255ead2238aac",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america-extensions",
+        "image": "images/sheet-gr057-gr060.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR058",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR059",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr057-gr060.png",
+      "image_sha256": "2d05f7bb9d99db4d23d0e5626c6fec54621465a58f168083825255ead2238aac",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america-extensions",
+        "image": "images/sheet-gr057-gr060.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR059",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR033",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr033-gr036-v2.png",
+      "image_sha256": "b9f173b07ddb12dd161d4df3fcd72549878837fdf7bcb43a50fb791cc9c58400",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america",
+        "image": "images/sheet-gr033-gr036-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR033",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR034",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr033-gr036-v2.png",
+      "image_sha256": "b9f173b07ddb12dd161d4df3fcd72549878837fdf7bcb43a50fb791cc9c58400",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america",
+        "image": "images/sheet-gr033-gr036-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR034",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR035",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr033-gr036-v2.png",
+      "image_sha256": "b9f173b07ddb12dd161d4df3fcd72549878837fdf7bcb43a50fb791cc9c58400",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america",
+        "image": "images/sheet-gr033-gr036-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR035",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR036",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr033-gr036-v2.png",
+      "image_sha256": "b9f173b07ddb12dd161d4df3fcd72549878837fdf7bcb43a50fb791cc9c58400",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america",
+        "image": "images/sheet-gr033-gr036-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR036",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR060",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr057-gr060.png",
+      "image_sha256": "2d05f7bb9d99db4d23d0e5626c6fec54621465a58f168083825255ead2238aac",
+      "visual_at_review": {
+        "board": "regional-portraits-south-america-extensions",
+        "image": "images/sheet-gr057-gr060.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR060",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR061",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr061-gr064.png",
+      "image_sha256": "64f567341cd8b9f2b191e47306973884b638b9c196c4e8617ecc0dfe89da04d5",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania-extensions",
+        "image": "images/sheet-gr061-gr064.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR061",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR037",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr037-gr040-v2.png",
+      "image_sha256": "6e79abe96335c395234802c6f409faf5eaccdfae37304acbfff4a064677ee89d",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania",
+        "image": "images/sheet-gr037-gr040-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR037",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        2,
+        508,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR038",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr037-gr040-v2.png",
+      "image_sha256": "6e79abe96335c395234802c6f409faf5eaccdfae37304acbfff4a064677ee89d",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania",
+        "image": "images/sheet-gr037-gr040-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR038",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR062",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr061-gr064.png",
+      "image_sha256": "64f567341cd8b9f2b191e47306973884b638b9c196c4e8617ecc0dfe89da04d5",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania-extensions",
+        "image": "images/sheet-gr061-gr064.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR062",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 0,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        2,
+        1022,
+        764
+      ]
+    },
+    {
+      "entry_id": "GR039",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr037-gr040-v2.png",
+      "image_sha256": "6e79abe96335c395234802c6f409faf5eaccdfae37304acbfff4a064677ee89d",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania",
+        "image": "images/sheet-gr037-gr040-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR039",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR063",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr061-gr064.png",
+      "image_sha256": "64f567341cd8b9f2b191e47306973884b638b9c196c4e8617ecc0dfe89da04d5",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania-extensions",
+        "image": "images/sheet-gr061-gr064.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR063",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        2,
+        772,
+        508,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR064",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr061-gr064.png",
+      "image_sha256": "64f567341cd8b9f2b191e47306973884b638b9c196c4e8617ecc0dfe89da04d5",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania-extensions",
+        "image": "images/sheet-gr061-gr064.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR064",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    },
+    {
+      "entry_id": "GR040",
+      "category": "regional_portraits",
+      "field": "visual",
+      "result": "updated-image-reviewed",
+      "image": "images/sheet-gr037-gr040-v2.png",
+      "image_sha256": "6e79abe96335c395234802c6f409faf5eaccdfae37304acbfff4a064677ee89d",
+      "visual_at_review": {
+        "board": "regional-portraits-oceania",
+        "image": "images/sheet-gr037-gr040-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "GR040",
+        "aspect": 0.6640419947506562,
+        "crop": {
+          "x": 506,
+          "y": 762,
+          "width": 506,
+          "height": 762,
+          "sheet_width": 1012,
+          "sheet_height": 1524
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1022,
+        1534
+      ]
+    }
+  ]
+}

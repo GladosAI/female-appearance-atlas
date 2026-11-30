@@ -1,0 +1,74 @@
+{
+  "schema": "female-appearance-retired-rights/v1",
+  "retired_on": "2026-11-30",
+  "content_version": "80.0",
+  "reason": "Replaced the previous near-human aquatic character examples with more pronounced piscine forms.",
+  "replacements": [
+    {
+      "board_id": "fantasy-peoples-water",
+      "previous_image": "images/sheet-srw001-srw004.png",
+      "current_image": "images/sheet-srw001-srw004-v2.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "images/sheet-srw001-srw004.png",
+      "kind": "ai-generated-reference",
+      "sha256": "baaae9a1669b424810ece8b1fa5967c678a22a57ec38fcbf3879a330ccad05a4",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "fantasy-peoples-water",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FANTASY-PEOPLES-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-b2014569af2ae162"
+      ],
+      "notes": "Original concepts. Trimmed dividers after verifying the costumes and complete silhouettes.",
+      "provenance": {
+        "observed_sha256": "baaae9a1669b424810ece8b1fa5967c678a22a57ec38fcbf3879a330ccad05a4",
+        "status": "generated-crop",
+        "board_id": "fantasy-peoples-water",
+        "prompt_sources": [
+          "source/contributions/fantasy-peoples.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Untrimmed original ImageGen drawing",
+            "sha256": "914d6eebe11ab47dc98d451722a5fc28cc703851e3e66d891f36a31dad4678c7"
+          }
+        ],
+        "input_scope": "Original text-conditioned design. No image or third-party asset was supplied."
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "images/sheet-srw001-srw004.png",
+      "board_id": "fantasy-peoples-water",
+      "sha256": "baaae9a1669b424810ece8b1fa5967c678a22a57ec38fcbf3879a330ccad05a4",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-30",
+      "observed_sha256": "baaae9a1669b424810ece8b1fa5967c678a22a57ec38fcbf3879a330ccad05a4",
+      "status": "generated-crop",
+      "prompt_sources": [
+        "source/contributions/fantasy-peoples.json#/boards/0/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Untrimmed original ImageGen drawing",
+          "sha256": "914d6eebe11ab47dc98d451722a5fc28cc703851e3e66d891f36a31dad4678c7"
+        }
+      ],
+      "input_scope": "Original text-conditioned design. No image or third-party asset was supplied."
+    }
+  ],
+  "previous_generation_prompt": "Use case: stylized-concept. An original fantasy species character-design atlas for a game artist. Portrait canvas 1024x1536, precise two columns and two rows with thin sharp black grid rules at x 512 and y 768, four independent catalog panels. Equal region geometry. Polished contemporary anime character design, crisp colored linework with mature proportions, detailed structure and readable silhouette, restrained palette, fine material texture, pale neutral warm-gray background and same scale. In every cell exactly one explicitly adult (25+) fictional female character in an original practical outfit fully covering the chest, waist and hips. Include the entire figure from head ornaments or appendages to all toes, boots or hooves with a full margin at all sides. Every cell is separate, no prop or body overlaps the borders. Frontal to gentle three-quarter neutral standing pose, no weapons, no text, no existing franchises or character likenesses.\nOrdered panels:\nupper left: Sea lavender skin with a coral-peach gradient and tiny pale speckles, short side-facing fan fins in place of ears, three gill folds behind each jaw hinge. No trailing fin from crown. Ecru fitted survey tunic, cropped river-green cape with copper fasteners, fitted knee-length canvas shorts over dark opaque dive leggings, soft flat reef footwraps, tiny utility belt.\nupper right: Indigo skin, small bioluminescent teal markings below both jaws, deep-set milky blue eyes, round thin ear-fin discs at temple height and no long appendage on top/back of head. High-collared ink violet quilted diving jacket with off-center clasps, blue-gray fitted trousers, soft split-toe dive boots and compact observation gauge clipped to belt.\nlower left: Olive and ochre mottled skin with fine fish scales at temples, blunt side fin frills only, genuinely visible modest webbing between elongated fingers, subtle shallow forearm fins. Paneled long teal work vest over a sleeveless opaque ochre top and calf-length dark trousers, flat wide river shoes. Holds a folded pale rope in one hand.\nlower right: Cool pale-gray mottled skin with slate spots, short sturdy back-swept fin ears with opaque webbing and two cheek gill lines visible ABOVE scarf. Slate blue quilted vest, warm muted orange scarf, gray wool tunic, practical trousers and boots. Curled gloves clipped at waist. Tall, calm navigator.\nMake the choices striking and structurally plausible, with genre identity chiefly communicated by anatomy such as ears, gills, shell, feet or shape, not just by clothing. Keep the complete silhouettes separate."
+}

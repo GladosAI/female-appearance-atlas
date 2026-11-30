@@ -1,0 +1,73 @@
+{
+  "schema": "female-appearance-retired-rights/v1",
+  "retired_on": "2026-11-30",
+  "content_version": "80.0",
+  "reason": "Only retro television and desktop monitor examples remain in the active object-head category.",
+  "replacements": [
+    {
+      "board_id": "object-head-screen-ai-variants",
+      "previous_image": "images/sheet-oh002-oh005.png",
+      "current_image": "images/sheet-oh003.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "images/sheet-oh002-oh005.png",
+      "kind": "ai-generated-reference",
+      "sha256": "f6d28009a3c8d1289154f839d8bc29592f9dda3e55e3a105fcbc909ef706f0b2",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "object-head-screen-ai-variants",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-HEADPIECE-COSPLAY-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-770c67a544915684"
+      ],
+      "notes": "Checked full-body framing, costume or head structure, and each crop against the ordered entries.",
+      "provenance": {
+        "observed_sha256": "f6d28009a3c8d1289154f839d8bc29592f9dda3e55e3a105fcbc909ef706f0b2",
+        "status": "generated-crop",
+        "board_id": "object-head-screen-ai-variants",
+        "prompt_sources": [
+          "source/contributions/headpiece-cosplay.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Selected ImageGen output before divider trimming",
+            "sha256": "e0970b9392c58f5cd5603361ecb5ddbd392db41f96819421362f96d9b5e9f741"
+          }
+        ],
+        "input_scope": "Text prompt only. No external visual reference supplied."
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "images/sheet-oh002-oh005.png",
+      "board_id": "object-head-screen-ai-variants",
+      "sha256": "f6d28009a3c8d1289154f839d8bc29592f9dda3e55e3a105fcbc909ef706f0b2",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "observed_sha256": "f6d28009a3c8d1289154f839d8bc29592f9dda3e55e3a105fcbc909ef706f0b2",
+      "status": "generated-crop",
+      "prompt_sources": [
+        "source/contributions/headpiece-cosplay.json#/boards/1/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Selected ImageGen output before divider trimming",
+          "sha256": "e0970b9392c58f5cd5603361ecb5ddbd392db41f96819421362f96d9b5e9f741"
+        }
+      ],
+      "input_scope": "Text prompt only. No external visual reference supplied."
+    }
+  ]
+}

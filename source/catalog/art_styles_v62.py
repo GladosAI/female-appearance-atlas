@@ -17,7 +17,7 @@ ENTRIES = [
     ('art_animation','头身比画风','约两头身成人Q版','two head tall adult chibi proportions','头部明显放大，躯干与四肢压缩为约两头身的成人角色Q版形态。',['两头身','2头身','二头身','Q版头身']),
     ('art_animation','头身比画风','约三头身成人卡通','three head tall adult cartoon proportions','保留较大的头部与简化身体，整体约三头身。',['三头身','3头身','Q版头身']),
     ('art_animation','头身比画风','约五头身风格化角色','five head tall stylized proportions','头部相对突出但四肢比Q版更舒展，整体约五头身。',['五头身','5头身','风格化头身']),
-    ('art_animation','头身比画风','约八头身写实角色','eight head tall realistic character proportions','头部相对较小、四肢较修长，以约八头身表示理想化写实比例。',['八头身','8头身','写实头身']),
+    ('art_animation','头身比画风','约八头身写实角色','eight head tall realistic character proportions','用略小的头部表现约八头身。躯干保留自然长度，胯点在全身中段，膝位与站姿接近自然比例。',['八头身','8头身','写实头身']),
 ]
 NEW_ENTRIES = []
 for cid, dim, name, en, desc, aliases in ENTRIES:

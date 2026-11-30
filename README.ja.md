@@ -4,7 +4,7 @@
 
 [中文](README.md) · [English](README.en.md) · **日本語**
 
-ゲーム・アニメ・キャラクターデザインに使える、検索可能なビジュアル資料集です。コンテンツ版80.0には **7,389件の図解付き項目、746枚の一覧画像、213カテゴリ** を収録しています。髪型、顔・表情、体型・ポーズ、服装、装飾品、幻想的な身体形態、素材、画風、カメラ表現、人物のいるシーンを調べられます。
+ゲーム・アニメ・キャラクターデザインに使える、検索可能なビジュアル資料集です。コンテンツ版81.0には **7,539件の図解付き項目、782枚の一覧画像、219カテゴリ** を収録しています。髪型、顔、ポーズ、衣装、幻想的な外見に加え、人物画の描き方を調べられます。イラスト風と写実風の優先表示は画面上部で切り替えられます。
 
 [日本語で閲覧](https://gladosai.github.io/female-appearance-atlas/?lang=ja) · [ソースコード](https://github.com/GladosAI/female-appearance-atlas) · [ダウンロード](https://github.com/GladosAI/female-appearance-atlas/releases/latest) · [不具合報告](https://github.com/GladosAI/female-appearance-atlas/issues)
 

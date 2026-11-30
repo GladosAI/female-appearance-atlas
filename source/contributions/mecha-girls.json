@@ -1,0 +1,504 @@
+{
+  "schema": "female-appearance-contribution/v1",
+  "entries": [
+    {
+      "stable_id": "JN001",
+      "category": "mecha_girls",
+      "dimension": "仿生与机器人机体",
+      "name": "瓷白外壳仿生机娘",
+      "en": "porcelain-shell android woman",
+      "description": "保留人脸和短发，瓷白外壳与深灰软节分区，肩膝的细缝沿肢体轮廓展开。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "白磁外装のアンドロイド"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN002",
+      "category": "mecha_girls",
+      "dimension": "仿生与机器人机体",
+      "name": "外露骨架维修机娘",
+      "en": "open-frame maintenance android",
+      "description": "维修机体的前臂、小腿和侧腰露出框架，橙色护板集中在肩、胸与髋外侧。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "露出フレームの整備アンドロイド"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN003",
+      "category": "mecha_girls",
+      "dimension": "仿生与机器人机体",
+      "name": "圆头服务机娘",
+      "en": "round-headed service robot woman",
+      "description": "圆壳头部嵌入一块表情屏，双肩和小腿呈圆鼓轮廓，关节处保留深色环带。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "丸型ヘッドのサービスロボット"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN004",
+      "category": "mecha_girls",
+      "dimension": "仿生与机器人机体",
+      "name": "可换背舱作业机娘",
+      "en": "swappable-backpack android woman",
+      "description": "背部固定一只可替换舱盒，以斜后方轮廓展示舱盒、背轨和双肩固定点。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "交換式背面モジュールの作業アンドロイド"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN005",
+      "category": "mecha_girls",
+      "dimension": "穿戴式装甲",
+      "name": "轻型步行外骨骼机娘",
+      "en": "lightweight mobility exosuit woman",
+      "description": "外骨骼沿腰、膝和靴底形成细长外框，内层为完整深色连体服。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "軽量歩行外骨格の装着者"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN006",
+      "category": "mecha_girls",
+      "dimension": "穿戴式装甲",
+      "name": "重型救援装甲机娘",
+      "en": "heavy rescue exosuit woman",
+      "description": "救援外壳集中在肩、前臂与胫部，厚底承载靴和亮黄警示块拉开体量。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "重装救助用エクソスーツの装着者"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN007",
+      "category": "mecha_girls",
+      "dimension": "穿戴式装甲",
+      "name": "密闭勘探装甲机娘",
+      "en": "sealed exploration suit woman",
+      "description": "头罩、胸壳和靴口通过密封软节衔接，面罩能看见脸，背部是紧凑密封舱。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "密閉探査スーツの装着者"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN008",
+      "category": "mecha_girls",
+      "dimension": "穿戴式装甲",
+      "name": "展开式肩背装甲机娘",
+      "en": "deployable shoulder armor woman",
+      "description": "肩板从背架两侧外翻，前臂护板和腿部装甲保持收拢，突出开合机构。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "展開式肩背装甲の装着者"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN009",
+      "category": "mecha_girls",
+      "dimension": "载具与设施拟人",
+      "name": "喷气翼机娘",
+      "en": "jet-wing mecha woman",
+      "description": "后掠翼由肩背框架托住，双小腿尾端有短喷口，翼尖与脚尖均完整显示。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "ジェット翼モチーフのメカ女性"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN010",
+      "category": "mecha_girls",
+      "dimension": "载具与设施拟人",
+      "name": "双浮筒海巡机娘",
+      "en": "twin-float maritime mecha woman",
+      "description": "一对流线浮筒沿髋侧向后延伸，蓝白壳片与橙色边条形成海巡配色。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "双フロートの海上巡回メカ女性"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN011",
+      "category": "mecha_girls",
+      "dimension": "载具与设施拟人",
+      "name": "履带工程机娘",
+      "en": "tracked engineering mecha woman",
+      "description": "小腿外壳接入两组宽履带，角色上半身保持直立，强调低重心和分体结构。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "クローラー式作業メカ女性"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN012",
+      "category": "mecha_girls",
+      "dimension": "载具与设施拟人",
+      "name": "卫星阵列机娘",
+      "en": "solar-array satellite mecha woman",
+      "description": "两侧各伸出一片深蓝方格太阳能板，转轴连接背架，细天线位于头侧。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "衛星パネルのメカ女性"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN013",
+      "category": "mecha_girls",
+      "dimension": "复古与异形机构",
+      "name": "黄铜发条机娘",
+      "en": "brass clockwork automaton woman",
+      "description": "黄铜圆节与陶瓷护片交替，背侧有发条钥匙，关节装饰顺着脚踝和肘外侧排列。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "真鍮ぜんまい人形"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN014",
+      "category": "mecha_girls",
+      "dimension": "复古与异形机构",
+      "name": "真空管复古机娘",
+      "en": "vacuum-tube retro android woman",
+      "description": "珊瑚红外壳搭奶油色嵌片，几支琥珀色玻璃管固定在背脊外的框架内。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "真空管レトロアンドロイド"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN015",
+      "category": "mecha_girls",
+      "dimension": "复古与异形机构",
+      "name": "四足平台机娘",
+      "en": "quadruped-platform mecha woman",
+      "description": "人形上身连接低矮机械平台，四根支腿错位落地，从斜前方能辨认各自支点。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "四脚プラットフォームのメカ女性"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "JN016",
+      "category": "mecha_girls",
+      "dimension": "复古与异形机构",
+      "name": "环形悬浮核心机娘",
+      "en": "ring-core hovering mecha woman",
+      "description": "腰下改为一圈环形框架与中央光核，底部留出空隙和软阴影表现悬浮。",
+      "note": "观察角色剪影如何分配外壳、可动关节与外挂，再看装置和主体的连接。",
+      "aliases": [
+        "机娘",
+        "机械娘",
+        "机甲娘",
+        "mechanical girl",
+        "mecha musume",
+        "リングコア浮遊メカ女性"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    }
+  ],
+  "boards": [
+    {
+      "id": "mecha-android-frames",
+      "category": "mecha_girls",
+      "dimension": "仿生与机器人机体",
+      "title": "机娘 · 仿生与机器人机体",
+      "image": "images/sheet-jn001-jn004.png",
+      "width": 1016,
+      "height": 1526,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        508,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        763,
+        1526
+      ],
+      "origin": "AI生成的原创赛璐璐设定图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN001: Short ash-black hair, softly human adult face, integrated opaque porcelain-white satin shell from shoulders to boots, fine graphite seams, soft black articulated elbow and knee collars, muted teal indicators, graceful clean narrow outline.\nTop right JN002: Warm brown human-like adult face, close curly dark haircut, orange replaceable shell panels at shoulders and hips over an opaque chest chassis, open frame windows at forearms and shins, thin rods inside mechanical chassis, practical maintenance stance.\nBottom left JN003: Friendly feminine robot with a rounded cream and mint enclosed head, dark rounded rectangular digital face screen with two uncomplicated expressive lights, softly bulbous shoulders and calf shells, tactile rubber joint rings, opaque service uniform chassis.\nBottom right JN004: Muted indigo and sand adult feminine industrial android, three-quarter rear stance with a little visible profile, large pale rectangular modular pack sitting on a vertical rail, two shoulder mounts visible and clear silhouette, sturdy mechanical legs and flat working soles.",
+      "items": [
+        {
+          "entry_id": "JN001",
+          "label": "JN001",
+          "name": "瓷白外壳仿生机娘"
+        },
+        {
+          "entry_id": "JN002",
+          "label": "JN002",
+          "name": "外露骨架维修机娘"
+        },
+        {
+          "entry_id": "JN003",
+          "label": "JN003",
+          "name": "圆头服务机娘"
+        },
+        {
+          "entry_id": "JN004",
+          "label": "JN004",
+          "name": "可换背舱作业机娘"
+        }
+      ]
+    },
+    {
+      "id": "mecha-wearable-armor",
+      "category": "mecha_girls",
+      "dimension": "穿戴式装甲",
+      "title": "机娘 · 穿戴式装甲",
+      "image": "images/sheet-jn005-jn008.png",
+      "width": 1016,
+      "height": 1526,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        508,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        763,
+        1526
+      ],
+      "origin": "AI生成的原创赛璐璐设定图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN005: Adult woman with short auburn hair wearing a fully opaque matte charcoal mobility jumpsuit, narrow bone-white external hip-to-boot rails on both sides, round knee hinges, no bulky trunk armor; slim athletic silhouette.\nTop right JN006: A tall adult female rescue technician with visible face in an open protective helmet, bulky bright yellow and gray protective shells, boxy shoulders, sizable shin blocks, heavy wide flat boots; practical load handling visual design, hands relaxed and empty.\nBottom left JN007: Fully covered navy-and-white expedition armor on an adult woman, oversized clear oval visor showing her face, a pressure collar and ribbed seals at elbows and boots, compact back pod. Distinct rounded silhouette with a cool blue glass reflection.\nBottom right JN008: Copper-red adult feminine wearable shell over a complete gray undersuit, two large layered shoulder plates visibly open sideways around blue-gray hinges and frame mounts, slim fitted opaque forearm and leg guards, a dramatic but practical open silhouette.",
+      "items": [
+        {
+          "entry_id": "JN005",
+          "label": "JN005",
+          "name": "轻型步行外骨骼机娘"
+        },
+        {
+          "entry_id": "JN006",
+          "label": "JN006",
+          "name": "重型救援装甲机娘"
+        },
+        {
+          "entry_id": "JN007",
+          "label": "JN007",
+          "name": "密闭勘探装甲机娘"
+        },
+        {
+          "entry_id": "JN008",
+          "label": "JN008",
+          "name": "展开式肩背装甲机娘"
+        }
+      ]
+    },
+    {
+      "id": "mecha-vehicle-anthros",
+      "category": "mecha_girls",
+      "dimension": "载具与设施拟人",
+      "title": "机娘 · 载具与设施拟人",
+      "image": "images/sheet-jn009-jn012.png",
+      "width": 1016,
+      "height": 1526,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        508,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        763,
+        1526
+      ],
+      "origin": "AI生成的原创赛璐璐设定图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN009: Young adult female aircraft personification with human face and short side-swept black hair, opaque ivory and graphite flight suit, unmistakable small swept wings on back in paired structural brackets, short purely fictional rear calf nozzle shapes, wings completely within panel.\nTop right JN010: Adult female maritime equipment personification, sea-blue and cool white opaque sealed body outfit with orange trim, paired long streamlined blue-white float pods mounted on outer hips projecting rearward, small protective clear collar, slim and low silhouette; open empty hands.\nBottom left JN011: Adult mechanical engineering woman, olive and orange upper chassis with upright humanoid torso and hands, two substantial individually separated tracked boots under stout short shin shells, visible side treads and believable stance, no additional vehicle silhouette or armaments.\nBottom right JN012: Adult female communications-satellite personification, layered silver-white opaque body shell, paired clearly rectangular midnight-blue grid solar wings on small articulated supports separate from the hands, restrained slim antenna pair. All rectangular panel corners visible.",
+      "items": [
+        {
+          "entry_id": "JN009",
+          "label": "JN009",
+          "name": "喷气翼机娘"
+        },
+        {
+          "entry_id": "JN010",
+          "label": "JN010",
+          "name": "双浮筒海巡机娘"
+        },
+        {
+          "entry_id": "JN011",
+          "label": "JN011",
+          "name": "履带工程机娘"
+        },
+        {
+          "entry_id": "JN012",
+          "label": "JN012",
+          "name": "卫星阵列机娘"
+        }
+      ]
+    },
+    {
+      "id": "mecha-retro-and-forms",
+      "category": "mecha_girls",
+      "dimension": "复古与异形机构",
+      "title": "机娘 · 复古与异形机构",
+      "image": "images/sheet-jn013-jn016.png",
+      "width": 1016,
+      "height": 1526,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        508,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        763,
+        1526
+      ],
+      "origin": "AI生成的原创赛璐璐设定图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN013: Adult feminine clockwork automaton with elegant closed articulated ivory shell, brass ring hinges, decorative gear-shaped joint caps, sculpted brunette bob, visible wind-up key projecting from upper back in 3/4 view, elegant toes and flat stance.\nTop right JN014: Feminine adult retro-future android with coral red and pale cream opaque enameled shape, rounded shell edges and thick dial-like elbow shells, slim amber glass vacuum tube cluster enclosed by small back frame visible at the side, black bob with a sweeping fringe.\nBottom left JN015: Adult feminine front torso of a walking workshop utility robot, muted gray and emerald armor, opaque and naturally attached to a compact quadruped chassis beneath the waist, exactly four separate mechanical articulated legs each ending in a stable pad, oblique three-quarter elevated view so every leg and foot is separately visible, no human legs.\nBottom right JN016: Adult feminine robot upper body in a complete matte lilac-white shell, body terminates in a substantial horizontal mechanically linked ring around a muted cyan central core below waist, segmented hang-down fins, no human legs, clear daylight gap over a subtle floor shadow, full ring safely framed.",
+      "items": [
+        {
+          "entry_id": "JN013",
+          "label": "JN013",
+          "name": "黄铜发条机娘"
+        },
+        {
+          "entry_id": "JN014",
+          "label": "JN014",
+          "name": "真空管复古机娘"
+        },
+        {
+          "entry_id": "JN015",
+          "label": "JN015",
+          "name": "四足平台机娘"
+        },
+        {
+          "entry_id": "JN016",
+          "label": "JN016",
+          "name": "环形悬浮核心机娘"
+        }
+      ]
+    }
+  ],
+  "references": []
+}

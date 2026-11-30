@@ -58,6 +58,15 @@
 - [Girl’s Illustration Seminar 2026 — オトメイト×バンタン](https://www.vantan-game.com/gis2026/) — Vantan Game Academy / Otomate。主办方介绍由实际原画师和彩色担当讲解角色制作、彩色与图层的课程。支持乙游原稿存在多种制作环节，不表示本图鉴所有案例均取自其课程。
 - [About Material Separation](https://docs.live2d.com/en/cubism-editor-manual/divide-the-material/) — Live2D Cubism Manual。说明为动态建模准备的部件拆分与图像数据；本图鉴只画方法示意，没有交付PSD或绑定模型。
 - [Creating the many Faces of Horizon Forbidden West](https://www.guerrilla-games.com/read/creating-the-many-faces-of-horizon-forbidden-west) — Guerrilla。官方讲座介绍写实角色面部的制作流程、质量与外观开发；用于理解原稿之后的制作验证语境。
+- [Standard Country or Area Codes for Statistical Use (M49)](https://unstats.un.org/unsd/methodology/m49/overview) — United Nations Statistics Division。用于核对主要地理分区和次区域名称。图鉴另按浏览习惯把美洲分为北美及加勒比和南美。
+- [Sámi Museum and Nature Centre Siida](https://siida.fi/en/) — Siida。介绍萨米家园萨普米及伊纳里的萨米博物馆，可补充当代文化背景。
+- [Iqaluit](https://www.gov.nu.ca/en/communities/iqaluit) — Government of Nunavut。介绍伊魁特的区位、海岸社区环境以及当地知识。
+- [Weaving knowledge: Torres Strait’s first land and sea conference](https://www.tsra.gov.au/news/weaving-knowledge-torres-straits-first-land-and-sea-conference-connects-culture-and-science/) — Torres Strait Regional Authority。介绍在星期四岛举行的海陆环境交流活动和托雷斯海峡岛民的社区参与。
+- [The Agdal system sustaining landscapes and livelihoods in Arganeraie Biosphere Reserve](https://www.unesco.org/en/articles/agdal-system-sustaining-landscapes-and-livelihoods-arganeraie-biosphere-reserve) — UNESCO。提供阿马齐格社区与阿特拉斯山区的地理及文化背景。
+- [Fort Jesus, Mombasa](https://whc.unesco.org/en/list/1295) — UNESCO World Heritage Centre。介绍蒙巴萨海岸、老城与当地历史背景。
+- [City of Cuzco](https://whc.unesco.org/en/list/273/) — UNESCO World Heritage Centre。提供库斯科所在的安第斯谷地与城市历史背景。
+- [Historic Centre of Oaxaca and Archaeological Site of Monte Albán](https://whc.unesco.org/en/list/415/) — UNESCO World Heritage Centre。提供瓦哈卡谷地的地理和萨波特克文化背景。
+- [Wellington’s Te Ara O Nga Tupuna Maori Heritage Trail](https://wellington.govt.nz/-/media/recreation/enjoy-the-outdoors/walks-and-walkways/files/heritage-trails/teara.pdf) — Wellington City Council。提供惠灵顿港的毛利地名与当地文化背景。
 - [《洛丽塔裙》素材](https://mp.weixin.qq.com/s?__biz=MzkyOTY1MjkzNQ==&mid=2247484896&idx=1&sn=b2fb5a68ecc67a50944e32a05f10a0f5) — 美术课件。该页集合多组裙装结构和主题搭配图例。新图鉴据此归纳叠摆、开片、领缘、材质及整套搭配的可见特征。
 
 ## 配图图集

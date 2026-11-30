@@ -19,6 +19,10 @@
 
 目前完整词条包括大量历次扩展字段。`data/field-inventory.json` 记录实际字段、类型和覆盖量；保留这些字段以维持旧功能，不在一次重构中强行删除或统一语义。`schemas/catalog.schema.json` 约束公共核心，扩展字段继续允许，但新增字段必须说明作用与消费者。
 
+`photographic_reference: true` 标记主图采用摄影式呈现的词条，包括虚构人物的 AI 写实肖像。本地双风格版根据阅览偏好优先使用已有的写实或绘画图，所选风格缺失时显示已有图例。图页的素材来源仍以 `origin` 和素材来源记录为准。
+
+详情页按当前图例的图页或已复核的本地版本读取生成记录。合成图页沿用生成时的整页提示词，局部修图按涉及的编号显示。在线版在展开「生成提示词」时读取对应的提示词文件。
+
 ## 公共核心
 
 场景重绘可沿用 `tools/prepare_scenes_v71.py register --edition 73`：计划的 `replace_existing` 更新原贡献文件，`board_ids` 保留图页身份，`image_paths` 指向新的版本文件，`prompt_header` 指定本批画风与年龄语境，`review_checks` 列出登记前必须实际完成的复核项，`entry_aliases` 补充指定词条检索入口。重绘不得改写永久编号或最初 `added_in`。当前资源的权利记录只列现用图片；被替换的来源与哈希保存在 `source/rights-history/`，旧授权证据和既有Release保留。

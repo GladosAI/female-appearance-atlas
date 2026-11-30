@@ -1,0 +1,517 @@
+{
+  "schema": "female-appearance-contribution/v1",
+  "entries": [
+    {
+      "stable_id": "SRW001",
+      "category": "fantasy_peoples",
+      "dimension": "水生人形",
+      "name": "浅礁鳃纹族·巡礁员",
+      "en": "Reef-gill people · Reef ranger",
+      "description": "青绿色鱼鳞从颈部延续到四肢，珊瑚色帆鳍由头顶连向后颈。弧形鳃盖、前臂鳍和宽蹼足构成巡礁员的轮廓。",
+      "note": "从侧面看头鳍、鳃盖和后颈怎样相连，再观察鳍膜和趾间蹼如何改变四肢轮廓。",
+      "aliases": [
+        "鱼人",
+        "近岸水生人形",
+        "fishfolk",
+        "reef amphibian",
+        "浅瀬鰓紋族・礁の巡視員",
+        "蹼足鱼人",
+        "aquatic fishfolk",
+        "帆状头鳍",
+        "弧形鳃盖",
+        "sail fin crest"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW002",
+      "category": "fantasy_peoples",
+      "dimension": "水生人形",
+      "name": "深潮灯鳃族·观测员",
+      "en": "Deep-current lantern-gill people · Observer",
+      "description": "蓝紫头冠向后分出两片大鳍。头鳍、鳃缘和四肢布满浅蓝发光斑，腰边挂着观测透镜。",
+      "note": "从侧面看头鳍、鳃盖和后颈怎样相连，再观察鳍膜和趾间蹼如何改变四肢轮廓。",
+      "aliases": [
+        "深海鱼人",
+        "发光鳃",
+        "bioluminescent gills",
+        "深潮灯鰓族・観測員",
+        "鱼人",
+        "蹼足鱼人",
+        "aquatic fishfolk",
+        "分叉头鳍",
+        "发光鳃盖",
+        "forked luminous crest"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW003",
+      "category": "fantasy_peoples",
+      "dimension": "水生人形",
+      "name": "河口蹼裔·摆渡员",
+      "en": "Estuary webfolk · Ferrier",
+      "description": "河鱼般的宽吻长有细须，头至颈后排着短骨鳍。橄榄金色的重叠鳞片、宽臂鳍和大蹼足让轮廓更结实。",
+      "note": "从侧面看头鳍、鳃盖和后颈怎样相连，再观察鳍膜和趾间蹼如何改变四肢轮廓。",
+      "aliases": [
+        "蹼手",
+        "河口水生种族",
+        "webbed hands",
+        "河口水掻き族・渡し守",
+        "鱼人",
+        "蹼足鱼人",
+        "aquatic fishfolk",
+        "宽吻鱼人",
+        "鱼须",
+        "barbeled fishfolk"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW004",
+      "category": "fantasy_peoples",
+      "dimension": "水生人形",
+      "name": "冰海鳍耳族·航路向导",
+      "en": "Polar fin-eared people · Passage guide",
+      "description": "银蓝鳞片带深色斑纹，两片长头鳍向后掠出，颊后有褶状鳃盖。前臂和小腿的浅色透明鳍同宽蹼足呼应。",
+      "note": "从侧面看头鳍、鳃盖和后颈怎样相连，再观察鳍膜和趾间蹼如何改变四肢轮廓。",
+      "aliases": [
+        "寒海水生人形",
+        "鳍耳",
+        "polar fishfolk",
+        "氷海鰭耳族・航路の案内人",
+        "鱼人",
+        "蹼足鱼人",
+        "aquatic fishfolk",
+        "后掠头鳍",
+        "透明鳍膜",
+        "swept-back cranial fins"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW005",
+      "category": "fantasy_peoples",
+      "dimension": "异星虫裔与虫巢女王",
+      "name": "琥珀鞘翼女王",
+      "en": "Amber elytra queen",
+      "description": "头部具有短触角，背部是闭合的琥珀色鞘翼，胸腹用分片甲壳结构表现虫裔轮廓。",
+      "note": "比较触角、背甲与承重肢的连接。适当区分虫裔的身体结构和外加着装。",
+      "aliases": [
+        "虫族女王",
+        "鞘翅",
+        "甲虫女王",
+        "beetle queen",
+        "琥珀の鞘翅女王"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW006",
+      "category": "fantasy_peoples",
+      "dimension": "异星虫裔与虫巢女王",
+      "name": "晶棘虫裔女王",
+      "en": "Crystal-spined swarm queen",
+      "description": "背甲两侧伸出扁平晶棘，高领硬质甲片延续甲壳轮廓，保留清楚的人形面部。",
+      "note": "比较触角、背甲与承重肢的连接。适当区分虫裔的身体结构和外加着装。",
+      "aliases": [
+        "虫族女王",
+        "虫群女王",
+        "晶棘",
+        "crystal carapace",
+        "晶棘虫族の女王"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW007",
+      "category": "fantasy_peoples",
+      "dimension": "异星虫裔与虫巢女王",
+      "name": "孵巢母后",
+      "en": "Brood-nest matriarch",
+      "description": "上半身保留人形面部，下身由椭圆虫腹和六条关节足承重，腹侧呈规律的发光斑。",
+      "note": "比较触角、背甲与承重肢的连接。适当区分虫裔的身体结构和外加着装。",
+      "aliases": [
+        "虫族女王",
+        "虫后",
+        "六足虫裔",
+        "brood queen",
+        "hexapod",
+        "孵化巣の母后"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW008",
+      "category": "fantasy_peoples",
+      "dimension": "异星虫裔与虫巢女王",
+      "name": "丝囊虫裔织官",
+      "en": "Silk-gland insectfolk · Weaving keeper",
+      "description": "胸肩像蚕蛾的厚绒，背部有丝囊形垂褶，触角与前臂分节为柔质造型提供对比。",
+      "note": "比较触角、背甲与承重肢的连接。适当区分虫裔的身体结构和外加着装。",
+      "aliases": [
+        "虫族",
+        "蚕蛾人",
+        "蛾族",
+        "moth humanoid",
+        "絹嚢昆虫族・機織りの番人"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW009",
+      "category": "fantasy_peoples",
+      "dimension": "兽裔、巨魔与岩民",
+      "name": "墨泉獠牙兽裔·锻匠",
+      "en": "Inkspring orc kin · Smith",
+      "description": "宽肩厚掌与下排短獠牙构成兽裔特征，青橄榄肤色搭配耐热围裙和护袖。",
+      "note": "比较獠牙、耳向、四肢长度、蹄足和骨架，观察种族特征如何改变服装版型。",
+      "aliases": [
+        "兽人女性",
+        "女性兽人",
+        "獠牙兽人",
+        "orc woman",
+        "墨泉の牙族・鍛冶職人"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW010",
+      "category": "fantasy_peoples",
+      "dimension": "兽裔、巨魔与岩民",
+      "name": "赤峡长肢巨魔裔·引路人",
+      "en": "Red-canyon troll kin · Trail guide",
+      "description": "长前臂和向外展开的尖耳拉开轮廓，赭褐皮肤配短牙与粗布披肩。",
+      "note": "比较獠牙、耳向、四肢长度、蹄足和骨架，观察种族特征如何改变服装版型。",
+      "aliases": [
+        "巨魔女性",
+        "巨魔",
+        "长臂巨魔",
+        "troll woman",
+        "赤峡トロール族・道案内"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW011",
+      "category": "fantasy_peoples",
+      "dimension": "兽裔、巨魔与岩民",
+      "name": "黑岩蹄裔·石阶卫",
+      "en": "Basalt hoofkin · Terrace guard",
+      "description": "石灰灰肤色和弯角相衬，腿部用反曲轮廓与分趾蹄体现站姿。",
+      "note": "比较獠牙、耳向、四肢长度、蹄足和骨架，观察种族特征如何改变服装版型。",
+      "aliases": [
+        "蹄足人形",
+        "有角人形",
+        "岩角蹄裔",
+        "cloven hooves",
+        "玄武岩の蹄族・石段の衛兵"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW012",
+      "category": "fantasy_peoples",
+      "dimension": "兽裔、巨魔与岩民",
+      "name": "石肤矮人·矿脉辨识师",
+      "en": "Stone-skin dwarf · Vein reader",
+      "description": "成年矮人保留紧凑身形与宽厚双手，皮肤像细颗粒砂岩，配多口袋工作服。",
+      "note": "比较獠牙、耳向、四肢长度、蹄足和骨架，观察种族特征如何改变服装版型。",
+      "aliases": [
+        "矮人女性",
+        "岩肤矮人",
+        "矿工矮人",
+        "dwarf woman",
+        "石肌ドワーフ・鉱脈読み"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW013",
+      "category": "fantasy_peoples",
+      "dimension": "精灵诸族",
+      "name": "古林精灵·种园看护者",
+      "en": "Oldwood elf · Seed-garden keeper",
+      "description": "暖深肤色、上挑尖耳与细长手指，配松针色织物和木质种子匣。",
+      "note": "对照尖耳的长度、朝向和发型，再看环境与职业怎样影响穿着。",
+      "aliases": [
+        "森林精灵",
+        "木精灵",
+        "精灵族",
+        "wood elf",
+        "古森エルフ・種園の番人"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW014",
+      "category": "fantasy_peoples",
+      "dimension": "精灵诸族",
+      "name": "暮色精灵·观星员",
+      "en": "Twilight elf · Stargazer",
+      "description": "深梅灰色皮肤配短银发和向外舒展的尖耳，深靛长外套标出修长身形。",
+      "note": "对照尖耳的长度、朝向和发型，再看环境与职业怎样影响穿着。",
+      "aliases": [
+        "暮光精灵",
+        "夜精灵",
+        "精灵族",
+        "twilight elf",
+        "薄暮エルフ・星見"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW015",
+      "category": "fantasy_peoples",
+      "dimension": "精灵诸族",
+      "name": "日辉精灵·光学工匠",
+      "en": "Sunlit elf · Optical artisan",
+      "description": "金褐肤色和短尖耳搭配黄铜护目镜、暖白工装与耐磨袖套。",
+      "note": "对照尖耳的长度、朝向和发型，再看环境与职业怎样影响穿着。",
+      "aliases": [
+        "日辉精灵",
+        "高等精灵",
+        "精灵族",
+        "sun elf",
+        "日輝エルフ・光学職人"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "SRW016",
+      "category": "fantasy_peoples",
+      "dimension": "精灵诸族",
+      "name": "霜原精灵·边境信使",
+      "en": "Frostplain elf · Frontier courier",
+      "description": "蓝灰皮肤配低位后掠尖耳，浅毛领、层叠长外套和绑带靴适合寒地。",
+      "note": "对照尖耳的长度、朝向和发型，再看环境与职业怎样影响穿着。",
+      "aliases": [
+        "寒地精灵",
+        "雪精灵",
+        "精灵族",
+        "frost elf",
+        "霜原エルフ・辺境の使者"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    }
+  ],
+  "boards": [
+    {
+      "id": "fantasy-peoples-water",
+      "category": "fantasy_peoples",
+      "dimension": "全身图例",
+      "title": "水生人形 · 原创全身图例",
+      "image": "images/sheet-srw001-srw004-v2.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1016,
+      "height": 1528,
+      "column_boundaries": [
+        0,
+        508,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1528
+      ],
+      "origin": "AI生成的原创全身角色造型图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "qa_date": "2026-11-30",
+      "qa_notes": "Verified the four original fishfolk silhouettes, distinctive gill covers and fins, broad webbed feet, and clean cell borders.",
+      "prompt": "Use case: stylized-concept. Four ORIGINAL adult female fishfolk in a game character anatomy atlas. A portrait 1024×1536 image, EXACTLY two columns and two rows with thin continuous straight black dividing lines at the center, 4 isolated equal catalog cells, quiet pale aqua-grey neutral background, mild ground shadows. Four entire standing bipedal adult women, from the tip of all fins/head crests to all toes, comfortably framed inside their cells, no touching edges. One character each. Contemporary hand-drawn Japanese fantasy-adventure concept art, elegant clear linework, clean large cel color shapes over subtle textiles, expressive eyes and appealing mature faces. The species must read as actual FISH AMPHIBIAN BIPEDS in small thumbnails, with nonhuman fish skull profiles and anatomy, instead of colored human bodies with ears. Design each head as an anatomically continuous fish-shaped cranial structure, no human hair or round bald scalp outline, no human nose bridge, a shortened wedge muzzle or recessed fishlike nostrils, clearly visible defined gill covers and gill ridges BEHIND the cheek and on the visible side of the neck, larger lateral fish eyes with clear dark pupils and intelligent faces, thin translucent ray-supported forearm fins, fin lines continuing down the back or calves, broad clearly webbed unshod feet, visible membrane between fingers, and fine fish-scale gradients with countershading. Each figure has a distinctive fish-based silhouette and silhouette remains graceful. Keep the natural chest, waist and hips covered with a fitted practical underwater tunic or closed aquatic layered garment, fitted shorts or opaque swim leggings disjoint from the fins. Expose the forearms and wide fish feet so the features can be read. Fitted formed shell components and light hydrodynamic body layers rather than floor skirts, boots, streetwear, oversized overcoats or scarves. No logos, text, known character or franchise costume, no fish helmets, no mermaid single tails, no horror. Each sex-appropriate design is an original grown adult in a neutral standing pose or a slight natural hip shift, including natural female facial cues integrated into the aquatic skull. \nTop left, shallow reef ranger: saturated mint-turquoise body with coral-peach fin margins, pale pearl countershading from cheek to throat, a dramatic upright sail-like head-to-nape dorsal crest attached directly to skull that curves back in three rounded scalloped points, wide crescent gill plate, pink fanlike forearm fins, green waterproof close-fit sleeveless wrap tunic with pale closed front and terracotta border, short opaque fitted trousers, full exposed webbed feet. Tiny neck charm only.\nTop right, deep-current observer: midnight indigo and violet streamlined head shaped like a narrow lanternfish, two curved translucent rear fins that fold through the nape with a V-shaped cleft between them, large dark-blue eyes, ice-cyan glowing spots around a stout gill flap where the head narrows into jaw, glowing along lower arms and dotted fin rays near calf. Dark close tailoring with a closed deep-blue armored chest, hip pad and belt observation lens. Full exposed webbed feet.\nBottom left, estuary ferrier: olive-gold and peat skin covered with clearly overlapping patches of large grass-green scales, distinct sturgeon head shape, broad rounded flattish jaw and small olive fin spines tracing the crown rearward, three scute plates below the cheek, wide forearm fins, broad hands and wide webbed feet; muted seaweed and brown fitted working vest closed over opaque outfit, simple short rope coil hanging off the belt, opaque tailored pants end below the knees. Readable green-bronze fish anatomy.\nBottom right, polar passage guide: silver-blue countershaded skin with navy mottled bands, two long narrow beaklike back-swept crown fins plus two pleated forward cheek gills, elegant fish-shaped cranium with a long nape, wide white fin webbing along outer calves and forearms, silver pearl scale tone, fitted closed midnight slate-blue marine tunic with folded dorsal opening and soft orange bands, short opaque fitted insulated layers above clearly exposed wide webbed feet.\nPrioritize strong aquatic head-to-nape contours, dramatic sculptural fin membranes, countershading and visible broad webbing. Use symmetrical wet-lagoon studio ambience with light caustics in the backgrounds only, quiet enough for clear reading.",
+      "items": [
+        {
+          "entry_id": "SRW001",
+          "label": "SRW001",
+          "name": "浅礁鳃纹族·巡礁员"
+        },
+        {
+          "entry_id": "SRW002",
+          "label": "SRW002",
+          "name": "深潮灯鳃族·观测员"
+        },
+        {
+          "entry_id": "SRW003",
+          "label": "SRW003",
+          "name": "河口蹼裔·摆渡员"
+        },
+        {
+          "entry_id": "SRW004",
+          "label": "SRW004",
+          "name": "冰海鳍耳族·航路向导"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-peoples-swarm",
+      "category": "fantasy_peoples",
+      "dimension": "全身图例",
+      "title": "异星虫裔与虫巢女王 · 原创全身图例",
+      "image": "images/sheet-srw005-srw008.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1016,
+      "height": 1528,
+      "column_boundaries": [
+        0,
+        508,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        716,
+        1528
+      ],
+      "origin": "AI生成的原创全身角色造型图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "qa_date": "2026-11-30",
+      "qa_notes": "Verified complete silhouettes, corresponding anatomy and costume, and measured grid cuts.",
+      "prompt": "Use case: stylized-concept. An original fantasy species character-design atlas for a game artist. Portrait canvas 1024x1536, precise two columns and two rows with thin sharp black grid rules at x 512 and y 768, four independent catalog panels. Equal region geometry. Polished contemporary anime character design, crisp colored linework with mature proportions, detailed structure and readable silhouette, restrained palette, fine material texture, pale neutral warm-gray background and same scale. In every cell exactly one explicitly adult (25+) fictional female character in an original practical outfit fully covering the chest, waist and hips. Include the entire figure from head ornaments or appendages to all toes, boots or hooves with a full margin at all sides. Every cell is separate, no prop or body overlaps the borders. Frontal to gentle three-quarter neutral standing pose, no weapons, no text, no existing franchises or character likenesses.\nOrdered panels:\nupper left: Regal woman with a humanlike cool brown face, very short antennae and smooth crown, two huge oval AMBER BEETLE ELYTRA folded together vertically low on her back like a smooth rigid cape with curved oval edges, sleek fully covering cream/copper chitin plates, dark sleeve membrane and closed armored feet, no sharp wings or hair tendrils.\nupper right: Proud humanoid queen with a recognizably feminine green-gray face and a smooth arched chitin head cap, copper-green body plates cover the torso and legs, four short flat mica-like jade crystal carapace spines angled SIDEWAYS from lower shoulders, abstract segmented hip shells, boots with pearl guards. No tall bone wings, no tendril hair, no mimicking a game character.\nlower left: A female humanoid upper body, pale lilac face fully visible, long charcoal carapace bodice with layered shell and closed high collar, TWO humanlike arms, fused below the waist into a rounded pure-violet insect abdomen with six evenly arranged clearly articulated insect walking legs and small blue-white glowing dots, knees visibly above ground and all feet in frame. No webbing or eggs, no claws reaching into neighboring cells.\nlower right: Soft gray-brown feminine humanoid face with two fine feathery moth antennae, soft off-white fuzzy shoulders and nape, mauve cloak made from opaque layered silk hanging from back in a cocoon shape, gray charcoal well-covered arms with slight segmented cuffs, long apron over pants and split boots, one tiny wood weaving shuttle in hand.\nMake the choices striking and structurally plausible, with genre identity chiefly communicated by anatomy such as ears, gills, shell, feet or shape, not just by clothing. Keep the complete silhouettes separate.",
+      "items": [
+        {
+          "entry_id": "SRW005",
+          "label": "SRW005",
+          "name": "琥珀鞘翼女王"
+        },
+        {
+          "entry_id": "SRW006",
+          "label": "SRW006",
+          "name": "晶棘虫裔女王"
+        },
+        {
+          "entry_id": "SRW007",
+          "label": "SRW007",
+          "name": "孵巢母后"
+        },
+        {
+          "entry_id": "SRW008",
+          "label": "SRW008",
+          "name": "丝囊虫裔织官"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-peoples-frontier",
+      "category": "fantasy_peoples",
+      "dimension": "全身图例",
+      "title": "兽裔、巨魔与岩民 · 原创全身图例",
+      "image": "images/sheet-srw009-srw012.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1016,
+      "height": 1528,
+      "column_boundaries": [
+        0,
+        507,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        763,
+        1528
+      ],
+      "origin": "AI生成的原创全身角色造型图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "qa_date": "2026-11-30",
+      "qa_notes": "Verified complete silhouettes, corresponding anatomy and costume, and measured grid cuts.",
+      "prompt": "Use case: stylized-concept. An original fantasy species character-design atlas for a game artist. Portrait canvas 1024x1536, precise two columns and two rows with thin sharp black grid rules at x 512 and y 768, four independent catalog panels. Equal region geometry. Polished contemporary anime character design, crisp colored linework with mature proportions, detailed structure and readable silhouette, restrained palette, fine material texture, pale neutral warm-gray background and same scale. In every cell exactly one explicitly adult (25+) fictional female character in an original practical outfit fully covering the chest, waist and hips. Include the entire figure from head ornaments or appendages to all toes, boots or hooves with a full margin at all sides. Every cell is separate, no prop or body overlaps the borders. Frontal to gentle three-quarter neutral standing pose, no weapons, no text, no existing franchises or character likenesses.\nOrdered panels:\nupper left: Broad-shouldered strong olive-teal adult female orc relative with TWO short upward lower tusks visible against relaxed lips, rounded wide nose, strong hands, neat brown braided bun and a strand of brass beads, ecru canvas working shirt, deep rust apron, dark trousers and soft black work boots. No weapons.\nupper right: Tall lanky woman with long forearms obviously disproportionate to human but graceful, medium russet-brown skin, straight outward tapered ears, small lower tusks at cheek corners, bald sides and one short braided crest, patterned gray ombre woven cape over maroon linen work coat and full trousers, natural stance, modest canyon navigation tools at hip.\nlower left: Limestone gray skin, close silver hair, broad short curved basalt horns extending backward beside ears, digitigrade ungulate hocks and clearly visible paired cloven hooves, slight chalk band at cheeks. Royal-blue quilted guard's coat closed high, angular bronze and slate cape clasp, opaque layered fitted leggings ending above the hooves, no tail and no exact game design.\nlower right: Compact sturdy adult female dwarf, unmistakably mature face, skin with subtle reddish and gold sandstone-grain freckles concentrated at temples and hands, dark plaited bob and heavy black eyebrows, cropped warm mustard padded work jacket, dark jade trousers and stout brown boots, small loupe and sample satchel on her belt.\nMake the choices striking and structurally plausible, with genre identity chiefly communicated by anatomy such as ears, gills, shell, feet or shape, not just by clothing. Keep the complete silhouettes separate.",
+      "items": [
+        {
+          "entry_id": "SRW009",
+          "label": "SRW009",
+          "name": "墨泉獠牙兽裔·锻匠"
+        },
+        {
+          "entry_id": "SRW010",
+          "label": "SRW010",
+          "name": "赤峡长肢巨魔裔·引路人"
+        },
+        {
+          "entry_id": "SRW011",
+          "label": "SRW011",
+          "name": "黑岩蹄裔·石阶卫"
+        },
+        {
+          "entry_id": "SRW012",
+          "label": "SRW012",
+          "name": "石肤矮人·矿脉辨识师"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-peoples-elves",
+      "category": "fantasy_peoples",
+      "dimension": "全身图例",
+      "title": "精灵诸族 · 原创全身图例",
+      "image": "images/sheet-srw013-srw016.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1016,
+      "height": 1528,
+      "column_boundaries": [
+        0,
+        508,
+        1016
+      ],
+      "row_boundaries": [
+        0,
+        763,
+        1528
+      ],
+      "origin": "AI生成的原创全身角色造型图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "qa_date": "2026-11-30",
+      "qa_notes": "Verified complete silhouettes, corresponding anatomy and costume, and measured grid cuts.",
+      "prompt": "Use case: stylized-concept. An original fantasy species character-design atlas for a game artist. Portrait canvas 1024x1536, precise two columns and two rows with thin sharp black grid rules at x 512 and y 768, four independent catalog panels. Equal region geometry. Polished contemporary anime character design, crisp colored linework with mature proportions, detailed structure and readable silhouette, restrained palette, fine material texture, pale neutral warm-gray background and same scale. In every cell exactly one explicitly adult (25+) fictional female character in an original practical outfit fully covering the chest, waist and hips. Include the entire figure from head ornaments or appendages to all toes, boots or hooves with a full margin at all sides. Every cell is separate, no prop or body overlaps the borders. Frontal to gentle three-quarter neutral standing pose, no weapons, no text, no existing franchises or character likenesses.\nOrdered panels:\nupper left: Graceful adult elf woman with deep warm brown skin, short dark natural curls with tiny olive moss-green ribbon, long sharply upturned pointed ears, slender fingers, layered pine green and bark brown woven dress coat with practical calf-length skirt over trousers and sturdy walking shoes, small square wooden seed box.\nupper right: Tall slender adult elf with subtle dark plum-gray skin, short silver hair, pale lilac eyes and horizontal narrow tapered ears. Ankle-length indigo wool astronomer coat over a closed lavender shirt and trousers, asymmetrical light silver arcs on fabric lining, practical dark shoes and small closed circular sky instrument, no existing game iconography.\nlower left: Adult elf with golden-bronze skin and short tapering ears which stick upwards, black bob tucked behind both ears, brass goggles parked on forehead not covering eyes, warm white linen waistcoat over russet blouse, copper cuffs, sand-colored tapered trousers and aubergine flat shoes, carries one small cylindrical polished lens tool.\nlower right: Cool blue-gray skin with faint white freckles, vivid green eyes, low ears swept diagonally back with long tips, ash-brown swept pixie hair. White faux-fur-lined teal-gray long courier coat and opaque fitted dark blue layers, soft strapped weatherproof boots, geometric leather messenger satchel.\nMake the choices striking and structurally plausible, with genre identity chiefly communicated by anatomy such as ears, gills, shell, feet or shape, not just by clothing. Keep the complete silhouettes separate.",
+      "items": [
+        {
+          "entry_id": "SRW013",
+          "label": "SRW013",
+          "name": "古林精灵·种园看护者"
+        },
+        {
+          "entry_id": "SRW014",
+          "label": "SRW014",
+          "name": "暮色精灵·观星员"
+        },
+        {
+          "entry_id": "SRW015",
+          "label": "SRW015",
+          "name": "日辉精灵·光学工匠"
+        },
+        {
+          "entry_id": "SRW016",
+          "label": "SRW016",
+          "name": "霜原精灵·边境信使"
+        }
+      ]
+    }
+  ],
+  "references": []
+}

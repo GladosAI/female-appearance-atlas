@@ -1,0 +1,962 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-11-30-denier-separate-colors",
+  "catalog_version": "81.0",
+  "date": "2026-11-30",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 32,
+    "visuals": 32,
+    "categories": [
+      "hosiery"
+    ]
+  },
+  "method": "Reviewed all contact sheet cells for one same-color pair, straight front view, corresponding denier labels, above-knee cuffs and complete feet, in both drawing and local photoreal renditions.",
+  "issues": [
+    {
+      "id": "Q-HOSIERY-DENIER-SEPARATE-COLORS",
+      "type": "image-content",
+      "status": "fixed",
+      "entries": [
+        "SO001",
+        "SO002",
+        "SO003",
+        "SO004",
+        "SO005",
+        "SO006",
+        "SO007",
+        "SO008",
+        "SO009",
+        "SO010",
+        "SO011",
+        "SO012",
+        "SO013",
+        "SO014",
+        "SO015",
+        "SO016",
+        "SO161",
+        "SO162",
+        "SO163",
+        "SO164",
+        "SO165",
+        "SO166",
+        "SO167",
+        "SO168",
+        "SO169",
+        "SO170",
+        "SO171",
+        "SO172",
+        "SO173",
+        "SO174",
+        "SO175",
+        "SO176"
+      ]
+    }
+  ],
+  "changed_entries": [
+    "SO001",
+    "SO002",
+    "SO003",
+    "SO004",
+    "SO005",
+    "SO006",
+    "SO007",
+    "SO008",
+    "SO009",
+    "SO010",
+    "SO011",
+    "SO012",
+    "SO013",
+    "SO014",
+    "SO015",
+    "SO016",
+    "SO161",
+    "SO162",
+    "SO163",
+    "SO164",
+    "SO165",
+    "SO166",
+    "SO167",
+    "SO168",
+    "SO169",
+    "SO170",
+    "SO171",
+    "SO172",
+    "SO173",
+    "SO174",
+    "SO175",
+    "SO176"
+  ],
+  "export_representatives": [
+    "SO001",
+    "SO016",
+    "SO161",
+    "SO176"
+  ],
+  "records": [
+    {
+      "entry_id": "SO001",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 0,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO001",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO002",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 1,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO002",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO003",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 2,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO003",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO004",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 3,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO004",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO005",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 0,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO005",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO006",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 1,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO006",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO007",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 2,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO007",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO008",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 3,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO008",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO009",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 0,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO009",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO010",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 1,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO010",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO011",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 2,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO011",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO012",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 3,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO012",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO013",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 0,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO013",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO014",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 1,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO014",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO015",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 2,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO015",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO016",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "column": 3,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO016",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO161",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 0,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO161",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO162",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 1,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO162",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO163",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 2,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO163",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO164",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 3,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO164",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO165",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 0,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO165",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO166",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 1,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO166",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO167",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 2,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO167",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO168",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 3,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO168",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO169",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 0,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO169",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO170",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 1,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO170",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO171",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 2,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO171",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO172",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 3,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO172",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO173",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 0,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO173",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO174",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 1,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO174",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO175",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 2,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO175",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    },
+    {
+      "entry_id": "SO176",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so161-so176-over-knee-nude.png",
+      "image_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "visual_at_review": {
+        "board": "sheet-so161-so176",
+        "image": "images/sheet-so161-so176-over-knee-nude.png",
+        "column": 3,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO176",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Reviewed matching pair and approved tile"
+    }
+  ]
+}

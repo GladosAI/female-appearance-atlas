@@ -9,8 +9,9 @@ import subprocess
 import sys
 import zipfile
 from build_provenance import application_info
-from web_delivery import write_runtime
+from web_delivery import write_runtime, write_hashed
 from localization_delivery import prepare_web_locales
+from style_release import load_style_release, apply_style_release
 
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED = {'.git', '.work', 'node_modules', '__pycache__', 'dist', '.venv'}
@@ -100,17 +101,21 @@ def manifest(folder):
     return result
 
 
-def build_web(output, image_mode='original'):
+def build_web(output, image_mode='original', style_archive=None, checksums=None):
     output.mkdir(parents=True, exist_ok=True)
     # Work in a fresh target; old optimized assets must not survive a mode switch.
     if any(output.iterdir()):
         raise ValueError('Output must be empty; choose a new folder instead of overwriting a release')
     html = (ROOT / 'index.html').read_text(encoding='utf-8')
     full_data = json_payload(html, 'atlas-data')
+    style = load_style_release(style_archive, checksums, output) if style_archive else None
+    if style:
+        apply_style_release(full_data, style)
     data = runtime_data(full_data)
     nav = json_payload(html, 'atlas-navigation')
-    images = sorted({board['image'] for board in data['boards']} |
+    images = sorted(({board['image'] for board in data['boards']} |
                     {ref['image'] for ref in data['references'] if ref.get('image')})
+                    - (style['installed'] if style else set()))
     mapping = {}
     if image_mode == 'webp':
         job = ROOT / '.work/web-image-job.json'
@@ -126,6 +131,8 @@ def build_web(output, image_mode='original'):
             return mapping.get(value, value) if isinstance(value, str) else value
         data = replace_images(data)
         full_data = replace_images(full_data)
+        if style:
+            style['alternates'] = replace_images(style['alternates'])
         html = html.replace('下载图片</button>', '下载预览图</button>')
     else:
         for image in images:
@@ -140,12 +147,22 @@ def build_web(output, image_mode='original'):
     contribution_name='assets/contribution-index-'+contribution_hash+'.js'
     contribution_index.rename(output/contribution_name)
     contribution_page=(ROOT/'contribute.html').read_text(encoding='utf-8').replace('assets/contribution-index.js',contribution_name)
-    html,contribution_page=prepare_web_locales(ROOT,output,html,contribution_page)
+    html,contribution_page=prepare_web_locales(ROOT,output,html,contribution_page,
+                                               style['locales'] if style else None)
     (output/'contribute.html').write_text(contribution_page,encoding='utf-8')
     shutil.copy2(ROOT/'CONTRIBUTING.md',output/'CONTRIBUTING.md')
     for locale in ['en','ja']:
         shutil.copy2(ROOT/f'CONTRIBUTING.{locale}.md',output/f'CONTRIBUTING.{locale}.md')
-    relative, detail_chunks = write_runtime(output, data, nav)
+    relative, detail_chunks = write_runtime(output, data, nav, prompt_boards=full_data['boards'])
+    style_script = ''
+    if style:
+        prompt_path = write_hashed(output, 'style-prompts', 'globalThis.__atlasLocalImagePrompts=' +
+                                   json.dumps(style['prompts'], ensure_ascii=False, separators=(',', ':')) + ';\n')
+        style_path = write_hashed(output, 'atlas-styles', 'window.ATLAS_LOCAL_PHOTOREAL=' +
+                                   json.dumps({'entries': style['alternates'], 'exports': {},
+                                               'generationPrompts': prompt_path},
+                                              ensure_ascii=False, separators=(',', ':')) + ';\n')
+        style_script = f'\n<script src="{style_path}"></script>'
     build_info=application_info(ROOT,include_commit=True)
     build_info['image_delivery']=image_mode
     build_info['runtime_index']=relative
@@ -154,7 +171,8 @@ def build_web(output, image_mode='original'):
     html=re.sub(r'(<script id="atlas-build" type="application/json">).*?(</script>)',
                 lambda match:match[1]+json.dumps(build_info,ensure_ascii=False,separators=(',',':'))+match[2],html,flags=re.S)
     html = re.sub(r'(<script id="atlas-data" type="application/json">).*?(</script>)', r'\1\2', html, flags=re.S)
-    html = re.sub(r'(<script id="atlas-navigation" type="application/json">).*?(</script>)', r'\1\2' + f'\n<script src="{relative}"></script>', html, flags=re.S)
+    html = re.sub(r'(<script id="atlas-navigation" type="application/json">).*?(</script>)',
+                  r'\1\2' + f'\n<script src="{relative}"></script>' + style_script, html, flags=re.S)
     html = prepare_web_footer(html, image_mode)
     (output / 'index.html').write_text(html, encoding='utf-8')
     (output / '.nojekyll').write_text('', encoding='utf-8')
@@ -167,7 +185,16 @@ def build_web(output, image_mode='original'):
     (output/'data/illustrations.json').write_text(json.dumps(full_data['boards'],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     if image_mode=='webp':
         path=output/'data/agent-index.jsonl'
-        records=[replace_images(json.loads(line)) for line in path.read_text(encoding='utf-8').splitlines() if line]
+        current = {entry['id']: entry for entry in full_data['entries']}
+        records=[]
+        for line in path.read_text(encoding='utf-8').splitlines():
+            if line:
+                record = replace_images(json.loads(line))
+                if style:
+                    for slot in ('visual', 'wearing_visual', 'fullbody_visual'):
+                        if slot in current[record['id']]:
+                            record[slot] = current[record['id']][slot]
+                records.append(record)
         path.write_text(''.join(json.dumps(record,ensure_ascii=False,separators=(',',':'))+'\n' for record in records),encoding='utf-8')
     data_manifest={'schema':'female-appearance-data-manifest/v1','catalog_version':full_data['meta']['version'],'delivery':image_mode,'files':{}}
     for relative in ['data/catalog.json','data/navigation.json','data/agent-index.jsonl']:
@@ -281,12 +308,14 @@ def main():
     parser.add_argument('target', choices=['web', 'packages', 'application'])
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--image-mode', choices=['original', 'webp'], default='original')
+    parser.add_argument('--style-archive', type=Path)
+    parser.add_argument('--checksums', type=Path)
     args = parser.parse_args()
     output = args.output.resolve()
     if output == ROOT or ROOT.is_relative_to(output):
         parser.error('Output cannot be the project root or one of its parents')
     if args.target == 'web':
-        build_web(output, args.image_mode)
+        build_web(output, args.image_mode, args.style_archive, args.checksums)
     elif args.target == 'packages':
         build_packages(output)
     else:

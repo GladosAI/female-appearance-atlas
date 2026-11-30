@@ -124,7 +124,8 @@
       904,
       1201,
       1536
-    ]
+    ],
+    "prompt": "Use case: scientific-educational. Asset type: illustrated reference sheet for an original female anime/game character appearance atlas. Professional clean Japanese anime model-sheet drawing, precise fine linework, controlled flat colors with minimal cel shading, neutral warm ivory background, extremely legible separated cells, adult women, original designs with no franchise resemblance. Every subject is complete in its cell, consistent scale, no overlap, no dramatic lighting, no decorative background. Exact small cell labels only, placed above each subject. Keep generous gutters and no extra writing. Portrait sheet, exactly FOUR columns and FIVE rows, 20 separate head-and-shoulder portraits of the same adult woman with neutral face and plain high-neck shirt. Medium dark brown hair for all so silhouettes can be compared, mostly three-quarter view to make tied hair visible. In row-major order labels and hairstyles: H01 chin-length blunt bob; H02 pixie cut; H03 layered wolf cut; H04 long straight hair with blunt bangs; H05 shoulder length loose waves; H06 long tight ringlets; H07 natural coily afro; H08 hime cut with straight cheek-length sidelocks; H09 high ponytail; H10 low ponytail; H11 side ponytail; H12 high twin ponytails; H13 low twin ponytails; H14 one thick three-strand side braid; H15 twin three-strand braids; H16 crown braid; H17 low chignon bun; H18 high bun; H19 two space buns; H20 half-up half-down hairstyle. Each hairstyle must be visibly different and accurately structured. No accessories other than minimal hair ties."
   },
   {
     "id": "face",
@@ -196,7 +197,8 @@
         "name": "短下脸",
         "entry_id": "FA012"
       }
-    ]
+    ],
+    "prompt": "Use case: scientific-educational. Asset type: illustrated reference sheet for an original female anime/game character appearance atlas. Professional clean Japanese anime model-sheet drawing, precise fine linework, controlled flat colors with minimal cel shading, neutral warm ivory background, extremely legible separated cells, adult women, original designs with no franchise resemblance. Every subject is complete in its cell, consistent scale, no overlap, no dramatic lighting, no decorative background. Exact small cell labels only, placed above each subject. Keep generous gutters and no extra writing. Landscape sheet, exactly FOUR columns and THREE rows, twelve adult female face-shape portraits facing straight forward, hair pulled tightly back and off forehead in identical unobtrusive dark hairstyle, neckline simple, equal eye scale and neutral expression so the contour is what changes. Clear distinct craniofacial silhouettes without caricature. In row-major order: F01 oval face; F02 round face; F03 square face with broad jaw corners; F04 elongated rectangular face; F05 heart face with wider forehead and pointed chin; F06 diamond face with widest cheekbones; F07 triangular face with narrower forehead and wider jaw; F08 long oval face; F09 softly angular face with defined cheekbones; F10 full cheeks and rounded jaw; F11 broad face with strong jaw and rounded chin; F12 short lower-face proportions with broad gentle chin. Treat these as artistic shape studies rather than medical categories. Use small contour guide marks outside each face if helpful. Include varied natural skin tones without linking tone to face type."
   },
   {
     "id": "clothing",
@@ -323,7 +325,8 @@
       916,
       1213,
       1536
-    ]
+    ],
+    "prompt": "Use case: scientific-educational. Asset type: illustrated reference sheet for an original female anime/game character appearance atlas. Professional clean Japanese anime model-sheet drawing, precise fine linework, controlled flat colors with minimal cel shading, neutral warm ivory background, extremely legible separated cells, adult women, original designs with no franchise resemblance. Every subject is complete in its cell, consistent scale, no overlap, no dramatic lighting, no decorative background. Exact small cell labels only, placed above each subject. Keep generous gutters and no extra writing. Portrait sheet, exactly FOUR columns and FIVE rows, twenty full-body adult female anime outfit studies on neutral upright mannequins, seven-and-a-half-head proportions, short unobtrusive hair, subdued blue gray sage cream and maroon outfit palette. Row-major order: C01 T-shirt and straight jeans; C02 blouse and A-line skirt; C03 fitted blazer trouser suit; C04 cardigan and pleated midi skirt; C05 oversized hoodie and shorts with leggings; C06 trench coat; C07 cropped bomber jacket and cargo pants; C08 denim jacket and wide leg pants; C09 simple A-line knee dress; C10 fitted sheath dress; C11 wrap dress; C12 empire-waist long dress; C13 modest ball gown with broad skirt; C14 mermaid evening dress; C15 historical European bustle silhouette inspired long dress; C16 hanfu inspired cross-collar top with full ankle skirt; C17 kimono inspired robe with broad obi; C18 fantasy witch layered dress and cape with pointed hat; C19 practical fantasy light armor over tunic and trousers; C20 futuristic technical coat with belt pouches and boots. Cultural and historical cells are visibly stylized design inspiration, not documentary reconstructions. Full head to feet in each cell."
   },
   {
     "id": "accessories",
@@ -451,7 +454,8 @@
       720,
       1024
     ],
-    "crop_review": "v44: reviewed against actual source grid lines; uneven row heights preserved"
+    "crop_review": "v44: reviewed against actual source grid lines; uneven row heights preserved",
+    "prompt": "Use case: scientific-educational. Asset type: illustrated reference sheet for an original female anime/game character appearance atlas. Professional clean Japanese anime model-sheet drawing, precise fine linework, controlled flat colors with minimal cel shading, neutral warm ivory background, extremely legible separated cells, adult women, original designs with no franchise resemblance. Every subject is complete in its cell, consistent scale, no overlap, no dramatic lighting, no decorative background. Exact small cell labels only, placed above each subject. Keep generous gutters and no extra writing. Landscape sheet exactly FIVE columns and FOUR rows of twenty isolated accessory study drawings, no human figures, precise construction detail, muted metallic and textile colors. Row-major order: A01 large ribbon hair bow; A02 flower hairpin; A03 traditional long hair stick; A04 cloth headband; A05 beret; A06 fantasy pointed witch hat; A07 small crown tiara; A08 round eyeglasses; A09 pendant necklace; A10 lace ribbon choker; A11 drop earrings; A12 cameo brooch; A13 wide fabric waist sash tied into bow; A14 utility belt with pouches; A15 fitted wrist-length gloves; A16 knee-high socks with top band; A17 flat Mary Jane strap shoes; A18 lace-up ankle boots; A19 small shoulder satchel; A20 compact spellbook with star emblem. Items must be completely visible, no duplicates, labels accurate."
   },
   {
     "id": "body-pose",
@@ -543,7 +547,8 @@
         "name": "抬手施法",
         "entry_id": "PO027"
       }
-    ]
+    ],
+    "prompt": "Use case: scientific-educational. Asset type: illustrated reference sheet for an original female anime/game character appearance atlas. Professional clean Japanese anime model-sheet drawing, precise fine linework, controlled flat colors with minimal cel shading, neutral warm ivory background, extremely legible separated cells, adult women, original designs with no franchise resemblance. Every subject is complete in its cell, consistent scale, no overlap, no dramatic lighting, no decorative background. Exact small cell labels only, placed above each subject. Keep generous gutters and no extra writing. Landscape sheet, exactly FOUR columns and FOUR rows, sixteen full-body adult female drawing studies at consistent scale. All wear modest opaque fitted long-sleeve athletic shirts and leggings, hair in simple short bob, neutral skin tones, fully clothed, natural anatomy. Upper EIGHT cells compare adult body silhouettes in neutral upright stance: B01 short stature slender build; B02 tall slender build; B03 medium height average build; B04 athletic broad shoulders; B05 muscular sturdy build; B06 fuller soft build; B07 wider hips narrower shoulders; B08 broad shoulders narrower hips. Maintain normal realistic anime adult proportions in all. Lower EIGHT cells show the same average-build adult woman in distinct natural readable poses: P01 neutral standing weight on both feet; P02 relaxed contrapposto with one knee bent; P03 one hand on hip; P04 arms loosely crossed; P05 walking natural opposite arm and leg swing; P06 energetic running with forward lean; P07 sitting upright on a simple stool both feet grounded; P08 reaching one arm upward to cast a small magical star. No exaggerated sexualized posing, no unsupported joints, no extra limbs, label each correctly."
   },
   {
     "id": "sheet-hc001-hc018",
@@ -1901,35 +1906,15 @@
     "category": "body",
     "dimension": "绘画比例与局部",
     "title": "体型与比例 绘画比例与局部",
-    "image": "images/sheet-bo015-bo026.png",
+    "image": "images/sheet-bo019-bo026.png",
     "columns": 4,
-    "rows": 3,
+    "rows": 2,
     "prompt": "Use case: scientific-educational.\nAsset type: specific illustrated catalog contact sheet for original female anime/game character designs.\nPrimary request: illustrate every listed feature faithfully, each as a DISTINCT reference example.\nLayout: EXACTLY 4 equal columns and 3 equal rows in a regular rectangular grid. Cells read left to right then top to bottom. 12 illustrated cells; any remaining trailing cells must be completely blank. Each cell is self-contained with generous gutters. Exact cell ID in small crisp dark sans-serif type at the top left. No other text, no title, no watermark, no logos.\nStyle: polished professional anime production reference drawings; fine clean outlines, restrained flat colors with minimal cel shadows, light warm ivory background. Detailed enough to identify the named feature. Consistent drawing quality; adult women with diverse natural skin tones where relevant. Clothes and bodies fully visible within their specified framing, no overlapping cells, no cropped feet, no generic placeholder symbols.\nSubject direction: FULL-BODY ADULT FEMALE anatomical shape or gesture studies. All wear opaque fitted modest long-sleeve athletic tops and leggings; poses have correct support points and natural joints, hands and feet. Body examples exaggerate the SPECIFIED structural difference only enough to be clearly distinguishable. Body proportions are artistic examples, never medical standards.\nSpecific ordered cells:\nCell 1, label BO015: five to six head stylization / 五至六头身风格. Visible feature: 头部相对身体较大，是画风比例设定。\nCell 2, label BO016: six to seven head stylization / 六至七头身风格. Visible feature: 常用于较简化角色，实际比例需三视图固定。\nCell 3, label BO017: seven to eight head stylization / 七至八头身风格. Visible feature: 头部相对较小，适合常规成人风格设定。\nCell 4, label BO018: elongated fashion proportions / 八头身以上风格. Visible feature: 适度拉长躯干或四肢，属于风格化选择。\nCell 5, label BO019: long-leg proportions / 长腿比例. Visible feature: 下肢相对躯干更长，注意髋点位置。\nCell 6, label BO020: long-torso proportions / 长躯干比例. Visible feature: 躯干相对下肢更长，腰线需配合。\nCell 7, label BO021: long slender neck / 细长颈部. Visible feature: 颈段较长且横向较窄，支撑点仍可信。\nCell 8, label BO022: short thick neck / 短厚颈部. Visible feature: 颈段较短且较宽，肩颈过渡明确。\nCell 9, label BO023: gently sloping shoulders / 平缓肩线. Visible feature: 从颈根到肩端缓慢向下倾斜。\nCell 10, label BO024: level shoulder line / 较平肩线. Visible feature: 肩部走向相对平，衣物结构可继续加强。\nCell 11, label BO025: long slender hands / 手部细长. Visible feature: 指长与掌部比例偏长，关节位置保持一致。\nCell 12, label BO026: broad hands / 手部宽厚. Visible feature: 掌宽和指体积较明显，握持道具时保留体积。\nCritical constraints: Do not substitute a generic example. The named feature must actually be observable. Read the Chinese feature description if the English phrase is ambiguous. Keep visible structural differences. No character brands or franchise resemblance.",
     "width": 1222,
-    "height": 1287,
+    "height": 858,
     "origin": "AI-generated concept illustration",
     "qa_status": "image_cells_checked",
     "items": [
-      {
-        "label": "BO015",
-        "entry_id": "BO015",
-        "name": "五至六头身风格"
-      },
-      {
-        "label": "BO016",
-        "entry_id": "BO016",
-        "name": "六至七头身风格"
-      },
-      {
-        "label": "BO017",
-        "entry_id": "BO017",
-        "name": "七至八头身风格"
-      },
-      {
-        "label": "BO018",
-        "entry_id": "BO018",
-        "name": "八头身以上风格"
-      },
       {
         "label": "BO019",
         "entry_id": "BO019",
@@ -1970,6 +1955,18 @@
         "entry_id": "BO026",
         "name": "手部宽厚"
       }
+    ],
+    "column_boundaries": [
+      0,
+      311,
+      611,
+      913,
+      1222
+    ],
+    "row_boundaries": [
+      0,
+      427,
+      858
     ]
   },
   {
@@ -24320,112 +24317,224 @@
     "id": "sheet-so001-so016",
     "category": "hosiery",
     "dimension": "丝袜D数与透感参考",
-    "title": "袜类与袜裤 丝袜D数与透感参考",
-    "image": "images/sheet-so001-so016.png",
+    "title": "过膝丝袜D数与透感 · 黑色",
+    "image": "images/sheet-so001-so016-over-knee-black.png",
     "columns": 4,
     "rows": 4,
-    "prompt": "Use case: scientific-educational.\nAsset type: specific illustrated catalog contact sheet for original female anime/game character designs.\nPrimary request: illustrate every listed feature faithfully, each as a DISTINCT reference example.\nLayout: EXACTLY 4 equal columns and 4 equal rows in a regular rectangular grid. Cells read left to right then top to bottom. 16 illustrated cells; any remaining trailing cells must be completely blank. Each cell is self-contained with generous gutters. Exact cell ID in small crisp dark sans-serif type at the top left. No other text, no title, no watermark, no logos.\nStyle: polished professional anime production reference drawings; fine clean outlines, restrained flat colors with minimal cel shadows, light warm ivory background. Detailed enough to identify the named feature. Consistent drawing quality; Adult women aged 25+ where a person is needed; product objects and adult neutral forms where specified, with diverse natural skin tones where relevant. Clothes and bodies fully visible within their specified framing, no overlapping cells, no cropped feet, no generic placeholder symbols.\nSubject direction: Large ORIGINAL HOSIERY GARMENT PRODUCT drawings on blank ivory, not living models or fashion pin-ups. Show complete named socks/tights and all toe ends, heel pockets, cuffs, waistbands and strap endpoints within each cell. Isolated product flat lays or smooth uniform neutral GRAY adult-size tailoring leg/pant forms only. Mannequins have no head, torso, skin tone or genital anatomy. Natural simple five-toe foot silhouette if visible, no footwear substitution. Hosiery is the main object, large and detailed, with a small construction close-up inside the same cell when specified. No brands, trademarks or copied product design. Use IDENTICAL lower-leg/foot gray forms, same size/angle/light, with black calf-length hosiery, full sock cuff to toe and a small black fabric swatch beside each. Approximate illustrative coverage progression from low-D thin translucent cloth showing the gray form through to high-D dark dense cloth; D is YARN LINEAR DENSITY, not an exact opacity standard, and high-D examples need subtle fine-knit edge and light differences rather than numerical measurement. Never turn swatches into unrelated icon-only placeholders. Thin examples still clearly have a sock edge and toe covering. High-D examples remain hosiery cloth, not boots, leather or shiny latex. Print only the specified SO cell ID; no unsupported measured percentages.\nSpecific ordered cells:\nCell 1, label SO001: 6 denier hosiery reference / 6D丝袜纱线参考. Visible feature: 同尺度中性灰小腿模上极轻的黑色薄袜示意，袜口和脚尖完整，附小袜料片。\nCell 2, label SO002: 8 denier hosiery reference / 8D丝袜纱线参考. Visible feature: 同尺度灰腿模上很薄的黑色细袜示意，灰底仍明显，薄袜边缘清楚。\nCell 3, label SO003: 10 denier hosiery reference / 10D丝袜纱线参考. Visible feature: 同尺度灰腿模上轻薄黑色丝感袜，薄膜色感可见，小袜料片显示细密织纹。\nCell 4, label SO004: 12 denier hosiery reference / 12D丝袜纱线参考. Visible feature: 同尺度灰腿模上轻薄黑色袜料，袜口与趾端薄边清楚，作为12D纱线视觉例。\nCell 5, label SO005: 15 denier hosiery reference / 15D丝袜纱线参考. Visible feature: 同尺度灰腿模上黑色薄丝袜，浅灰底仍可见，脚背与踝弯连续包覆。\nCell 6, label SO006: 20 denier hosiery reference / 20D丝袜纱线参考. Visible feature: 同尺度灰腿模上黑色丝袜有较清楚覆盖色，膝下袜口、足跟和足尖完整。\nCell 7, label SO007: 25 denier hosiery reference / 25D丝袜纱线参考. Visible feature: 同尺度灰腿模上黑色细袜有轻柔遮盖，配小幅织纹片；透感是创作示意。\nCell 8, label SO008: 30 denier hosiery reference / 30D丝袜纱线参考. Visible feature: 同尺度灰腿模上黑色半透袜料，踝部体积仍读得出，小袜料片边完整。\nCell 9, label SO009: 40 denier hosiery reference / 40D丝袜纱线参考. Visible feature: 同尺度灰腿模上黑色袜料覆盖更浓，足背有克制浅高光，观察过渡与袜口。\nCell 10, label SO010: 50 denier hosiery reference / 50D丝袜纱线参考. Visible feature: 同尺度灰腿模上偏密黑色丝感袜，整体覆盖深，配织纹片显示连续细织面。\nCell 11, label SO011: 60 denier hosiery reference / 60D丝袜纱线参考. Visible feature: 同尺度灰腿模上较密黑色袜料，平滑表面与细袜口清楚，脚形以阴影表现。\nCell 12, label SO012: 80 denier hosiery reference / 80D丝袜纱线参考. Visible feature: 同尺度灰腿模上黑色不透明风格袜，平整覆盖面，足跟和脚尖弧面完整。\nCell 13, label SO013: 100 denier hosiery reference / 100D丝袜纱线参考. Visible feature: 同尺度灰腿模上密实黑色丝感袜，较厚袜口和均匀细织面；不标称绝对透光率。\nCell 14, label SO014: 120 denier silky hosiery reference / 120D丝感袜料参考. Visible feature: 同尺度灰腿模上密实深黑袜料，袜口、脚尖及小织纹片展示细密外观。\nCell 15, label SO015: 150 denier silky hosiery reference / 150D丝感袜料参考. Visible feature: 同尺度灰腿模上高D深黑袜料，厚实边缘与柔和面光，具体透感由织法另定。\nCell 16, label SO016: 200 denier silky hosiery reference / 200D丝感袜料参考. Visible feature: 同尺度灰腿模上高D密实袜料，轮廓靠面光和折线区分，附独立小织纹片。\nCritical constraints: Do not substitute a generic example. The named feature must actually be observable. Read the Chinese feature description if the English phrase is ambiguous. Keep visible structural differences. No character brands or franchise resemblance.",
-    "width": 1222,
-    "height": 1287,
+    "width": 2488,
+    "height": 2488,
     "origin": "AI-generated concept illustration",
     "qa_status": "visually_reviewed",
+    "qa_date": "2026-11-30",
+    "qa_notes": "Each tile has one complete matching black over-the-knee pair. Labels, cuff alignment, and uncropped feet were verified.",
+    "prompt": "SO001–SO004\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 6D, 8D, 10D, 12D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO005–SO008\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 15D, 20D, 25D, 30D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO009–SO012\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 40D, 50D, 60D, 80D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO013–SO016\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 100D, 120D, 150D, 200D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.",
     "items": [
       {
-        "label": "SO001",
         "entry_id": "SO001",
-        "name": "6D丝袜纱线参考"
+        "label": "SO001",
+        "name": "6D 黑色过膝丝袜"
       },
       {
-        "label": "SO002",
         "entry_id": "SO002",
-        "name": "8D丝袜纱线参考"
+        "label": "SO002",
+        "name": "8D 黑色过膝丝袜"
       },
       {
-        "label": "SO003",
         "entry_id": "SO003",
-        "name": "10D丝袜纱线参考"
+        "label": "SO003",
+        "name": "10D 黑色过膝丝袜"
       },
       {
-        "label": "SO004",
         "entry_id": "SO004",
-        "name": "12D丝袜纱线参考"
+        "label": "SO004",
+        "name": "12D 黑色过膝丝袜"
       },
       {
-        "label": "SO005",
         "entry_id": "SO005",
-        "name": "15D丝袜纱线参考"
+        "label": "SO005",
+        "name": "15D 黑色过膝丝袜"
       },
       {
-        "label": "SO006",
         "entry_id": "SO006",
-        "name": "20D丝袜纱线参考"
+        "label": "SO006",
+        "name": "20D 黑色过膝丝袜"
       },
       {
-        "label": "SO007",
         "entry_id": "SO007",
-        "name": "25D丝袜纱线参考"
+        "label": "SO007",
+        "name": "25D 黑色过膝丝袜"
       },
       {
-        "label": "SO008",
         "entry_id": "SO008",
-        "name": "30D丝袜纱线参考"
+        "label": "SO008",
+        "name": "30D 黑色过膝丝袜"
       },
       {
-        "label": "SO009",
         "entry_id": "SO009",
-        "name": "40D丝袜纱线参考"
+        "label": "SO009",
+        "name": "40D 黑色过膝丝袜"
       },
       {
-        "label": "SO010",
         "entry_id": "SO010",
-        "name": "50D丝袜纱线参考"
+        "label": "SO010",
+        "name": "50D 黑色过膝丝袜"
       },
       {
-        "label": "SO011",
         "entry_id": "SO011",
-        "name": "60D丝袜纱线参考"
+        "label": "SO011",
+        "name": "60D 黑色过膝丝袜"
       },
       {
-        "label": "SO012",
         "entry_id": "SO012",
-        "name": "80D丝袜纱线参考"
+        "label": "SO012",
+        "name": "80D 黑色过膝丝袜"
       },
       {
-        "label": "SO013",
         "entry_id": "SO013",
-        "name": "100D丝袜纱线参考"
+        "label": "SO013",
+        "name": "100D 黑色过膝丝袜"
       },
       {
-        "label": "SO014",
         "entry_id": "SO014",
-        "name": "120D丝感袜料参考"
+        "label": "SO014",
+        "name": "120D 黑色过膝丝袜"
       },
       {
-        "label": "SO015",
         "entry_id": "SO015",
-        "name": "150D丝感袜料参考"
+        "label": "SO015",
+        "name": "150D 黑色过膝丝袜"
       },
       {
-        "label": "SO016",
         "entry_id": "SO016",
-        "name": "200D丝感袜料参考"
+        "label": "SO016",
+        "name": "200D 黑色过膝丝袜"
       }
     ],
-    "qa_date": "2026-10-14",
-    "qa_notes": "Sixteen D-number examples use consistent neutral gray forms and illustrative coverage, not measured opacity. All sock/foot endpoints and swatches reviewed. Display crop boundaries follow measured grid rules, including unequal row heights; no pixel asset edits.",
     "column_boundaries": [
       0,
-      320,
-      625,
-      921,
-      1222
+      622,
+      1244,
+      1866,
+      2488
     ],
     "row_boundaries": [
       0,
-      315,
-      634,
-      953,
-      1287
+      622,
+      1244,
+      1866,
+      2488
+    ]
+  },
+  {
+    "id": "sheet-so161-so176",
+    "category": "hosiery",
+    "dimension": "丝袜D数与透感参考",
+    "title": "过膝丝袜D数与透感 · 肉色",
+    "image": "images/sheet-so161-so176-over-knee-nude.png",
+    "columns": 4,
+    "rows": 4,
+    "width": 2488,
+    "height": 2488,
+    "origin": "AI-generated concept illustration",
+    "qa_status": "visually_reviewed",
+    "qa_date": "2026-11-30",
+    "qa_notes": "Each tile has one complete matching nude over-the-knee pair. Labels, cuff alignment, and uncropped feet were verified.",
+    "prompt": "SO161–SO164\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the left-hand leg in the image to match the right-hand warm nude beige stocking already worn on the other leg. Copy the original warm sand-beige knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two nude beige stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Make the matching warm nude stockings identifiable even in a sheer grade by showing the subtle beige cuff above each knee and both covered toes. At higher values use visibly dense beige knit throughout. Preserve the 6D, 8D, 10D, 12D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO165–SO168\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the left-hand leg in the image to match the right-hand warm nude beige stocking already worn on the other leg. Copy the original warm sand-beige knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two nude beige stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Make the matching warm nude stockings identifiable even in a sheer grade by showing the subtle beige cuff above each knee and both covered toes. At higher values use visibly dense beige knit throughout. Preserve the 15D, 20D, 25D, 30D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO169–SO172\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the left-hand leg in the image to match the right-hand warm nude beige stocking already worn on the other leg. Copy the original warm sand-beige knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two nude beige stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Make the matching warm nude stockings identifiable even in a sheer grade by showing the subtle beige cuff above each knee and both covered toes. At higher values use visibly dense beige knit throughout. Preserve the 40D, 50D, 60D, 80D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO173–SO176\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the left-hand leg in the image to match the right-hand warm nude beige stocking already worn on the other leg. Copy the original warm sand-beige knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two nude beige stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Make the matching warm nude stockings identifiable even in a sheer grade by showing the subtle beige cuff above each knee and both covered toes. At higher values use visibly dense beige knit throughout. Preserve the 100D, 120D, 150D, 200D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.",
+    "items": [
+      {
+        "entry_id": "SO161",
+        "label": "SO161",
+        "name": "6D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO162",
+        "label": "SO162",
+        "name": "8D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO163",
+        "label": "SO163",
+        "name": "10D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO164",
+        "label": "SO164",
+        "name": "12D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO165",
+        "label": "SO165",
+        "name": "15D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO166",
+        "label": "SO166",
+        "name": "20D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO167",
+        "label": "SO167",
+        "name": "25D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO168",
+        "label": "SO168",
+        "name": "30D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO169",
+        "label": "SO169",
+        "name": "40D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO170",
+        "label": "SO170",
+        "name": "50D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO171",
+        "label": "SO171",
+        "name": "60D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO172",
+        "label": "SO172",
+        "name": "80D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO173",
+        "label": "SO173",
+        "name": "100D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO174",
+        "label": "SO174",
+        "name": "120D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO175",
+        "label": "SO175",
+        "name": "150D 肉色过膝丝袜"
+      },
+      {
+        "entry_id": "SO176",
+        "label": "SO176",
+        "name": "200D 肉色过膝丝袜"
+      }
+    ],
+    "column_boundaries": [
+      0,
+      622,
+      1244,
+      1866,
+      2488
+    ],
+    "row_boundaries": [
+      0,
+      622,
+      1244,
+      1866,
+      2488
     ]
   },
   {
@@ -24657,7 +24766,7 @@
     "category": "hosiery",
     "dimension": "吊带袜与自持袜结构",
     "title": "袜类与袜裤 吊带袜与自持袜结构",
-    "image": "images/sheet-so049-so064-v3.png",
+    "image": "images/sheet-so049-so064-black-v5.png",
     "columns": 4,
     "rows": 4,
     "prompt": "Use case: scientific-educational.\nAsset type: specific illustrated catalog contact sheet for original female anime/game character designs.\nPrimary request: illustrate every listed feature faithfully, each as a DISTINCT reference example.\nLayout: EXACTLY 4 equal columns and 4 equal rows in a regular rectangular grid. Cells read left to right then top to bottom. 16 illustrated cells; any remaining trailing cells must be completely blank. Each cell is self-contained with generous gutters. Exact cell ID in small crisp dark sans-serif type at the top left. No other text, no title, no watermark, no logos.\nStyle: polished professional anime production reference drawings; fine clean outlines, restrained flat colors with minimal cel shadows, light warm ivory background. Detailed enough to identify the named feature. Consistent drawing quality; Adult women aged 25+ where a person is needed; product objects and adult neutral forms where specified, with diverse natural skin tones where relevant. Clothes and bodies fully visible within their specified framing, no overlapping cells, no cropped feet, no generic placeholder symbols.\nSubject direction: Large ORIGINAL HOSIERY GARMENT PRODUCT drawings on blank ivory, not living models or fashion pin-ups. Show complete named socks/tights and all toe ends, heel pockets, cuffs, waistbands and strap endpoints within each cell. Isolated product flat lays or smooth uniform neutral GRAY adult-size tailoring leg/pant forms only. Mannequins have no head, torso, skin tone or genital anatomy. Natural simple five-toe foot silhouette if visible, no footwear substitution. Hosiery is the main object, large and detailed, with a small construction close-up inside the same cell when specified. No brands, trademarks or copied product design. Use isolated FLAT-LAY finished products, no body model. Suspenders/garter belt are functional finished garment accessories attached by clips to TWO separate full-length stocking legs, not continuous tights. Show EXACT four/six/eight total straps where specified, every clip/contact and adjustment hardware visible; a tiny rear arrangement view inside the same cell can show otherwise hidden rear straps. Cross-back pair crosses exactly its two rear straps, the two front straps remain straight. Plain suspender stocking tops have NO silicone strips. Stay-up examples have the exact INNER SILICONE BAND exposed by a small turned-back cuff or inset, with NO garter belt/straps. Clip-only and belt-only last two cells show the exact finished accessories only. Lace uses original simple motifs.\nSpecific ordered cells:\nCell 1, label SO049: plain-top suspender stockings / 平口吊带长筒袜. Visible feature: 一对独立完整长筒袜，上端为无硅胶的平口加固带，旁放一小袜夹成品示意。\nCell 2, label SO050: lace-top suspender stockings / 蕾丝口吊带长袜. Visible feature: 一对独立完整长袜，袜口宽蕾丝带可接吊带夹，附小夹扣接点，不画硅胶自持条。\nCell 3, label SO051: back-seam suspender stockings / 后缝线吊带长袜. Visible feature: 一对长袜以后侧展示，纵后缝线从袜口到足跟，平口端附吊带夹小图。\nCell 4, label SO052: contrast-toe-heel suspender stockings / 对比趾跟吊带袜. Visible feature: 一对薄长袜趾跟深色加固、平口上缘，袜口夹扣与完整足袋可见。\nCell 5, label SO053: four-strap garter hosiery set / 四带吊袜配套. Visible feature: 独立产品平铺，腰带连四条吊带及两只完整长襪，每襪前后各一个夹点，附小背面位置图。\nCell 6, label SO054: six-strap garter hosiery set / 六带吊袜配套. Visible feature: 独立产品平铺，腰带共六条吊带，两只长袜每只接三夹点，所有夹扣与完整足部清楚。\nCell 7, label SO055: eight-strap garter hosiery set / 八带吊袜配套. Visible feature: 独立产品平铺，宽腰带共八条吊带，每只完整长袜有四夹点，不用活人模特。\nCell 8, label SO056: narrow-belt suspender hosiery set / 窄腰带吊带袜套组. Visible feature: 独立细腰带、四条窄可调吊带和两只平口长袜组成成品，调节扣与夹端可见。\nCell 9, label SO057: wide-belt suspender hosiery set / 宽腰带吊带袜套组. Visible feature: 独立宽软腰带、四条吊带及两只长袜完整平铺，宽腰带上缘和后闭合小图清楚。\nCell 10, label SO058: cross-back suspender hosiery set / 交叉后带吊袜套组. Visible feature: 成品以背面平铺示意，四带中的两后带交叉后接两袜后夹点，前带直连，袜子完整。\nCell 11, label SO059: double-silicone-band stay-up stockings / 双硅胶条自持长袜. Visible feature: 一对独立长襪内翻一点上口，内侧两条硅胶带清楚，袜口自身固定，无吊袜带。\nCell 12, label SO060: wide-silicone-grip stay-up stockings / 宽硅胶面自持长袜. Visible feature: 一对长襪上口内侧一圈宽浅灰硅胶面，一只轻内翻边，完整袜体与足袋。\nCell 13, label SO061: lace-silicone stay-up stockings / 蕾丝硅胶自持长袜. Visible feature: 一对长襪上口外面宽原创蕾丝、内侧细硅胶条，小翻口展示内外两层，无吊带。\nCell 14, label SO062: smooth-wide-top stay-up stockings / 平滑宽口自持长袜. Visible feature: 一对平滑宽袜口长襪，附内侧防滑条小图，完整足部，上缘不做蕾丝。\nCell 15, label SO063: finished suspender clip set / 吊袜夹扣成品组. Visible feature: 四枚完整袜夹与短调节带，展示扣环、橡胶钮和闭合接点，旁有袜口小片，不画人体。\nCell 16, label SO064: adjustable garter belt product / 独立调节吊袜腰带. Visible feature: 一件独立成品腰带，四条带、四夹、调节扣和后部闭合清楚，未接袜，属于袜类关联配件。\nCritical constraints: Do not substitute a generic example. The named feature must actually be observable. Read the Chinese feature description if the English phrase is ambiguous. Keep visible structural differences. No character brands or franchise resemblance.",
@@ -24747,8 +24856,8 @@
         "name": "独立调节吊袜腰带"
       }
     ],
-    "reference_image": "images/sheet-so049-so064-v2.png",
-    "edit_prompt": "Edit this entire 4x4 reference sheet again, fixing ONLY SO055 and SO056; every other cell must stay identical. SO055 is row 2 column 3. REPLACE the entire SO055 object with a clearly COUNTABLE flat product arrangement: a wide belt above TWO separate full stocking legs. From the belt hang exactly EIGHT straps, drawn as EIGHT separate black vertical bands side by side at uniform spacing. Connect the first FOUR bands to FOUR spaced clip positions across the LEFT stocking cuff; connect the other FOUR bands to FOUR spaced clip positions across the RIGHT stocking cuff. There must be FOUR clips per cuff, NOT three. The belt and both cuffs may be widened slightly inside this cell to create room. Ensure eight distinct buckle-and-clip assemblies, each has its own separate strap path. SO056 is row 2 column 4. REPLACE the entire SO056 object with a narrow belt and TWO complete stockings: exactly FOUR separate hanging bands, TWO to the LEFT cuff and TWO to the RIGHT cuff. There must be TWO clips per cuff, NOT one. Again widen belt/cuffs within cell if needed to make the four routes clear. Finished isolated garment products, no body form. Preserve SO055/SO056 labels, both full stocking feet and cell margins. Preserve all other fourteen drawings and all sixteen grid borders. No extra caption, no crop, output complete original sheet.",
+    "reference_image": "images/sheet-so049-so064-black-v4.png",
+    "edit_prompt": "Use case: precise-object-edit. Image 1 is an existing fine garment illustration sheet. This is a selective fabric coloration correction for a design atlas. Keep the exact 4 columns by 4 rows layout, order, clean full-length product shapes, neutral backdrop, same viewpoint, margins, size and typography. In SO049 through SO058 (first 10 cells), change ONLY the nude or beige stocking fabric to neutral matte black sheer nylon, naturally translucent dark charcoal over a neutral background. Use the existing dark sheer SO058–SO062 examples as the in-sheet benchmark for depth of black. The knitted stockings should still show surface texture, softness, folds and material translucency, never solid painted black, leather, leggings or latex. Keep the added cuffs, black lace, reinforced heel and toe, rear seam lines and all black suspension belts, metal sliders, tiny clips, count of straps, construction and inset shapes. If an inset shows a small section of those stockings, recolor that hosiery fabric to the same dark sheer black only. Preserve the rest of the inset. SO049 plain cuff; SO050 lace cuff; SO051 rear seam on both socks; SO052 slightly deeper black reinforced heel and toe (distinguishable from sheer charcoal fabric); SO053 four separate straps, two on each side; SO054 six straps, three per side; SO055 eight straps, four per side; SO056 narrow belt; SO057 wide belt; SO058 crossed back straps. Show entire pair(s), from full top hardware to toe. Do not crop or add objects. Retain each original label exactly, and keep all sheet cells beyond the requested edits and background neutral. Square board, continuous fine grid boundaries between panels.",
     "edit_history": [
       {
         "reference_image": "images/sheet-so049-so064.png",
@@ -24759,10 +24868,35 @@
         "reference_image": "images/sheet-so049-so064-v2.png",
         "image": "images/sheet-so049-so064-v3.png",
         "prompt": "Edit this entire 4x4 reference sheet again, fixing ONLY SO055 and SO056; every other cell must stay identical. SO055 is row 2 column 3. REPLACE the entire SO055 object with a clearly COUNTABLE flat product arrangement: a wide belt above TWO separate full stocking legs. From the belt hang exactly EIGHT straps, drawn as EIGHT separate black vertical bands side by side at uniform spacing. Connect the first FOUR bands to FOUR spaced clip positions across the LEFT stocking cuff; connect the other FOUR bands to FOUR spaced clip positions across the RIGHT stocking cuff. There must be FOUR clips per cuff, NOT three. The belt and both cuffs may be widened slightly inside this cell to create room. Ensure eight distinct buckle-and-clip assemblies, each has its own separate strap path. SO056 is row 2 column 4. REPLACE the entire SO056 object with a narrow belt and TWO complete stockings: exactly FOUR separate hanging bands, TWO to the LEFT cuff and TWO to the RIGHT cuff. There must be TWO clips per cuff, NOT one. Again widen belt/cuffs within cell if needed to make the four routes clear. Finished isolated garment products, no body form. Preserve SO055/SO056 labels, both full stocking feet and cell margins. Preserve all other fourteen drawings and all sixteen grid borders. No extra caption, no crop, output complete original sheet."
+      },
+      {
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "reference_image": "images/sheet-so049-so064-v3.png",
+        "prompt": "Use case: precise-object-edit. Image 1 is an existing fine garment illustration sheet. This is a selective fabric coloration correction for a design atlas. Keep the exact 4 columns by 4 rows layout, order, clean full-length product shapes, neutral backdrop, same viewpoint, margins, size and typography. In SO049 through SO058 (first 10 cells), change ONLY the nude or beige stocking fabric to neutral matte black sheer nylon, naturally translucent dark charcoal over a neutral background. Use the existing dark sheer SO058–SO062 examples as the in-sheet benchmark for depth of black. The knitted stockings should still show surface texture, softness, folds and material translucency, never solid painted black, leather, leggings or latex. Keep the added cuffs, black lace, reinforced heel and toe, rear seam lines and all black suspension belts, metal sliders, tiny clips, count of straps, construction and inset shapes. If an inset shows a small section of those stockings, recolor that hosiery fabric to the same dark sheer black only. Preserve the rest of the inset. SO049 plain cuff; SO050 lace cuff; SO051 rear seam on both socks; SO052 slightly deeper black reinforced heel and toe (distinguishable from sheer charcoal fabric); SO053 four separate straps, two on each side; SO054 six straps, three per side; SO055 eight straps, four per side; SO056 narrow belt; SO057 wide belt; SO058 crossed back straps. Show entire pair(s), from full top hardware to toe. Do not crop or add objects. Retain each original label exactly, and keep all sheet cells beyond the requested edits and background neutral. Square board, continuous fine grid boundaries between panels.",
+        "affected_entries": [
+          "SO049",
+          "SO050",
+          "SO051",
+          "SO052",
+          "SO053",
+          "SO054",
+          "SO055",
+          "SO056",
+          "SO057",
+          "SO058"
+        ]
+      },
+      {
+        "image": "images/sheet-so049-so064-black-v5.png",
+        "reference_image": "images/sheet-so049-so064-black-v4.png",
+        "prompt": "Edit the referenced SO053 atlas tile by producing ONLY a standalone inset replacement, portrait 3:4, for placement in the inset at the right. The legacy inset shows a rear fit view. Create a NEW, neutral fashion fit-reference image of the back of an adult woman's modest opaque clothing, with the seat completely covered by solid black full-coverage boyshort underwear. Show from the matching black four-strap garter belt at the natural waist to just below both stocking tops. The full-coverage boyshort undergarment is matte opaque black cloth, high rise, boyshort cut with short legs extending clearly below the seat fold, low straight leg openings. The entire buttocks, buttock crease and the whole crotch are completely hidden by opaque continuous black material, no thong and no skin visible through clothing. A small and ordinary gap of natural skin on the legs BELOW the boyshort hem is fine, above the black thigh-high stocking welts (not at seat level). Let the two visible slim adjustable rear straps descend from the waist belt over the back of the black underwear, ending in authentic small silver clips connected to the reinforced black stocking welts, one clip for each leg. A clear rear view, exactly centered, symmetrical, upright neutral posture, legs straight, relaxed. Emphasis is functional product placement: belt, full covering garment, two clips, stocking cuffs. Keep the anatomical forms modest and natural, no suggestive stance. Orthographic e-commerce fitting manual composition with a small margin. Soft even light. No text, caption, logos, props, frame, inset or other panel. Clean hand-drawn clothing atlas illustration with fine dark outlines, restrained shading and an off-white ivory field. Match the illustrated source tile's editorial tone.",
+        "affected_entries": [
+          "SO053"
+        ]
       }
     ],
-    "qa_date": "2026-10-14",
-    "qa_notes": "Final native correction verified exactly four, six and eight straps; narrow-belt set has four. Silicone inner bands, clips and separated stocking legs reviewed. Display crop boundaries follow measured grid rules, including unequal row heights; no pixel asset edits.",
+    "qa_date": "2026-11-30",
+    "qa_notes": "Black sheer fabric reviewed with the matching cuffs, seams, strap count, metal hardware and full feet. Untouched cells are pixel-identical to the preceding sheet.",
     "column_boundaries": [
       0,
       313,
@@ -25343,8 +25477,8 @@
   {
     "id": "sheet-em113-em128",
     "category": "face_emotions",
-    "dimension": "含蓄勾引与暧昧邀约",
-    "title": "情绪与眉眼联动 含蓄勾引与暧昧邀约",
+    "dimension": "含蓄示好与暧昧邀约",
+    "title": "情绪与眉眼联动 含蓄示好与暧昧邀约",
     "image": "images/sheet-em113-em128.png",
     "columns": 4,
     "rows": 4,
@@ -25357,82 +25491,82 @@
       {
         "label": "EM113",
         "entry_id": "EM113",
-        "name": "含蓄勾引正视浅笑"
+        "name": "含蓄示好正视浅笑"
       },
       {
         "label": "EM114",
         "entry_id": "EM114",
-        "name": "含蓄勾引侧望浅笑"
+        "name": "含蓄示好侧望浅笑"
       },
       {
         "label": "EM115",
         "entry_id": "EM115",
-        "name": "含蓄勾引回眸含笑"
+        "name": "含蓄示好回眸含笑"
       },
       {
         "label": "EM116",
         "entry_id": "EM116",
-        "name": "含蓄勾引低头抬眼"
+        "name": "含蓄示好低头抬眼"
       },
       {
         "label": "EM117",
         "entry_id": "EM117",
-        "name": "含蓄勾引抬眉眨眼"
+        "name": "含蓄示好抬眉眨眼"
       },
       {
         "label": "EM118",
         "entry_id": "EM118",
-        "name": "含蓄勾引歪头等待"
+        "name": "含蓄示好歪头等待"
       },
       {
         "label": "EM119",
         "entry_id": "EM119",
-        "name": "含蓄勾引侧脸停望"
+        "name": "含蓄示好侧脸停望"
       },
       {
         "label": "EM120",
         "entry_id": "EM120",
-        "name": "含蓄勾引轻抬下巴"
+        "name": "含蓄示好轻抬下巴"
       },
       {
         "label": "EM121",
         "entry_id": "EM121",
-        "name": "含蓄勾引笑眼期待"
+        "name": "含蓄示好笑眼期待"
       },
       {
         "label": "EM122",
         "entry_id": "EM122",
-        "name": "含蓄勾引抿唇含笑"
+        "name": "含蓄示好抿唇含笑"
       },
       {
         "label": "EM123",
         "entry_id": "EM123",
-        "name": "含蓄勾引镜框上望"
+        "name": "含蓄示好镜框上望"
       },
       {
         "label": "EM124",
         "entry_id": "EM124",
-        "name": "含蓄勾引扶镜框"
+        "name": "含蓄示好扶镜框"
       },
       {
         "label": "EM125",
         "entry_id": "EM125",
-        "name": "含蓄勾引脸旁招手"
+        "name": "含蓄示好脸旁招手"
       },
       {
         "label": "EM126",
         "entry_id": "EM126",
-        "name": "含蓄勾引脸旁指势"
+        "name": "含蓄示好脸旁指势"
       },
       {
         "label": "EM127",
         "entry_id": "EM127",
-        "name": "含蓄勾引掌托脸侧"
+        "name": "含蓄示好掌托脸侧"
       },
       {
         "label": "EM128",
         "entry_id": "EM128",
-        "name": "含蓄勾引遮笑侧望"
+        "name": "含蓄示好遮笑侧望"
       }
     ],
     "column_boundaries": [
@@ -51919,7 +52053,7 @@
     "category": "art_styles",
     "dimension": "头身比画风",
     "title": "成年角色头身比对照 · 人像近景",
-    "image": "images/sheet-art-v62-4-portrait.png",
+    "image": "images/sheet-art-v62-4-portrait-balanced-v2.png",
     "columns": 2,
     "rows": 2,
     "edition": 62,
@@ -51931,10 +52065,10 @@
     ],
     "row_boundaries": [
       0,
-      503,
+      512,
       1024
     ],
-    "prompt": "Create an ORIGINAL LANDSCAPE 3:2 character portrait comparison sheet with EXACTLY four equally sized panels, 2 columns and 2 rows, divided by simple straight dark grid lines. Each panel shows ONE FACE AND UPPER SHOULDERS ONLY, close-up portrait, fully clothed, same mature adult female character design, brunette hair in a simple bun and plain white shirt, plain warm white background; head entirely inside own panel; NO FULL BODY, NO LEGS, NO TEXT, no watermark, no logos. TOP LEFT chibi stylization meant for an adult character with two-head-tall body proportions, extremely enlarged face, very simplified huge expressive eyes. TOP RIGHT mature adult chibi face for three-head-tall body proportions, large expressive eyes but more detailed than top left. BOTTOM LEFT mature adult stylized face for five-head-tall proportions, moderately enlarged eyes and delicately simplified features. BOTTOM RIGHT mature adult face for realistic eight-head-tall fashion proportions, smaller naturalistic eyes and realistic adult facial structure. Show a gradual shift from extreme chibi to semi-realistic, as clear face references for an adult character design atlas.",
+    "prompt": "Use case: illustration-story, paired close-up page for a four-stage head-proportion character atlas. Image 1 is the approved full-body reference and the only style and identity reference. Create a new LANDSCAPE 3:2 canvas arranged in a clean 2-column by 2-row grid with exact midline separators. Each cell is a generously framed front-facing head-and-shoulders portrait matching the same cell of image 1: top left XA012 exaggerated rounded two-heads-tall chibi style, top right XA013 distinctly less exaggerated three-heads-tall cartoon, bottom left XA014 moderate five-heads-tall stylized anime, bottom right XA015 balanced eight-heads-tall near-natural adult anime anatomy. The named ratio describes the full-body source, not the crop. Draw the same fictional 26-year-old woman with the exact same center-parted chestnut hair tied in a low ponytail, warm brown eyes, neutral friendly smile and pale ivory long-sleeved crewneck shirt in each cell. Match the specific eye sizing and roundness, lower-face length, jaw line, hair silhouette, neck, and familiar face in each source quadrant. Upper two are intentionally stylized chibi adults, bottom two increasingly natural, portraits must look like direct zooms of the four approved illustrations. Frame from above crown to upper chest, entire crown and lateral hair visible with safe margins, same front view, level eye line, plain warm off-white background, clean fine anime line work and restrained cel shading. No crop overlap, no borders beside one thin straight line at each midline, no labels, text, branding or accessories. Four independent complete portraits, no guide rulers.",
     "width": 1536,
     "height": 1024,
     "origin": "AI-generated style study; proportions are approximate",
@@ -51967,7 +52101,7 @@
     "category": "art_styles",
     "dimension": "头身比画风",
     "title": "成年角色头身比对照 · 全身",
-    "image": "images/sheet-art-v62-4-fullbody.png",
+    "image": "images/sheet-art-v62-4-fullbody-balanced-v2.png",
     "columns": 2,
     "rows": 2,
     "edition": 62,
@@ -51979,10 +52113,10 @@
     ],
     "row_boundaries": [
       0,
-      727,
+      768,
       1536
     ],
-    "prompt": "Original stylized character-proportion art atlas, portrait 2:3 sheet with four independent equal tall cells in 2 columns and 2 rows, exact thin straight divider lines. All four panels feature the SAME fully clothed adult woman character design, brunette hair tied back, modest long sleeve white top, charcoal trousers and closed shoes, straight-on standing arms relaxed, pure warm-white background. No text, no labels, no insets, no measuring sticks, no logos. Each COMPLETE person is visible top of head through soles entirely within panel with generous margins, no truncated feet or head. TOP LEFT: extremely stylized adult chibi exactly about 2 heads tall, large head equals half entire height; TOP RIGHT: adult chibi about 3 heads tall, head equals one third entire height; BOTTOM LEFT: stylized adult about 5 heads tall, head equals about one fifth of entire height; BOTTOM RIGHT: realistic FASHION ILLUSTRATION proportion about 8 heads tall, distinctly tiny normal-sized head equals one eighth of total height, very long legs and tall adult proportions. The adult fourth figure should have a much smaller head relative to body than the third figure. Comparable simple standing pose, fully opaque clothes. Nonsexual proportion reference, cartoon stylization does not represent age.",
+    "prompt": "Use case: illustration-story, a clean educational character design atlas comparison of head-to-body proportions. Image 1 is the prior drawing sheet and the visual reference for one adult character's face, outfit, and simple Japanese anime drawing technique. Redraw all four figures from scratch to fix the proportions. Do not copy the prior high waists or long legs. One portrait canvas 2:3 with a strict TWO columns × TWO equal rows grid, four clean independent portrait panels. Thin light-gray separators at exact image midlines, flat warm-white or ivory background, no letters, numbers, annotations, logos or extra illustrations. Each panel shows the very SAME fictional 26-year-old woman facing straight forward, center-parted dark chestnut low ponytail, soft brown eyes, pleasant neutral expression, plain pale ivory crewneck long-sleeve shirt, charcoal straight-leg trousers with a regular waist and visible tailoring, black flat shoes. Same neutral standing pose with arms relaxed slightly away from sides, feet evenly planted side by side, knees straight and relaxed, no contrapposto, no heels, front-facing level orthographic camera. Full head and full shoes with about 7% breathing room at both top and bottom in each tile. Match displayed figure height in all four panels. Clean fine linework, tidy subtle cel shading, no photo-rendering. Each panel intentionally uses a different head-to-figure proportion. Head unit is measured crown to chin, including scalp and excluding the ponytail. Top left XA012: roughly 2 heads tall, head 46–50% of full height, a distinctly large rounded chibi head and compact simplified arms, torso and legs. Top right XA013: roughly 3 heads tall, head 31–35%, clear simple torso and legs with regular aligned stance. Bottom left XA014: roughly 5 heads tall, head 19–21%, medium stylization, naturally balanced torso and legs in that style. Bottom right XA015: roughly 8 heads tall, head 12–13.5%, use a mostly realistic anatomy in the same illustrated style. Critical bottom-right fix: the full rise from crown to crotch is just over half of total figure height, at 51–53%; the trousers inseam from crotch to ground is only 47–49%; knees around 74–76%; moderate neck and spacious naturally proportioned ribcage, waist and pelvis. Use natural mid-rise trousers, waistband around 43% down the full height, never high-waisted, no platform shoes, no risqué clothing, no elongated shin, tiny torso, pinhead or fashion-model extreme. Achieve about eight heads primarily through the head size and a proportionate torso instead of stretching the legs. Show all four figures clearly, identical adult character traits and clothing, with anatomically coherent weight and shoulders. No guide rulers in the image and no text.",
     "width": 1024,
     "height": 1536,
     "origin": "AI-generated style study; proportions are approximate",
@@ -56722,6 +56856,590 @@
     ]
   },
   {
+    "id": "fantasy-peoples-water",
+    "category": "fantasy_peoples",
+    "dimension": "全身图例",
+    "title": "水生人形 · 原创全身图例",
+    "image": "images/sheet-srw001-srw004-v2.png",
+    "columns": 2,
+    "rows": 2,
+    "width": 1016,
+    "height": 1528,
+    "column_boundaries": [
+      0,
+      508,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1528
+    ],
+    "origin": "AI生成的原创全身角色造型图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "qa_date": "2026-11-30",
+    "qa_notes": "Verified the four original fishfolk silhouettes, distinctive gill covers and fins, broad webbed feet, and clean cell borders.",
+    "prompt": "Use case: stylized-concept. Four ORIGINAL adult female fishfolk in a game character anatomy atlas. A portrait 1024×1536 image, EXACTLY two columns and two rows with thin continuous straight black dividing lines at the center, 4 isolated equal catalog cells, quiet pale aqua-grey neutral background, mild ground shadows. Four entire standing bipedal adult women, from the tip of all fins/head crests to all toes, comfortably framed inside their cells, no touching edges. One character each. Contemporary hand-drawn Japanese fantasy-adventure concept art, elegant clear linework, clean large cel color shapes over subtle textiles, expressive eyes and appealing mature faces. The species must read as actual FISH AMPHIBIAN BIPEDS in small thumbnails, with nonhuman fish skull profiles and anatomy, instead of colored human bodies with ears. Design each head as an anatomically continuous fish-shaped cranial structure, no human hair or round bald scalp outline, no human nose bridge, a shortened wedge muzzle or recessed fishlike nostrils, clearly visible defined gill covers and gill ridges BEHIND the cheek and on the visible side of the neck, larger lateral fish eyes with clear dark pupils and intelligent faces, thin translucent ray-supported forearm fins, fin lines continuing down the back or calves, broad clearly webbed unshod feet, visible membrane between fingers, and fine fish-scale gradients with countershading. Each figure has a distinctive fish-based silhouette and silhouette remains graceful. Keep the natural chest, waist and hips covered with a fitted practical underwater tunic or closed aquatic layered garment, fitted shorts or opaque swim leggings disjoint from the fins. Expose the forearms and wide fish feet so the features can be read. Fitted formed shell components and light hydrodynamic body layers rather than floor skirts, boots, streetwear, oversized overcoats or scarves. No logos, text, known character or franchise costume, no fish helmets, no mermaid single tails, no horror. Each sex-appropriate design is an original grown adult in a neutral standing pose or a slight natural hip shift, including natural female facial cues integrated into the aquatic skull. \nTop left, shallow reef ranger: saturated mint-turquoise body with coral-peach fin margins, pale pearl countershading from cheek to throat, a dramatic upright sail-like head-to-nape dorsal crest attached directly to skull that curves back in three rounded scalloped points, wide crescent gill plate, pink fanlike forearm fins, green waterproof close-fit sleeveless wrap tunic with pale closed front and terracotta border, short opaque fitted trousers, full exposed webbed feet. Tiny neck charm only.\nTop right, deep-current observer: midnight indigo and violet streamlined head shaped like a narrow lanternfish, two curved translucent rear fins that fold through the nape with a V-shaped cleft between them, large dark-blue eyes, ice-cyan glowing spots around a stout gill flap where the head narrows into jaw, glowing along lower arms and dotted fin rays near calf. Dark close tailoring with a closed deep-blue armored chest, hip pad and belt observation lens. Full exposed webbed feet.\nBottom left, estuary ferrier: olive-gold and peat skin covered with clearly overlapping patches of large grass-green scales, distinct sturgeon head shape, broad rounded flattish jaw and small olive fin spines tracing the crown rearward, three scute plates below the cheek, wide forearm fins, broad hands and wide webbed feet; muted seaweed and brown fitted working vest closed over opaque outfit, simple short rope coil hanging off the belt, opaque tailored pants end below the knees. Readable green-bronze fish anatomy.\nBottom right, polar passage guide: silver-blue countershaded skin with navy mottled bands, two long narrow beaklike back-swept crown fins plus two pleated forward cheek gills, elegant fish-shaped cranium with a long nape, wide white fin webbing along outer calves and forearms, silver pearl scale tone, fitted closed midnight slate-blue marine tunic with folded dorsal opening and soft orange bands, short opaque fitted insulated layers above clearly exposed wide webbed feet.\nPrioritize strong aquatic head-to-nape contours, dramatic sculptural fin membranes, countershading and visible broad webbing. Use symmetrical wet-lagoon studio ambience with light caustics in the backgrounds only, quiet enough for clear reading.",
+    "items": [
+      {
+        "entry_id": "SRW001",
+        "label": "SRW001",
+        "name": "浅礁鳃纹族·巡礁员"
+      },
+      {
+        "entry_id": "SRW002",
+        "label": "SRW002",
+        "name": "深潮灯鳃族·观测员"
+      },
+      {
+        "entry_id": "SRW003",
+        "label": "SRW003",
+        "name": "河口蹼裔·摆渡员"
+      },
+      {
+        "entry_id": "SRW004",
+        "label": "SRW004",
+        "name": "冰海鳍耳族·航路向导"
+      }
+    ]
+  },
+  {
+    "id": "fantasy-peoples-swarm",
+    "category": "fantasy_peoples",
+    "dimension": "全身图例",
+    "title": "异星虫裔与虫巢女王 · 原创全身图例",
+    "image": "images/sheet-srw005-srw008.png",
+    "columns": 2,
+    "rows": 2,
+    "width": 1016,
+    "height": 1528,
+    "column_boundaries": [
+      0,
+      508,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      716,
+      1528
+    ],
+    "origin": "AI生成的原创全身角色造型图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "qa_date": "2026-11-30",
+    "qa_notes": "Verified complete silhouettes, corresponding anatomy and costume, and measured grid cuts.",
+    "prompt": "Use case: stylized-concept. An original fantasy species character-design atlas for a game artist. Portrait canvas 1024x1536, precise two columns and two rows with thin sharp black grid rules at x 512 and y 768, four independent catalog panels. Equal region geometry. Polished contemporary anime character design, crisp colored linework with mature proportions, detailed structure and readable silhouette, restrained palette, fine material texture, pale neutral warm-gray background and same scale. In every cell exactly one explicitly adult (25+) fictional female character in an original practical outfit fully covering the chest, waist and hips. Include the entire figure from head ornaments or appendages to all toes, boots or hooves with a full margin at all sides. Every cell is separate, no prop or body overlaps the borders. Frontal to gentle three-quarter neutral standing pose, no weapons, no text, no existing franchises or character likenesses.\nOrdered panels:\nupper left: Regal woman with a humanlike cool brown face, very short antennae and smooth crown, two huge oval AMBER BEETLE ELYTRA folded together vertically low on her back like a smooth rigid cape with curved oval edges, sleek fully covering cream/copper chitin plates, dark sleeve membrane and closed armored feet, no sharp wings or hair tendrils.\nupper right: Proud humanoid queen with a recognizably feminine green-gray face and a smooth arched chitin head cap, copper-green body plates cover the torso and legs, four short flat mica-like jade crystal carapace spines angled SIDEWAYS from lower shoulders, abstract segmented hip shells, boots with pearl guards. No tall bone wings, no tendril hair, no mimicking a game character.\nlower left: A female humanoid upper body, pale lilac face fully visible, long charcoal carapace bodice with layered shell and closed high collar, TWO humanlike arms, fused below the waist into a rounded pure-violet insect abdomen with six evenly arranged clearly articulated insect walking legs and small blue-white glowing dots, knees visibly above ground and all feet in frame. No webbing or eggs, no claws reaching into neighboring cells.\nlower right: Soft gray-brown feminine humanoid face with two fine feathery moth antennae, soft off-white fuzzy shoulders and nape, mauve cloak made from opaque layered silk hanging from back in a cocoon shape, gray charcoal well-covered arms with slight segmented cuffs, long apron over pants and split boots, one tiny wood weaving shuttle in hand.\nMake the choices striking and structurally plausible, with genre identity chiefly communicated by anatomy such as ears, gills, shell, feet or shape, not just by clothing. Keep the complete silhouettes separate.",
+    "items": [
+      {
+        "entry_id": "SRW005",
+        "label": "SRW005",
+        "name": "琥珀鞘翼女王"
+      },
+      {
+        "entry_id": "SRW006",
+        "label": "SRW006",
+        "name": "晶棘虫裔女王"
+      },
+      {
+        "entry_id": "SRW007",
+        "label": "SRW007",
+        "name": "孵巢母后"
+      },
+      {
+        "entry_id": "SRW008",
+        "label": "SRW008",
+        "name": "丝囊虫裔织官"
+      }
+    ]
+  },
+  {
+    "id": "fantasy-peoples-frontier",
+    "category": "fantasy_peoples",
+    "dimension": "全身图例",
+    "title": "兽裔、巨魔与岩民 · 原创全身图例",
+    "image": "images/sheet-srw009-srw012.png",
+    "columns": 2,
+    "rows": 2,
+    "width": 1016,
+    "height": 1528,
+    "column_boundaries": [
+      0,
+      507,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      763,
+      1528
+    ],
+    "origin": "AI生成的原创全身角色造型图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "qa_date": "2026-11-30",
+    "qa_notes": "Verified complete silhouettes, corresponding anatomy and costume, and measured grid cuts.",
+    "prompt": "Use case: stylized-concept. An original fantasy species character-design atlas for a game artist. Portrait canvas 1024x1536, precise two columns and two rows with thin sharp black grid rules at x 512 and y 768, four independent catalog panels. Equal region geometry. Polished contemporary anime character design, crisp colored linework with mature proportions, detailed structure and readable silhouette, restrained palette, fine material texture, pale neutral warm-gray background and same scale. In every cell exactly one explicitly adult (25+) fictional female character in an original practical outfit fully covering the chest, waist and hips. Include the entire figure from head ornaments or appendages to all toes, boots or hooves with a full margin at all sides. Every cell is separate, no prop or body overlaps the borders. Frontal to gentle three-quarter neutral standing pose, no weapons, no text, no existing franchises or character likenesses.\nOrdered panels:\nupper left: Broad-shouldered strong olive-teal adult female orc relative with TWO short upward lower tusks visible against relaxed lips, rounded wide nose, strong hands, neat brown braided bun and a strand of brass beads, ecru canvas working shirt, deep rust apron, dark trousers and soft black work boots. No weapons.\nupper right: Tall lanky woman with long forearms obviously disproportionate to human but graceful, medium russet-brown skin, straight outward tapered ears, small lower tusks at cheek corners, bald sides and one short braided crest, patterned gray ombre woven cape over maroon linen work coat and full trousers, natural stance, modest canyon navigation tools at hip.\nlower left: Limestone gray skin, close silver hair, broad short curved basalt horns extending backward beside ears, digitigrade ungulate hocks and clearly visible paired cloven hooves, slight chalk band at cheeks. Royal-blue quilted guard's coat closed high, angular bronze and slate cape clasp, opaque layered fitted leggings ending above the hooves, no tail and no exact game design.\nlower right: Compact sturdy adult female dwarf, unmistakably mature face, skin with subtle reddish and gold sandstone-grain freckles concentrated at temples and hands, dark plaited bob and heavy black eyebrows, cropped warm mustard padded work jacket, dark jade trousers and stout brown boots, small loupe and sample satchel on her belt.\nMake the choices striking and structurally plausible, with genre identity chiefly communicated by anatomy such as ears, gills, shell, feet or shape, not just by clothing. Keep the complete silhouettes separate.",
+    "items": [
+      {
+        "entry_id": "SRW009",
+        "label": "SRW009",
+        "name": "墨泉獠牙兽裔·锻匠"
+      },
+      {
+        "entry_id": "SRW010",
+        "label": "SRW010",
+        "name": "赤峡长肢巨魔裔·引路人"
+      },
+      {
+        "entry_id": "SRW011",
+        "label": "SRW011",
+        "name": "黑岩蹄裔·石阶卫"
+      },
+      {
+        "entry_id": "SRW012",
+        "label": "SRW012",
+        "name": "石肤矮人·矿脉辨识师"
+      }
+    ]
+  },
+  {
+    "id": "fantasy-peoples-elves",
+    "category": "fantasy_peoples",
+    "dimension": "全身图例",
+    "title": "精灵诸族 · 原创全身图例",
+    "image": "images/sheet-srw013-srw016.png",
+    "columns": 2,
+    "rows": 2,
+    "width": 1016,
+    "height": 1528,
+    "column_boundaries": [
+      0,
+      508,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      763,
+      1528
+    ],
+    "origin": "AI生成的原创全身角色造型图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "qa_date": "2026-11-30",
+    "qa_notes": "Verified complete silhouettes, corresponding anatomy and costume, and measured grid cuts.",
+    "prompt": "Use case: stylized-concept. An original fantasy species character-design atlas for a game artist. Portrait canvas 1024x1536, precise two columns and two rows with thin sharp black grid rules at x 512 and y 768, four independent catalog panels. Equal region geometry. Polished contemporary anime character design, crisp colored linework with mature proportions, detailed structure and readable silhouette, restrained palette, fine material texture, pale neutral warm-gray background and same scale. In every cell exactly one explicitly adult (25+) fictional female character in an original practical outfit fully covering the chest, waist and hips. Include the entire figure from head ornaments or appendages to all toes, boots or hooves with a full margin at all sides. Every cell is separate, no prop or body overlaps the borders. Frontal to gentle three-quarter neutral standing pose, no weapons, no text, no existing franchises or character likenesses.\nOrdered panels:\nupper left: Graceful adult elf woman with deep warm brown skin, short dark natural curls with tiny olive moss-green ribbon, long sharply upturned pointed ears, slender fingers, layered pine green and bark brown woven dress coat with practical calf-length skirt over trousers and sturdy walking shoes, small square wooden seed box.\nupper right: Tall slender adult elf with subtle dark plum-gray skin, short silver hair, pale lilac eyes and horizontal narrow tapered ears. Ankle-length indigo wool astronomer coat over a closed lavender shirt and trousers, asymmetrical light silver arcs on fabric lining, practical dark shoes and small closed circular sky instrument, no existing game iconography.\nlower left: Adult elf with golden-bronze skin and short tapering ears which stick upwards, black bob tucked behind both ears, brass goggles parked on forehead not covering eyes, warm white linen waistcoat over russet blouse, copper cuffs, sand-colored tapered trousers and aubergine flat shoes, carries one small cylindrical polished lens tool.\nlower right: Cool blue-gray skin with faint white freckles, vivid green eyes, low ears swept diagonally back with long tips, ash-brown swept pixie hair. White faux-fur-lined teal-gray long courier coat and opaque fitted dark blue layers, soft strapped weatherproof boots, geometric leather messenger satchel.\nMake the choices striking and structurally plausible, with genre identity chiefly communicated by anatomy such as ears, gills, shell, feet or shape, not just by clothing. Keep the complete silhouettes separate.",
+    "items": [
+      {
+        "entry_id": "SRW013",
+        "label": "SRW013",
+        "name": "古林精灵·种园看护者"
+      },
+      {
+        "entry_id": "SRW014",
+        "label": "SRW014",
+        "name": "暮色精灵·观星员"
+      },
+      {
+        "entry_id": "SRW015",
+        "label": "SRW015",
+        "name": "日辉精灵·光学工匠"
+      },
+      {
+        "entry_id": "SRW016",
+        "label": "SRW016",
+        "name": "霜原精灵·边境信使"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-gesture",
+    "category": "figure_drawing_process",
+    "dimension": "动态与重心",
+    "title": "女性人物绘画过程 · 动态与重心",
+    "image": "images/sheet-fdp001-fdp004.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — LINE OF ACTION: One full-body athletic adult woman in a lively side-reaching step, feet in frame, loose thin graphite figure construction marks and ONE decisive muted red gesture curve from base of skull through spine and toward supporting leg.\nTop right — ONE-LEG WEIGHT: a woman standing in natural contrapposto with one entire shoe planted and the other toe lightly touching, a vertical thin red plumb guideline reaching the planted foot and subtle blue shoulder and pelvic axis dashes.\nBottom left — SEATED SUPPORT: woman in profile sitting fully on a plain square wooden stool, both shoes on ground, small muted red dots at the seat and at the two shoe contacts, soft shadows.\nBottom right — WALK CYCLE COMPARISON: same fully clothed woman seen in strict side view at two small adjacent scales that are actually the SAME figure height, one with legs separated at heel contact, one with the swinging foot gathered under the hip during passing, short muted red ground contact dashes, two fully visible figures.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+    "items": [
+      {
+        "entry_id": "FDP001",
+        "label": "FDP001",
+        "name": "动作线与动态速写"
+      },
+      {
+        "entry_id": "FDP002",
+        "label": "FDP002",
+        "name": "单腿承重与重垂线"
+      },
+      {
+        "entry_id": "FDP003",
+        "label": "FDP003",
+        "name": "坐姿的接触与支撑"
+      },
+      {
+        "entry_id": "FDP004",
+        "label": "FDP004",
+        "name": "走路的着地与经过"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-construction",
+    "category": "figure_drawing_process",
+    "dimension": "体块与比例",
+    "title": "女性人物绘画过程 · 体块与比例",
+    "image": "images/sheet-fdp005-fdp008.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — CHEST AND PELVIS: fully clothed standing woman turning her upper body in three-quarter view, thin transparent blue construction wrapping the rib cage as a rounded egg and pelvis as a short tilted box; clean separate centerline on each mass, leg and arm guides only very lightly.\nTop right — FIGURE PROPORTIONS: two side-by-side full-body drawings of the same adult woman in simple trousers and shirt, aligned feet and crown, left mildly stylized with visibly larger head and naturally shorter limbs, right natural adult proportions, pale horizontal ticks at shoulder, hip and knee with no numerals.\nBottom left — BODY VARIATION: three full-body adult women of the same drawn height all with natural proportions and plain opaque clothes, clearly distinguish broad shoulders and compact torso, a longer torso and narrower shoulders, and a softer fuller silhouette. Keep all three example figures individual and respectful.\nBottom right — SIDE BEND: one woman with both feet grounded leaning gently toward viewer right with one arm arcing up and over, crease marks on the compressed flank and an uninterrupted longer arch on the extended flank; show separate opposing ribcage and pelvis axes in pale blue.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+    "items": [
+      {
+        "entry_id": "FDP005",
+        "label": "FDP005",
+        "name": "胸廓与骨盆体块"
+      },
+      {
+        "entry_id": "FDP006",
+        "label": "FDP006",
+        "name": "头身比与分段比例"
+      },
+      {
+        "entry_id": "FDP007",
+        "label": "FDP007",
+        "name": "肩宽、躯干与体型"
+      },
+      {
+        "entry_id": "FDP008",
+        "label": "FDP008",
+        "name": "侧弯的压缩与拉伸"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-anatomy",
+    "category": "figure_drawing_process",
+    "dimension": "骨点与肌肉",
+    "title": "女性人物绘画过程 · 骨点与肌肉",
+    "image": "images/sheet-fdp009-fdp012.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — BONY LANDMARKS: whole standing adult woman in a modest fitted crew-neck opaque T-shirt, joggers and flat shoes, front view, unobtrusive terracotta colored dots over clearly visible clavicle ends, elbow corners, kneecaps and ankle bones; no labels or imaginary ribs.\nTop right — ELBOW FLEXION: two small side views of the same woman's single exposed arm and covered shoulder with one arm extended downward and the other bent about ninety degrees, realistic clean elbow location, subtle terracotta highlight over the front of the upper arm only, well-drawn relaxed hands.\nBottom left — LOADED SHOULDER: side three-quarter view of a woman in opaque everyday exercise attire, seated on a low bench supporting some weight with one straight arm planted on bench, shoulder and elbow alignment easy to see, bare forearm, natural credible hands, simple soft blue direction dashes along support.\nBottom right — SOFT COMPRESSION: a clothed woman in side view sitting on a flat firm stool, full seat contact and slight flattening of upper thigh at seat, opaque long slate trousers and blouse, clear silhouette, subtle blue guide along bench and gentle contact shadow.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+    "items": [
+      {
+        "entry_id": "FDP009",
+        "label": "FDP009",
+        "name": "用骨点定位关节"
+      },
+      {
+        "entry_id": "FDP010",
+        "label": "FDP010",
+        "name": "伸肘与屈肘的肌肉变化"
+      },
+      {
+        "entry_id": "FDP011",
+        "label": "FDP011",
+        "name": "撑臂时的肩肘连接"
+      },
+      {
+        "entry_id": "FDP012",
+        "label": "FDP012",
+        "name": "坐下时的软组织挤压"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-line-perspective",
+    "category": "figure_drawing_process",
+    "dimension": "线条与透视",
+    "title": "女性人物绘画过程 · 线条与透视",
+    "image": "images/sheet-fdp013-fdp016.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — LINE WEIGHT AND OVERLAP: clean cropped upper body for the same adult woman, one forearm crosses over the fully covered front of the torso, darkened overlapping sleeve edge, light thin edges on lit shoulder and sparse inner folds; drawing clean enough to discern the different line weights.\nTop right — SHAPE RHYTHM: a single full length charcoal-and-ink study of the woman in a three-quarter standing pose, grounded shoes, restrained straights against flowing broad curves, inner versus outer knee and calf silhouette legible, fine blue accent at two meaningful contour turns only.\nBottom left — FORESHORTENED FOREARM: one clothed woman shown from chest upward, elbow down and one relaxed open hand approaching camera in front of upper torso, strong natural size difference between near hand and far shoulder, short visibly foreshortened arm with believable wrist connection, five fingers only.\nBottom right — TURNAROUND: three small head-and-shoulder pencil drawings of the same adult woman's identical short wavy dark bob, face, age and collar, exact front, three quarter and profile all turning toward viewer right; use faint horizontal pale blue alignment guides with no text.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+    "items": [
+      {
+        "entry_id": "FDP013",
+        "label": "FDP013",
+        "name": "交叠处的线重"
+      },
+      {
+        "entry_id": "FDP014",
+        "label": "FDP014",
+        "name": "轮廓的直曲节奏"
+      },
+      {
+        "entry_id": "FDP015",
+        "label": "FDP015",
+        "name": "朝向镜头的前臂缩短"
+      },
+      {
+        "entry_id": "FDP016",
+        "label": "FDP016",
+        "name": "同一人物的三视图对照"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-face-hair-hands",
+    "category": "figure_drawing_process",
+    "dimension": "头脸、头发与手脚",
+    "title": "女性人物绘画过程 · 头脸、头发与手脚",
+    "image": "images/sheet-fdp017-fdp020.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — HEAD CONSTRUCTION: a single three-quarter portrait of a fully clothed adult woman, gently turned with fine blue curved centerline down the center of the visible turning face, and one eye-line wrapping around the round head, realistic face shape and properly aligned eyes.\nTop right — EXPRESSION: two comparable head and shoulder portraits of one woman seen from the same viewpoint, first neutral and second a natural subtle closed-mouth smile, readable lower eyelids and cheeks, not exaggerated, consistent face identity.\nBottom left — HAIR GROUPING: one three-quarter adult bust line-and-tone study with a dark wavy side-parted bob, locks organized into a few large distinct groups and three soft blue strokes following their root-to-tip growth direction, sparse interior strokes.\nBottom right — HAND AND SHOE CONSTRUCTION: clean study on cream background of one anatomically plausible relaxed adult hand with five fingers and one low flat lace-up shoe shown in three-quarter side view, neutral editorial drawing, fine pale blue palm block and toe wedge / heel plane guidelines, crisp clean comparison.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+    "items": [
+      {
+        "entry_id": "FDP017",
+        "label": "FDP017",
+        "name": "头部中线与眼线"
+      },
+      {
+        "entry_id": "FDP018",
+        "label": "FDP018",
+        "name": "自然浅笑的五官联动"
+      },
+      {
+        "entry_id": "FDP019",
+        "label": "FDP019",
+        "name": "头发的体积与发束"
+      },
+      {
+        "entry_id": "FDP020",
+        "label": "FDP020",
+        "name": "手掌体块与鞋楦"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-values-clothing",
+    "category": "figure_drawing_process",
+    "dimension": "明暗、边缘与衣褶",
+    "title": "女性人物绘画过程 · 明暗、边缘与衣褶",
+    "image": "images/sheet-fdp021-fdp024.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — THREE-VALUE GROUPING: head and upper body of adult woman in plain olive blouse drawn as just three large neutral gray tonal masses, a clear single top-left key light, a simple cast shadow from nose and chin, high readability, avoid tiny gradients.\nTop right — EDGES: more finished graphite portrait of the same adult woman and left-side light; sharp little nose cast shadow and collar overlap, soft cheek and jaw turning into surrounding value with no hard outline, dark bob.\nBottom left — TENSION AND COMPRESSION: two studies of the same opaque blouse sleeve, bent elbow with short compressed folds on inside and broader stretched side opposite, sleeve cuff and entire elbow visible; add three muted blue tension marks, no words.\nBottom right — DRAPE MATERIALS: side by side two hips-to-knee clothing illustrations on fully dressed adult woman consistent pose, one lightweight skirt with finer long hanging folds, the other heavy wool skirt with a few chunky structural folds, anchored at visible waistbands, same hue and lighting so silhouette and fold size carry the difference.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+    "items": [
+      {
+        "entry_id": "FDP021",
+        "label": "FDP021",
+        "name": "三值归纳与光向"
+      },
+      {
+        "entry_id": "FDP022",
+        "label": "FDP022",
+        "name": "明暗交界的软硬边"
+      },
+      {
+        "entry_id": "FDP023",
+        "label": "FDP023",
+        "name": "布料固定点与肘部褶皱"
+      },
+      {
+        "entry_id": "FDP024",
+        "label": "FDP024",
+        "name": "轻薄与厚重布料的垂坠"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-form-and-style",
+    "category": "figure_drawing_process",
+    "dimension": "局部结构、色彩与风格化",
+    "title": "女性人物绘画过程 · 局部结构、色彩与风格化",
+    "image": "images/sheet-fdp025-fdp028.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Produce an original square 2 by 2 figure-drawing educational plate with four independent equal-sized square panels, with a single straight light neutral border at x=50% and y=50% and no other panels. No lettering, typography, numbers, words, captions or flags. Keep safe margins. Ivory paper with refined graphite, ink, muted sage and slate analogous to a scholarly figure drawing book. Opaque ordinary clothes only. Recurring subject is a dark wavy-bob adult woman in her 30s, white crew-neck blouse, slate trousers and flat shoes; natural, credible adult anatomy and restrained posture. Top left: compare two three-quarter and profile chest-height framed upper-body views of the same clothed woman. They are straightforward tailoring studies in a modest opaque crew-neck shirt, arms relaxed, subtle blue contour guides wrapping the entire ribcage under the clothing. Show the front of the shirt wrapping over its supporting ribcage volume in each view, with soft transitions and no exaggerated curves. The shirt in profile follows the torso and hangs freely; keep neckline high. Show head and shoulders too. Top right: the same clothed woman from waist up raising one arm overhead, including fingers and elbow; use two faint blue guide marks joining the shoulder to the raised arm and marking the rib-cage direction, show the shirt lifted very subtly at that side. Bottom left: two separate natural head-and-shoulder portrait color studies of one woman and same expression, beside each other. One has a muted cool gray-green fill in the shadows and warm light, one is a simplified neutral grayscale version with the same shadow shape and value pattern. Bottom right: two complete full-body drawings of the same adult woman with feet in frame, in exactly the same grounded casual one-leg weighted pose and same opaque clothes, same eyeline and same modest figure. Left figure is an observational pencil study. Right is gentle hand-drawn anime stylization with a slightly larger head and simplified folds and facial features; retain the readable support foot and comparable screen-height, without unusually long legs. No background scene or erotic posing. Independent panels, coherent editorial figure drawing, exactly four quadrants.",
+    "items": [
+      {
+        "entry_id": "FDP025",
+        "label": "FDP025",
+        "name": "胸廓转向与胸前衣料"
+      },
+      {
+        "entry_id": "FDP026",
+        "label": "FDP026",
+        "name": "抬臂时的肩带与上衣"
+      },
+      {
+        "entry_id": "FDP027",
+        "label": "FDP027",
+        "name": "用灰度核对色块"
+      },
+      {
+        "entry_id": "FDP028",
+        "label": "FDP028",
+        "name": "同一姿势的写生与动漫化"
+      }
+    ]
+  },
+  {
+    "id": "figure-drawing-practice",
+    "category": "figure_drawing_process",
+    "dimension": "同一人物四步练习",
+    "title": "女性人物绘画过程 · 同一人物四步练习",
+    "image": "images/sheet-fdp029-fdp032.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "row_boundaries": [
+      0,
+      627,
+      1254
+    ],
+    "origin": "原创人物绘画练习示意 · AI 配图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-30",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — STEP ONE GESTURE: one adult woman in full-body standing pose, weight on her straight left leg, other foot relaxed and bent, holding a small closed book at waist with left hand, chest height camera, head looking to her right; loose pencil silhouette, one muted red line of action, simplified marks and floor.\nTop right — STEP TWO CONSTRUCTION: match exactly the adult woman, same pose, silhouette, frame scale, book and orientation as top-left; add light blue ribcage and pelvic blocks, shoulder/knee locations and a suggestion of how the hand contacts the book, underdrawing with lightly visible gesture.\nBottom left — STEP THREE CLEAN LINE: match exactly the pose, framing, book, woman, and orientation of the top two panels, add measured ink drawing, opaque muted green casual jacket, light crew-neck shirt, charcoal straight trousers and simple shoes; consistent edge hierarchy and convincing folds. Keep this panel primarily black line art with only very pale flat color tints.\nBottom right — STEP FOUR FINISH: exactly the same woman with same pose, anatomy, book and outfit as bottom-left, finished restrained color and clear light from upper viewer left, simplified clusters of lights and shadows, cast floor shadow and a few soft edges. One full figure and small book only.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+    "items": [
+      {
+        "entry_id": "FDP029",
+        "label": "FDP029",
+        "name": "同一人物 1 · 动态草图"
+      },
+      {
+        "entry_id": "FDP030",
+        "label": "FDP030",
+        "name": "同一人物 2 · 体块打形"
+      },
+      {
+        "entry_id": "FDP031",
+        "label": "FDP031",
+        "name": "同一人物 3 · 清线与衣褶"
+      },
+      {
+        "entry_id": "FDP032",
+        "label": "FDP032",
+        "name": "同一人物 4 · 明暗与上色"
+      }
+    ]
+  },
+  {
     "id": "medial-foot-arch-heights",
     "category": "feet",
     "dimension": "足弓高度",
@@ -56741,6 +57459,7 @@
       627
     ],
     "origin": "AI 生成的原创足弓高度对照图",
+    "original_generation_prompt": "Use case: scientific-educational. Create an original square 2 by 2 character-design reference sheet showing only the MEDIAL (big-toe-side) profile of the human foot under normal weight-bearing, for four visible longitudinal arch heights. Attached original atlas detail is for style and side-view framing only. Exactly two equal columns, two equal rows, straight fine gray dividers at x=50%, y=50%; warm ivory paper. In EVERY panel use the same adult female foot proportions, skin, scale, lighting, heel-and-ball baseline and lateral position, cropped shin to full foot. Toes point to the LEFT, heel to RIGHT, low front ball and heel in physical contact with the same thin horizontal gray floor line in each cell. Show the arch as the ivory gap between the floor line and the inner underside of the foot, around the CENTER BETWEEN heel and forefoot; shadows must not fill the gap. Do not vary toe length, ankle angle, foot length, stance, toe direction, heel lift or dorsum height as a substitute for arch. The toes rest naturally; the silhouette is a true medial side view rather than an overhead view. TOP LEFT 'FT052': flat foot silhouette, middle underside nearly flush with the floor, only a tiny curvature, no arch-shaped opening. TOP RIGHT 'FT012': low arch, a shallow but visible small air gap under the medial midfoot, clearly larger than top left. BOTTOM LEFT 'FT053': middle arch, a moderate curved air gap, clearly more than top right, less than high. BOTTOM RIGHT 'FT011': high arch, clearly taller and wider smoothly curved hollow underneath the inner midfoot, still heel and ball and toes planted, not exaggerated and no bent or clawed toes. Specify approximate arch openings only for the drawing guide: flat about 0–0.5%, low 2–3%, medium 5–6%, high 9–11% of drawn foot length; do not print numbers or dimensions. Panel composition should hold all toe tips and heel completely with at least 7% margins (horizontally), lower shin can leave image at upper edge. Render as calm, non-clinical, clear fine-line and soft warm cel shading, like the existing atlas. Print ONLY the exact small upper-left IDs FT052, FT012, FT053, FT011 (top-to-bottom reading order). No headings, no labels, arrows, logos, watermark, diagnosis, deformity or props.",
     "prompt": "Kept the full top row, x=0, y=0, width=1254, height=627, from the original project-owned generated sheet. The flat and low arch panels remain pixel-identical; the bottom row is omitted.",
     "qa_status": "visually_reviewed",
     "items": [
@@ -57088,6 +57807,892 @@
         "entry_id": "FW134",
         "label": "FW134",
         "name": "分节机械支架长靴"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-east-asia",
+    "category": "regional_portraits",
+    "title": "东亚日常人物",
+    "image": "images/sheet-gr001-gr004-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR001 — 25-year-old, blunt black bob, gently tapered chin, warm fair complexion, white Oxford blouse and deep navy trousers, dappled plane-tree street with subtle brick shikumen frames, holding a paper notebook.\nTOP RIGHT GR002 — 24-year-old librarian, narrow dark eyes, low side-parted ponytail, silver-gray cardigan and dark midi skirt, modern Seoul community library window and city blocks.\nBOTTOM LEFT GR003 — 26-year-old bookseller, rounded cheeks and shoulder-length black hair, moss green short jacket and cream trousers, quiet Kyoto lane with wet pavers and understated wooden storefront.\nBOTTOM RIGHT GR004 — 23-year-old Guangzhou resident, warm medium skin, oval face, short soft natural waves, breathable terracotta linen blouse, lightweight trousers, canvas market bag, shaded Lingnan qilou arcade.",
+    "items": [
+      {
+        "entry_id": "GR001",
+        "label": "GR001",
+        "name": "中国·街区通勤"
+      },
+      {
+        "entry_id": "GR002",
+        "label": "GR002",
+        "name": "韩国"
+      },
+      {
+        "entry_id": "GR003",
+        "label": "GR003",
+        "name": "日本"
+      },
+      {
+        "entry_id": "GR004",
+        "label": "GR004",
+        "name": "中国·市集日常"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-south-southeast-asia",
+    "category": "regional_portraits",
+    "title": "南亚与东南亚",
+    "image": "images/sheet-gr005-gr008-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR005 — 25-year-old warm golden medium skin, soft cheeks, sleek dark hair in a low bun, light teal cotton jacket and practical pants on a tree-lined lakeside path in Hanoi at morning.\nTOP RIGHT GR006 — 28-year-old community craft instructor, warm medium brown complexion, round friendly face, plain dusty sage hijab and modest ivory long-sleeve top over a muted brown Javanese everyday batik skirt, open-air neighborhood workshop patio.\nBOTTOM LEFT GR007 — 25-year-old Kochi resident, deep warm brown skin, low tied dark curls, long indigo everyday cotton kurta and light gray dupatta draped loosely, ferry harbor rail, soft coast light.\nBOTTOM RIGHT GR008 — 24-year-old commuter from Kathmandu Valley, medium olive-brown complexion, strong jaw, loosely tied dark hair, burgundy sweater and gray commuter jacket in a lived-in Kathmandu brick lane.",
+    "items": [
+      {
+        "entry_id": "GR005",
+        "label": "GR005",
+        "name": "越南"
+      },
+      {
+        "entry_id": "GR006",
+        "label": "GR006",
+        "name": "印度尼西亚"
+      },
+      {
+        "entry_id": "GR007",
+        "label": "GR007",
+        "name": "印度"
+      },
+      {
+        "entry_id": "GR008",
+        "label": "GR008",
+        "name": "尼泊尔"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-asian-highlands-steppe-gulf",
+    "category": "regional_portraits",
+    "title": "亚洲高原、草原与海湾",
+    "image": "images/sheet-gr009-gr012-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR009 — 25-year-old Tibetan local, warm sun-touched medium brown skin, defined cheekbones, dark neatly braided hair, brick-red windbreaker and simple trousers, modest ordinary Lhasa outskirts with high plateau hills.\nTOP RIGHT GR010 — 26-year-old Mongolian woman, medium tan skin, thick dark hair, straight brows and a broad soft face, dark modern wool coat with blue knitted scarf, bus stop at the hilly edge of Ulaanbaatar.\nBOTTOM LEFT GR011 — 28-year-old Kazakh woman engineer in Almaty, almond shaped eyes, shoulder length dark chestnut hair and warm beige complexion, dusty-blue shirt under light brown jacket, leafy street with soft distant mountains.\nBOTTOM RIGHT GR012 — 26-year-old Omani architect with warm olive-brown skin, longer face, soft blue-gray hijab and a light sand-colored ankle-length contemporary modest coat, limestone Muscat street with a soft glimpse of the arid hills.",
+    "items": [
+      {
+        "entry_id": "GR009",
+        "label": "GR009",
+        "name": "中国·青藏高原"
+      },
+      {
+        "entry_id": "GR010",
+        "label": "GR010",
+        "name": "蒙古国"
+      },
+      {
+        "entry_id": "GR011",
+        "label": "GR011",
+        "name": "哈萨克斯坦"
+      },
+      {
+        "entry_id": "GR012",
+        "label": "GR012",
+        "name": "阿曼"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-north-west-central-africa",
+    "category": "regional_portraits",
+    "title": "北非、西非与中非",
+    "image": "images/sheet-gr013-gr016-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR013 — 28-year-old Amazigh community worker in a Moroccan High Atlas village with olive-brown skin, warm attentive eyes, curly hair partly tucked in a plain maroon wool scarf, dark substantial knit, terraced hillside buildings.\nTOP RIGHT GR014 — 25-year-old woman in Alexandria walking along the urban Mediterranean waterfront, olive warm skin, chin-length dark loose curls with a slightly aquiline profile, loose maritime blue button-down shirt and white cotton trousers, city waterfront rail.\nBOTTOM LEFT GR015 — 24-year-old Senegalese shop owner in Dakar, dark brown complexion, short neat natural twists, mustard cotton shirt and olive dark trousers on a shaded coastal neighborhood market lane without signage.\nBOTTOM RIGHT GR016 — 26-year-old Congolese graphic designer, long face and dark umber skin, high braided bun, plain cobalt unstructured blazer over pale shirt, Kinshasa riverside promenade with ordinary city life blurred.",
+    "items": [
+      {
+        "entry_id": "GR013",
+        "label": "GR013",
+        "name": "摩洛哥·阿马齐格"
+      },
+      {
+        "entry_id": "GR014",
+        "label": "GR014",
+        "name": "埃及"
+      },
+      {
+        "entry_id": "GR015",
+        "label": "GR015",
+        "name": "塞内加尔"
+      },
+      {
+        "entry_id": "GR016",
+        "label": "GR016",
+        "name": "刚果民主共和国"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-east-southern-africa",
+    "category": "regional_portraits",
+    "title": "东非、印度洋与南部非洲",
+    "image": "images/sheet-gr017-gr020-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR017 — 27-year-old Ethiopian woman running a neighborhood coffee shop, medium mahogany skin, fine tight curls, oval face and gentle smile, off-white woven wrap and muted green shirt, Addis hillside shop street.\nTOP RIGHT GR018 — 25-year-old Kenyan Swahili editor with deep brown skin, strong rounded cheekbones, plain light coral headscarf and airy dark ocean-blue long tunic, coastal Mombasa courtyard with pale textured wall.\nBOTTOM LEFT GR019 — 28-year-old Malagasy photographer, warm golden brown skin, short wavy bob and rounded jaw, ochre fine-knit cardigan over slate shirt, public stair street overlooking the tiled roofs of Antananarivo.\nBOTTOM RIGHT GR020 — 25-year-old fictional Cape Town illustrator from the city's mixed communities, medium-deep neutral brown skin, full natural curls, lightly freckled cheek, ivory canvas work jacket over muted coral, neighborhood street with Table Mountain out of focus.",
+    "items": [
+      {
+        "entry_id": "GR017",
+        "label": "GR017",
+        "name": "埃塞俄比亚"
+      },
+      {
+        "entry_id": "GR018",
+        "label": "GR018",
+        "name": "肯尼亚·斯瓦希里海岸"
+      },
+      {
+        "entry_id": "GR019",
+        "label": "GR019",
+        "name": "马达加斯加"
+      },
+      {
+        "entry_id": "GR020",
+        "label": "GR020",
+        "name": "南非"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-northern-atlantic-europe",
+    "category": "regional_portraits",
+    "title": "北欧、北大西洋与波罗的海",
+    "image": "images/sheet-gr021-gr024-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR021 — 27-year-old Sámi library worker living around Inari in Northern Sápmi, lightly freckled warm fair skin, light brown shoulder-length hair, understated modern slate-blue weather jacket and chunky gray sweater beside birches and a northern lake; no ceremonial dress or sacred markings.\nTOP RIGHT GR022 — 25-year-old Icelandic harbor-district designer, fair pink-toned skin, short dark-blond hair and long face, chunky cream knit under a rust shell jacket, soft Reykjavík coastal architecture and overcast sky.\nBOTTOM LEFT GR023 — 26-year-old woman bookseller in Galway, fair skin with scattered light freckles, deep auburn curls, soft candid smile, moss raincoat and a pleated skirt in a windy harbor lane.\nBOTTOM RIGHT GR024 — 26-year-old Latvian architect, fair beige skin, ash brown shoulder-length straight hair, straight jaw, light camel tailored coat and cream textured knit, textured townhouses in Riga.",
+    "items": [
+      {
+        "entry_id": "GR021",
+        "label": "GR021",
+        "name": "北欧·萨米"
+      },
+      {
+        "entry_id": "GR022",
+        "label": "GR022",
+        "name": "冰岛"
+      },
+      {
+        "entry_id": "GR023",
+        "label": "GR023",
+        "name": "爱尔兰"
+      },
+      {
+        "entry_id": "GR024",
+        "label": "GR024",
+        "name": "拉脱维亚"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-southern-eastern-europe",
+    "category": "regional_portraits",
+    "title": "伊比利亚、亚速尔、巴尔干与喀尔巴阡",
+    "image": "images/sheet-gr025-gr028-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR025 — 25-year-old Andalusian translator, warm olive complexion and short dark curls, strong nose and gentle brows, deep red loose blouse and beige trousers on a sunlit whitewashed Granada lane.\nTOP RIGHT GR026 — 28-year-old Azorean flower shop owner, warm neutral beige skin, chestnut ponytail, casual denim overshirt, flower bucket behind her, Ponta Delgada volcanic black stone and white architectural trim.\nBOTTOM LEFT GR027 — 27-year-old Bosnian documentary worker, medium light olive skin, side parted dark hair, clear full brows, current olive utility jacket and soft ivory scarf, contemporary Sarajevo cafe street with hillside neighborhoods.\nBOTTOM RIGHT GR028 — 28-year-old Romanian horticulturist, light skin, ash brown short hair, chestnut wool sweater and practical dark work jacket, Brașov foothill urban greenhouse deck with wooded hillside.",
+    "items": [
+      {
+        "entry_id": "GR025",
+        "label": "GR025",
+        "name": "西班牙"
+      },
+      {
+        "entry_id": "GR026",
+        "label": "GR026",
+        "name": "葡萄牙·亚速尔群岛"
+      },
+      {
+        "entry_id": "GR027",
+        "label": "GR027",
+        "name": "波斯尼亚和黑塞哥维那"
+      },
+      {
+        "entry_id": "GR028",
+        "label": "GR028",
+        "name": "罗马尼亚"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-north-america-caribbean",
+    "category": "regional_portraits",
+    "title": "北美及加勒比",
+    "image": "images/sheet-gr029-gr032-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR029 — 26-year-old Inuit community radio producer in Iqaluit, warm brown skin, straight black hair and soft face outline, plum contemporary parka over light zip vest, ordinary colorful stilted buildings and coast in soft Arctic daylight; no invented ceremonial markings.\nTOP RIGHT GR030 — 25-year-old Vancouver transit commuter from a mixed-family background, medium beige skin with freckles and dark curly crop, bright wheat-yellow waterproof jacket and charcoal pants, wet modern streets and evergreens.\nBOTTOM LEFT GR031 — 28-year-old Zapotec ceramic-arts teacher in Oaxaca Valley, deep brown skin, black braids pinned up naturally, cotton ivory blouse beneath olive work apron, a few unfired pots blurred on ordinary courtyard worktable, no sacred garments.\nBOTTOM RIGHT GR032 — 24-year-old Jamaican woman working in a community arts space, deep warm brown skin, fine natural locs around shoulder length, light mint cotton overshirt and dark trousers, ordinary Kingston block with soft tropical shade.",
+    "items": [
+      {
+        "entry_id": "GR029",
+        "label": "GR029",
+        "name": "加拿大·北极因纽特"
+      },
+      {
+        "entry_id": "GR030",
+        "label": "GR030",
+        "name": "加拿大"
+      },
+      {
+        "entry_id": "GR031",
+        "label": "GR031",
+        "name": "墨西哥·萨波特克"
+      },
+      {
+        "entry_id": "GR032",
+        "label": "GR032",
+        "name": "牙买加"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-south-america",
+    "category": "regional_portraits",
+    "title": "高原、河流与南美沿海",
+    "image": "images/sheet-gr033-gr036-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR033 — 26-year-old Quechua woman in Cusco who teaches at an adult education center, warm copper-brown complexion, thick long dark braids, deep green everyday jacket and plain red-brown woven shawl, stone lane in Cusco and muted highland light, no ceremonial styling.\nTOP RIGHT GR034 — 25-year-old resident of Manaus with medium brown skin and lifted dark natural curls, relaxed attentive expression, light blue cotton work shirt, practical dark trousers beside an Amazon river city ferry jetty, lush greenery across the water.\nBOTTOM LEFT GR035 — 24-year-old Afro-Brazilian camera assistant in Salvador, deep brown skin, short springy natural curls, lively face and rust-orange linen shirt with crisp collar, lived-in Salvador coastal street and gently warm light.\nBOTTOM RIGHT GR036 — 28-year-old Chilean weather observer, cool medium olive complexion, shoulder-length chestnut hair, dense blue-gray windproof jacket, outdoor Punta Arenas harbor with flat overcast southern light.",
+    "items": [
+      {
+        "entry_id": "GR033",
+        "label": "GR033",
+        "name": "秘鲁·安第斯克丘亚"
+      },
+      {
+        "entry_id": "GR034",
+        "label": "GR034",
+        "name": "巴西·亚马孙河流域"
+      },
+      {
+        "entry_id": "GR035",
+        "label": "GR035",
+        "name": "巴西·东北沿海"
+      },
+      {
+        "entry_id": "GR036",
+        "label": "GR036",
+        "name": "智利·巴塔哥尼亚"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-oceania",
+    "category": "regional_portraits",
+    "title": "澳大利亚北部与太平洋岛屿",
+    "image": "images/sheet-gr037-gr040-v2.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR037 — 27-year-old Torres Strait Islander woman who works in marine conservation on Waiben/Thursday Island, deep brown skin, short natural curls, contemporary indigo cotton field shirt and canvas pants, ordinary jetty and turquoise water behind; no sacred or fabricated markings.\nTOP RIGHT GR038 — 25-year-old Māori woman librarian from Wellington with warm brown skin and shoulder-length thick dark hair, deep teal contemporary windcoat, soft hill-city harbor light; no moko, sacred imagery or ornamental costume.\nBOTTOM LEFT GR039 — 24-year-old iTaukei Fijian interior designer in Suva, deep warm brown skin, dark natural coils gathered up, loose white cotton blouse and grass-green cloth skirt, modern Suva street in lush wet tropical light.\nBOTTOM RIGHT GR040 — 26-year-old Samoan community garden volunteer, dark golden-brown skin, thick black waves, cheerful warm expression, lightweight everyday floral print blouse and a simple dark skirt, ordinary village garden path outside Apia without ceremonial garments.",
+    "items": [
+      {
+        "entry_id": "GR037",
+        "label": "GR037",
+        "name": "澳大利亚·托雷斯海峡岛民"
+      },
+      {
+        "entry_id": "GR038",
+        "label": "GR038",
+        "name": "新西兰·毛利"
+      },
+      {
+        "entry_id": "GR039",
+        "label": "GR039",
+        "name": "斐济"
+      },
+      {
+        "entry_id": "GR040",
+        "label": "GR040",
+        "name": "萨摩亚"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-north-america-extensions",
+    "category": "regional_portraits",
+    "title": "北美、中美与加勒比日常人物",
+    "image": "images/sheet-gr041-gr044.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR041 — 24-year-old Black American neighborhood bookstore assistant, dark brown complexion, natural springy curls gathered loosely, fine freckles, denim overshirt and dark trousers, returning a book beside an ordinary brick-front bookstore in an urban neighborhood.\nTOP RIGHT GR042 — 26-year-old Mexican American day hiker, medium tan complexion, dark ponytail, sage windbreaker over white crew neck shirt and brown hiking trousers, quiet foothill overlook with a water bottle resting on the railing, relaxed focused gaze.\nBOTTOM LEFT GR043 — 25-year-old Guatemalan stationery shop employee, medium warm tan skin, shoulder-length dark waves tucked behind an ear, navy cotton shirt and loose charcoal trousers, quiet brick and plaster storefront in a hilly neighborhood, serene neutral mouth.\nBOTTOM RIGHT GR044 — 24-year-old Cuban sound-editing student, light warm brown skin, short black curls, open muted coral linen overshirt over a plain ecru t-shirt with blue jeans, shaded pastel facade and simple balcony, a small candid smile.",
+    "items": [
+      {
+        "entry_id": "GR041",
+        "label": "GR041",
+        "name": "美国·社区日常"
+      },
+      {
+        "entry_id": "GR042",
+        "label": "GR042",
+        "name": "美国·户外休闲"
+      },
+      {
+        "entry_id": "GR043",
+        "label": "GR043",
+        "name": "危地马拉"
+      },
+      {
+        "entry_id": "GR044",
+        "label": "GR044",
+        "name": "古巴"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-asia-extensions",
+    "category": "regional_portraits",
+    "title": "亚洲日常人物补充",
+    "image": "images/sheet-gr045-gr048.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR045 — 23-year-old Thai florist assistant with warm light-brown complexion and tied-back dark hair, white cotton work shirt and subdued green apron, a partly shaded neighborhood plant shop with leaf silhouettes, relaxed natural eyes.\nTOP RIGHT GR046 — 26-year-old Filipino audio producer with warm medium brown skin, long wavy black hair tied low, sky blue chambray shirt and cream trousers, contemporary waterside market walk, at ease with a tiny genuine smile.\nBOTTOM LEFT GR047 — 25-year-old Pakistani architecture graduate, olive-brown skin, dark natural wavy hair, dusty lavender collarless everyday kurta with a pale loose shoulder scarf and cream trousers, brick shaded college courtyard, absorbed attentive gaze.\nBOTTOM RIGHT GR048 — 27-year-old Turkish ceramic studio worker, light olive skin, dark curly bob, sand work shirt and indigo canvas apron, shelf of unglazed pottery and soft courtyard light, down-to-earth relaxed posture.",
+    "items": [
+      {
+        "entry_id": "GR045",
+        "label": "GR045",
+        "name": "泰国"
+      },
+      {
+        "entry_id": "GR046",
+        "label": "GR046",
+        "name": "菲律宾"
+      },
+      {
+        "entry_id": "GR047",
+        "label": "GR047",
+        "name": "巴基斯坦"
+      },
+      {
+        "entry_id": "GR048",
+        "label": "GR048",
+        "name": "土耳其"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-africa-extensions",
+    "category": "regional_portraits",
+    "title": "非洲日常人物补充",
+    "image": "images/sheet-gr049-gr052.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR049 — 24-year-old Nigerian sound engineer, warm dark skin, neat short natural twists, indigo chore jacket over ivory tee and straight trousers, daytime outside a low-key rehearsal space, attentive expression.\nTOP RIGHT GR050 — 26-year-old Ghanaian graphic production assistant, deep brown skin and neat shoulder-length braids, muted indigo cotton blouse and light trousers, daylight at a small print shop with stacks of blank paper, slight quiet smile.\nBOTTOM LEFT GR051 — 25-year-old Tunisian bicycle commuter, medium olive complexion and dark wavy crop, loose pale-blue collared shirt and charcoal trousers, resting one hand on the handlebar with a sun-warmed stucco lane behind, neutral expression.\nBOTTOM RIGHT GR052 — 27-year-old Motswana horticulture assistant, deep warm brown skin and a natural coily puff, khaki utility overshirt and olive trousers, local garden nursery with pots under a shade canopy, relaxed eyes at the camera.",
+    "items": [
+      {
+        "entry_id": "GR049",
+        "label": "GR049",
+        "name": "尼日利亚"
+      },
+      {
+        "entry_id": "GR050",
+        "label": "GR050",
+        "name": "加纳"
+      },
+      {
+        "entry_id": "GR051",
+        "label": "GR051",
+        "name": "突尼斯"
+      },
+      {
+        "entry_id": "GR052",
+        "label": "GR052",
+        "name": "博茨瓦纳"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-europe-extensions",
+    "category": "regional_portraits",
+    "title": "欧洲日常人物补充",
+    "image": "images/sheet-gr053-gr056.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR053 — 25-year-old British South Asian postgraduate librarian, medium brown skin and dark wavy low ponytail, navy rainjacket over a fine striped knit, outside a local red-brick library in diffuse overcast daylight.\nTOP RIGHT GR054 — 24-year-old French textile restoration trainee, medium-light olive skin, dark brown loose bun, navy work apron over pale blue shirt, simple studio with textiles out of focus, natural attention just off camera.\nBOTTOM LEFT GR055 — 27-year-old German bicycle mechanic, fair freckled skin and short chestnut hair, dark green canvas work jacket over pale crewneck, open bicycle workshop with a wheel in the background, quietly focused.\nBOTTOM RIGHT GR056 — 26-year-old Italian architecture assistant with light tan skin and a black curly bob, sand linen jacket and black trousers, daylight along a stone arcade, a subtle smile and relaxed shoulders.",
+    "items": [
+      {
+        "entry_id": "GR053",
+        "label": "GR053",
+        "name": "英国"
+      },
+      {
+        "entry_id": "GR054",
+        "label": "GR054",
+        "name": "法国"
+      },
+      {
+        "entry_id": "GR055",
+        "label": "GR055",
+        "name": "德国"
+      },
+      {
+        "entry_id": "GR056",
+        "label": "GR056",
+        "name": "意大利"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-south-america-extensions",
+    "category": "regional_portraits",
+    "title": "南美日常人物补充",
+    "image": "images/sheet-gr057-gr060.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR057 — 24-year-old Argentinian instrument repair apprentice with light olive skin and chestnut wavy hair, faded charcoal shirt and sand trousers, workbench with a guitar blurred in background, relaxed thoughtful gaze.\nTOP RIGHT GR058 — 26-year-old Colombian landscape-design assistant with medium golden-brown skin and dark curls tied high, cream utility shirt and muted blue trousers, public garden path on a hillside, distinctly natural barely-there smile.\nBOTTOM LEFT GR059 — 25-year-old Ecuadorian neighborhood café worker with warm brown skin and a black low braid, russet knit cardigan over simple blue cotton top, a few everyday tables in a daylight courtyard, focused soft gaze.\nBOTTOM RIGHT GR060 — 27-year-old Uruguayan printmaking student, beige complexion and dark blond bob, navy loose canvas coat over a light gray round neckline, calm outdoor studio steps and a low cloud sky, quietly positive expression.",
+    "items": [
+      {
+        "entry_id": "GR057",
+        "label": "GR057",
+        "name": "阿根廷"
+      },
+      {
+        "entry_id": "GR058",
+        "label": "GR058",
+        "name": "哥伦比亚"
+      },
+      {
+        "entry_id": "GR059",
+        "label": "GR059",
+        "name": "厄瓜多尔"
+      },
+      {
+        "entry_id": "GR060",
+        "label": "GR060",
+        "name": "乌拉圭"
+      }
+    ]
+  },
+  {
+    "id": "regional-portraits-oceania-extensions",
+    "category": "regional_portraits",
+    "title": "澳大利亚与太平洋日常人物",
+    "image": "images/sheet-gr061-gr064.png",
+    "width": 1012,
+    "height": 1524,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      506,
+      1012
+    ],
+    "row_boundaries": [
+      0,
+      762,
+      1524
+    ],
+    "origin": "AI 生成的原创写实肖像",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR061 — 25-year-old Australian park worker, lightly freckled fair skin and dark auburn ponytail, muted olive field shirt and brown work trousers, sunny boardwalk through coastal scrub, easy natural pose.\nTOP RIGHT GR062 — 26-year-old Papua New Guinean community-library worker, deep brown skin and short natural tight coils, pale green cotton blouse and dark trousers, shaded veranda with shelves and plants beyond, expressive gentle eyes.\nBOTTOM LEFT GR063 — 24-year-old ni-Vanuatu market gardener with rich dark brown skin and short natural textured hair, simple raspberry cotton button-down and pale trousers, covered produce stall with leafy greens blurred, relaxed calm confidence.\nBOTTOM RIGHT GR064 — 27-year-old Palauan marine education worker with medium warm brown skin and shoulder-length dark hair tied back, faded teal long sleeves and gray utility trousers, casual harbor walkway with unobtrusive sea and neighboring boats, a natural glance to the side.",
+    "items": [
+      {
+        "entry_id": "GR061",
+        "label": "GR061",
+        "name": "澳大利亚"
+      },
+      {
+        "entry_id": "GR062",
+        "label": "GR062",
+        "name": "巴布亚新几内亚"
+      },
+      {
+        "entry_id": "GR063",
+        "label": "GR063",
+        "name": "瓦努阿图"
+      },
+      {
+        "entry_id": "GR064",
+        "label": "GR064",
+        "name": "帕劳"
+      }
+    ]
+  },
+  {
+    "id": "object-head-crt-pastel",
+    "category": "object_heads",
+    "dimension": "全身图例",
+    "title": "复古电视屏幕异头",
+    "image": "images/sheet-oh001.png",
+    "width": 380,
+    "height": 507,
+    "columns": 1,
+    "rows": 1,
+    "column_boundaries": [
+      0,
+      380
+    ],
+    "row_boundaries": [
+      0,
+      507
+    ],
+    "origin": "AI生成的原创全身角色造型图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: illustration-story. Produce an original clothing and character-design atlas sheet. EXACTLY four columns by two rows (eight independent portrait cells), landscape 3:2 canvas. One original fully clothed adult woman or feminine adult character, age 25+, per cell. Full head prop including tips, hair and all accessories through both shoes visible with breathing room. No body, tool, sleeve or object crosses the straight dark grid rules at precisely 1/4, 1/2, 3/4 width and 1/2 height. All eight panels use an even muted warm-white studio background and floor, clear silhouettes, clean modern Japanese anime character design, elegant fine linework and soft restrained cel shading, authentic fabric texture, believable proportions. Simple mostly front-facing three-quarter catalog poses. Each cell contains one figure only. No title, extra cells, insets, labels, letters, numbers or licensed characters.\nEvery inanimate object occupies the entire head position above the neck, visibly replaces the head silhouette. No human face, head or hair is visible behind the objects. Design each as a complete wearable convention disguise with neck mounting concealed by a high collar when useful; body remains normal human anatomy.\nTop row cell 1: cream retro CRT TV with curved square dark glass, two short antennae and electric-blue pixel smile; powder-blue and ivory ruffled knee-length sweet Lolita-inspired dress, large powder-blue bow and tiny beads, white socks and black Mary Janes.\nTop row cell 2: walnut arched mantel clock completely replacing the head, ivory round dial and dark clock hands, aged brass bezel and tiny hour marks with no readable text; tawny academic waistcoat, cream blouse, dark olive pleated below-knee skirt and oxford shoes.\nTop row cell 3: hexagonal vintage brass lantern as the whole head, glowing amber frosted glass, small loop above and kind contained light; midnight navy cape over a high-neck dark blue ankle-length skirt outfit, copper trim and lace-up boots.\nTop row cell 4: white elongated cylindrical outdoor CCTV camera head with a projecting rain hood and prominent dark front glass optic; sage gray practical utility jumpsuit with full long sleeves, light gray utility belt, black boots, and no weapons.\nBottom row cell 1: burgundy red tabletop rotary telephone as whole head, unmistakable horizontal handset across the very top and round dial on front with holes, short coiled cord neatly arranged on side, ivory collared blouse and plum 1960s-inspired below-knee A-line skirt.\nBottom row cell 2: round clear aquarium globe that is the whole head, subtle blue waterline and two stylized tiny ornamental fish shapes with blue aquarium plants, no human face visible through it; silver-blue knee-length raincoat, opaque light gray leggings and rubber boots.\nBottom row cell 3: compact vertical black traffic signal housing replacing the head, three symmetric stacked red amber and green circular lights with hoods; charcoal rain shell and cargo trousers with narrow fluorescent yellow reflective accents and boots.\nBottom row cell 4: oversize pale blush double camellia bloom literally replacing head, layered petals with no facial markings and dark green sepals at neck; moss green long-sleeve belted tea dress and cream flats.",
+    "items": [
+      {
+        "entry_id": "OH001",
+        "label": "OH001",
+        "name": "电视屏幕异头"
+      }
+    ]
+  },
+  {
+    "id": "object-head-screen-ai-variants",
+    "category": "object_heads",
+    "dimension": "全身图例",
+    "title": "桌面显示器电脑助手 · 全身图例",
+    "image": "images/sheet-oh003.png",
+    "width": 508,
+    "height": 739,
+    "columns": 1,
+    "rows": 1,
+    "column_boundaries": [
+      0,
+      508
+    ],
+    "row_boundaries": [
+      0,
+      739
+    ],
+    "origin": "AI生成的原创全身角色造型图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Design a portrait-format 2x2 contact sheet of four new, clearly distinct ORIGINAL female object-head costumes. Four equal cells, straight divider centered, every panel independent. Contemporary Japanese anime illustration, crisp linework, controlled colored shadows and clean neutral warm gray studio backgrounds. All four adults are fully clothed and standing head to shoes, camera at a neutral height and generous margin within each frame. These are four wearable costumes, with screen appliances mounted where the head would otherwise be. No visible human face beneath shells. Top left: lead singer of an original Japanese electro-rock band, compact pill-shaped wide LED visor with a vivid mint mouth waveform and white eyes perfectly legible on the glass, wireless mic on stand held in one hand in front of torso, black and amethyst cropped leather-look jacket over an opaque black shirt, black tapered stage trousers, bright mint piping, chunky boots. Top right: friendly desktop computer assistant, an actual tall off-white early-1990s computer monitor with teal simple geometric dot eyes and slight smile, mint tunic with square pocket, graphite skirt to knee, opaque gray tights and simple shoes, small handheld terminal. Bottom left: industrial AI operator, original deep-blue and graphite stacked asymmetrical cubic head shell with one amber camera iris, head supported by a compact structural collar, broad utility shoulders, teal matte one-piece work suit, practical boots, small chest cable hardware, no white oval faceplate, no game motifs. Bottom right: museum guide robot with two independently mounted vertical LCD panels angled slightly inward, one showing blue round eyes and the other violet wayfinding arrows, rust-red knee-length structured vest over slate top and pants, dark ankle boots, small guide tablet. The visual emphasis is the distinct silhouettes and what each screen communicates. No typography, no background objects, no brand marks, no names, no copied characters.",
+    "items": [
+      {
+        "entry_id": "OH003",
+        "label": "OH003",
+        "name": "桌面显示器电脑助手"
+      }
+    ],
+    "qa_date": "2026-11-30",
+    "qa_notes": "The single retained OH003 cell was extracted at its existing atlas boundaries and checked for identical pixels."
+  },
+  {
+    "id": "animegao-full-costume-designs",
+    "category": "cosplay_animegao",
+    "dimension": "全身图例",
+    "title": "动漫脸头套Cosplay · 全身图例",
+    "image": "images/sheet-kig001-kig008.png",
+    "width": 1512,
+    "height": 1012,
+    "columns": 4,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      378,
+      756,
+      1134,
+      1512
+    ],
+    "row_boundaries": [
+      0,
+      505,
+      1012
+    ],
+    "origin": "AI生成的原创全身角色造型图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: precise-object-edit. Image 1 is the original eight-panel costume art to refine. Retain the four-column, two-row grid, off-white background, drawing style, eight full-body poses and all outfits (with one exception in the bottom-left). Draw a separable animegao hard full-head costume in every cell so that these read as adult cosplayers in wearable headpieces, not unmasked fantasy people. Subtle but legible physical clues: a visible pale molded-shell edge at the lower jaw and along side near wig, a small realistic dark shadow between shell chin and matching fabric neck liner, glassy printed eyes and painted mouth, wig fully over temple perimeter, adult body proportions. Keep face designs individually expressive. Fix the bottom-left mint cyber idol to an ORIGINAL asymmetrical short bob wig in subdued mint green with a dark cool-blue underlayer, silver over-ear headset with one square earcup and violet edge, roomy silver-white bomber jacket over a lavender graphic-free shirt, opaque charcoal balloon trousers with a single mint stripe, cobalt sneakers; NO twin ponytails, short skirt, necktie or franchise likeness. Keep the other seven props and costume color designs. Full head including accessories and all feet within each panel. All stylized adult cosplayers are 25+. No logos, text or labels.",
+    "items": [
+      {
+        "entry_id": "KIG001",
+        "label": "KIG001",
+        "name": "白金魔法少女动漫脸头套"
+      },
+      {
+        "entry_id": "KIG002",
+        "label": "KIG002",
+        "name": "蓝白海洋女仆动漫脸头套"
+      },
+      {
+        "entry_id": "KIG003",
+        "label": "KIG003",
+        "name": "蜜桃咖啡店动漫脸头套"
+      },
+      {
+        "entry_id": "KIG004",
+        "label": "KIG004",
+        "name": "黑红哥特人偶动漫脸头套"
+      },
+      {
+        "entry_id": "KIG005",
+        "label": "KIG005",
+        "name": "薄荷电子偶像动漫脸头套"
+      },
+      {
+        "entry_id": "KIG006",
+        "label": "KIG006",
+        "name": "林间兔耳动漫脸头套"
+      },
+      {
+        "entry_id": "KIG007",
+        "label": "KIG007",
+        "name": "双色小丑动漫脸头套"
+      },
+      {
+        "entry_id": "KIG008",
+        "label": "KIG008",
+        "name": "灯祭浴衣动漫脸头套"
       }
     ]
   },
@@ -58164,6 +59769,198 @@
         "entry_id": "FS286",
         "label": "FS286",
         "name": "菱格拼摆马戏洛丽塔装"
+      }
+    ]
+  },
+  {
+    "id": "mecha-android-frames",
+    "category": "mecha_girls",
+    "dimension": "仿生与机器人机体",
+    "title": "机娘 · 仿生与机器人机体",
+    "image": "images/sheet-jn001-jn004.png",
+    "width": 1016,
+    "height": 1526,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      508,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      763,
+      1526
+    ],
+    "origin": "AI生成的原创赛璐璐设定图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN001: Short ash-black hair, softly human adult face, integrated opaque porcelain-white satin shell from shoulders to boots, fine graphite seams, soft black articulated elbow and knee collars, muted teal indicators, graceful clean narrow outline.\nTop right JN002: Warm brown human-like adult face, close curly dark haircut, orange replaceable shell panels at shoulders and hips over an opaque chest chassis, open frame windows at forearms and shins, thin rods inside mechanical chassis, practical maintenance stance.\nBottom left JN003: Friendly feminine robot with a rounded cream and mint enclosed head, dark rounded rectangular digital face screen with two uncomplicated expressive lights, softly bulbous shoulders and calf shells, tactile rubber joint rings, opaque service uniform chassis.\nBottom right JN004: Muted indigo and sand adult feminine industrial android, three-quarter rear stance with a little visible profile, large pale rectangular modular pack sitting on a vertical rail, two shoulder mounts visible and clear silhouette, sturdy mechanical legs and flat working soles.",
+    "items": [
+      {
+        "entry_id": "JN001",
+        "label": "JN001",
+        "name": "瓷白外壳仿生机娘"
+      },
+      {
+        "entry_id": "JN002",
+        "label": "JN002",
+        "name": "外露骨架维修机娘"
+      },
+      {
+        "entry_id": "JN003",
+        "label": "JN003",
+        "name": "圆头服务机娘"
+      },
+      {
+        "entry_id": "JN004",
+        "label": "JN004",
+        "name": "可换背舱作业机娘"
+      }
+    ]
+  },
+  {
+    "id": "mecha-wearable-armor",
+    "category": "mecha_girls",
+    "dimension": "穿戴式装甲",
+    "title": "机娘 · 穿戴式装甲",
+    "image": "images/sheet-jn005-jn008.png",
+    "width": 1016,
+    "height": 1526,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      508,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      763,
+      1526
+    ],
+    "origin": "AI生成的原创赛璐璐设定图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN005: Adult woman with short auburn hair wearing a fully opaque matte charcoal mobility jumpsuit, narrow bone-white external hip-to-boot rails on both sides, round knee hinges, no bulky trunk armor; slim athletic silhouette.\nTop right JN006: A tall adult female rescue technician with visible face in an open protective helmet, bulky bright yellow and gray protective shells, boxy shoulders, sizable shin blocks, heavy wide flat boots; practical load handling visual design, hands relaxed and empty.\nBottom left JN007: Fully covered navy-and-white expedition armor on an adult woman, oversized clear oval visor showing her face, a pressure collar and ribbed seals at elbows and boots, compact back pod. Distinct rounded silhouette with a cool blue glass reflection.\nBottom right JN008: Copper-red adult feminine wearable shell over a complete gray undersuit, two large layered shoulder plates visibly open sideways around blue-gray hinges and frame mounts, slim fitted opaque forearm and leg guards, a dramatic but practical open silhouette.",
+    "items": [
+      {
+        "entry_id": "JN005",
+        "label": "JN005",
+        "name": "轻型步行外骨骼机娘"
+      },
+      {
+        "entry_id": "JN006",
+        "label": "JN006",
+        "name": "重型救援装甲机娘"
+      },
+      {
+        "entry_id": "JN007",
+        "label": "JN007",
+        "name": "密闭勘探装甲机娘"
+      },
+      {
+        "entry_id": "JN008",
+        "label": "JN008",
+        "name": "展开式肩背装甲机娘"
+      }
+    ]
+  },
+  {
+    "id": "mecha-vehicle-anthros",
+    "category": "mecha_girls",
+    "dimension": "载具与设施拟人",
+    "title": "机娘 · 载具与设施拟人",
+    "image": "images/sheet-jn009-jn012.png",
+    "width": 1016,
+    "height": 1526,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      508,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      763,
+      1526
+    ],
+    "origin": "AI生成的原创赛璐璐设定图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN009: Young adult female aircraft personification with human face and short side-swept black hair, opaque ivory and graphite flight suit, unmistakable small swept wings on back in paired structural brackets, short purely fictional rear calf nozzle shapes, wings completely within panel.\nTop right JN010: Adult female maritime equipment personification, sea-blue and cool white opaque sealed body outfit with orange trim, paired long streamlined blue-white float pods mounted on outer hips projecting rearward, small protective clear collar, slim and low silhouette; open empty hands.\nBottom left JN011: Adult mechanical engineering woman, olive and orange upper chassis with upright humanoid torso and hands, two substantial individually separated tracked boots under stout short shin shells, visible side treads and believable stance, no additional vehicle silhouette or armaments.\nBottom right JN012: Adult female communications-satellite personification, layered silver-white opaque body shell, paired clearly rectangular midnight-blue grid solar wings on small articulated supports separate from the hands, restrained slim antenna pair. All rectangular panel corners visible.",
+    "items": [
+      {
+        "entry_id": "JN009",
+        "label": "JN009",
+        "name": "喷气翼机娘"
+      },
+      {
+        "entry_id": "JN010",
+        "label": "JN010",
+        "name": "双浮筒海巡机娘"
+      },
+      {
+        "entry_id": "JN011",
+        "label": "JN011",
+        "name": "履带工程机娘"
+      },
+      {
+        "entry_id": "JN012",
+        "label": "JN012",
+        "name": "卫星阵列机娘"
+      }
+    ]
+  },
+  {
+    "id": "mecha-retro-and-forms",
+    "category": "mecha_girls",
+    "dimension": "复古与异形机构",
+    "title": "机娘 · 复古与异形机构",
+    "image": "images/sheet-jn013-jn016.png",
+    "width": 1016,
+    "height": 1526,
+    "columns": 2,
+    "rows": 2,
+    "column_boundaries": [
+      0,
+      508,
+      1016
+    ],
+    "row_boundaries": [
+      0,
+      763,
+      1526
+    ],
+    "origin": "AI生成的原创赛璐璐设定图",
+    "generation_tool": "built-in image_gen",
+    "generated_on": "2026-11-29",
+    "qa_status": "visually_reviewed",
+    "prompt": "Use case: stylized-concept. Produce one original collectible female mecha character design contact sheet, portrait canvas exactly 1024 × 1536. Exactly FOUR equal rectangular cells in a 2 columns by 2 rows grid; straight thin pale-gray separators at x=512 and y=768; no title, no gutters. Every cell contains a different fictional adult feminine machine-inspired character in full-body view on a consistent warm off-white palette with a light floor shadow. Draw polished anime/game preproduction reference art, precise fine ink contour, clear 2D cel shading, material distinction on ceramic/metal/rubber/glass, practical confident silhouettes. Render enough space around each distinct complete silhouette. Head, both hands, feet or all lower platform parts and every attached wing tip must remain within its own cell with visible margins. Use a neutral standing view or calm three-quarter turn with an upright head except when the specific pose calls for a rear angle. Visible shell seams and hinges should make visual sense but this is fictional illustration. Opaque chest and hip structures, no revealing bodysuits, no weapons, no existing brands or franchise character designs. Write exactly the specified short ID near each cell upper left in plain readable dark lettering with padding. Only those IDs, no value labels, diagrams or extra characters. Each design must visibly retain the feature named below and be recognizably different from other panels.\nTop left JN013: Adult feminine clockwork automaton with elegant closed articulated ivory shell, brass ring hinges, decorative gear-shaped joint caps, sculpted brunette bob, visible wind-up key projecting from upper back in 3/4 view, elegant toes and flat stance.\nTop right JN014: Feminine adult retro-future android with coral red and pale cream opaque enameled shape, rounded shell edges and thick dial-like elbow shells, slim amber glass vacuum tube cluster enclosed by small back frame visible at the side, black bob with a sweeping fringe.\nBottom left JN015: Adult feminine front torso of a walking workshop utility robot, muted gray and emerald armor, opaque and naturally attached to a compact quadruped chassis beneath the waist, exactly four separate mechanical articulated legs each ending in a stable pad, oblique three-quarter elevated view so every leg and foot is separately visible, no human legs.\nBottom right JN016: Adult feminine robot upper body in a complete matte lilac-white shell, body terminates in a substantial horizontal mechanically linked ring around a muted cyan central core below waist, segmented hang-down fins, no human legs, clear daylight gap over a subtle floor shadow, full ring safely framed.",
+    "items": [
+      {
+        "entry_id": "JN013",
+        "label": "JN013",
+        "name": "黄铜发条机娘"
+      },
+      {
+        "entry_id": "JN014",
+        "label": "JN014",
+        "name": "真空管复古机娘"
+      },
+      {
+        "entry_id": "JN015",
+        "label": "JN015",
+        "name": "四足平台机娘"
+      },
+      {
+        "entry_id": "JN016",
+        "label": "JN016",
+        "name": "环形悬浮核心机娘"
       }
     ]
   },

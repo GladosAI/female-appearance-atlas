@@ -1,0 +1,930 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-11-30-figure-drawing-process",
+  "date": "2026-11-30",
+  "catalog_version": "81.0",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 32,
+    "visuals": 32,
+    "categories": [
+      "figure_drawing_process"
+    ],
+    "category_counts": {
+      "figure_drawing_process": 32
+    }
+  },
+  "method": "Visually reviewed every lesson panel for correspondence with the lesson and clear boundaries. Reviewed the four stages for pose, costume and prop continuity.",
+  "issues": [],
+  "changed_entries": [],
+  "added_entries": [
+    "FDP001",
+    "FDP002",
+    "FDP003",
+    "FDP004",
+    "FDP005",
+    "FDP006",
+    "FDP007",
+    "FDP008",
+    "FDP009",
+    "FDP010",
+    "FDP011",
+    "FDP012",
+    "FDP013",
+    "FDP014",
+    "FDP015",
+    "FDP016",
+    "FDP017",
+    "FDP018",
+    "FDP019",
+    "FDP020",
+    "FDP021",
+    "FDP022",
+    "FDP023",
+    "FDP024",
+    "FDP025",
+    "FDP026",
+    "FDP027",
+    "FDP028",
+    "FDP029",
+    "FDP030",
+    "FDP031",
+    "FDP032"
+  ],
+  "export_representatives": [
+    "FDP004",
+    "FDP008",
+    "FDP012",
+    "FDP016",
+    "FDP020",
+    "FDP024",
+    "FDP028",
+    "FDP032"
+  ],
+  "records": [
+    {
+      "entry_id": "FDP001",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp001-fdp004.png",
+      "image_sha256": "c4d60f1a82e90adb50205b0777023c3d0aa1c981188c4f9b891da681d6a75d46",
+      "visual_at_review": {
+        "board": "figure-drawing-gesture",
+        "image": "images/sheet-fdp001-fdp004.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP001",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP002",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp001-fdp004.png",
+      "image_sha256": "c4d60f1a82e90adb50205b0777023c3d0aa1c981188c4f9b891da681d6a75d46",
+      "visual_at_review": {
+        "board": "figure-drawing-gesture",
+        "image": "images/sheet-fdp001-fdp004.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP002",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP003",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp001-fdp004.png",
+      "image_sha256": "c4d60f1a82e90adb50205b0777023c3d0aa1c981188c4f9b891da681d6a75d46",
+      "visual_at_review": {
+        "board": "figure-drawing-gesture",
+        "image": "images/sheet-fdp001-fdp004.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP003",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP004",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp001-fdp004.png",
+      "image_sha256": "c4d60f1a82e90adb50205b0777023c3d0aa1c981188c4f9b891da681d6a75d46",
+      "visual_at_review": {
+        "board": "figure-drawing-gesture",
+        "image": "images/sheet-fdp001-fdp004.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP004",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP005",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp005-fdp008.png",
+      "image_sha256": "c156172d0e8840f28bfbc546b900f3f7bdce5e89ce1b8be8e6900092c32d6763",
+      "visual_at_review": {
+        "board": "figure-drawing-construction",
+        "image": "images/sheet-fdp005-fdp008.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP005",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP006",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp005-fdp008.png",
+      "image_sha256": "c156172d0e8840f28bfbc546b900f3f7bdce5e89ce1b8be8e6900092c32d6763",
+      "visual_at_review": {
+        "board": "figure-drawing-construction",
+        "image": "images/sheet-fdp005-fdp008.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP006",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP007",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp005-fdp008.png",
+      "image_sha256": "c156172d0e8840f28bfbc546b900f3f7bdce5e89ce1b8be8e6900092c32d6763",
+      "visual_at_review": {
+        "board": "figure-drawing-construction",
+        "image": "images/sheet-fdp005-fdp008.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP007",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP008",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp005-fdp008.png",
+      "image_sha256": "c156172d0e8840f28bfbc546b900f3f7bdce5e89ce1b8be8e6900092c32d6763",
+      "visual_at_review": {
+        "board": "figure-drawing-construction",
+        "image": "images/sheet-fdp005-fdp008.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP008",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP009",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp009-fdp012.png",
+      "image_sha256": "b1c76a211c2d1088a27cd1975db2a2e5a2d2195e6fa7bc1489041a6e13f15178",
+      "visual_at_review": {
+        "board": "figure-drawing-anatomy",
+        "image": "images/sheet-fdp009-fdp012.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP009",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP010",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp009-fdp012.png",
+      "image_sha256": "b1c76a211c2d1088a27cd1975db2a2e5a2d2195e6fa7bc1489041a6e13f15178",
+      "visual_at_review": {
+        "board": "figure-drawing-anatomy",
+        "image": "images/sheet-fdp009-fdp012.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP010",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP011",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp009-fdp012.png",
+      "image_sha256": "b1c76a211c2d1088a27cd1975db2a2e5a2d2195e6fa7bc1489041a6e13f15178",
+      "visual_at_review": {
+        "board": "figure-drawing-anatomy",
+        "image": "images/sheet-fdp009-fdp012.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP011",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP012",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp009-fdp012.png",
+      "image_sha256": "b1c76a211c2d1088a27cd1975db2a2e5a2d2195e6fa7bc1489041a6e13f15178",
+      "visual_at_review": {
+        "board": "figure-drawing-anatomy",
+        "image": "images/sheet-fdp009-fdp012.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP012",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP013",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp013-fdp016.png",
+      "image_sha256": "dc8a8d13b89cf3a90f4787007ca1396c1b544ee10c4fc72bf14a8e092e48169f",
+      "visual_at_review": {
+        "board": "figure-drawing-line-perspective",
+        "image": "images/sheet-fdp013-fdp016.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP013",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP014",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp013-fdp016.png",
+      "image_sha256": "dc8a8d13b89cf3a90f4787007ca1396c1b544ee10c4fc72bf14a8e092e48169f",
+      "visual_at_review": {
+        "board": "figure-drawing-line-perspective",
+        "image": "images/sheet-fdp013-fdp016.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP014",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP015",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp013-fdp016.png",
+      "image_sha256": "dc8a8d13b89cf3a90f4787007ca1396c1b544ee10c4fc72bf14a8e092e48169f",
+      "visual_at_review": {
+        "board": "figure-drawing-line-perspective",
+        "image": "images/sheet-fdp013-fdp016.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP015",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP016",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp013-fdp016.png",
+      "image_sha256": "dc8a8d13b89cf3a90f4787007ca1396c1b544ee10c4fc72bf14a8e092e48169f",
+      "visual_at_review": {
+        "board": "figure-drawing-line-perspective",
+        "image": "images/sheet-fdp013-fdp016.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP016",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP017",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp017-fdp020.png",
+      "image_sha256": "03891d3ad789ed4604099564764f998352330126621a70e5a7e0d381dcd2587e",
+      "visual_at_review": {
+        "board": "figure-drawing-face-hair-hands",
+        "image": "images/sheet-fdp017-fdp020.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP017",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP018",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp017-fdp020.png",
+      "image_sha256": "03891d3ad789ed4604099564764f998352330126621a70e5a7e0d381dcd2587e",
+      "visual_at_review": {
+        "board": "figure-drawing-face-hair-hands",
+        "image": "images/sheet-fdp017-fdp020.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP018",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP019",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp017-fdp020.png",
+      "image_sha256": "03891d3ad789ed4604099564764f998352330126621a70e5a7e0d381dcd2587e",
+      "visual_at_review": {
+        "board": "figure-drawing-face-hair-hands",
+        "image": "images/sheet-fdp017-fdp020.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP019",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP020",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp017-fdp020.png",
+      "image_sha256": "03891d3ad789ed4604099564764f998352330126621a70e5a7e0d381dcd2587e",
+      "visual_at_review": {
+        "board": "figure-drawing-face-hair-hands",
+        "image": "images/sheet-fdp017-fdp020.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP020",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP021",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp021-fdp024.png",
+      "image_sha256": "d650062e61b0483981e5e02b29dae7f669f95be0a98d9ffe31cc0a9dd79da81c",
+      "visual_at_review": {
+        "board": "figure-drawing-values-clothing",
+        "image": "images/sheet-fdp021-fdp024.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP021",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP022",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp021-fdp024.png",
+      "image_sha256": "d650062e61b0483981e5e02b29dae7f669f95be0a98d9ffe31cc0a9dd79da81c",
+      "visual_at_review": {
+        "board": "figure-drawing-values-clothing",
+        "image": "images/sheet-fdp021-fdp024.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP022",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP023",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp021-fdp024.png",
+      "image_sha256": "d650062e61b0483981e5e02b29dae7f669f95be0a98d9ffe31cc0a9dd79da81c",
+      "visual_at_review": {
+        "board": "figure-drawing-values-clothing",
+        "image": "images/sheet-fdp021-fdp024.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP023",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP024",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp021-fdp024.png",
+      "image_sha256": "d650062e61b0483981e5e02b29dae7f669f95be0a98d9ffe31cc0a9dd79da81c",
+      "visual_at_review": {
+        "board": "figure-drawing-values-clothing",
+        "image": "images/sheet-fdp021-fdp024.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP024",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP025",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp025-fdp028.png",
+      "image_sha256": "07d9b6cba50a5019472f692eb5da2102899ede24d52c5459eeebb11a76858367",
+      "visual_at_review": {
+        "board": "figure-drawing-form-and-style",
+        "image": "images/sheet-fdp025-fdp028.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP025",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP026",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp025-fdp028.png",
+      "image_sha256": "07d9b6cba50a5019472f692eb5da2102899ede24d52c5459eeebb11a76858367",
+      "visual_at_review": {
+        "board": "figure-drawing-form-and-style",
+        "image": "images/sheet-fdp025-fdp028.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP026",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP027",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp025-fdp028.png",
+      "image_sha256": "07d9b6cba50a5019472f692eb5da2102899ede24d52c5459eeebb11a76858367",
+      "visual_at_review": {
+        "board": "figure-drawing-form-and-style",
+        "image": "images/sheet-fdp025-fdp028.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP027",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP028",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp025-fdp028.png",
+      "image_sha256": "07d9b6cba50a5019472f692eb5da2102899ede24d52c5459eeebb11a76858367",
+      "visual_at_review": {
+        "board": "figure-drawing-form-and-style",
+        "image": "images/sheet-fdp025-fdp028.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP028",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP029",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp029-fdp032.png",
+      "image_sha256": "e883cfd0baaf269687dd9f47c39e914c9a97a59164a3e7b4af227299d7942641",
+      "visual_at_review": {
+        "board": "figure-drawing-practice",
+        "image": "images/sheet-fdp029-fdp032.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP029",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP030",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp029-fdp032.png",
+      "image_sha256": "e883cfd0baaf269687dd9f47c39e914c9a97a59164a3e7b4af227299d7942641",
+      "visual_at_review": {
+        "board": "figure-drawing-practice",
+        "image": "images/sheet-fdp029-fdp032.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP030",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP031",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp029-fdp032.png",
+      "image_sha256": "e883cfd0baaf269687dd9f47c39e914c9a97a59164a3e7b4af227299d7942641",
+      "visual_at_review": {
+        "board": "figure-drawing-practice",
+        "image": "images/sheet-fdp029-fdp032.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP031",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    },
+    {
+      "entry_id": "FDP032",
+      "category": "figure_drawing_process",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-fdp029-fdp032.png",
+      "image_sha256": "e883cfd0baaf269687dd9f47c39e914c9a97a59164a3e7b4af227299d7942641",
+      "visual_at_review": {
+        "board": "figure-drawing-practice",
+        "image": "images/sheet-fdp029-fdp032.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "FDP032",
+        "aspect": 1,
+        "crop": {
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "sheet_width": 1254,
+          "sheet_height": 1254
+        }
+      },
+      "method": "Visual review of composition, indicated forms and intended lesson, using the exact built-in ImageGen board."
+    }
+  ]
+}

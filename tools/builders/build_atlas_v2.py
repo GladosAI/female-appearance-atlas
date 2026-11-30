@@ -161,8 +161,8 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
     wardrobe_parts_v44.reclassify_legacy_parts(entries,categories)
     counts=Counter(e['category'] for e in entries)
     # Refresh category copy after entry tips are resolved so prior saved entries stay stable.
-    cats['female_life_stages']['guide']='按年龄顺序并排比较正面与侧身，观察完整衣着下的躯干、四肢和姿态变化。16个阶段各有两种视角；站姿使用统一示意标尺与脚底基线，婴幼儿卧姿另组。原有面容、全身与尺寸设定可切换到全部词条查看。'
-    cats['body']['guide']='默认并排比较成年角色的正面与侧身，切换罩杯、身高、肩宽、腰围与臀围，所有数值以厘米标明；尺寸是虚构角色设定，罩杯采用注明来源的日系华歌尔参考表。全部词条保留健身型、梨形、高低肩等轮廓与体态参考。'
+    cats['female_life_stages']['guide']='站姿使用同一标尺比较正面和侧身，婴幼儿卧姿单独呈现。下方可浏览各年龄段的面容、全身轮廓与比例。'
+    cats['body']['guide']='并排比较虚构成年角色的身高、肩宽、胸围、腰围和臀围。罩杯采用日系华歌尔参考表。下方可浏览体型、比例和体态词条。'
     # Historical entry design tips remain unchanged.
     cats['pose']['guide']='共300项基础体态与动作参考，含镜头摆姿、俏皮与礼服、椅面沙发与地面构图、行走避让、舞台唱歌、手机与穿戴操作、家务、门窗、运动、施法与双人互动。卡片标明视角、动作阶段和主要支撑；原有坐蹲跪起身48项保留。另有24项柔韧姿态与48项摄影摆姿单列。'
     cats['fashion_history']['guide']='96项女装历史与地域对照，分为原有中国、欧洲、近现代三组，以及中国时段补充、日本与朝鲜半岛、南亚西亚及其他地域三组。卡片标明参考年代、地域和衣物结构；日韩各自查看同线相邻款式，地域选编只作并列参照，不构成文化之间的演化链。'
@@ -171,6 +171,7 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
     cats['hair_with_accessories']['guide']='96种佩戴发饰的完整发型，发绳48项，发卡、发箍与发簪各16项。新增32项比较组绳长带结、两侧蝶结、侧鬓缠绳与额前冲天揪，展示扎根和完整发尾。'
     cats['hair_accessories']['guide']='64种发饰均提供物件结构图与成年角色佩戴图；按箍带、发夹、簪梳、发圈分组，比较头部位置、比例与固定关系。'
     cats['eyewear']['guide']='16种眼镜均提供物件结构图与成年角色佩戴图；比较框形、镜片、鼻梁、镜腿、夹片与头带如何贴合面部。'
+    cats['hosiery']['guide']='比较D数、袜长、织法、袜口固定、连裤结构与花纹。每个D数分别提供一双黑色和一双肉色过膝丝袜图例。'
     cats['hair_surface']['guide']='78项发质与发色参考，比较发丝粗细、轻重蓬松、光泽、卷纹、自然色阶与细致染色；新增32项，发质与颜色分开观察。'
     cats['expression']['guide']='76项基础表情、日常微表情与完整妆面参考；凝视与憋笑在“情绪与眉眼联动”中浏览，唇部近景见“唇妆与唇色”。妆容组合看色区、边缘和质感。'
     cats['art_game']['guide']='比较游戏原画、像素、三维角色与立绘。像素尺寸对照以16、32、64、128级模拟由粗到细的视觉效果，配图不是相应尺寸的原生像素素材。'
@@ -195,9 +196,16 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
         refs_by_id[reference['id']]=reference
     refs=list(refs_by_id.values())
     legacy=json.loads((ROOT/'source/legacy-illustrations.json').read_text(encoding='utf-8'))
+    legacy_prompts = {record['key']: record['prompt'] for record in
+                      json.loads((ROOT/'prompts/image-prompts.json').read_text(encoding='utf-8'))}
+    for board in legacy:
+        if board['id'] in legacy_prompts:
+            board.setdefault('prompt', legacy_prompts[board['id']])
     extras=json.loads((ROOT/'source/extra-illustrations.json').read_text(encoding='utf-8')) if (ROOT/'source/extra-illustrations.json').exists() else []
     extras.extend(contributions['boards'])
     jobs=json.loads((ROOT/'source/image-jobs.json').read_text(encoding='utf-8'));order={j['id']:i for i,j in enumerate(jobs)}
+    # Keep the two denier sheets together. The legacy black sheet precedes the contributed nude sheet.
+    order['sheet-so161-so176']=order['sheet-so001-so016']
     new_clothing_ids={e['id'] for j in jobs if j.get('edition')==3 for e in j['entries']}
     for e in entries:
         if e['id'] in new_clothing_ids:e['added_in']='3.0'

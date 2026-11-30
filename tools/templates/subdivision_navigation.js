@@ -17,7 +17,7 @@ function renderSubdivisionNavigation(){
 }
 function changeSubdivision(value){
  if(value!=='all'&&!categorySubdivisionGroups().some(group=>group.name===value))return;
- $('dimension-filter').value=value;ageView='entries';bodyView='entries';limit=72;pushRoute=true;renderTerms();
+ $('dimension-filter').value=value;limit=72;pushRoute=true;renderTerms();
  const panel=$(view==='boards'?'board-subdivisions':'category-subdivisions');[...panel.querySelectorAll('[data-dimension-choice]')].find(button=>button.dataset.dimensionChoice===value)?.focus({preventScroll:true});
 }
 function updateSubdivisionJump(){
@@ -30,5 +30,5 @@ document.addEventListener('click',event=>{
  const button=event.target.closest('button');if(!button)return;
  if(button.dataset.dimensionChoice!==undefined)changeSubdivision(button.dataset.dimensionChoice);
 });
-$('jump-subdivisions').addEventListener('click',()=>scrollToBrowseResults());
+$('jump-subdivisions').addEventListener('click',()=>scrollToBrowseHeading(view==='boards'?'board-subdivisions':'category-subdivisions'));
 window.addEventListener('scroll',updateSubdivisionJump,{passive:true});

@@ -76,7 +76,9 @@ function sortResults(arr){return arr.sort((a,b)=>{
  if(sortOrder==='relevance'&&query){const diff=score(b)-score(a);if(diff)return diff}
  if(sortOrder==='name')return entryName(a).localeCompare(entryName(b),AtlasI18n.localeTag());if(sortOrder==='id')return a.id.localeCompare(b.id,undefined,{numeric:true});
  if(mode==='illustrated')return (boardOrder.get(a.visual?.board)??9999)-(boardOrder.get(b.visual?.board)??9999)||a.visual.row*a.visual.columns+a.visual.column-(b.visual.row*b.visual.columns+b.visual.column);
- return categoryOrder.get(a.category)-categoryOrder.get(b.category)||a.id.localeCompare(b.id,undefined,{numeric:true});
+ return categoryOrder.get(a.category)-categoryOrder.get(b.category)
+  ||Number(Boolean(b.denier))-Number(Boolean(a.denier))
+  ||a.id.localeCompare(b.id,undefined,{numeric:true});
 })}
 function categoryButton(id,label,count){return `<button data-category="${id}"><span>${esc(localizedText(label))}</span><small>${count}</small></button>`}
 function scopeCount(id){return D.entries.filter(e=>matchesCategory(e,id)).length}
@@ -135,6 +137,22 @@ function renderAccessoryContext(){
  $('clothing-accessory-quicklinks').hidden=true;const show=category==='hair_with_accessories';$('styled-hair-quicklinks').hidden=!show;if(!show)return;
  $('styled-hair-quicklinks').innerHTML='<strong>按发饰看完整发型</strong>'+D.meta.hair_accessory_groups.map(g=>`<button data-styled-hair="${esc(g.name)}" aria-pressed="${$('dimension-filter').value===g.name}">${hairAccessoryLabels[g.id]}<small>${g.count}</small></button>`).join('')+`<div class="hair-motif-links"><span>发绳结构</span>${D.meta.hair_tie_motifs.map(g=>`<button data-hair-motif="${g.id}">${esc(g.name)}<small>${g.count}</small></button>`).join('')}</div>`;
 }
+function isAgeComparisonCategory(){return category==='female_life_stages'||category==='life_stages'}
+function comparisonPanel(){
+ if(view!=='terms')return '';
+ if(category==='body')return 'body-dimensions';
+ return isAgeComparisonCategory()?'age-stage-comparison':'';
+}
+function renderComparison(){
+ const panel=comparisonPanel();
+ $('jump-reference-entries').hidden=!panel;
+ $('reference-entries-title').hidden=!panel;
+ $('body-dimensions').hidden=panel!=='body-dimensions';
+ $('age-stage-comparison').hidden=panel!=='age-stage-comparison';
+ comparisonEntryIds=[];
+ if(panel==='body-dimensions')renderBodyDimensions();
+ if(panel==='age-stage-comparison')renderAgeComparison();
+}
 function renderTerms(){
  resetTermAutoLoad();
  filteredEntries=sortResults(getResults());currentFilteredIds=filteredEntries.map(e=>e.id);const count=filteredEntries.length;
@@ -143,18 +161,21 @@ function renderTerms(){
  $('entry-grid').innerHTML=count?filteredEntries.slice(0,limit).map(entryCard).join(''):`<div class="empty" style="grid-column:1/-1"><strong>当前条件下没有结果</strong><p>可以先移除细分或风格，再扩大目录范围。</p><div class="empty-actions"><button class="btn" data-remove-filter="facets">清空筛选</button><button class="btn" data-remove-filter="scope">保留关键词，查全部图鉴</button></div></div>`;
  renderedTermCount=Math.min(limit,count);
  renderTopicContext();renderActiveFilters();renderAccessoryContext();renderWearingPreviewControls(filteredEntries);$('pose-group-index').hidden=true;$('role-kind-quicklinks').hidden=true;
- renderAgeComparison(filteredEntries);renderBodyDimensions(filteredEntries);
+ renderComparison();
  renderSubdivisionNavigation();
  for(const b of document.querySelectorAll('[data-result-view]'))b.setAttribute('aria-pressed',b.dataset.resultView===view);
  if(view==='boards')renderBoards();syncURL();updateTermAutoLoad();
 }
 function renderBoards(){
- const ids=new Set(filteredEntries.map(e=>e.id));const boards=D.boards.map(b=>({b,items:b.items.filter(x=>ids.has(x.entry_id))})).filter(x=>x.items.length);
+ const ids=new Set(filteredEntries.map(e=>e.id));
+ const boards=D.boards.map(b=>({b,...displayedBoard(b,b.items.filter(item=>ids.has(item.entry_id)))}))
+  .filter(({items})=>items.length);
  $('board-results-status').textContent=uiFormat('{count}个匹配词条 · {boards}张相关图页',{count:filteredEntries.length,boards:boards.length});
- $('board-list').innerHTML=boards.length?boards.map(({b,items})=>`<article class="board"><h3>${esc(localizedText(b.title))}</h3><p class="en">匹配 ${items.length} / ${b.items.length} 项 · 原图保留整页</p><button class="board-open" data-board="${b.id}" aria-label="${esc(uiFormat('放大{name}',{name:localizedText(b.title)}))}" data-i18n-skip-attributes><img src="${b.image}" loading="lazy" alt="${esc(localizedText(b.title))}"></button><div class="caption-list">${items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div></article>`).join(''):'<div class="empty"><strong>没有匹配图页</strong><p>请移除条件或扩大目录范围。</p></div>';
+ const photoLabel=(detailVersionLabels[AtlasI18n.locale]||detailVersionLabels.zh)[2];
+ $('board-list').innerHTML=boards.length?boards.map(({b,items,image,version})=>`<article class="board"><h3>${esc(localizedText(b.title))}</h3><p class="en">匹配 ${items.length} / ${b.items.length} 项 · ${version==='photoreal'?photoLabel:'原图保留整页'}</p><button class="board-open" data-board="${b.id}" data-board-version="${version}" aria-label="${esc(uiFormat('放大{name}',{name:localizedText(b.title)}))}" data-i18n-skip-attributes><img src="${esc(image)}" loading="lazy" alt="${esc(localizedText(b.title))}"></button><div class="caption-list">${items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div></article>`).join(''):'<div class="empty"><strong>没有匹配图页</strong><p>请移除条件或扩大目录范围。</p></div>';
 }
 function navigate(next){
- if(!restoring&&['terms','boards'].includes(view)&&!['terms','boards'].includes(next))lastBrowsePosition={view,scrollY:window.scrollY,category,query,styleFilter,sortOrder,mode,limit,dimension:$('dimension-filter').value,ageView,ageZoom,bodyView,bodyAxis,bodyCases:[...bodyCases]};
+ if(!restoring&&['terms','boards'].includes(view)&&!['terms','boards'].includes(next))lastBrowsePosition={view,scrollY:window.scrollY,category,query,styleFilter,sortOrder,mode,limit,dimension:$('dimension-filter').value,ageZoom,bodyAxis,bodyCases:[...bodyCases]};
  if(next==='combinations'){next='card';cardTab='examples';openedCardId=null;openedSystemIndex=null}
  if(!['directory','terms','boards','references','card'].includes(next))next='directory';
  if(view!==next&&!restoring)pushRoute=true;view=next;document.body.dataset.view=next;
@@ -166,30 +187,34 @@ function navigate(next){
  hideSuggestions();
  updateSubdivisionJump();
 }
-function scrollToBrowseResults(){
+function scrollToBrowseHeading(id){
  requestAnimationFrame(()=>{
-  if(!['terms','boards'].includes(view))return;
-  const heading=$(view==='boards'?'board-results-title':'category-title');
+  const heading=$(id);
+  if(!heading?.getClientRects().length)return;
   heading.scrollIntoView({block:'start',behavior:'instant'});
   heading.focus({preventScroll:true});
  });
 }
+function scrollToBrowseResults(){scrollToBrowseHeading(view==='boards'?'board-results-title':'category-title')}
 function returnToLastBrowse(){
  const previous=lastBrowsePosition;if(!previous){navigate('terms');scrollToBrowseResults();return}
- category=previous.category;query=previous.query;styleFilter=previous.styleFilter;sortOrder=previous.sortOrder;mode=previous.mode;limit=previous.limit;ageView=previous.ageView;ageZoom=previous.ageZoom;bodyView=previous.bodyView;bodyAxis=previous.bodyAxis;bodyCases=[...previous.bodyCases];$('search').value=query;prepareDimensions(previous.dimension);navigate(previous.view);requestAnimationFrame(()=>window.scrollTo({top:previous.scrollY,behavior:'instant'}));
+ category=previous.category;query=previous.query;styleFilter=previous.styleFilter;sortOrder=previous.sortOrder;mode=previous.mode;limit=previous.limit;ageZoom=previous.ageZoom;bodyAxis=previous.bodyAxis;bodyCases=[...previous.bodyCases];$('search').value=query;prepareDimensions(previous.dimension);navigate(previous.view);requestAnimationFrame(()=>window.scrollTo({top:previous.scrollY,behavior:'instant'}));
 }
 function changeCategory(next,options={}){
  const wasDirectory=view==='directory';if(S.has(next)){styleFilter=S.get(next).style_id;next='clothing'}
  category=next;const hasClothes=D.entries.some(e=>matchesCategory(e)&&clothingCategories.has(e.category));if(!hasClothes)styleFilter='';
  if(options.clearQuery||wasDirectory){query='';$('search').value=''}
- prepareDimensions();ageView='compare';bodyView='compare';if(query||styleFilter){ageView='entries';bodyView='entries'}limit=72;
+ prepareDimensions();limit=72;
  if(!restoring)pushRoute=true;navigate(options.view||(['terms','boards'].includes(view)?view:'terms'));
 }
 function changeStyle(id){if(!F.has(id))return;styleFilter=id;if(!D.entries.some(e=>matchesCategory(e)&&clothingCategories.has(e.category)))category='clothing';prepareDimensions($('dimension-filter').value);pushRoute=true;limit=72;navigate('terms')}
 function syncURL(){
  if(restoring)return;const p=new URLSearchParams();if(view==='directory')p.set('view','directory');else if(view==='card'){p.set('view','card');if(cardTab==='examples')p.set('card_tab','examples');if(openedCardId)p.set('card',openedCardId);if(openedSystemIndex!==null)p.set('example',exampleRoute(openedSystemIndex));if(cardTab==='examples'){if(exampleTopic!=='all')p.set('example_topic',exampleTopic);if(cardListQuery)p.set('example_q',cardListQuery)}}else{p.set('section',category);if(view!=='terms')p.set('view',view)}
- if(view!=='card')for(const [k,v] of [['q',query],['style',styleFilter],['dimension',$('dimension-filter').value==='all'?'':$('dimension-filter').value],['sort',sortOrder==='directory'?'':sortOrder],['mode',mode==='all'?'':mode],['body_view',category==='body'&&bodyView==='entries'?'entries':''],['body_axis',category==='body'&&bodyAxis!=='cup'?bodyAxis:''],['body_cases',category==='body'&&bodyView==='compare'?bodyCases.join(','):''],['age_view',(category==='female_life_stages'||category==='life_stages')&&ageView==='entries'?'entries':'']])if(v)p.set(k,v);
- if($('detail-dialog').open&&currentEntryId)p.set('entry',currentEntryId);
+ if(view!=='card')for(const [k,v] of [['q',query],['style',styleFilter],['dimension',$('dimension-filter').value==='all'?'':$('dimension-filter').value],['sort',sortOrder==='directory'?'':sortOrder],['mode',mode==='all'?'':mode],['body_axis',category==='body'&&bodyAxis!=='cup'?bodyAxis:''],['body_cases',category==='body'&&bodyCases.join(',')!==bodyAxes[bodyAxis].cases.join(',')?bodyCases.join(','):'']])if(v)p.set(k,v);
+ if($('detail-dialog').open&&currentEntryId){
+  p.set('entry',currentEntryId);
+  if(comparisonPanel()&&detailSource==='comparison')p.set(category==='body'?'body_view':'age_view','compare');
+ }
  const routeLocale=AtlasI18n.loadError?AtlasI18n.requestedLocale:AtlasI18n.locale;
  if(routeLocale!=='zh'||new URLSearchParams(location.search).has('lang'))p.set('lang',routeLocale);
  const u=location.pathname+'?'+p.toString();if(u!==location.pathname+location.search){history[pushRoute?'pushState':'replaceState'](null,'',u)}pushRoute=false;lastURL=u;
@@ -197,20 +222,25 @@ function syncURL(){
 function restoreURL(){
  restoring=true;hideSuggestions();if($('detail-dialog').open)$('detail-dialog').close();
  const p=new URLSearchParams(location.search);styleFilter=F.has(p.get('style'))?p.get('style'):'';let initial=p.get('section')||'all';if(initial==='shoulders')initial='clothing';if(S.has(initial)){styleFilter=S.get(initial).style_id;initial='clothing'}
- if(initial==='expression'&&['凝视与目光方向','憋笑与忍笑变化'].includes(p.get('dimension')))initial='face_emotions';
+ const retiredProportion=retiredHeadProportionIds.has(p.get('entry'));
+ const requestedDimension=retiredProportion?'头身比画风':p.get('dimension');
+ if(retiredProportion){initial='art_animation';styleFilter=''}
+ if(initial==='expression'&&['凝视与目光方向','憋笑与忍笑变化'].includes(requestedDimension))initial='face_emotions';
  if(!C.has(initial)&&!G.has(initial)&&!B.has(initial)&&!scopes.has(initial)&&!['all','clothing','clothing_new'].includes(initial))initial='all';
- category=initial;if(styleFilter&&!D.entries.some(e=>matchesCategory(e)&&clothingCategories.has(e.category)))category='clothing';query=p.get('q')||'';$('search').value=query;$('directory-search').value=query;prepareDimensions(p.get('dimension')||'all');
+ category=initial;if(styleFilter&&!D.entries.some(e=>matchesCategory(e)&&clothingCategories.has(e.category)))category='clothing';query=retiredProportion?'':p.get('q')||'';$('search').value=query;$('directory-search').value=query;prepareDimensions(requestedDimension==='含蓄勾引与暧昧邀约'?'含蓄示好与暧昧邀约':requestedDimension||'all');
  sortOrder=['relevance','directory','name','id'].includes(p.get('sort'))?p.get('sort'):query?'relevance':'directory';mode=p.get('mode')==='illustrated'?'illustrated':'all';limit=72;
- const filtered=!!query||!!styleFilter||$('dimension-filter').value!=='all';ageView=p.get('age_view')==='entries'||filtered?'entries':'compare';bodyView=p.get('body_view')==='entries'||filtered?'entries':'compare';bodyAxis=bodyAxes[p.get('body_axis')]?p.get('body_axis'):'cup';bodyCases=[...bodyAxes[bodyAxis].cases];const requested=(p.get('body_cases')||'').split(',').filter(k=>D.entries.some(e=>e.body_dimension_reference&&e.dimension_case===k));if(requested.length>=2&&requested.length<=8)bodyCases=requested;
- const target=p.get('view')|| (p.has('section')||query?'terms':'directory');if(target==='card'||target==='combinations')restoreAppearanceRoute(p,target==='combinations');navigate(target);
- if(p.get('entry')&&E.has(p.get('entry')))showDetail(p.get('entry'));
+ bodyAxis=bodyAxes[p.get('body_axis')]?p.get('body_axis'):'cup';bodyCases=[...bodyAxes[bodyAxis].cases];const requested=(p.get('body_cases')||'').split(',').filter(k=>D.entries.some(e=>e.body_dimension_reference&&e.dimension_case===k));if(requested.length>=2&&requested.length<=8)bodyCases=requested;
+ const target=p.get('view')|| (p.has('section')||query||retiredProportion?'terms':'directory');if(target==='card'||target==='combinations')restoreAppearanceRoute(p,target==='combinations');navigate(target);
+ const legacyView=p.get(category==='body'?'body_view':'age_view');
+ if(p.get('entry')&&E.has(p.get('entry')))showDetail(p.get('entry'),comparisonPanel()&&legacyView==='compare'?'comparison':'gallery');
+ else if(comparisonPanel()&&legacyView==='entries')scrollToBrowseHeading('reference-entries-title');
  restoring=false;pushRoute=false;syncURL();
 }
 function hideSuggestions(){for(const id of ['directory-suggestions','browse-suggestions']){const box=$(id);if(box){box.hidden=true;box.innerHTML=''}}suggestionFocus=-1;for(const id of ['directory-search','search']){$(id).setAttribute('aria-expanded','false');$(id).removeAttribute('aria-activedescendant')}}
 function renderSuggestions(input,boxId,global){
  const box=$(boxId),q=input.value.trim();if(!q){hideSuggestions();return}const ts=tokensFor(q);
  const cats=D.categories.filter(c=>ts.every(t=>normalize(categoryName(c.id)+' '+c.name+' '+c.id).includes(t))).slice(0,4);
- const es=(global?D.entries.filter(e=>ts.every(t=>matchesToken(e,t))):getResults({q})).sort((a,b)=>score(b,q)-score(a,q)).slice(0,5);
+ const es=(global?getResults({scope:'all',dimension:'all',style:'',q}):getResults({q})).sort((a,b)=>score(b,q)-score(a,q)).slice(0,5);
  const rows=[...cats.map(c=>({kind:'category',id:c.id,name:categoryName(c.id),note:localizedText(pathFor(c.id).domain.name)+' / '+localizedText(pathFor(c.id).branch.name)})),...es.map(e=>({kind:'entry',id:e.id,name:entryName(e),note:e.id+' · '+categoryName(e.category)}))];
  box.innerHTML=rows.map((r,i)=>`<button type="button" role="option" id="${boxId}-${i}" data-suggest-kind="${r.kind}" data-suggest-value="${r.id}" aria-selected="false"><span>${esc(r.name)}</span><small>${esc(r.note)}</small></button>`).join('')+(rows.length?'<span class="suggestion-hint">↑ ↓ 选择 · Enter 打开 · Esc 收起</span>':'<span class="suggestion-hint">按Enter查看全部结果</span>');
  box.hidden=false;input.setAttribute('aria-expanded','true');suggestionFocus=-1;
@@ -221,14 +251,15 @@ function bindSuggestions(inputId,boxId,global){
 }
 renderDirectory();
 bindSuggestions('directory-search','directory-suggestions',true);bindSuggestions('search','browse-suggestions',false);
+$('jump-reference-entries').addEventListener('click',()=>scrollToBrowseHeading('reference-entries-title'));
 $('directory-search-form').addEventListener('submit',ev=>{ev.preventDefault();const q=$('directory-search').value.trim();styleFilter='';query=q;category='all';prepareDimensions();$('search').value=q;sortOrder=q?'relevance':'directory';pushRoute=true;limit=72;navigate('terms')});
-$('browse-search-form').addEventListener('submit',ev=>{ev.preventDefault();hideSuggestions();renderTerms()});
-$('search').addEventListener('input',()=>{query=$('search').value.trim();limit=72;if(query){sortOrder='relevance';bodyView='entries';ageView='entries'}renderTerms()});
+$('browse-search-form').addEventListener('submit',ev=>{ev.preventDefault();hideSuggestions();renderTerms();if(query&&comparisonPanel())scrollToBrowseHeading('reference-entries-title')});
+$('search').addEventListener('input',()=>{query=$('search').value.trim();limit=72;if(query)sortOrder='relevance';renderTerms()});
 $('clear-search').addEventListener('click',()=>{query='';$('search').value='';hideSuggestions();limit=72;renderTerms();$('search').focus()});
 $('group-filter').addEventListener('change',()=>changeCategory($('group-filter').value));
 $('branch-filter').addEventListener('change',()=>changeCategory($('branch-filter').value==='all'?$('group-filter').value:$('branch-filter').value));
 $('mobile-category').addEventListener('change',()=>changeCategory($('mobile-category').value==='all'?$('branch-filter').value==='all'?$('group-filter').value:$('branch-filter').value:$('mobile-category').value));
-$('dimension-filter').addEventListener('change',()=>{ageView='entries';bodyView='entries';limit=72;pushRoute=true;renderTerms()});
+$('dimension-filter').addEventListener('change',()=>{limit=72;pushRoute=true;renderTerms()});
 $('browse-style').addEventListener('change',()=>{styleFilter=$('browse-style').value;pushRoute=true;limit=72;renderTerms()});
 $('browse-sort').addEventListener('change',()=>{sortOrder=$('browse-sort').value;mode='all';pushRoute=true;renderTerms()});
 $('expand-search').addEventListener('click',()=>{category='all';styleFilter='';prepareDimensions();limit=72;pushRoute=true;renderTerms()});
@@ -249,5 +280,5 @@ document.addEventListener('click',ev=>{
  if(!ev.target.closest('.search-combobox'))hideSuggestions();
 });
 document.addEventListener('keydown',ev=>{if($('appearance-picker').open)return;if((ev.key==='k'&&(ev.ctrlKey||ev.metaKey))||(ev.key==='/'&&!ev.ctrlKey&&!ev.altKey&&!/INPUT|TEXTAREA|SELECT/.test(ev.target.tagName))){ev.preventDefault();if(!['directory','terms','boards'].includes(view))navigate('terms');(view==='directory'?$('directory-search'):$('search')).focus()}});
-const originalShowDetail=showDetail;showDetail=function(id){originalShowDetail(id);if(!restoring)pushRoute=true;syncURL()};
+const originalShowDetail=showDetail;showDetail=function(id,source){originalShowDetail(id,source);if(!restoring)pushRoute=true;syncURL()};
 $('detail-dialog').addEventListener('close',()=>{if($('detail-dialog').open)return;currentEntryId=null;syncURL()});

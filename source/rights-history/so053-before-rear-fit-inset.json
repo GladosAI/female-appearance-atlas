@@ -1,0 +1,82 @@
+{
+  "schema": "female-appearance-retired-rights/v1",
+  "retired_on": "2026-11-30",
+  "content_version": "80.0",
+  "reason": "The SO053 rear fitting inset was revised to show opaque full-coverage underwear.",
+  "replacements": [
+    {
+      "board_id": "sheet-so049-so064",
+      "previous_image": "images/sheet-so049-so064-black-v4.png",
+      "current_image": "images/sheet-so049-so064-black-v5.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "images/sheet-so049-so064-black-v4.png",
+      "kind": "ai-generated-reference",
+      "sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "sheet-so049-so064",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-SUSPENDER-STOCKINGS-BLACK-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-337fdd8dce7a67e3"
+      ],
+      "notes": "Selected ImageGen recolor panels with other cells preserved exactly.",
+      "provenance": {
+        "observed_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+        "status": "generated-crop",
+        "board_id": "sheet-so049-so064",
+        "prompt_sources": [
+          "source/extra-illustrations.json#/260/edit_prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Prior project-owned stocking illustration",
+            "sha256": "fd3a5684660f22b4c8c81e8abd0b3c38130931aeffce67d545b4b696c043a957"
+          },
+          {
+            "label": "ImageGen selective black nylon edit",
+            "sha256": "42663d5110ba7d630980d5b0ea0c096826f540026e89af466c56be2837bc0c6a"
+          }
+        ],
+        "input_scope": "The previously cleared drawing was used as the only visual input. Only the reviewed target panels were incorporated into the active sheet."
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "images/sheet-so049-so064-black-v4.png",
+      "board_id": "sheet-so049-so064",
+      "sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-30",
+      "observed_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "status": "generated-crop",
+      "prompt_sources": [
+        "source/extra-illustrations.json#/260/edit_prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Prior project-owned stocking illustration",
+          "sha256": "fd3a5684660f22b4c8c81e8abd0b3c38130931aeffce67d545b4b696c043a957"
+        },
+        {
+          "label": "ImageGen selective black nylon edit",
+          "sha256": "42663d5110ba7d630980d5b0ea0c096826f540026e89af466c56be2837bc0c6a"
+        }
+      ],
+      "input_scope": "The previously cleared drawing was used as the only visual input. Only the reviewed target panels were incorporated into the active sheet."
+    }
+  ],
+  "previous_edit_prompt": "Use case: precise-object-edit. Image 1 is an existing fine garment illustration sheet. This is a selective fabric coloration correction for a design atlas. Keep the exact 4 columns by 4 rows layout, order, clean full-length product shapes, neutral backdrop, same viewpoint, margins, size and typography. In SO049 through SO058 (first 10 cells), change ONLY the nude or beige stocking fabric to neutral matte black sheer nylon, naturally translucent dark charcoal over a neutral background. Use the existing dark sheer SO058–SO062 examples as the in-sheet benchmark for depth of black. The knitted stockings should still show surface texture, softness, folds and material translucency, never solid painted black, leather, leggings or latex. Keep the added cuffs, black lace, reinforced heel and toe, rear seam lines and all black suspension belts, metal sliders, tiny clips, count of straps, construction and inset shapes. If an inset shows a small section of those stockings, recolor that hosiery fabric to the same dark sheer black only. Preserve the rest of the inset. SO049 plain cuff; SO050 lace cuff; SO051 rear seam on both socks; SO052 slightly deeper black reinforced heel and toe (distinguishable from sheer charcoal fabric); SO053 four separate straps, two on each side; SO054 six straps, three per side; SO055 eight straps, four per side; SO056 narrow belt; SO057 wide belt; SO058 crossed back straps. Show entire pair(s), from full top hardware to toe. Do not crop or add objects. Retain each original label exactly, and keep all sheet cells beyond the requested edits and background neutral. Square board, continuous fine grid boundaries between panels."
+}

@@ -4,10 +4,10 @@
   "unique_entries": 332,
   "min_entries": 5,
   "max_entries": 8,
-  "category_count": 213,
+  "category_count": 219,
   "covered_categories": 125,
-  "section_count": 56,
-  "covered_sections": 47,
+  "section_count": 57,
+  "covered_sections": 46,
   "domain_count": 9,
   "covered_domains": 9,
   "domains": [
@@ -86,12 +86,17 @@
       "id": "body_design",
       "name": "身体与动作",
       "category_count": 14,
-      "covered_categories": 10,
+      "covered_categories": 9,
       "sections": [
         {
           "id": "body_age",
           "name": "体型、比例与年龄",
           "covered": true
+        },
+        {
+          "id": "body_regional_portraits",
+          "name": "地区人物",
+          "covered": false
         },
         {
           "id": "body_movement",
@@ -101,11 +106,6 @@
         {
           "id": "body_details",
           "name": "手足、甲面与皮肤细节",
-          "covered": true
-        },
-        {
-          "id": "body_prosthetics",
-          "name": "机械义肢",
           "covered": true
         }
       ]
@@ -257,8 +257,8 @@
     {
       "id": "fantasy_design",
       "name": "幻想形态与Cosplay",
-      "category_count": 16,
-      "covered_categories": 15,
+      "category_count": 21,
+      "covered_categories": 16,
       "sections": [
         {
           "id": "anthro_shapes",
@@ -308,9 +308,14 @@
     {
       "id": "art_styles",
       "name": "画风与视觉表现",
-      "category_count": 39,
+      "category_count": 40,
       "covered_categories": 12,
       "sections": [
+        {
+          "id": "figure_drawing_basics",
+          "name": "人物作画基础",
+          "covered": false
+        },
         {
           "id": "art_animation_game",
           "name": "动漫与游戏",
@@ -1149,7 +1154,13 @@
     "scene_community": [],
     "scene_culture_visit": [],
     "anime_face_types": [],
-    "leg_shapes": []
+    "leg_shapes": [],
+    "regional_portraits": [],
+    "mecha_girls": [],
+    "object_heads": [],
+    "cosplay_animegao": [],
+    "fantasy_peoples": [],
+    "figure_drawing_process": []
   },
   "uncovered_categories": [
     "hair_cut",
@@ -1239,6 +1250,12 @@
     "scene_community",
     "scene_culture_visit",
     "anime_face_types",
-    "leg_shapes"
+    "leg_shapes",
+    "regional_portraits",
+    "mecha_girls",
+    "object_heads",
+    "cosplay_animegao",
+    "fantasy_peoples",
+    "figure_drawing_process"
   ]
 }

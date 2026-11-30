@@ -13,6 +13,11 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
  try{
  const page=await browser.newPage({acceptDownloads:true,viewport:{width:1280,height:900}}),errors=[];page.on('pageerror',error=>errors.push(error.message));const detailRequests=[];page.on('request',request=>{if(request.url().includes('/details-'))detailRequests.push(request.url())});
  await page.goto(base+'/index.html?section=hair_with_accessories');await page.locator('#entry-grid .entry').first().waitFor();
+ if(await page.locator('#image-display-select').count()){
+  const chooser=page.locator('dialog:has([data-image-style])');
+  await chooser.locator('[data-image-style="drawing"]').click();
+  assert.equal(await page.locator('#image-display-select').inputValue(),'drawing');
+ }
  assert(await page.locator('script[src*="runtime-"]').count());assert.equal(await page.locator('#atlas-data').textContent(),'');assert.equal(await page.evaluate(()=>performance.getEntriesByType('resource').filter(r=>r.name.includes('/details-')).length),0);
  await page.locator('[data-detail="AH020"]').first().click();await page.locator('#detail-dialog').waitFor({state:'visible'});await page.locator('#detail-dialog [data-entry-feedback]').waitFor();
  const report=new URL(await page.locator('#detail-dialog [data-entry-feedback]').getAttribute('href'));assert.equal(report.searchParams.get('entries'),'AH020');assert(report.searchParams.get('details').includes('程序版本：'+expectedApp));assert(report.searchParams.get('details').includes('section=hair_with_accessories'));assert(!report.searchParams.get('details').includes('file:'));const button=page.locator('#detail-dialog [data-image-export="download"]').first();assert((await button.innerText()).includes('预览'));
