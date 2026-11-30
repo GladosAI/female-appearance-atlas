@@ -184,12 +184,13 @@
     {
       "id": "body_design",
       "name": "身体与动作",
-      "note": "体型、腿型与年龄对照，动作与持物、局部形态和机械义肢。",
+      "note": "体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。",
       "categories": [
         "body",
         "leg_shapes",
         "female_life_stages",
         "age",
+        "regional_portraits",
         "pose",
         "photo_poses",
         "flexibility_poses",
@@ -198,8 +199,7 @@
         "feet",
         "nails",
         "skin_details",
-        "body_art",
-        "prosthetic_styling"
+        "body_art"
       ],
       "sections": [
         {
@@ -212,8 +212,18 @@
             "age"
           ],
           "scope": "branch_body_age",
-          "count": 218,
+          "count": 214,
           "category_count": 4
+        },
+        {
+          "id": "body_regional_portraits",
+          "name": "地区人物",
+          "categories": [
+            "regional_portraits"
+          ],
+          "scope": "branch_body_regional_portraits",
+          "count": 64,
+          "category_count": 1
         },
         {
           "id": "body_movement",
@@ -241,20 +251,10 @@
           "scope": "branch_body_details",
           "count": 136,
           "category_count": 5
-        },
-        {
-          "id": "body_prosthetics",
-          "name": "机械义肢",
-          "categories": [
-            "prosthetic_styling"
-          ],
-          "scope": "branch_body_prosthetics",
-          "count": 16,
-          "category_count": 1
         }
       ],
       "scope": "topic_body_design",
-      "count": 758,
+      "count": 802,
       "category_count": 14
     },
     {
@@ -339,7 +339,7 @@
             "gloves"
           ],
           "scope": "branch_shoes_hosiery",
-          "count": 350,
+          "count": 366,
           "category_count": 3
         },
         {
@@ -396,7 +396,7 @@
         }
       ],
       "scope": "topic_everyday",
-      "count": 2079,
+      "count": 2095,
       "category_count": 29
     },
     {
@@ -736,22 +736,27 @@
     {
       "id": "fantasy_design",
       "name": "幻想形态与Cosplay",
-      "note": "区分角色自然兽化部件、幻想形态，以及可穿脱的角色扮演装备。",
+      "note": "收录兽化部件、机械义肢、机械拟人与其他幻想形态，以及可穿脱的角色扮演装备。",
       "categories": [
         "anthro_levels",
         "anthro_heads",
         "anthro_parts",
         "anthro_species",
+        "fantasy_peoples",
         "quadruped_forms",
         "hybrid_body_forms",
         "fantasy",
         "liquid_humanoids",
+        "object_heads",
+        "prosthetic_styling",
+        "mecha_girls",
         "cosplay_outfits",
         "cosplay_looks",
         "cosplay_wigs",
         "cosplay_headgear",
         "cosplay_accessories",
         "cosplay_props",
+        "cosplay_animegao",
         "cosplay_build",
         "cosplay_presentation"
       ],
@@ -764,14 +769,18 @@
             "anthro_heads",
             "anthro_parts",
             "anthro_species",
+            "fantasy_peoples",
             "quadruped_forms",
             "hybrid_body_forms",
             "fantasy",
-            "liquid_humanoids"
+            "liquid_humanoids",
+            "object_heads",
+            "prosthetic_styling",
+            "mecha_girls"
           ],
           "scope": "branch_anthro_shapes",
-          "count": 208,
-          "category_count": 8
+          "count": 258,
+          "category_count": 12
         },
         {
           "id": "cosplay_appearance",
@@ -791,11 +800,12 @@
           "categories": [
             "cosplay_headgear",
             "cosplay_accessories",
-            "cosplay_props"
+            "cosplay_props",
+            "cosplay_animegao"
           ],
           "scope": "branch_cosplay_parts",
-          "count": 80,
-          "category_count": 3
+          "count": 88,
+          "category_count": 4
         },
         {
           "id": "cosplay_assembly",
@@ -810,8 +820,8 @@
         }
       ],
       "scope": "topic_fantasy_design",
-      "count": 464,
-      "category_count": 16
+      "count": 522,
+      "category_count": 21
     },
     {
       "id": "surface_design",
@@ -865,6 +875,7 @@
       "name": "画风与视觉表现",
       "note": "按画风、媒介与视觉语言浏览；包括场景与人物活动、游戏角色原稿、漫画单格、影视分镜与关键帧，以及视角和镜头语言。",
       "categories": [
+        "figure_drawing_process",
         "art_animation",
         "art_game",
         "art_comics",
@@ -906,6 +917,16 @@
         "editing_language"
       ],
       "sections": [
+        {
+          "id": "figure_drawing_basics",
+          "name": "人物作画基础",
+          "categories": [
+            "figure_drawing_process"
+          ],
+          "scope": "branch_figure_drawing_basics",
+          "count": 32,
+          "category_count": 1
+        },
         {
           "id": "art_animation_game",
           "name": "动漫与游戏",
@@ -1037,8 +1058,8 @@
         }
       ],
       "scope": "topic_art_styles",
-      "count": 374,
-      "category_count": 39
+      "count": 406,
+      "category_count": 40
     }
   ],
   "category_labels": {
@@ -1048,7 +1069,9 @@
     "female_life_stages": "年龄阶段与正侧面对照",
     "age": "成年年龄外观",
     "footwear": "鞋履与靴型",
-    "accessories": "基础饰品与随身物"
+    "accessories": "基础饰品与随身物",
+    "prosthetic_styling": "机械义肢",
+    "mecha_girls": "机娘与机械拟人"
   },
   "style_parent": "everyday",
   "shortcuts": [
@@ -1341,6 +1364,18 @@
   ],
   "layout_version": "32.0",
   "legacy_scopes": {
+    "branch_body_prosthetics": {
+      "name": "机械义肢",
+      "categories": [
+        "prosthetic_styling"
+      ]
+    },
+    "branch_mecha_girls": {
+      "name": "机娘与机械拟人",
+      "categories": [
+        "mecha_girls"
+      ]
+    },
     "topic_face_structure": {
       "name": "面部结构与眼睛",
       "categories": [
@@ -1585,9 +1620,9 @@
       "scene"
     ]
   },
-  "entry_count": 7389,
-  "category_count": 213,
-  "section_count": 56,
+  "entry_count": 7539,
+  "category_count": 219,
+  "section_count": 57,
   "category_paths": {
     "hair_cut": {
       "domain": "topic_hair_design",
@@ -1717,6 +1752,10 @@
       "domain": "topic_body_design",
       "section": "branch_body_age"
     },
+    "regional_portraits": {
+      "domain": "topic_body_design",
+      "section": "branch_body_regional_portraits"
+    },
     "pose": {
       "domain": "topic_body_design",
       "section": "branch_body_movement"
@@ -1752,10 +1791,6 @@
     "body_art": {
       "domain": "topic_body_design",
       "section": "branch_body_details"
-    },
-    "prosthetic_styling": {
-      "domain": "topic_body_design",
-      "section": "branch_body_prosthetics"
     },
     "tops": {
       "domain": "topic_everyday",
@@ -2221,6 +2256,10 @@
       "domain": "topic_fantasy_design",
       "section": "branch_anthro_shapes"
     },
+    "fantasy_peoples": {
+      "domain": "topic_fantasy_design",
+      "section": "branch_anthro_shapes"
+    },
     "quadruped_forms": {
       "domain": "topic_fantasy_design",
       "section": "branch_anthro_shapes"
@@ -2234,6 +2273,18 @@
       "section": "branch_anthro_shapes"
     },
     "liquid_humanoids": {
+      "domain": "topic_fantasy_design",
+      "section": "branch_anthro_shapes"
+    },
+    "object_heads": {
+      "domain": "topic_fantasy_design",
+      "section": "branch_anthro_shapes"
+    },
+    "prosthetic_styling": {
+      "domain": "topic_fantasy_design",
+      "section": "branch_anthro_shapes"
+    },
+    "mecha_girls": {
       "domain": "topic_fantasy_design",
       "section": "branch_anthro_shapes"
     },
@@ -2261,6 +2312,10 @@
       "domain": "topic_fantasy_design",
       "section": "branch_cosplay_parts"
     },
+    "cosplay_animegao": {
+      "domain": "topic_fantasy_design",
+      "section": "branch_cosplay_parts"
+    },
     "cosplay_build": {
       "domain": "topic_fantasy_design",
       "section": "branch_cosplay_assembly"
@@ -2284,6 +2339,10 @@
     "palettes": {
       "domain": "topic_surface_design",
       "section": "branch_colors"
+    },
+    "figure_drawing_process": {
+      "domain": "topic_art_styles",
+      "section": "branch_figure_drawing_basics"
     },
     "art_animation": {
       "domain": "topic_art_styles",

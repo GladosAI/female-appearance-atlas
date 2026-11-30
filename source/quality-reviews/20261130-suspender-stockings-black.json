@@ -1,0 +1,321 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-11-30-suspender-stockings-black",
+  "catalog_version": "81.0",
+  "date": "2026-11-30",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 10,
+    "visuals": 10,
+    "categories": [
+      "hosiery"
+    ]
+  },
+  "method": "Verified semi-sheer black stocking fabric and preserved cuff, seam, heel, clip and suspension-strap details. Unchanged tiles were compared pixel for pixel.",
+  "issues": [
+    {
+      "id": "Q-SUSPENDER-STOCKING-COLOR",
+      "type": "image-content",
+      "status": "fixed",
+      "entries": [
+        "SO049",
+        "SO050",
+        "SO051",
+        "SO052",
+        "SO053",
+        "SO054",
+        "SO055",
+        "SO056",
+        "SO057",
+        "SO058"
+      ]
+    }
+  ],
+  "changed_entries": [
+    "SO049",
+    "SO050",
+    "SO051",
+    "SO052",
+    "SO053",
+    "SO054",
+    "SO055",
+    "SO056",
+    "SO057",
+    "SO058"
+  ],
+  "export_representatives": [
+    "SO055"
+  ],
+  "records": [
+    {
+      "entry_id": "SO049",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 0,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO049",
+        "aspect": 0.990506329113924,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 313,
+          "height": 316,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO050",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 1,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO050",
+        "aspect": 0.9556962025316456,
+        "crop": {
+          "x": 313,
+          "y": 0,
+          "width": 302,
+          "height": 316,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO051",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 2,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO051",
+        "aspect": 0.9525316455696202,
+        "crop": {
+          "x": 615,
+          "y": 0,
+          "width": 301,
+          "height": 316,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO052",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 3,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO052",
+        "aspect": 0.9936708860759493,
+        "crop": {
+          "x": 916,
+          "y": 0,
+          "width": 314,
+          "height": 316,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO053",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 0,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO053",
+        "aspect": 0.9690402476780186,
+        "crop": {
+          "x": 0,
+          "y": 316,
+          "width": 313,
+          "height": 323,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO054",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 1,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO054",
+        "aspect": 0.934984520123839,
+        "crop": {
+          "x": 313,
+          "y": 316,
+          "width": 302,
+          "height": 323,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO055",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 2,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO055",
+        "aspect": 0.9318885448916409,
+        "crop": {
+          "x": 615,
+          "y": 316,
+          "width": 301,
+          "height": 323,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO056",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 3,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO056",
+        "aspect": 0.9721362229102167,
+        "crop": {
+          "x": 916,
+          "y": 316,
+          "width": 314,
+          "height": 323,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO057",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 0,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO057",
+        "aspect": 0.9873817034700315,
+        "crop": {
+          "x": 0,
+          "y": 639,
+          "width": 313,
+          "height": 317,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    },
+    {
+      "entry_id": "SO058",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so049-so064-black-v4.png",
+      "image_sha256": "c3a8ac82e46cc7a9f6c7f6844b9c36e31bd340322f892f157c6acc8ec97751de",
+      "visual_at_review": {
+        "board": "sheet-so049-so064",
+        "image": "images/sheet-so049-so064-black-v4.png",
+        "column": 1,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO058",
+        "aspect": 0.9526813880126183,
+        "crop": {
+          "x": 313,
+          "y": 639,
+          "width": 302,
+          "height": 317,
+          "sheet_width": 1230,
+          "sheet_height": 1278
+        }
+      },
+      "method": "Selective ImageGen edit and reviewed panel assembly"
+    }
+  ]
+}

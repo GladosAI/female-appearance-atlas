@@ -81,7 +81,7 @@ def write_localization(root, data):
             target.write_text(text, encoding='utf-8',newline='\n')
 
 
-def prepare_web_locales(root, output, html, contribution_html):
+def prepare_web_locales(root, output, html, contribution_html, entry_overrides=None):
     """Publish content-hashed language URLs; no image is copied per language."""
     manifest = json.loads((root / 'data/locales/manifest.json').read_text(encoding='utf-8'))
     target = output / 'data/locales'
@@ -91,9 +91,19 @@ def prepare_web_locales(root, output, html, contribution_html):
         content = source.read_bytes()
         if hashlib.sha256(content).hexdigest() != record['sha256']:
             raise ValueError('Stale generated locale: ' + locale)
+        old = record['path'] + '?v=' + record['sha256'][:12]
+        if entry_overrides and entry_overrides.get(locale):
+            prefix, separator, body = content.decode('utf-8').partition(
+                'globalThis.ATLAS_LOCALES[' + compact(locale) + ']=')
+            if not separator:
+                raise ValueError('Invalid locale bootstrap: ' + locale)
+            pack = json.loads(body.strip().removesuffix(';'))
+            for identifier, fields in entry_overrides[locale].items():
+                pack['entries'].setdefault(identifier, {}).update(fields)
+            content = (prefix + separator + compact(pack) + ';\n').encode('utf-8')
+            record.update(sha256=hashlib.sha256(content).hexdigest(), bytes=len(content))
         relative = 'assets/locale-' + locale + '-' + record['sha256'][:12] + '.js'
         (output / relative).write_bytes(content)
-        old = record['path'] + '?v=' + record['sha256'][:12]
         html = html.replace(old, relative)
         contribution_html = contribution_html.replace(old, relative)
         record['path']=relative

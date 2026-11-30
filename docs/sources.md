@@ -1,6 +1,6 @@
 # 女性之美 · 来源与图片说明
 
-内容版 80.0，共7389个词条。以下阅读链接与照片保留各自核对日期，不代表全部资料在本次构建时重新核验。配图生成与图片权利是不同记录，许可状态见 [素材说明](../NOTICE.md) 和 [许可提案](licensing-proposal.md)，待审清单见 source/rights-review.json。
+内容版 81.0，共7539个词条。以下阅读链接与照片保留各自核对日期，不代表全部资料在本次构建时重新核验。配图生成与图片权利是不同记录，许可状态见 [素材说明](../NOTICE.md) 和 [许可提案](licensing-proposal.md)，待审清单见 source/rights-review.json。
 
 ## R01 How to Draw Hair: 3 Tips for Beginners
 
@@ -1717,6 +1717,78 @@ V&A 的表演收藏涵盖舞蹈、戏剧、杂艺、木偶与服装设计等门�
 官方讲座介绍写实角色面部的制作流程、质量与外观开发；用于理解原稿之后的制作验证语境。
 
 图片处理：仅相关阅读；未复制其图片或原稿。。
+
+## R212 Standard Country or Area Codes for Statistical Use (M49)
+
+[United Nations Statistics Division](https://unstats.un.org/unsd/methodology/m49/overview) · 地理与社区资料
+
+用于核对主要地理分区和次区域名称。图鉴另按浏览习惯把美洲分为北美及加勒比和南美。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R213 Sámi Museum and Nature Centre Siida
+
+[Siida](https://siida.fi/en/) · 地理与社区资料
+
+介绍萨米家园萨普米及伊纳里的萨米博物馆，可补充当代文化背景。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R214 Iqaluit
+
+[Government of Nunavut](https://www.gov.nu.ca/en/communities/iqaluit) · 地理与社区资料
+
+介绍伊魁特的区位、海岸社区环境以及当地知识。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R215 Weaving knowledge: Torres Strait’s first land and sea conference
+
+[Torres Strait Regional Authority](https://www.tsra.gov.au/news/weaving-knowledge-torres-straits-first-land-and-sea-conference-connects-culture-and-science/) · 地理与社区资料
+
+介绍在星期四岛举行的海陆环境交流活动和托雷斯海峡岛民的社区参与。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R216 The Agdal system sustaining landscapes and livelihoods in Arganeraie Biosphere Reserve
+
+[UNESCO](https://www.unesco.org/en/articles/agdal-system-sustaining-landscapes-and-livelihoods-arganeraie-biosphere-reserve) · 地理与社区资料
+
+提供阿马齐格社区与阿特拉斯山区的地理及文化背景。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R217 Fort Jesus, Mombasa
+
+[UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1295) · 地理与社区资料
+
+介绍蒙巴萨海岸、老城与当地历史背景。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R218 City of Cuzco
+
+[UNESCO World Heritage Centre](https://whc.unesco.org/en/list/273/) · 地理与社区资料
+
+提供库斯科所在的安第斯谷地与城市历史背景。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R219 Historic Centre of Oaxaca and Archaeological Site of Monte Albán
+
+[UNESCO World Heritage Centre](https://whc.unesco.org/en/list/415/) · 地理与社区资料
+
+提供瓦哈卡谷地的地理和萨波特克文化背景。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
+
+## R220 Wellington’s Te Ara O Nga Tupuna Maori Heritage Trail
+
+[Wellington City Council](https://wellington.govt.nz/-/media/recreation/enjoy-the-outdoors/walks-and-walkways/files/heritage-trails/teara.pdf) · 地理与社区资料
+
+提供惠灵顿港的毛利地名与当地文化背景。
+
+图片处理：背景阅读链接。图鉴图片由文字提示生成。。
 
 ## R209 《洛丽塔裙》素材
 

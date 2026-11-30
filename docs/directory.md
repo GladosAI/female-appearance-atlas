@@ -1,6 +1,6 @@
 # 图鉴总目录
 
-9个领域 → 56个分组 → 213个类别 → 类别内细分，共7389项配图。每个类别只有一个主要归属。
+9个领域 → 57个分组 → 219个类别 → 类别内细分，共7539项配图。每个类别只有一个主要归属。
 
 [打开图鉴目录](../index.html?view=directory) · [查找与筛选说明](find-and-browse.md)
 
@@ -119,18 +119,26 @@
 
 ## 身体与动作
 
-体型、腿型与年龄对照，动作与持物、局部形态和机械义肢。 共758项。 [领域全部](../index.html?section=topic_body_design)
+体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。 共802项。 [领域全部](../index.html?section=topic_body_design)
 
 ### 体型、比例与年龄
 
-[分组全部 · 218项](../index.html?section=branch_body_age)
+[分组全部 · 214项](../index.html?section=branch_body_age)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
-| 体型与比例 | 90 | [词条](../index.html?section=body) · [详表](atlas.md#body) |
+| 体型与比例 | 86 | [词条](../index.html?section=body) · [详表](atlas.md#body) |
 | 腿型与下肢比例 | 20 | [词条](../index.html?section=leg_shapes) · [详表](atlas.md#leg_shapes) |
 | 年龄阶段与正侧面对照 | 96 | [词条](../index.html?section=female_life_stages) · [详表](atlas.md#female_life_stages) |
 | 成年年龄外观 | 12 | [词条](../index.html?section=age) · [详表](atlas.md#age) |
+
+### 地区人物
+
+[分组全部 · 64项](../index.html?section=branch_body_regional_portraits)
+
+| 类别 | 配图词条 | 浏览 |
+| --- | ---: | --- |
+| 全球地区女性参考 | 64 | [词条](../index.html?section=regional_portraits) · [详表](atlas.md#regional_portraits) |
 
 ### 动作与持物
 
@@ -155,17 +163,9 @@
 | 皮肤局部纹理与痕迹 | 16 | [词条](../index.html?section=skin_details) · [详表](atlas.md#skin_details) |
 | 皮肤装饰与妆面图案 | 32 | [词条](../index.html?section=body_art) · [详表](atlas.md#body_art) |
 
-### 机械义肢
-
-[分组全部 · 16项](../index.html?section=branch_body_prosthetics)
-
-| 类别 | 配图词条 | 浏览 |
-| --- | ---: | --- |
-| 机械单侧义肢造型 | 16 | [词条](../index.html?section=prosthetic_styling) · [详表](atlas.md#prosthetic_styling) |
-
 ## 服装单件与日常穿搭
 
-按单件、季节、场景与造型查找；穿搭风格作为筛选条件。 共2079项。 [领域全部](../index.html?section=topic_everyday)
+按单件、季节、场景与造型查找；穿搭风格作为筛选条件。 共2095项。 [领域全部](../index.html?section=topic_everyday)
 
 ### 上装、下装与外套
 
@@ -200,12 +200,12 @@
 
 ### 鞋履、袜类与手套
 
-[分组全部 · 350项](../index.html?section=branch_shoes_hosiery)
+[分组全部 · 366项](../index.html?section=branch_shoes_hosiery)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
 | 鞋履与靴型 | 122 | [词条](../index.html?section=footwear) · [详表](atlas.md#footwear) |
-| 袜类与袜裤 | 167 | [词条](../index.html?section=hosiery) · [详表](atlas.md#hosiery) |
+| 袜类与袜裤 | 183 | [词条](../index.html?section=hosiery) · [详表](atlas.md#hosiery) |
 | 手套与手部服饰 | 61 | [词条](../index.html?section=gloves) · [详表](atlas.md#gloves) |
 
 ### 春夏秋冬整套穿搭
@@ -457,11 +457,11 @@
 
 ## 幻想形态与Cosplay
 
-区分角色自然兽化部件、幻想形态，以及可穿脱的角色扮演装备。 共464项。 [领域全部](../index.html?section=topic_fantasy_design)
+收录兽化部件、机械义肢、机械拟人与其他幻想形态，以及可穿脱的角色扮演装备。 共522项。 [领域全部](../index.html?section=topic_fantasy_design)
 
 ### 兽娘、福瑞与幻想形态
 
-[分组全部 · 208项](../index.html?section=branch_anthro_shapes)
+[分组全部 · 258项](../index.html?section=branch_anthro_shapes)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
@@ -469,10 +469,14 @@
 | 兽脸吻部与毛纹 | 32 | [词条](../index.html?section=anthro_heads) · [详表](atlas.md#anthro_heads) |
 | 耳尾爪足与兽化肢体 | 32 | [词条](../index.html?section=anthro_parts) · [详表](atlas.md#anthro_parts) |
 | 兽娘与福瑞物种原型 | 32 | [词条](../index.html?section=anthro_species) · [详表](atlas.md#anthro_species) |
+| 特殊种族女性 | 16 | [词条](../index.html?section=fantasy_peoples) · [详表](atlas.md#fantasy_peoples) |
 | 完全动物体态与四足装饰 | 4 | [词条](../index.html?section=quadruped_forms) · [详表](atlas.md#quadruped_forms) |
 | 半人形与复合躯体 | 32 | [词条](../index.html?section=hybrid_body_forms) · [详表](atlas.md#hybrid_body_forms) |
 | 幻想外观扩展 | 36 | [词条](../index.html?section=fantasy) · [详表](atlas.md#fantasy) |
 | 液态、流体与凝胶人形 | 8 | [词条](../index.html?section=liquid_humanoids) · [详表](atlas.md#liquid_humanoids) |
+| 异头造型 | 2 | [词条](../index.html?section=object_heads) · [详表](atlas.md#object_heads) |
+| 机械义肢 | 16 | [词条](../index.html?section=prosthetic_styling) · [详表](atlas.md#prosthetic_styling) |
+| 机娘与机械拟人 | 16 | [词条](../index.html?section=mecha_girls) · [详表](atlas.md#mecha_girls) |
 
 ### Cosplay服装、妆容与假发
 
@@ -486,13 +490,14 @@
 
 ### Cosplay头饰、外挂与道具
 
-[分组全部 · 80项](../index.html?section=branch_cosplay_parts)
+[分组全部 · 88项](../index.html?section=branch_cosplay_parts)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
 | 角色头饰与面部道具 | 16 | [词条](../index.html?section=cosplay_headgear) · [详表](atlas.md#cosplay_headgear) |
 | 角色身体装饰与外挂件 | 32 | [词条](../index.html?section=cosplay_accessories) · [详表](atlas.md#cosplay_accessories) |
 | 角色手持与场景道具 | 32 | [词条](../index.html?section=cosplay_props) · [详表](atlas.md#cosplay_props) |
+| 动漫脸头套Cosplay | 8 | [词条](../index.html?section=cosplay_animegao) · [详表](atlas.md#cosplay_animegao) |
 
 ### 穿戴结构与展示
 
@@ -534,7 +539,15 @@
 
 ## 画风与视觉表现
 
-按画风、媒介与视觉语言浏览；包括场景与人物活动、游戏角色原稿、漫画单格、影视分镜与关键帧，以及视角和镜头语言。 共374项。 [领域全部](../index.html?section=topic_art_styles)
+按画风、媒介与视觉语言浏览；包括场景与人物活动、游戏角色原稿、漫画单格、影视分镜与关键帧，以及视角和镜头语言。 共406项。 [领域全部](../index.html?section=topic_art_styles)
+
+### 人物作画基础
+
+[分组全部 · 32项](../index.html?section=branch_figure_drawing_basics)
+
+| 类别 | 配图词条 | 浏览 |
+| --- | ---: | --- |
+| 女性人物绘画过程 | 32 | [词条](../index.html?section=figure_drawing_process) · [详表](atlas.md#figure_drawing_process) |
 
 ### 动漫与游戏
 

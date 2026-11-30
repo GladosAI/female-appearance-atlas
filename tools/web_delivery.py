@@ -93,15 +93,43 @@ def browsing_index(data, navigation):
     return index, chunks, domains
 
 
-def write_runtime(output, data, navigation):
+def image_prompt_groups(output, boards, data, domains):
+    categories = {entry['id']: entry['category'] for entry in data['entries']}
+    groups = {}
+    for board in boards:
+        text = board.get('original_generation_prompt') or board.get('prompt')
+        if not text or not board['items']:
+            continue
+        category = categories.get(board['items'][0]['entry_id'])
+        record = {'prompt': text}
+        if board.get('edit_prompt'):
+            record['edit_prompt'] = board['edit_prompt']
+        scoped_edits = [edit for edit in board.get('edit_history', [])
+                        if edit.get('image') == board['image'] and edit.get('affected_entries')
+                        and edit.get('prompt') and edit['prompt'] != record.get('edit_prompt')]
+        if scoped_edits:
+            record['edit_history'] = scoped_edits
+        groups.setdefault(domains.get(category, 'other'), {})[board['id']] = record
+
+    return {domain: write_hashed(output, 'image-prompts-' + domain,
+                                 'globalThis.__atlasImagePrompts??={};\n'
+                                 'globalThis.__atlasImagePrompts[' + compact_json(domain) + ']='
+                                 + compact_json(records) + ';\n')
+            for domain, records in groups.items()}
+
+
+def write_runtime(output, data, navigation, *, prompt_boards=None):
     index, chunks, domains = browsing_index(data, navigation)
     paths = {}
     for domain, entries in chunks.items():
         payload = 'globalThis.__atlasDetailChunks??={};\n'
         payload += 'globalThis.__atlasDetailChunks[' + compact_json(domain) + ']=' + compact_json(entries) + ';\n'
         paths[domain] = write_hashed(output, 'details-' + domain, payload)
+    prompt_paths = image_prompt_groups(
+        output, data['boards'] if prompt_boards is None else prompt_boards, data, domains)
     payload = 'window.ATLAS_WEB=' + compact_json({'data': index, 'navigation': navigation,
-                                               'detailDomains': domains, 'detailChunks': paths}) + ';\n'
+                                               'detailDomains': domains, 'detailChunks': paths,
+                                               'imagePromptChunks': prompt_paths}) + ';\n'
     payload += '''(()=>{const d=window.ATLAS_WEB.data,B=new Map(d.boards.map(b=>[b.id,b])),E=new Map(d.entries.map(e=>[e.id,e])),C=new Map(d.categories.map(c=>[c.id,c]));
 for(const e of d.entries){e.category_name??=C.get(e.category)?.name;for(const key of ['visual','wearing_visual','fullbody_visual']){const v=e[key];if(!v)continue;const b=B.get(v.board);v.image??=b.image;v.columns??=b.columns;v.rows??=b.rows;if(v.crop){v.crop.sheet_width??=b.width;v.crop.sheet_height??=b.height}}}
 for(const b of d.boards)b.items=b.items.map(([entry_id,label])=>({entry_id,label,name:E.get(entry_id)?.name||entry_id}));})();\n'''

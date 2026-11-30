@@ -1,6 +1,6 @@
 # Cosplay角色扮演图鉴
 
-共 384 项：本版新增 256 项，另接入特殊装扮96项与面具16项。新增内容包括整套服装64套、角色妆面与外观件32项、假发32款、头饰16件、身体装饰32件、手持道具32件、固定与拆分32项，以及展示动作16项。所有条目都有编号图例。
+共 392 项：本版新增 256 项，另接入特殊装扮96项与面具16项。新增内容包括整套服装64套、角色妆面与外观件32项、假发32款、头饰16件、身体装饰32件、手持道具32件、固定与拆分32项，以及展示动作16项。所有条目都有编号图例。
 
 打开 [Cosplay总览](../index.html?section=cosplay)。参考按原创角色原型和可组合部件组织；新人物均为成年角色。先确定整套轮廓，再匹配妆面、假发和头饰；选装饰与道具后，核对连接底托和完整展示视角。
 
@@ -18,6 +18,7 @@
 | [角色手持与场景道具](../index.html?section=cosplay_props) | 32 | 魔法、日常、科幻与冒险道具，均为原创外观物件；观察手柄、环口、体积与携带结构。 |
 | [穿戴固定与外装结构](../index.html?section=cosplay_build) | 32 | 扣件、连接带、底托、关节覆盖和可拆分外壳，以完成件及装配关系示意展示。 |
 | [角色展示与动作](../index.html?section=cosplay_presentation) | 16 | 成年扮演者的站姿、手势、回望与道具呈现，优先保留服装、头饰和外挂件的可见关系。 |
+| [动漫脸头套Cosplay](../index.html?section=cosplay_animegao) | 8 | 原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。 |
 
 ## 组合方案
 
@@ -629,6 +630,32 @@
 | CG014 | 坐姿裙层整理展示 | seated layered-costume display | 成年女性穿原创长袖及踝裙，直坐凳上，手放膝上，裙层与完整鞋，普通展示姿。 |
 | CG015 | 单手致意展示姿 | one-hand greeting display | 成年女性穿原创高领长袖外套与长裤，一手掌心向外致意，正常五指与脸可见。 |
 | CG016 | 双手展开外披展示 | open-cape costume presentation | 成年女性穿原创长袖长裤底衣，双手轻展开短披两边，内衣物完整覆盖，站姿自然。 |
+
+### 动漫脸头套Cosplay
+
+原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。
+
+#### 甜系、女仆与哥特
+
+![动漫脸头套Cosplay · 全身图例](../images/sheet-kig001-kig008.png)
+
+| 编号 | 中文 | English | 可见结构 |
+| --- | --- | --- | --- |
+| KIG001 | 白金魔法少女动漫脸头套 | white-and-gold magical-girl anime mask cosplay | 奶金长发、白贝雷帽和圆眼动漫脸头套，搭配白金多层裙和星杖。 |
+| KIG002 | 蓝白海洋女仆动漫脸头套 | blue-and-white ocean maid anime mask cosplay | 蓝色长发配贝壳边头箍，白围裙小巧，裙摆饰有波浪线。 |
+| KIG003 | 蜜桃咖啡店动漫脸头套 | peach café attendant anime mask cosplay | 暖棕短波波头和下垂眼头套，蜜桃色围裙缀有糕点形胸针。 |
+| KIG004 | 黑红哥特人偶动漫脸头套 | black-and-red gothic doll anime mask cosplay | 长直黑发和收窄眼形突出人偶感，黑蕾丝领与酒红裙层呼应。 |
+
+#### 舞台、自然与祭典
+
+![动漫脸头套Cosplay · 全身图例](../images/sheet-kig001-kig008.png)
+
+| 编号 | 中文 | English | 可见结构 |
+| --- | --- | --- | --- |
+| KIG005 | 薄荷电子偶像动漫脸头套 | mint electronic idol anime mask cosplay | 薄荷色不对称短发与方形单侧耳罩围住动漫脸头套，银白夹克配炭灰灯笼裤。 |
+| KIG006 | 林间兔耳动漫脸头套 | woodland bunny anime mask cosplay | 栗色低辫和软布兔耳配椭圆动漫脸头套，苔绿披肩搭配奶油色长裙。 |
+| KIG007 | 双色小丑动漫脸头套 | two-tone jester anime mask cosplay | 紫色短发、杏形眼和双色铃铛帽构成头套，泡袖与菱格拼片突出舞台服轮廓。 |
+| KIG008 | 灯祭浴衣动漫脸头套 | lantern festival yukata anime mask cosplay | 深棕盘发、橙色花簪和柔和笑眼配深青浴衣。绘画版持折扇，写实版持提灯。 |
 
 ## 延伸资料
 

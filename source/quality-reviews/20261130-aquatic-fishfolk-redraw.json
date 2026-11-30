@@ -1,0 +1,147 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-11-30-aquatic-fishfolk-redraw",
+  "catalog_version": "81.0",
+  "date": "2026-11-30",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 4,
+    "visuals": 4,
+    "categories": [
+      "fantasy_peoples"
+    ]
+  },
+  "method": "Reviewed both rendered sheets for distinctive fish-shaped heads, gill covers, fin attachment, continuous fish-scale body details, webbed limbs and uncropped extremities.",
+  "issues": [
+    {
+      "id": "Q-AQUATIC-FISHFOLK-ANATOMY",
+      "type": "image-content",
+      "status": "fixed",
+      "entries": [
+        "SRW001",
+        "SRW002",
+        "SRW003",
+        "SRW004"
+      ]
+    }
+  ],
+  "changed_entries": [
+    "SRW001",
+    "SRW002",
+    "SRW003",
+    "SRW004"
+  ],
+  "export_representatives": [
+    "SRW003"
+  ],
+  "records": [
+    {
+      "entry_id": "SRW001",
+      "category": "fantasy_peoples",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-srw001-srw004-v2.png",
+      "image_sha256": "c9da3c169a09b4a889e4d58f78b2bf25a25468abc262f1cc3f36aa212add422c",
+      "visual_at_review": {
+        "board": "fantasy-peoples-water",
+        "image": "images/sheet-srw001-srw004-v2.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "SRW001",
+        "aspect": 0.6666666666666666,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 508,
+          "height": 762,
+          "sheet_width": 1016,
+          "sheet_height": 1528
+        }
+      },
+      "method": "Verified complete fishfolk character silhouette and grid cut"
+    },
+    {
+      "entry_id": "SRW002",
+      "category": "fantasy_peoples",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-srw001-srw004-v2.png",
+      "image_sha256": "c9da3c169a09b4a889e4d58f78b2bf25a25468abc262f1cc3f36aa212add422c",
+      "visual_at_review": {
+        "board": "fantasy-peoples-water",
+        "image": "images/sheet-srw001-srw004-v2.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "SRW002",
+        "aspect": 0.6666666666666666,
+        "crop": {
+          "x": 508,
+          "y": 0,
+          "width": 508,
+          "height": 762,
+          "sheet_width": 1016,
+          "sheet_height": 1528
+        }
+      },
+      "method": "Verified complete fishfolk character silhouette and grid cut"
+    },
+    {
+      "entry_id": "SRW003",
+      "category": "fantasy_peoples",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-srw001-srw004-v2.png",
+      "image_sha256": "c9da3c169a09b4a889e4d58f78b2bf25a25468abc262f1cc3f36aa212add422c",
+      "visual_at_review": {
+        "board": "fantasy-peoples-water",
+        "image": "images/sheet-srw001-srw004-v2.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "SRW003",
+        "aspect": 0.6631853785900783,
+        "crop": {
+          "x": 0,
+          "y": 762,
+          "width": 508,
+          "height": 766,
+          "sheet_width": 1016,
+          "sheet_height": 1528
+        }
+      },
+      "method": "Verified complete fishfolk character silhouette and grid cut"
+    },
+    {
+      "entry_id": "SRW004",
+      "category": "fantasy_peoples",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-srw001-srw004-v2.png",
+      "image_sha256": "c9da3c169a09b4a889e4d58f78b2bf25a25468abc262f1cc3f36aa212add422c",
+      "visual_at_review": {
+        "board": "fantasy-peoples-water",
+        "image": "images/sheet-srw001-srw004-v2.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "SRW004",
+        "aspect": 0.6631853785900783,
+        "crop": {
+          "x": 508,
+          "y": 762,
+          "width": 508,
+          "height": 766,
+          "sheet_width": 1016,
+          "sheet_height": 1528
+        }
+      },
+      "method": "Verified complete fishfolk character silhouette and grid cut"
+    }
+  ]
+}

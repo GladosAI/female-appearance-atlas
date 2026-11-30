@@ -20,9 +20,9 @@ function ensureEntryDetails(entry){
  detailLoads.set(domain,pending);pending.catch(()=>{if(detailLoads.get(domain)===pending)detailLoads.delete(domain)});
  return pending;
 }
-async function showDetail(id){
+async function showDetail(id,source='gallery'){
  const entry=E.get(id);if(!entry)return;
- const serial=++detailRequestSerial;currentEntryId=id;
+ const serial=++detailRequestSerial;currentEntryId=id;detailSource=source;
  if(window.ATLAS_WEB){
   $('detail-heading').textContent=entry.id+' · '+categoryName(entry.category);
   $('detail-content').setAttribute('aria-busy','true');

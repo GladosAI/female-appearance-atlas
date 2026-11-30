@@ -1,0 +1,612 @@
+{
+  "schema": "female-appearance-retired-rights/v1",
+  "retired_on": "2026-11-29",
+  "content_version": "80.0",
+  "reason": "Regional portrait sheets redrawn with young adults. Names use country-scale labels and preserve entry IDs.",
+  "replacements": [
+    {
+      "board_id": "regional-portraits-east-asia",
+      "previous_image": "images/sheet-gr001-gr004.png",
+      "current_image": "images/sheet-gr001-gr004-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR001 / Jiangnan · Shanghai — 31-year-old, blunt black bob, gently tapered chin, warm fair complexion, white Oxford blouse and deep navy trousers, dappled plane-tree street with subtle brick shikumen frames, holding a paper notebook.\nTOP RIGHT GR002 / South Korea · Seoul — 35-year-old librarian, narrow dark eyes, low side-parted ponytail, silver-gray cardigan and dark midi skirt, modern Seoul community library window and city blocks.\nBOTTOM LEFT GR003 / Kansai, Japan · Kyoto — 30-year-old bookseller, rounded cheeks and shoulder-length black hair, moss green short jacket and cream trousers, quiet Kyoto lane with wet pavers and understated wooden storefront.\nBOTTOM RIGHT GR004 / Lingnan · Guangzhou — 47-year-old Guangzhou resident, warm medium skin, oval face, short soft natural waves, breathable terracotta linen blouse, lightweight trousers, canvas market bag, shaded Lingnan qilou arcade."
+    },
+    {
+      "board_id": "regional-portraits-south-southeast-asia",
+      "previous_image": "images/sheet-gr005-gr008.png",
+      "current_image": "images/sheet-gr005-gr008-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR005 / Northern Vietnam · Hanoi — 38-year-old warm golden medium skin, soft cheeks, sleek dark hair in a low bun, light teal cotton jacket and practical pants on a tree-lined lakeside path in Hanoi at morning.\nTOP RIGHT GR006 / Java, Indonesia · Yogyakarta — 41-year-old community craft instructor, warm medium brown complexion, round friendly face, plain dusty sage hijab and modest ivory long-sleeve top over a muted brown Javanese everyday batik skirt, open-air neighborhood workshop patio.\nBOTTOM LEFT GR007 / Kerala Coast, India · Kochi — 34-year-old Kochi resident, deep warm brown skin, low tied dark curls, long indigo everyday cotton kurta and light gray dupatta draped loosely, ferry harbor rail, soft coast light.\nBOTTOM RIGHT GR008 / Nepal · Kathmandu Valley — 52-year-old commuter from Kathmandu Valley, medium olive-brown complexion, strong jaw, loosely tied dark hair with some silver, burgundy sweater and gray commuter jacket in a lived-in Kathmandu brick lane."
+    },
+    {
+      "board_id": "regional-portraits-asian-highlands-steppe-gulf",
+      "previous_image": "images/sheet-gr009-gr012.png",
+      "current_image": "images/sheet-gr009-gr012-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR009 / Tibetan Plateau · Lhasa — 44-year-old Tibetan local, warm sun-touched medium brown skin, defined cheekbones, dark neatly braided hair, brick-red windbreaker and simple trousers, modest ordinary Lhasa outskirts with high plateau hills.\nTOP RIGHT GR010 / Mongolian Plateau · Ulaanbaatar — 33-year-old Mongolian woman, medium tan skin, thick dark hair, straight brows and a broad soft face, dark modern wool coat with blue knitted scarf, bus stop at the hilly edge of Ulaanbaatar.\nBOTTOM LEFT GR011 / Central Asia · Almaty — 35-year-old Kazakh woman engineer in Almaty, almond shaped eyes, shoulder length dark chestnut hair and warm beige complexion, dusty-blue shirt under light brown jacket, leafy street with soft distant mountains.\nBOTTOM RIGHT GR012 / Arabian Peninsula · Muscat — 38-year-old Omani architect with warm olive-brown skin, longer face, soft blue-gray hijab and a light sand-colored ankle-length contemporary modest coat, limestone Muscat street with a soft glimpse of the arid hills."
+    },
+    {
+      "board_id": "regional-portraits-north-west-central-africa",
+      "previous_image": "images/sheet-gr013-gr016.png",
+      "current_image": "images/sheet-gr013-gr016-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR013 / High Atlas, Morocco · Amazigh woman — 43-year-old Amazigh community worker in a Moroccan High Atlas village with olive-brown skin, warm attentive eyes, curly hair partly tucked in a plain maroon wool scarf, dark substantial knit, terraced hillside buildings.\nTOP RIGHT GR014 / Northern Egypt · Alexandria — 36-year-old woman in Alexandria walking along the urban Mediterranean waterfront, olive warm skin, chin-length dark loose curls with a slightly aquiline profile, loose maritime blue button-down shirt and white cotton trousers, city waterfront rail.\nBOTTOM LEFT GR015 / Senegal · Dakar — 32-year-old Senegalese shop owner in Dakar, dark brown complexion, short neat natural twists, mustard cotton shirt and olive dark trousers on a shaded coastal neighborhood market lane without signage.\nBOTTOM RIGHT GR016 / Congo Basin · Kinshasa — 28-year-old Congolese graphic designer, long face and dark umber skin, high braided bun, plain cobalt unstructured blazer over pale shirt, Kinshasa riverside promenade with ordinary city life blurred."
+    },
+    {
+      "board_id": "regional-portraits-east-southern-africa",
+      "previous_image": "images/sheet-gr017-gr020.png",
+      "current_image": "images/sheet-gr017-gr020-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR017 / Ethiopian Highlands · Addis Ababa — 46-year-old Ethiopian woman running a neighborhood coffee shop, medium mahogany skin, fine tight curls, oval face and gentle smile, off-white woven wrap and muted green shirt, Addis hillside shop street.\nTOP RIGHT GR018 / Swahili Coast · Mombasa — 32-year-old Kenyan Swahili editor with deep brown skin, strong rounded cheekbones, plain light coral headscarf and airy dark ocean-blue long tunic, coastal Mombasa courtyard with pale textured wall.\nBOTTOM LEFT GR019 / Madagascar Highlands · Antananarivo — 35-year-old Malagasy photographer, warm golden brown skin, short wavy bob and rounded jaw, ochre fine-knit cardigan over slate shirt, public stair street overlooking the tiled roofs of Antananarivo.\nBOTTOM RIGHT GR020 / South Africa · Cape Town — 31-year-old fictional Cape Town illustrator from the city's mixed communities, medium-deep neutral brown skin, full natural curls, lightly freckled cheek, ivory canvas work jacket over muted coral, neighborhood street with Table Mountain out of focus."
+    },
+    {
+      "board_id": "regional-portraits-northern-atlantic-europe",
+      "previous_image": "images/sheet-gr021-gr024.png",
+      "current_image": "images/sheet-gr021-gr024-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR021 / Northern Sápmi · Sámi woman — 37-year-old Sámi library worker living around Inari in Northern Sápmi, lightly freckled warm fair skin, light brown shoulder-length hair, understated modern slate-blue weather jacket and chunky gray sweater beside birches and a northern lake; no ceremonial dress or sacred markings.\nTOP RIGHT GR022 / North Atlantic · Reykjavík — 29-year-old Icelandic harbor-district designer, fair pink-toned skin, short dark-blond hair and long face, chunky cream knit under a rust shell jacket, soft Reykjavík coastal architecture and overcast sky.\nBOTTOM LEFT GR023 / West Coast of Ireland · Galway — 44-year-old woman bookseller in Galway, fair skin with scattered light freckles, deep auburn curls with a few grays, soft wide smile, moss raincoat and a pleated skirt in a windy harbor lane.\nBOTTOM RIGHT GR024 / Baltic Coast · Riga — 39-year-old Latvian architect, fair beige skin, ash brown shoulder-length straight hair, straight jaw, light camel tailored coat and cream textured knit, textured townhouses in Riga."
+    },
+    {
+      "board_id": "regional-portraits-southern-eastern-europe",
+      "previous_image": "images/sheet-gr025-gr028.png",
+      "current_image": "images/sheet-gr025-gr028-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR025 / Southern Iberia · Granada — 35-year-old Andalusian translator, warm olive complexion and short dark curls, strong nose and gentle brows, deep red loose blouse and beige trousers on a sunlit whitewashed Granada lane.\nTOP RIGHT GR026 / Azores · Ponta Delgada — 48-year-old Azorean flower shop owner, warm neutral beige skin, chestnut ponytail shot with gray, casual denim overshirt, flower bucket behind her, Ponta Delgada volcanic black stone and white architectural trim.\nBOTTOM LEFT GR027 / Balkans · Sarajevo — 29-year-old Bosnian documentary worker, medium light olive skin, side parted dark hair, clear full brows, current olive utility jacket and soft ivory scarf, contemporary Sarajevo cafe street with hillside neighborhoods.\nBOTTOM RIGHT GR028 / Carpathians · Brașov — 54-year-old Romanian horticulturist, light skin with natural age lines, ash brown short hair with gray, chestnut wool sweater and practical dark work jacket, Brașov foothill urban greenhouse deck with wooded hillside."
+    },
+    {
+      "board_id": "regional-portraits-north-america-caribbean",
+      "previous_image": "images/sheet-gr029-gr032.png",
+      "current_image": "images/sheet-gr029-gr032-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR029 / Canadian Arctic · Inuit woman in Nunavut — 39-year-old Inuit community radio producer in Iqaluit, warm brown skin, straight black hair and soft face outline, plum contemporary parka over light zip vest, ordinary colorful stilted buildings and coast in soft Arctic daylight; no invented ceremonial markings.\nTOP RIGHT GR030 / Pacific Northwest · Vancouver — 32-year-old Vancouver transit commuter from a mixed-family background, medium beige skin with freckles and dark curly crop, bright wheat-yellow waterproof jacket and charcoal pants, wet modern streets and evergreens.\nBOTTOM LEFT GR031 / Southern Mexico · Oaxaca — 47-year-old Zapotec ceramic-arts teacher in Oaxaca Valley, deep brown skin, black braids pinned up naturally, cotton ivory blouse beneath olive work apron, a few unfired pots blurred on ordinary courtyard worktable, no sacred garments.\nBOTTOM RIGHT GR032 / Caribbean · Kingston, Jamaica — 33-year-old Jamaican woman working in a community arts space, deep warm brown skin, fine natural locs around shoulder length, light mint cotton overshirt and dark trousers, ordinary Kingston block with soft tropical shade."
+    },
+    {
+      "board_id": "regional-portraits-south-america",
+      "previous_image": "images/sheet-gr033-gr036.png",
+      "current_image": "images/sheet-gr033-gr036-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR033 / Andean Highlands · Cusco — 46-year-old Quechua woman in Cusco who teaches at an adult education center, warm copper-brown complexion, thick long dark braids, deep green everyday jacket and plain red-brown woven shawl, stone lane in Cusco and muted highland light, no ceremonial styling.\nTOP RIGHT GR034 / Amazon Basin · Manaus — 36-year-old resident of Manaus with medium brown skin and lifted dark natural curls, natural broad smile, light blue cotton work shirt, practical dark trousers beside an Amazon river city ferry jetty, lush greenery across the water.\nBOTTOM LEFT GR035 / Northeast Brazil · Salvador, Bahia — 28-year-old Afro-Brazilian camera assistant in Salvador, deep brown skin, short springy natural curls, lively face and rust-orange linen shirt with crisp collar, lived-in Salvador coastal street and gently warm light.\nBOTTOM RIGHT GR036 / Patagonia · Punta Arenas — 53-year-old Chilean weather observer, cool medium olive complexion, shoulder-length chestnut hair streaked with gray, dense blue-gray windproof jacket, outdoor Punta Arenas harbor with flat overcast southern light."
+    },
+    {
+      "board_id": "regional-portraits-oceania",
+      "previous_image": "images/sheet-gr037-gr040.png",
+      "current_image": "images/sheet-gr037-gr040-v2.png",
+      "generation_prompt": "Create one original high-quality portrait-orientation editorial reference photo contact sheet, 1024 × 1536, EXACTLY TWO COLUMNS and TWO ROWS, a mathematically aligned 2x2 grid. Each of the four cells occupies one full quadrant and is a separate contemporary environmental portrait, completely filled to the edges. Straight 2-pixel neutral white separators at 50% horizontal and vertical, no decorative borders or other artwork. Each person is ONE distinct fictional adult woman living in the given place, authentic contemporary everyday clothing and lived-in locale, ordinary occupation as descriptive context only. Never use caricature, one-face-fits-all depictions, a beauty campaign, invented cultural markings, flags, tourist-costume shorthand, or ceremonial regalia. Let individuals differ in age, body shape, face structure, hairstyle and skin tone. Use empathetic modern editorial photography, clear ordinary uncluttered background with subtle environmental clues, gentle high quality natural lighting, realistic facial anatomy and skin and fabric detail, no plastic skin. All portraits stand in relaxed balanced postures, at approximately the same scale, fully visible from the top of the head to at least mid-thigh, hands readable if in frame, comfortable headroom; keep facial features crisp and no crossing the cell edges. Only the single provided exact identifier per quadrant in small legible white or dark neutral lettering against a restrained label at the quadrant upper left. Do not print places, prose or captions. Order is top left, top right, bottom left, bottom right.\nTOP LEFT GR037 / Northern Australia · Torres Strait Islander woman — 46-year-old Torres Strait Islander woman who works in marine conservation on Waiben/Thursday Island, deep brown skin, short natural curls, contemporary indigo cotton field shirt and canvas pants, ordinary jetty and turquoise water behind; no sacred or fabricated markings.\nTOP RIGHT GR038 / Aotearoa New Zealand · Māori woman in Wellington — 38-year-old Māori woman librarian from Wellington with warm brown skin and shoulder-length thick dark hair, deep teal contemporary windcoat, soft hill-city harbor light; no moko, sacred imagery or ornamental costume.\nBOTTOM LEFT GR039 / Melanesia · Suva, Fiji — 31-year-old iTaukei Fijian interior designer in Suva, deep warm brown skin, dark natural coils gathered up, loose white cotton blouse and grass-green cloth skirt, modern Suva street in lush wet tropical light.\nBOTTOM RIGHT GR040 / Polynesia · Apia, Samoa — 49-year-old Samoan community garden volunteer, dark golden-brown skin, thick black waves with a few gray strands, cheerful warm expression, lightweight everyday floral print blouse and a simple dark skirt, ordinary village garden path outside Apia without ceremonial garments."
+    }
+  ],
+  "assets": [
+    {
+      "path": "images/sheet-gr001-gr004.png",
+      "kind": "ai-generated-reference",
+      "sha256": "cd9858b8bd2f9dfc95f10faef0076f4b19e5300587ead240824f4e34d307e672",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-east-asia",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-3dbf07cbff6b4a07"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "cd9858b8bd2f9dfc95f10faef0076f4b19e5300587ead240824f4e34d307e672",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-east-asia",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "4c1e3190ed34dcd4d07dede052ce37b92bdd122d669e6e75d543f5930aad94a2"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr005-gr008.png",
+      "kind": "ai-generated-reference",
+      "sha256": "6dbe8d02c74ab6ca63e2810e1dcc618a256faa095808b013fd38e9e4b258d8aa",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-south-southeast-asia",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-d209c0484e5184ab"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "6dbe8d02c74ab6ca63e2810e1dcc618a256faa095808b013fd38e9e4b258d8aa",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-south-southeast-asia",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "4e572f70ff7d80fa57ab62ce033591992a52078cf0faf2c163385b9cc3687887"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr009-gr012.png",
+      "kind": "ai-generated-reference",
+      "sha256": "53d01c7d909adc8675c40e03e8ceb926d30d811d372515588c94689fbfcf4c6e",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-asian-highlands-steppe-gulf",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-2862fd9ef9c64021"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "53d01c7d909adc8675c40e03e8ceb926d30d811d372515588c94689fbfcf4c6e",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-asian-highlands-steppe-gulf",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "12879b0b9a280530a8c53bf04b74e3c0343e388078e50d6be7d945eb68a7c91f"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr013-gr016.png",
+      "kind": "ai-generated-reference",
+      "sha256": "4b08175a819ce08557b1124e29d60d55ef0e14bd3c08a4819694881d2b1d2819",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-north-west-central-africa",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-eda994f5407e8b76"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "4b08175a819ce08557b1124e29d60d55ef0e14bd3c08a4819694881d2b1d2819",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-north-west-central-africa",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "d35da18478312f3f8d60fdc189919c5767ca8e80370314566c9954e930062e37"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr017-gr020.png",
+      "kind": "ai-generated-reference",
+      "sha256": "182b6f6da08f7ca9fa3473ef2afb09a17278904b0dc26a5760d3f0a42031cc1a",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-east-southern-africa",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-7a76e25295e707cd"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "182b6f6da08f7ca9fa3473ef2afb09a17278904b0dc26a5760d3f0a42031cc1a",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-east-southern-africa",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/4/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "f466a9796cd2b880d338ad8c08145e71a66660befb4abff51a52765874691bf3"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr021-gr024.png",
+      "kind": "ai-generated-reference",
+      "sha256": "811b7a8ae649df8fed724edf361fff3d2f81f26beb434c0818fbb7d7572e3f99",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-northern-atlantic-europe",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-36e58d2a0105752a"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "811b7a8ae649df8fed724edf361fff3d2f81f26beb434c0818fbb7d7572e3f99",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-northern-atlantic-europe",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/5/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "3d578419b737f6a24b09bc5b4435040c942948344636eb87552c27077ac47a7d"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr025-gr028.png",
+      "kind": "ai-generated-reference",
+      "sha256": "a70528a10cf5e78c44e5e0005649a01e3611e65d5a607112c4673f34884ceaaa",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-southern-eastern-europe",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-cb94145a5b764197"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "a70528a10cf5e78c44e5e0005649a01e3611e65d5a607112c4673f34884ceaaa",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-southern-eastern-europe",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/6/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "87602b66125e42a2cfe6e813057f34e06f086b9487a239760174f7661c3ceb11"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr029-gr032.png",
+      "kind": "ai-generated-reference",
+      "sha256": "9ab0b371794b4193367467c54d9d91978ebc9ce04590b4a0d6715833dae9b12a",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-north-america-caribbean",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-9eeb9b771c04d15e"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "9ab0b371794b4193367467c54d9d91978ebc9ce04590b4a0d6715833dae9b12a",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-north-america-caribbean",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/7/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "e46cc157ac4e0a07764a19020f90f34356e3edd0532dc6d264550b054511fa4e"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr033-gr036.png",
+      "kind": "ai-generated-reference",
+      "sha256": "182104df7647d3137602dd19908189d3e4b65f24109650a5b5dcf7760cacb914",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-south-america",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-5221729e8506576b"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "182104df7647d3137602dd19908189d3e4b65f24109650a5b5dcf7760cacb914",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-south-america",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/8/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "cafeff7b832359bbc2479a239cbdac0b7f4b795a269bee8b2341b2807f35acfb"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr037-gr040.png",
+      "kind": "ai-generated-reference",
+      "sha256": "007ea97256ec53cb8b0caa0821fad9e33ec4099571eff4cabecf017c0d7bc432",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-oceania",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-77ee90e901af6587"
+      ],
+      "notes": "Reviewed portrait framing, labels, assignment, ordinary clothing, and non-overlapping panel boundaries.",
+      "provenance": {
+        "observed_sha256": "007ea97256ec53cb8b0caa0821fad9e33ec4099571eff4cabecf017c0d7bc432",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-oceania",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/9/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated contact sheet before separator removal",
+            "sha256": "975553e55857dfb78fd0877022a4dbd117118f315da73f14474f451a5620b5fb"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "images/sheet-gr001-gr004.png",
+      "board_id": "regional-portraits-east-asia",
+      "sha256": "cd9858b8bd2f9dfc95f10faef0076f4b19e5300587ead240824f4e34d307e672",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/0/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "4c1e3190ed34dcd4d07dede052ce37b92bdd122d669e6e75d543f5930aad94a2"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr005-gr008.png",
+      "board_id": "regional-portraits-south-southeast-asia",
+      "sha256": "6dbe8d02c74ab6ca63e2810e1dcc618a256faa095808b013fd38e9e4b258d8aa",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/1/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "4e572f70ff7d80fa57ab62ce033591992a52078cf0faf2c163385b9cc3687887"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr009-gr012.png",
+      "board_id": "regional-portraits-asian-highlands-steppe-gulf",
+      "sha256": "53d01c7d909adc8675c40e03e8ceb926d30d811d372515588c94689fbfcf4c6e",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/2/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "12879b0b9a280530a8c53bf04b74e3c0343e388078e50d6be7d945eb68a7c91f"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr013-gr016.png",
+      "board_id": "regional-portraits-north-west-central-africa",
+      "sha256": "4b08175a819ce08557b1124e29d60d55ef0e14bd3c08a4819694881d2b1d2819",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/3/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "d35da18478312f3f8d60fdc189919c5767ca8e80370314566c9954e930062e37"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr017-gr020.png",
+      "board_id": "regional-portraits-east-southern-africa",
+      "sha256": "182b6f6da08f7ca9fa3473ef2afb09a17278904b0dc26a5760d3f0a42031cc1a",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/4/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "f466a9796cd2b880d338ad8c08145e71a66660befb4abff51a52765874691bf3"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr021-gr024.png",
+      "board_id": "regional-portraits-northern-atlantic-europe",
+      "sha256": "811b7a8ae649df8fed724edf361fff3d2f81f26beb434c0818fbb7d7572e3f99",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/5/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "3d578419b737f6a24b09bc5b4435040c942948344636eb87552c27077ac47a7d"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr025-gr028.png",
+      "board_id": "regional-portraits-southern-eastern-europe",
+      "sha256": "a70528a10cf5e78c44e5e0005649a01e3611e65d5a607112c4673f34884ceaaa",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/6/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "87602b66125e42a2cfe6e813057f34e06f086b9487a239760174f7661c3ceb11"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr029-gr032.png",
+      "board_id": "regional-portraits-north-america-caribbean",
+      "sha256": "9ab0b371794b4193367467c54d9d91978ebc9ce04590b4a0d6715833dae9b12a",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/7/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "e46cc157ac4e0a07764a19020f90f34356e3edd0532dc6d264550b054511fa4e"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr033-gr036.png",
+      "board_id": "regional-portraits-south-america",
+      "sha256": "182104df7647d3137602dd19908189d3e4b65f24109650a5b5dcf7760cacb914",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/8/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "cafeff7b832359bbc2479a239cbdac0b7f4b795a269bee8b2341b2807f35acfb"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    },
+    {
+      "path": "images/sheet-gr037-gr040.png",
+      "board_id": "regional-portraits-oceania",
+      "sha256": "007ea97256ec53cb8b0caa0821fad9e33ec4099571eff4cabecf017c0d7bc432",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "prompt_sources": [
+        "source/contributions/global-regional-portraits.json#/boards/9/prompt"
+      ],
+      "declared_inputs": [],
+      "generated_draft_inputs": [
+        {
+          "label": "Original text-generated contact sheet before separator removal",
+          "sha256": "975553e55857dfb78fd0877022a4dbd117118f315da73f14474f451a5620b5fb"
+        }
+      ],
+      "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+    }
+  ]
+}

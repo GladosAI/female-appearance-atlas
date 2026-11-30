@@ -145,12 +145,13 @@
     {
       "id": "body_design",
       "name": "身体与动作",
-      "note": "体型、腿型与年龄对照，动作与持物、局部形态和机械义肢。",
+      "note": "体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。",
       "categories": [
         "body",
         "leg_shapes",
         "female_life_stages",
         "age",
+        "regional_portraits",
         "pose",
         "photo_poses",
         "flexibility_poses",
@@ -159,8 +160,7 @@
         "feet",
         "nails",
         "skin_details",
-        "body_art",
-        "prosthetic_styling"
+        "body_art"
       ],
       "sections": [
         {
@@ -171,6 +171,13 @@
             "leg_shapes",
             "female_life_stages",
             "age"
+          ]
+        },
+        {
+          "id": "body_regional_portraits",
+          "name": "地区人物",
+          "categories": [
+            "regional_portraits"
           ]
         },
         {
@@ -192,13 +199,6 @@
             "nails",
             "skin_details",
             "body_art"
-          ]
-        },
-        {
-          "id": "body_prosthetics",
-          "name": "机械义肢",
-          "categories": [
-            "prosthetic_styling"
           ]
         }
       ]
@@ -601,22 +601,27 @@
     {
       "id": "fantasy_design",
       "name": "幻想形态与Cosplay",
-      "note": "区分角色自然兽化部件、幻想形态，以及可穿脱的角色扮演装备。",
+      "note": "收录兽化部件、机械义肢、机械拟人与其他幻想形态，以及可穿脱的角色扮演装备。",
       "categories": [
         "anthro_levels",
         "anthro_heads",
         "anthro_parts",
         "anthro_species",
+        "fantasy_peoples",
         "quadruped_forms",
         "hybrid_body_forms",
         "fantasy",
         "liquid_humanoids",
+        "object_heads",
+        "prosthetic_styling",
+        "mecha_girls",
         "cosplay_outfits",
         "cosplay_looks",
         "cosplay_wigs",
         "cosplay_headgear",
         "cosplay_accessories",
         "cosplay_props",
+        "cosplay_animegao",
         "cosplay_build",
         "cosplay_presentation"
       ],
@@ -629,10 +634,14 @@
             "anthro_heads",
             "anthro_parts",
             "anthro_species",
+            "fantasy_peoples",
             "quadruped_forms",
             "hybrid_body_forms",
             "fantasy",
-            "liquid_humanoids"
+            "liquid_humanoids",
+            "object_heads",
+            "prosthetic_styling",
+            "mecha_girls"
           ]
         },
         {
@@ -650,7 +659,8 @@
           "categories": [
             "cosplay_headgear",
             "cosplay_accessories",
-            "cosplay_props"
+            "cosplay_props",
+            "cosplay_animegao"
           ]
         },
         {
@@ -703,6 +713,7 @@
       "name": "画风与视觉表现",
       "note": "按画风、媒介与视觉语言浏览；包括场景与人物活动、游戏角色原稿、漫画单格、影视分镜与关键帧，以及视角和镜头语言。",
       "categories": [
+        "figure_drawing_process",
         "art_animation",
         "art_game",
         "art_comics",
@@ -744,6 +755,13 @@
         "editing_language"
       ],
       "sections": [
+        {
+          "id": "figure_drawing_basics",
+          "name": "人物作画基础",
+          "categories": [
+            "figure_drawing_process"
+          ]
+        },
         {
           "id": "art_animation_game",
           "name": "动漫与游戏",
@@ -853,7 +871,9 @@
     "female_life_stages": "年龄阶段与正侧面对照",
     "age": "成年年龄外观",
     "footwear": "鞋履与靴型",
-    "accessories": "基础饰品与随身物"
+    "accessories": "基础饰品与随身物",
+    "prosthetic_styling": "机械义肢",
+    "mecha_girls": "机娘与机械拟人"
   },
   "style_parent": "everyday",
   "shortcuts": [
@@ -1146,6 +1166,18 @@
   ],
   "layout_version": "32.0",
   "legacy_scopes": {
+    "branch_body_prosthetics": {
+      "name": "机械义肢",
+      "categories": [
+        "prosthetic_styling"
+      ]
+    },
+    "branch_mecha_girls": {
+      "name": "机娘与机械拟人",
+      "categories": [
+        "mecha_girls"
+      ]
+    },
     "topic_face_structure": {
       "name": "面部结构与眼睛",
       "categories": [

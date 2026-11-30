@@ -1,12 +1,12 @@
 # 袜类、丝袜与袜裤图鉴
 
-共 167 项，覆盖 12 个细分，包含基础袜型、D数、袜长、织纹、固定结构、袜裤、装饰与幻想主题，每项均有对应图例。
+共 183 项，覆盖 12 个细分，包含基础袜型、D数、袜长、织纹、固定结构、袜裤、装饰与幻想主题，每项均有对应图例。
 
 打开 [袜类总览](../index.html?section=socks)，也可查看 [袜类新增分类](../index.html?section=hosiery)。选择细分，或搜索20D、吊带袜、自持袜、袜裤、踩脚、五趾、袜套等词。
 
 ## D数、透感与结构
 
-D是纱线线密度，透感还受织法、颜色和拉伸影响；图例是设计示意，不是光学或厚度标定。 D（denier，丹尼尔）数值对应9000米纱线的克重。低D到高D图页采用同尺度灰腿模与黑色袜料比较大致外观；相邻D数可能外观接近，不能凭图鉴识别真实产品D数。
+D是纱线线密度，透感还受织法、颜色和拉伸影响；图例是设计示意，不是光学或厚度标定。 D（denier，丹尼尔）数值对应9000米纱线的克重。6D至200D共16个档位，黑色16项排在前，之后紧接肉色16项。每张图正面展示一整双同色过膝丝袜，从膝上袜口显示到完整脚尖。相邻档位的透感可能接近。
 
 [纱线单位说明](https://www.cottonworks.com/wp-content/uploads/2017/11/Textile_Yarns.pdf) · [透感、织法、颜色与拉伸说明](https://fogal.com/blogs/product-pulse/what-is-denier-hosiery-guide)
 
@@ -17,7 +17,7 @@ D是纱线线密度，透感还受织法、颜色和拉伸影响；图例是设�
 | 细分 | 细分数量 | 比较重点 |
 | --- | ---: | --- |
 | 基础袜型与袜套 | 7 | 袜长、包足与无足轮廓 |
-| 丝袜D数与透感参考 | 16 | D数与袜料边缘，透感另记 |
+| 丝袜D数与透感参考 | 32 | 分图查看黑色和肉色过膝丝袜的透感、袜口与包足轮廓 |
 | 袜长与趾部轮廓 | 16 | 袜口相对踝、小腿、膝、大腿的位置 |
 | 针织材质与日常袜 | 24 | 织纹、圈绒、毛感与袜套开口 |
 | 吊带袜与自持袜结构 | 16 | 夹点、带数、调节扣与硅胶内侧 |
@@ -47,28 +47,46 @@ D是纱线线密度，透感还受织法、颜色和拉伸影响；图例是设�
 | FW026 | 网格袜 | fishnet tights | 开放网格沿体积转，低清画面宜简化。 |
 | FW027 | 护腿套 | leg warmers | 覆盖部分小腿或踝部，可与袜鞋叠加。 |
 
-## 丝袜D数与透感参考 · 16 项
+## 丝袜D数与透感参考 · 32 项
 
-![袜类与袜裤 丝袜D数与透感参考](../images/sheet-so001-so016.png)
+![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black.png)
+
+![过膝丝袜D数与透感 · 肉色](../images/sheet-so161-so176-over-knee-nude.png)
 
 | 编号 | 名称 | English | 可见特征 |
 | --- | --- | --- | --- |
-| SO001 | 6D丝袜纱线参考 | 6 denier hosiery reference | 同尺度中性灰小腿模上极轻的黑色薄袜示意，袜口和脚尖完整，附小袜料片。 |
-| SO002 | 8D丝袜纱线参考 | 8 denier hosiery reference | 同尺度灰腿模上很薄的黑色细袜示意，灰底仍明显，薄袜边缘清楚。 |
-| SO003 | 10D丝袜纱线参考 | 10 denier hosiery reference | 同尺度灰腿模上轻薄黑色丝感袜，薄膜色感可见，小袜料片显示细密织纹。 |
-| SO004 | 12D丝袜纱线参考 | 12 denier hosiery reference | 同尺度灰腿模上轻薄黑色袜料，袜口与趾端薄边清楚，作为12D纱线视觉例。 |
-| SO005 | 15D丝袜纱线参考 | 15 denier hosiery reference | 同尺度灰腿模上黑色薄丝袜，浅灰底仍可见，脚背与踝弯连续包覆。 |
-| SO006 | 20D丝袜纱线参考 | 20 denier hosiery reference | 同尺度灰腿模上黑色丝袜有较清楚覆盖色，膝下袜口、足跟和足尖完整。 |
-| SO007 | 25D丝袜纱线参考 | 25 denier hosiery reference | 同尺度灰腿模上黑色细袜有轻柔遮盖，配小幅织纹片；透感是创作示意。 |
-| SO008 | 30D丝袜纱线参考 | 30 denier hosiery reference | 同尺度灰腿模上黑色半透袜料，踝部体积仍读得出，小袜料片边完整。 |
-| SO009 | 40D丝袜纱线参考 | 40 denier hosiery reference | 同尺度灰腿模上黑色袜料覆盖更浓，足背有克制浅高光，观察过渡与袜口。 |
-| SO010 | 50D丝袜纱线参考 | 50 denier hosiery reference | 同尺度灰腿模上偏密黑色丝感袜，整体覆盖深，配织纹片显示连续细织面。 |
-| SO011 | 60D丝袜纱线参考 | 60 denier hosiery reference | 同尺度灰腿模上较密黑色袜料，平滑表面与细袜口清楚，脚形以阴影表现。 |
-| SO012 | 80D丝袜纱线参考 | 80 denier hosiery reference | 同尺度灰腿模上黑色不透明风格袜，平整覆盖面，足跟和脚尖弧面完整。 |
-| SO013 | 100D丝袜纱线参考 | 100 denier hosiery reference | 同尺度灰腿模上密实黑色丝感袜，较厚袜口和均匀细织面；不标称绝对透光率。 |
-| SO014 | 120D丝感袜料参考 | 120 denier silky hosiery reference | 同尺度灰腿模上密实深黑袜料，袜口、脚尖及小织纹片展示细密外观。 |
-| SO015 | 150D丝感袜料参考 | 150 denier silky hosiery reference | 同尺度灰腿模上高D深黑袜料，厚实边缘与柔和面光，具体透感由织法另定。 |
-| SO016 | 200D丝感袜料参考 | 200 denier silky hosiery reference | 同尺度灰腿模上高D密实袜料，轮廓靠面光和折线区分，附独立小织纹片。 |
+| SO001 | 6D 黑色过膝丝袜 | 6 denier black over-the-knee stockings | 极薄黑色织面略带烟灰，膝部和足背肤色仍清楚。 |
+| SO002 | 8D 黑色过膝丝袜 | 8 denier black over-the-knee stockings | 淡烟灰透感，膝上双侧袜口平齐。 |
+| SO003 | 10D 黑色过膝丝袜 | 10 denier black over-the-knee stockings | 轻薄黑色在小腿形成柔和阴影，脚尖仍透出肤色。 |
+| SO004 | 12D 黑色过膝丝袜 | 12 denier black over-the-knee stockings | 细薄黑色织面从膝上连续包到脚尖，膝盖起伏清晰。 |
+| SO005 | 15D 黑色过膝丝袜 | 15 denier black over-the-knee stockings | 黑色袜面呈柔和炭灰，膝盖和脚踝仍有透肤感。 |
+| SO006 | 20D 黑色过膝丝袜 | 20 denier black over-the-knee stockings | 黑色遮盖更显眼，小腿和脚背保留自然光影。 |
+| SO007 | 25D 黑色过膝丝袜 | 25 denier black over-the-knee stockings | 观察两只黑色袜筒的细密织面和膝上窄袜口。 |
+| SO008 | 30D 黑色过膝丝袜 | 30 denier black over-the-knee stockings | 偏深的半透黑色，袜面保留膝与踝部明暗。 |
+| SO009 | 40D 黑色过膝丝袜 | 40 denier black over-the-knee stockings | 黑色覆盖加深，可观察膝部到脚背的连续过渡。 |
+| SO010 | 50D 黑色过膝丝袜 | 50 denier black over-the-knee stockings | 较深的黑色织面，脚背和包趾边仍可辨认。 |
+| SO011 | 60D 黑色过膝丝袜 | 60 denier black over-the-knee stockings | 黑色织面覆盖较强，柔和明暗表现两腿轮廓。 |
+| SO012 | 80D 黑色过膝丝袜 | 80 denier black over-the-knee stockings | 均匀的高覆盖黑色，膝上袜口和包足轮廓完整。 |
+| SO013 | 100D 黑色过膝丝袜 | 100 denier black over-the-knee stockings | 密织哑光黑色，脚踝和脚尖靠轮廓与光影区分。 |
+| SO014 | 120D 黑色过膝丝袜 | 120 denier black over-the-knee stockings | 深黑织面覆盖均匀，保留窄袜口与脚背柔光。 |
+| SO015 | 150D 黑色过膝丝袜 | 150 denier black over-the-knee stockings | 密实深黑袜面连续包覆，可看袜口、踝弯和脚尖。 |
+| SO016 | 200D 黑色过膝丝袜 | 200 denier black over-the-knee stockings | 近黑色高覆盖织面，从膝上袜口连续包到完整脚尖。 |
+| SO161 | 6D 肉色过膝丝袜 | 6 denier nude over-the-knee stockings | 极薄暖米色织面轻透，膝上细袜口和包趾边仍清楚。 |
+| SO162 | 8D 肉色过膝丝袜 | 8 denier nude over-the-knee stockings | 肉色接近自然肤色，稍深的袜口标出两只袜子的高度。 |
+| SO163 | 10D 肉色过膝丝袜 | 10 denier nude over-the-knee stockings | 暖米色袜面轻薄，可透过织面看到膝与脚背的肤色。 |
+| SO164 | 12D 肉色过膝丝袜 | 12 denier nude over-the-knee stockings | 淡肉色从膝上延伸到包足脚尖，织面仍有明显透感。 |
+| SO165 | 15D 肉色过膝丝袜 | 15 denier nude over-the-knee stockings | 暖米色织面与袜口上方的皮肤形成轻微对比。 |
+| SO166 | 20D 肉色过膝丝袜 | 20 denier nude over-the-knee stockings | 膝部和脚踝仍有透肤感，肉色织面覆盖均匀。 |
+| SO167 | 25D 肉色过膝丝袜 | 25 denier nude over-the-knee stockings | 暖肉色呈轻覆感，可看两只袜子的膝上平口和脚尖。 |
+| SO168 | 30D 肉色过膝丝袜 | 30 denier nude over-the-knee stockings | 肉色织面和袜口上方的皮肤有轻微色差，膝踝明暗自然。 |
+| SO169 | 40D 肉色过膝丝袜 | 40 denier nude over-the-knee stockings | 暖沙色袜面覆盖更明显，可观察膝到踝的明暗过渡。 |
+| SO170 | 50D 肉色过膝丝袜 | 50 denier nude over-the-knee stockings | 偏暖肉色织面更均匀，脚背曲面与包趾边可辨。 |
+| SO171 | 60D 肉色过膝丝袜 | 60 denier nude over-the-knee stockings | 暖米色覆盖较强，柔和光影保留膝、踝和足背轮廓。 |
+| SO172 | 80D 肉色过膝丝袜 | 80 denier nude over-the-knee stockings | 肉色呈高覆盖效果，双侧膝上窄袜口清楚。 |
+| SO173 | 100D 肉色过膝丝袜 | 100 denier nude over-the-knee stockings | 密织的暖米色呈哑光，脚踝与脚尖由柔光表现。 |
+| SO174 | 120D 肉色过膝丝袜 | 120 denier nude over-the-knee stockings | 暖肉色织面覆盖均匀，可看平直袜口和脚背缓慢过渡。 |
+| SO175 | 150D 肉色过膝丝袜 | 150 denier nude over-the-knee stockings | 密实暖沙色包覆到脚尖，袜口与踝弯仍清楚。 |
+| SO176 | 200D 肉色过膝丝袜 | 200 denier nude over-the-knee stockings | 高覆盖暖米色连续包到完整脚尖，着色均匀。 |
 
 ## 袜长与趾部轮廓 · 16 项
 
@@ -128,7 +146,7 @@ D是纱线线密度，透感还受织法、颜色和拉伸影响；图例是设�
 
 ## 吊带袜与自持袜结构 · 16 项
 
-![袜类与袜裤 吊带袜与自持袜结构](../images/sheet-so049-so064-v3.png)
+![袜类与袜裤 吊带袜与自持袜结构](../images/sheet-so049-so064-black-v5.png)
 
 | 编号 | 名称 | English | 可见特征 |
 | --- | --- | --- | --- |

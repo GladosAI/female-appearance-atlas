@@ -10,9 +10,27 @@ Python 3.10+ 可构建和查询；页面浏览不需要 Python/Node。Node 22+ �
 
 无图片包时：`python tools/validate_atlas.py --metadata-only` 可检查提交的数据关系。不能据此声称本地图片存在或裁剪已人工验收。完整构建要求原图存在，失败时不要把缺图断言关闭。
 
+## 真人写实本地版
+
+现有词条可以挂接单独的写实图页。审核后的 PNG 放在 `.work/local-photoreal/assets/`，每个图页在 `.work/local-photoreal/approved.json` 登记图页编号、原图与写实图的 SHA-256、实图行列边界和需要暂缓的词条。新批次应复核格序、内容和裁剪，再追加到现有清单。
+
+写实版以词条要表现的特征为准。动漫脸型的夸张比例、漫画符号、像素或笔触、设定稿的图解，以及离开原画形式后难以辨认的幻想形态，可以沿用原图。整张图页仅显示原图时，把图页编号和理由记入本地 `.work/local-photoreal/original-only-boards.json`（JSON 对象），写实构建会跳过该图页，已生成的图和审核记录仍可保留。原图本身是摄影风格范例时，可沿用其中的光线、取景和成像效果。
+
+「长眠与安息剧情表演」统一使用插画，新增这一细分的素材也沿用插画。
+
+「眼色光效与机械面部」只有 CY016 提供写实图。单张写实图在审核清单里用 `standalone_entry` 指定词条，图像直接使用独立 PNG，同页其余编号记入 `excluded_entries`。
+
+本地版也可在 `.work/local-photoreal/illustrations.json` 登记整张替换插画，沿用写实清单的图页、原稿校验、素材文件及裁切格式。`descriptions` 可为这些词条提供中英日说明。替换后，本地「原图」和图片导出使用新插画。
+
+写实清单也可按词条 ID 设置 `descriptions` 和 `design_tips`，提供适用于各版本图例的中英日说明和设计要点。
+
+先运行 `python tools/build_atlas.py --skip-package`，再运行 `python tools/build_local_photoreal.py`。双击根目录中的 `index-photoreal.html`，首次选择写实或绘画，之后可在右上角切换。卡片、分类图页和详情会优先显示所选风格，缺少时显示已有图例。详情也可单独切换，下载和复制跟随当前图片。
+
+线上版从 Release 读取同版的 `female-appearance-atlas-style-web.zip` 和 `CHECKSUMS.json`。运行 `python tools/release_atlas.py web --image-mode webp --output dist/site --style-archive <图像风格包> --checksums <校验清单>` 可复现包含双风格的部署。风格包保存审核后的 WebP 和图例映射。基础源码和原图资源仍可单独构建。
+
 `tools/qa/` 中较早的版本专项脚本保留作回归资料，部分断言对应旧数量；默认 CI 运行当前工作流测试，不把全部历史专项混成一条命令。
 
-根目录、用户名和浏览器安装目录不得写死；产物只写到本项目 `.work/` 和 `dist/`。`--skip-package` 避免每次编辑都压缩几 GB 文件。所有本地验证结果保存在 `.work/`，不纳入 Git。
+根目录、用户名和浏览器安装目录不得写死。工作文件和验证结果放在本项目 `.work/` 和 `dist/`。`--skip-package` 避免每次编辑都压缩几 GB 文件。所有本地验证结果保存在 `.work/`，不纳入 Git。
 
 无图片包也可以运行 `python tools/build_atlas.py --check-generated`，从维护源在内存中重建并核对已生成的数据与页面；此检查不读取原图。`source/character-research*.json` 是可选的外部工作区协作快照，不参与构建，也不进入独立源码包。
 

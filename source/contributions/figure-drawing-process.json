@@ -1,0 +1,981 @@
+{
+  "schema": "female-appearance-contribution/v1",
+  "entries": [
+    {
+      "stable_id": "FDP001",
+      "category": "figure_drawing_process",
+      "dimension": "动态与重心",
+      "name": "动作线与动态速写",
+      "en": "Line of action and gesture sketch",
+      "description": "先用一条长线概括侧伸动作的方向，再用短线找头、肩、骨盆与落脚点。长线表达整体动势，可以稍微离开背部轮廓。",
+      "note": "限时三十秒，只画大动作和两脚。遮住细节，检查剪影能不能看出人物向哪边伸手。",
+      "aliases": [
+        "动态线",
+        "动作线",
+        "速写",
+        "gesture drawing",
+        "動勢線とジェスチャードローイング"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP002",
+      "category": "figure_drawing_process",
+      "dimension": "动态与重心",
+      "name": "单腿承重与重垂线",
+      "en": "One-leg balance and the plumb line",
+      "description": "看骨盆如何向支撑腿上方移，另一腿只以脚尖轻触。图中垂线用来检查站姿的重量有没有落在支撑范围。",
+      "note": "先画脚底和地面，再从躯干附近垂一条线。把放松腿遮住，试着判断剩下的站姿能否维持。",
+      "aliases": [
+        "单腿承重",
+        "重心",
+        "重垂线",
+        "contrapposto",
+        "片脚荷重と重心の垂線"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP003",
+      "category": "figure_drawing_process",
+      "dimension": "动态与重心",
+      "name": "坐姿的接触与支撑",
+      "en": "Contact and support in sitting",
+      "description": "从侧面找坐面、臀腿接触和脚底落地。椅面承受主要重量，鞋底与地面的接触能解释双脚的位置。",
+      "note": "先画椅面的高度，再标臀腿接触、膝盖和脚底。检查大腿有没有穿进椅面，鞋底有没有悬空。",
+      "aliases": [
+        "坐姿",
+        "支撑点",
+        "接触面",
+        "seated pose",
+        "座る姿勢の接触と支え"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP004",
+      "category": "figure_drawing_process",
+      "dimension": "动态与重心",
+      "name": "走路的着地与经过",
+      "en": "Walk cycle contact and passing poses",
+      "description": "侧面并排看着地和经过两个关键帧。着地时两脚前后分开，经过时摆动腿收回到承重腿附近。",
+      "note": "画一条共同地线，先放支撑脚，再找骨盆和摆动膝。用剪影读动作，保留角色在两帧里的身高与体型。",
+      "aliases": [
+        "走路",
+        "步态",
+        "着地",
+        "经过位",
+        "walk cycle",
+        "歩行の接地とすれ違い"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP005",
+      "category": "figure_drawing_process",
+      "dimension": "体块与比例",
+      "name": "胸廓与骨盆体块",
+      "en": "Rib cage and pelvis as masses",
+      "description": "用椭圆体概括胸廓，用短箱体概括骨盆，分别给两者画中线与侧面。转体时，两块可以朝向不同方向。",
+      "note": "在三分之四视图上描出两个体块。保留一条腋下到胯的重叠关系，再添肢体，检查腰部连接有没有断开。",
+      "aliases": [
+        "胸廓",
+        "骨盆",
+        "体块",
+        "躯干构造",
+        "torso construction",
+        "胸郭と骨盤の立体"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP006",
+      "category": "figure_drawing_process",
+      "dimension": "体块与比例",
+      "name": "头身比与分段比例",
+      "en": "Head units and body segments",
+      "description": "从对齐的脚底往上看，对照较大的头部和较接近观察写生的比例，同时记录肩、胯和膝。图中的人物总高有差别，比较时要先按各自的头高换算。",
+      "note": "以头高带量整身，另标肩到胯、胯到膝、膝到脚三段。调整头身比时一并比较躯干与四肢分配。",
+      "aliases": [
+        "头身比",
+        "分段比例",
+        "腿长",
+        "head units",
+        "頭身と身体各部の比率"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP007",
+      "category": "figure_drawing_process",
+      "dimension": "体块与比例",
+      "name": "肩宽、躯干与体型",
+      "en": "Shoulder breadth, torso and build",
+      "description": "让不同体型的人物保持相近画幅身高，对照肩宽、躯干长度和软组织对侧轮廓的影响。",
+      "note": "用同一站姿先画三个黑剪影，每张只重点改变一项。再逐一核对膝盖和脚踝是否跟着骨架合理定位。",
+      "aliases": [
+        "肩宽",
+        "长躯干",
+        "体型差异",
+        "body variation",
+        "肩幅・胴の長さ・体格"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP008",
+      "category": "figure_drawing_process",
+      "dimension": "体块与比例",
+      "name": "侧弯的压缩与拉伸",
+      "en": "Compression and stretch in a side bend",
+      "description": "侧弯时，一侧肋缘向骨盆靠拢，腰侧距离缩短。伸展侧拉开，外轮廓通常更长。",
+      "note": "在原画上画出胸廓下缘和骨盆上缘，在两边各标一次距离。先纠正体块间距，再决定哪里加褶或转折。",
+      "aliases": [
+        "侧弯",
+        "压缩侧",
+        "拉伸侧",
+        "side bend",
+        "側屈の縮みと伸び"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP009",
+      "category": "figure_drawing_process",
+      "dimension": "骨点与肌肉",
+      "name": "用骨点定位关节",
+      "en": "Locating joints with bony landmarks",
+      "description": "锁骨端、肘尖、髌骨与踝骨帮助确定关节和方向。厚衣物会遮住部分骨点，可借相邻轮廓推断。",
+      "note": "找骨点时只标点和短线。画完沿肩、肘、腕或髋、膝、踝顺着检查一遍，看相邻的体积是否接得上。",
+      "aliases": [
+        "骨点",
+        "关节",
+        "髌骨",
+        "踝骨",
+        "bony landmarks",
+        "骨の目印から関節を置く"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP010",
+      "category": "figure_drawing_process",
+      "dimension": "骨点与肌肉",
+      "name": "伸肘与屈肘的肌肉变化",
+      "en": "Muscles during elbow extension and flexion",
+      "description": "并排看同一条手臂伸直和屈肘的上臂前侧轮廓。屈肘时可适度强调肌腹，上臂和前臂仍在肘区相接。",
+      "note": "先定肩、肘、腕三点，再描外轮廓。给屈肘图保留一个清楚的肘区转折，用少量明暗交代肌肉。",
+      "aliases": [
+        "肌肉",
+        "屈肘",
+        "肱二头肌",
+        "手臂构造",
+        "elbow flexion",
+        "肘を伸ばす・曲げるときの筋肉"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP011",
+      "category": "figure_drawing_process",
+      "dimension": "骨点与肌肉",
+      "name": "撑臂时的肩肘连接",
+      "en": "Shoulder and elbow in a bracing arm",
+      "description": "手掌支在凳面时，观察掌面、手腕、肘和肩形成的支撑关系，以及靠近肩部的轮廓变化。",
+      "note": "先画出凳面与手掌接触，再反推手腕、肘和肩。检查支撑臂是否接到肩部，手掌有没有滑入凳面。",
+      "aliases": [
+        "撑地",
+        "撑臂",
+        "肩部",
+        "承重手臂",
+        "arm support",
+        "腕で支えるときの肩と肘"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP012",
+      "category": "figure_drawing_process",
+      "dimension": "骨点与肌肉",
+      "name": "坐下时的软组织挤压",
+      "en": "Soft-tissue compression in sitting",
+      "description": "同一条腿的受压面会贴合座面，附近轮廓与裤料出现程度不一的形变。保留椅面下方的接触阴影。",
+      "note": "先画坐面与大腿接触的平面，再补臀腿外轮廓和少量衣褶。让压扁的程度贴合姿势和座面的软硬。",
+      "aliases": [
+        "软组织",
+        "受压",
+        "贴合",
+        "接触阴影",
+        "soft tissue",
+        "座ったときの軟部組織の圧縮"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP013",
+      "category": "figure_drawing_process",
+      "dimension": "线条与透视",
+      "name": "交叠处的线重",
+      "en": "Line weight at overlaps",
+      "description": "手臂叠在上身前时，在遮挡处用一段更重的线。转向光源的肩面或平缓转折可以用更轻的线。",
+      "note": "先把全图画成同样细的线，再只加重三处重要交叠。缩小画幅，看前后关系是否更清楚。",
+      "aliases": [
+        "线重",
+        "线条粗细",
+        "交叠",
+        "line weight",
+        "重なりを伝える線の強弱"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP014",
+      "category": "figure_drawing_process",
+      "dimension": "线条与透视",
+      "name": "轮廓的直曲节奏",
+      "en": "Straight and curved contour rhythm",
+      "description": "顺着肩、胯、膝与小腿读轮廓。长曲线交代饱满转面，短折线提示关节或衣物转折。",
+      "note": "用尽量少的边重画同一个剪影，分别找长弧、短直和方向变化。放大后只补能解释结构的细节。",
+      "aliases": [
+        "直线与曲线",
+        "轮廓节奏",
+        "剪影",
+        "contour rhythm",
+        "輪郭の直線と曲線のリズム"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP015",
+      "category": "figure_drawing_process",
+      "dimension": "线条与透视",
+      "name": "朝向镜头的前臂缩短",
+      "en": "Forearm foreshortening toward the viewer",
+      "description": "伸向镜头的手比远侧肩线更贴近观者，前臂在画面上的长度被压缩。手、腕与前臂的交叠提供深度线索。",
+      "note": "先画掌面朝向和前臂轴，再接肘。用相邻体块遮挡表现近大远小，检查手腕是否真正接上前臂。",
+      "aliases": [
+        "透视缩短",
+        "近大远小",
+        "近景手部",
+        "foreshortening",
+        "手前に向かう前腕の短縮"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP016",
+      "category": "figure_drawing_process",
+      "dimension": "线条与透视",
+      "name": "同一人物的三视图对照",
+      "en": "Three views of the same character",
+      "description": "正面、三分之四侧面和正侧面使用同一角色的发型与五官。比较眼线、鼻底、下颌和耳朵怎样随朝向变化。",
+      "note": "先定三张图共同的头顶和眼线高度，再分别定脸部中线。换视角时核对颅骨大小、发际位置和下巴。",
+      "aliases": [
+        "三视图",
+        "三分之四侧面",
+        "转面",
+        "turnaround",
+        "同じ人物の三方向比較"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP017",
+      "category": "figure_drawing_process",
+      "dimension": "头脸、头发与手脚",
+      "name": "头部中线与眼线",
+      "en": "Head centerline and eye line",
+      "description": "在转向后的头部画出包住颅体的中线和眼线。鼻梁与下巴随中线转动，远侧五官的可见宽度随之减少。",
+      "note": "从球体加下颌起稿，先画中线，再放眉眼鼻口。画完把远侧眼睛、颧骨和嘴角作为一组核对。",
+      "aliases": [
+        "头部构造",
+        "五官透视",
+        "眼线",
+        "head construction",
+        "頭部の中心線と目の高さ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP018",
+      "category": "figure_drawing_process",
+      "dimension": "头脸、头发与手脚",
+      "name": "自然浅笑的五官联动",
+      "en": "How the features work in a subtle smile",
+      "description": "比较同一人物的放松表情和闭口浅笑。观察嘴角的幅度、脸颊抬起以及下眼睑随之发生的微小变化。",
+      "note": "先保留原有脸型和视角，只改脸颊、下眼睑与嘴角。把两图缩成小头像，比较表情是否自然且仍像同一人。",
+      "aliases": [
+        "微表情",
+        "浅笑",
+        "眼睑",
+        "脸颊",
+        "expression",
+        "自然な微笑みと表情の連動"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP019",
+      "category": "figure_drawing_process",
+      "dimension": "头脸、头发与手脚",
+      "name": "头发的体积与发束",
+      "en": "Hair masses and lock direction",
+      "description": "先看发型外边缘和几组大体积，再沿发根到发梢找分束方向。保留少量发丝提示层次和转向。",
+      "note": "把头发概括成三至五块，先画分缝与覆盖关系。用少量内线勾出束向，再选择贴近脸颊的地方画细丝。",
+      "aliases": [
+        "头发体积",
+        "发束",
+        "发根走向",
+        "hair masses",
+        "髪のボリュームと毛束"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP020",
+      "category": "figure_drawing_process",
+      "dimension": "头脸、头发与手脚",
+      "name": "手掌体块与鞋楦",
+      "en": "Palm block and shoe last",
+      "description": "用扁块概括手掌，沿指根弧线分出手指。用前脚掌的楔形和后跟的块体定出鞋头方向与鞋底平面。",
+      "note": "分开练一张手和一只鞋。手先定位拇指接点，鞋先画落地面，再用轮廓交代指节和鞋面褶皱。",
+      "aliases": [
+        "手部结构",
+        "掌面",
+        "脚部结构",
+        "鞋楦",
+        "hand construction",
+        "手のひらの立体と靴の木型"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP021",
+      "category": "figure_drawing_process",
+      "dimension": "明暗、边缘与衣褶",
+      "name": "三值归纳与光向",
+      "en": "Three-value grouping and light direction",
+      "description": "用亮、中、暗三个等级归纳脸和衣服。鼻影和下颌投影交代光从哪边来，亮区与暗区各自保持整体。",
+      "note": "在小画幅里用三块灰起稿。先给明暗分组，再看每个小细节应该并入哪个大区域。",
+      "aliases": [
+        "三值",
+        "明暗归纳",
+        "光向",
+        "three-value study",
+        "三つの明度と光の向き"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP022",
+      "category": "figure_drawing_process",
+      "dimension": "明暗、边缘与衣褶",
+      "name": "明暗交界的软硬边",
+      "en": "Hard and soft edges in shading",
+      "description": "鼻子的短投影和领口交叠可用硬边，脸颊向侧面转去的区域常用较柔和的过渡。",
+      "note": "把图缩小，圈出最硬的两三条边。再用大块过渡协调脸颊、下颌和背景之间的关系。",
+      "aliases": [
+        "硬边",
+        "软边",
+        "明暗交界",
+        "edges",
+        "明暗の硬い境界と柔らかい境界"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP023",
+      "category": "figure_drawing_process",
+      "dimension": "明暗、边缘与衣褶",
+      "name": "布料固定点与肘部褶皱",
+      "en": "Fabric anchors and elbow folds",
+      "description": "衬衫袖受肩缝和袖口约束。弯肘时内侧的布被挤成短而密的褶，外侧形成更加舒展的拉伸面。",
+      "note": "在画褶之前标肩缝、袖口和肘的位置。先画布的走向，再补几条最明显的受压褶。",
+      "aliases": [
+        "衣褶",
+        "固定点",
+        "拉力",
+        "压褶",
+        "folds",
+        "布の固定点と肘のしわ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP024",
+      "category": "figure_drawing_process",
+      "dimension": "明暗、边缘与衣褶",
+      "name": "轻薄与厚重布料的垂坠",
+      "en": "Drape in light and heavy fabrics",
+      "description": "观察同一姿态里的两条裙子。轻薄织物的垂褶通常细密，厚呢料的主要折面更宽，体积也更整。",
+      "note": "固定腰线、裙长和光源，各画一张小图。只用裙摆轮廓、折面大小和暗部厚度区分材质。",
+      "aliases": [
+        "衣褶",
+        "垂坠",
+        "薄布",
+        "厚呢料",
+        "fabric drape",
+        "軽い布と厚い布の垂れ方"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP025",
+      "category": "figure_drawing_process",
+      "dimension": "局部结构、色彩与风格化",
+      "name": "胸廓转向与胸前衣料",
+      "en": "Rib-cage turn and drape at the chest",
+      "description": "对照斜侧面和正侧面。先确定胸廓和前胸的朝向，再观察上衣贴合、悬垂形成的转折。衣料支撑和松量会改变外轮廓。",
+      "note": "用同一姿态试画贴合与宽松两种上衣。先画胸廓的透视，再观察领口、肩缝和衣料有哪些地方离开身体。",
+      "aliases": [
+        "胸廓",
+        "胸部形态",
+        "衣料支撑",
+        "torso drape",
+        "胸郭の向きと胸元の布"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP026",
+      "category": "figure_drawing_process",
+      "dimension": "局部结构、色彩与风格化",
+      "name": "抬臂时的肩带与上衣",
+      "en": "Shoulder girdle and fabric when raising an arm",
+      "description": "举手时肩胛与上臂一起参与动作。顺着颈肩、上臂到肘看连续的方向，腋下和肩缝的轮廓也会跟着改变。",
+      "note": "先画手、肘和肩，再用小弧概括肩带抬起的趋势。比较抬臂侧和放松侧的衣摆与腋下形状。",
+      "aliases": [
+        "抬臂",
+        "肩胛",
+        "肩带",
+        "raised arm",
+        "腕を上げたときの肩と服"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP027",
+      "category": "figure_drawing_process",
+      "dimension": "局部结构、色彩与风格化",
+      "name": "用灰度核对色块",
+      "en": "Checking color masses in grayscale",
+      "description": "并排比较同一头像的低饱和着色与灰度归纳。颜色可以有冷暖变化，大体的亮暗分组仍可保持。",
+      "note": "最后上色前做一张灰度小图。把彩色稿转成灰度，比较暗部是否抱成一组，脸和背景是否粘在一起。",
+      "aliases": [
+        "上色",
+        "灰度",
+        "冷暖",
+        "明度",
+        "color values",
+        "グレースケールで色面を確かめる"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP028",
+      "category": "figure_drawing_process",
+      "dimension": "局部结构、色彩与风格化",
+      "name": "同一姿势的写生与动漫化",
+      "en": "One pose in observational and anime styles",
+      "description": "把同一站姿画成观察写生与动漫两版。头部和五官可以简化，保留支撑脚的落点、关节朝向和衣服的主要转折。",
+      "note": "用同一张结构草图起两稿。每次只改一项，比如头部大小或线条数量。回看两个剪影，核对动作是否一致。",
+      "aliases": [
+        "动漫化",
+        "风格化",
+        "写生",
+        "造型取舍",
+        "stylization",
+        "同じ姿勢を写生とアニメで描く"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP029",
+      "category": "figure_drawing_process",
+      "dimension": "同一人物四步练习",
+      "name": "同一人物 1 · 动态草图",
+      "en": "Same figure 1 · Gesture sketch",
+      "description": "从站姿、承重脚和手里的书抓住动作。画出头、肩、胯和双脚的关系，先让人物稳稳站在地上。",
+      "note": "先看 FDP001–FDP003。把这张草图留在旁边，后续步骤反复核对书、头和承重脚的位置。",
+      "aliases": [
+        "动态起稿",
+        "草稿",
+        "绘画过程",
+        "gesture pass",
+        "同じ人物 1 · 動勢のラフ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP030",
+      "category": "figure_drawing_process",
+      "dimension": "同一人物四步练习",
+      "name": "同一人物 2 · 体块打形",
+      "en": "Same figure 2 · Construction drawing",
+      "description": "承接前一格的站姿，用胸廓和骨盆补空间朝向，定位肘、膝、脚踝与握书的手。",
+      "note": "对照 FDP029 和 FDP005。先把关节和书的接触画对，再抹浅辅助线，把需要清线的位置留出来。",
+      "aliases": [
+        "体块打形",
+        "结构稿",
+        "绘画过程",
+        "construction pass",
+        "同じ人物 2 · 立体の下描き"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP031",
+      "category": "figure_drawing_process",
+      "dimension": "同一人物四步练习",
+      "name": "同一人物 3 · 清线与衣褶",
+      "en": "Same figure 3 · Clean lines and folds",
+      "description": "保留身体重心和书的位置，整理头发、外套、裤脚和鞋的轮廓。只在关键遮挡处和接触处加重线条。",
+      "note": "对照 FDP013 和 FDP023。检查领口、袖口、握书处的遮挡，再删去不提供结构信息的辅助线。",
+      "aliases": [
+        "清线",
+        "线稿",
+        "衣褶",
+        "绘画过程",
+        "clean line",
+        "同じ人物 3 · 線画としわ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "FDP032",
+      "category": "figure_drawing_process",
+      "dimension": "同一人物四步练习",
+      "name": "同一人物 4 · 明暗与上色",
+      "en": "Same figure 4 · Values and color",
+      "description": "同一人物进入完成稿。绿外套、长裤和书用简明的色块归纳，画面左上光源形成一组一致的投影。",
+      "note": "回看 FDP021–FDP022，先压缩成三值草图核对光向。最后缩小检查剪影、支撑脚、书和脸部是否清楚。",
+      "aliases": [
+        "上色",
+        "完成稿",
+        "绘画过程",
+        "rendering pass",
+        "同じ人物 4 · 明暗と着彩"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    }
+  ],
+  "boards": [
+    {
+      "id": "figure-drawing-gesture",
+      "category": "figure_drawing_process",
+      "dimension": "动态与重心",
+      "title": "女性人物绘画过程 · 动态与重心",
+      "image": "images/sheet-fdp001-fdp004.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — LINE OF ACTION: One full-body athletic adult woman in a lively side-reaching step, feet in frame, loose thin graphite figure construction marks and ONE decisive muted red gesture curve from base of skull through spine and toward supporting leg.\nTop right — ONE-LEG WEIGHT: a woman standing in natural contrapposto with one entire shoe planted and the other toe lightly touching, a vertical thin red plumb guideline reaching the planted foot and subtle blue shoulder and pelvic axis dashes.\nBottom left — SEATED SUPPORT: woman in profile sitting fully on a plain square wooden stool, both shoes on ground, small muted red dots at the seat and at the two shoe contacts, soft shadows.\nBottom right — WALK CYCLE COMPARISON: same fully clothed woman seen in strict side view at two small adjacent scales that are actually the SAME figure height, one with legs separated at heel contact, one with the swinging foot gathered under the hip during passing, short muted red ground contact dashes, two fully visible figures.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+      "items": [
+        {
+          "entry_id": "FDP001",
+          "label": "FDP001",
+          "name": "动作线与动态速写"
+        },
+        {
+          "entry_id": "FDP002",
+          "label": "FDP002",
+          "name": "单腿承重与重垂线"
+        },
+        {
+          "entry_id": "FDP003",
+          "label": "FDP003",
+          "name": "坐姿的接触与支撑"
+        },
+        {
+          "entry_id": "FDP004",
+          "label": "FDP004",
+          "name": "走路的着地与经过"
+        }
+      ]
+    },
+    {
+      "id": "figure-drawing-construction",
+      "category": "figure_drawing_process",
+      "dimension": "体块与比例",
+      "title": "女性人物绘画过程 · 体块与比例",
+      "image": "images/sheet-fdp005-fdp008.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — CHEST AND PELVIS: fully clothed standing woman turning her upper body in three-quarter view, thin transparent blue construction wrapping the rib cage as a rounded egg and pelvis as a short tilted box; clean separate centerline on each mass, leg and arm guides only very lightly.\nTop right — FIGURE PROPORTIONS: two side-by-side full-body drawings of the same adult woman in simple trousers and shirt, aligned feet and crown, left mildly stylized with visibly larger head and naturally shorter limbs, right natural adult proportions, pale horizontal ticks at shoulder, hip and knee with no numerals.\nBottom left — BODY VARIATION: three full-body adult women of the same drawn height all with natural proportions and plain opaque clothes, clearly distinguish broad shoulders and compact torso, a longer torso and narrower shoulders, and a softer fuller silhouette. Keep all three example figures individual and respectful.\nBottom right — SIDE BEND: one woman with both feet grounded leaning gently toward viewer right with one arm arcing up and over, crease marks on the compressed flank and an uninterrupted longer arch on the extended flank; show separate opposing ribcage and pelvis axes in pale blue.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+      "items": [
+        {
+          "entry_id": "FDP005",
+          "label": "FDP005",
+          "name": "胸廓与骨盆体块"
+        },
+        {
+          "entry_id": "FDP006",
+          "label": "FDP006",
+          "name": "头身比与分段比例"
+        },
+        {
+          "entry_id": "FDP007",
+          "label": "FDP007",
+          "name": "肩宽、躯干与体型"
+        },
+        {
+          "entry_id": "FDP008",
+          "label": "FDP008",
+          "name": "侧弯的压缩与拉伸"
+        }
+      ]
+    },
+    {
+      "id": "figure-drawing-anatomy",
+      "category": "figure_drawing_process",
+      "dimension": "骨点与肌肉",
+      "title": "女性人物绘画过程 · 骨点与肌肉",
+      "image": "images/sheet-fdp009-fdp012.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — BONY LANDMARKS: whole standing adult woman in a modest fitted crew-neck opaque T-shirt, joggers and flat shoes, front view, unobtrusive terracotta colored dots over clearly visible clavicle ends, elbow corners, kneecaps and ankle bones; no labels or imaginary ribs.\nTop right — ELBOW FLEXION: two small side views of the same woman's single exposed arm and covered shoulder with one arm extended downward and the other bent about ninety degrees, realistic clean elbow location, subtle terracotta highlight over the front of the upper arm only, well-drawn relaxed hands.\nBottom left — LOADED SHOULDER: side three-quarter view of a woman in opaque everyday exercise attire, seated on a low bench supporting some weight with one straight arm planted on bench, shoulder and elbow alignment easy to see, bare forearm, natural credible hands, simple soft blue direction dashes along support.\nBottom right — SOFT COMPRESSION: a clothed woman in side view sitting on a flat firm stool, full seat contact and slight flattening of upper thigh at seat, opaque long slate trousers and blouse, clear silhouette, subtle blue guide along bench and gentle contact shadow.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+      "items": [
+        {
+          "entry_id": "FDP009",
+          "label": "FDP009",
+          "name": "用骨点定位关节"
+        },
+        {
+          "entry_id": "FDP010",
+          "label": "FDP010",
+          "name": "伸肘与屈肘的肌肉变化"
+        },
+        {
+          "entry_id": "FDP011",
+          "label": "FDP011",
+          "name": "撑臂时的肩肘连接"
+        },
+        {
+          "entry_id": "FDP012",
+          "label": "FDP012",
+          "name": "坐下时的软组织挤压"
+        }
+      ]
+    },
+    {
+      "id": "figure-drawing-line-perspective",
+      "category": "figure_drawing_process",
+      "dimension": "线条与透视",
+      "title": "女性人物绘画过程 · 线条与透视",
+      "image": "images/sheet-fdp013-fdp016.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — LINE WEIGHT AND OVERLAP: clean cropped upper body for the same adult woman, one forearm crosses over the fully covered front of the torso, darkened overlapping sleeve edge, light thin edges on lit shoulder and sparse inner folds; drawing clean enough to discern the different line weights.\nTop right — SHAPE RHYTHM: a single full length charcoal-and-ink study of the woman in a three-quarter standing pose, grounded shoes, restrained straights against flowing broad curves, inner versus outer knee and calf silhouette legible, fine blue accent at two meaningful contour turns only.\nBottom left — FORESHORTENED FOREARM: one clothed woman shown from chest upward, elbow down and one relaxed open hand approaching camera in front of upper torso, strong natural size difference between near hand and far shoulder, short visibly foreshortened arm with believable wrist connection, five fingers only.\nBottom right — TURNAROUND: three small head-and-shoulder pencil drawings of the same adult woman's identical short wavy dark bob, face, age and collar, exact front, three quarter and profile all turning toward viewer right; use faint horizontal pale blue alignment guides with no text.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+      "items": [
+        {
+          "entry_id": "FDP013",
+          "label": "FDP013",
+          "name": "交叠处的线重"
+        },
+        {
+          "entry_id": "FDP014",
+          "label": "FDP014",
+          "name": "轮廓的直曲节奏"
+        },
+        {
+          "entry_id": "FDP015",
+          "label": "FDP015",
+          "name": "朝向镜头的前臂缩短"
+        },
+        {
+          "entry_id": "FDP016",
+          "label": "FDP016",
+          "name": "同一人物的三视图对照"
+        }
+      ]
+    },
+    {
+      "id": "figure-drawing-face-hair-hands",
+      "category": "figure_drawing_process",
+      "dimension": "头脸、头发与手脚",
+      "title": "女性人物绘画过程 · 头脸、头发与手脚",
+      "image": "images/sheet-fdp017-fdp020.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — HEAD CONSTRUCTION: a single three-quarter portrait of a fully clothed adult woman, gently turned with fine blue curved centerline down the center of the visible turning face, and one eye-line wrapping around the round head, realistic face shape and properly aligned eyes.\nTop right — EXPRESSION: two comparable head and shoulder portraits of one woman seen from the same viewpoint, first neutral and second a natural subtle closed-mouth smile, readable lower eyelids and cheeks, not exaggerated, consistent face identity.\nBottom left — HAIR GROUPING: one three-quarter adult bust line-and-tone study with a dark wavy side-parted bob, locks organized into a few large distinct groups and three soft blue strokes following their root-to-tip growth direction, sparse interior strokes.\nBottom right — HAND AND SHOE CONSTRUCTION: clean study on cream background of one anatomically plausible relaxed adult hand with five fingers and one low flat lace-up shoe shown in three-quarter side view, neutral editorial drawing, fine pale blue palm block and toe wedge / heel plane guidelines, crisp clean comparison.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+      "items": [
+        {
+          "entry_id": "FDP017",
+          "label": "FDP017",
+          "name": "头部中线与眼线"
+        },
+        {
+          "entry_id": "FDP018",
+          "label": "FDP018",
+          "name": "自然浅笑的五官联动"
+        },
+        {
+          "entry_id": "FDP019",
+          "label": "FDP019",
+          "name": "头发的体积与发束"
+        },
+        {
+          "entry_id": "FDP020",
+          "label": "FDP020",
+          "name": "手掌体块与鞋楦"
+        }
+      ]
+    },
+    {
+      "id": "figure-drawing-values-clothing",
+      "category": "figure_drawing_process",
+      "dimension": "明暗、边缘与衣褶",
+      "title": "女性人物绘画过程 · 明暗、边缘与衣褶",
+      "image": "images/sheet-fdp021-fdp024.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — THREE-VALUE GROUPING: head and upper body of adult woman in plain olive blouse drawn as just three large neutral gray tonal masses, a clear single top-left key light, a simple cast shadow from nose and chin, high readability, avoid tiny gradients.\nTop right — EDGES: more finished graphite portrait of the same adult woman and left-side light; sharp little nose cast shadow and collar overlap, soft cheek and jaw turning into surrounding value with no hard outline, dark bob.\nBottom left — TENSION AND COMPRESSION: two studies of the same opaque blouse sleeve, bent elbow with short compressed folds on inside and broader stretched side opposite, sleeve cuff and entire elbow visible; add three muted blue tension marks, no words.\nBottom right — DRAPE MATERIALS: side by side two hips-to-knee clothing illustrations on fully dressed adult woman consistent pose, one lightweight skirt with finer long hanging folds, the other heavy wool skirt with a few chunky structural folds, anchored at visible waistbands, same hue and lighting so silhouette and fold size carry the difference.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+      "items": [
+        {
+          "entry_id": "FDP021",
+          "label": "FDP021",
+          "name": "三值归纳与光向"
+        },
+        {
+          "entry_id": "FDP022",
+          "label": "FDP022",
+          "name": "明暗交界的软硬边"
+        },
+        {
+          "entry_id": "FDP023",
+          "label": "FDP023",
+          "name": "布料固定点与肘部褶皱"
+        },
+        {
+          "entry_id": "FDP024",
+          "label": "FDP024",
+          "name": "轻薄与厚重布料的垂坠"
+        }
+      ]
+    },
+    {
+      "id": "figure-drawing-form-and-style",
+      "category": "figure_drawing_process",
+      "dimension": "局部结构、色彩与风格化",
+      "title": "女性人物绘画过程 · 局部结构、色彩与风格化",
+      "image": "images/sheet-fdp025-fdp028.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Produce an original square 2 by 2 figure-drawing educational plate with four independent equal-sized square panels, with a single straight light neutral border at x=50% and y=50% and no other panels. No lettering, typography, numbers, words, captions or flags. Keep safe margins. Ivory paper with refined graphite, ink, muted sage and slate analogous to a scholarly figure drawing book. Opaque ordinary clothes only. Recurring subject is a dark wavy-bob adult woman in her 30s, white crew-neck blouse, slate trousers and flat shoes; natural, credible adult anatomy and restrained posture. Top left: compare two three-quarter and profile chest-height framed upper-body views of the same clothed woman. They are straightforward tailoring studies in a modest opaque crew-neck shirt, arms relaxed, subtle blue contour guides wrapping the entire ribcage under the clothing. Show the front of the shirt wrapping over its supporting ribcage volume in each view, with soft transitions and no exaggerated curves. The shirt in profile follows the torso and hangs freely; keep neckline high. Show head and shoulders too. Top right: the same clothed woman from waist up raising one arm overhead, including fingers and elbow; use two faint blue guide marks joining the shoulder to the raised arm and marking the rib-cage direction, show the shirt lifted very subtly at that side. Bottom left: two separate natural head-and-shoulder portrait color studies of one woman and same expression, beside each other. One has a muted cool gray-green fill in the shadows and warm light, one is a simplified neutral grayscale version with the same shadow shape and value pattern. Bottom right: two complete full-body drawings of the same adult woman with feet in frame, in exactly the same grounded casual one-leg weighted pose and same opaque clothes, same eyeline and same modest figure. Left figure is an observational pencil study. Right is gentle hand-drawn anime stylization with a slightly larger head and simplified folds and facial features; retain the readable support foot and comparable screen-height, without unusually long legs. No background scene or erotic posing. Independent panels, coherent editorial figure drawing, exactly four quadrants.",
+      "items": [
+        {
+          "entry_id": "FDP025",
+          "label": "FDP025",
+          "name": "胸廓转向与胸前衣料"
+        },
+        {
+          "entry_id": "FDP026",
+          "label": "FDP026",
+          "name": "抬臂时的肩带与上衣"
+        },
+        {
+          "entry_id": "FDP027",
+          "label": "FDP027",
+          "name": "用灰度核对色块"
+        },
+        {
+          "entry_id": "FDP028",
+          "label": "FDP028",
+          "name": "同一姿势的写生与动漫化"
+        }
+      ]
+    },
+    {
+      "id": "figure-drawing-practice",
+      "category": "figure_drawing_process",
+      "dimension": "同一人物四步练习",
+      "title": "女性人物绘画过程 · 同一人物四步练习",
+      "image": "images/sheet-fdp029-fdp032.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        627,
+        1254
+      ],
+      "origin": "原创人物绘画练习示意 · AI 配图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-30",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case scientific-educational. Create one high-resolution square image, a 2 by 2 panel original figure drawing teaching plate for an atlas for illustrators. Exactly four evenly sized, isolated square illustration panels in one exact symmetrical 2 by 2 grid. The image is divided at exactly 50% horizontally and 50% vertically by thin straight neutral pale-gray divider lines. No outer title, captions, words, letters, numbers, badges, or typography at all. No decoration. Do not add panels within the grid; small side by side comparisons requested below are elements on the same clean field. Keep all essential drawing elements at least 5% of the panel width/height away from every divider and margin. Off-white ivory paper, finished clean editorial figure drawing, confident graphite and ink, occasional muted blue construction lines and muted terracotta accents where requested. Show adult women, studied from observation, simplified but naturally proportioned, fully dressed in opaque ordinary clothing, unbranded. Flat shoes, dark wavy bob, sage and slate casual clothes recurring when possible. No erotic framing. The image is sequential from upper left, upper right, lower left, lower right, with these exact panel contents:\nTop left — STEP ONE GESTURE: one adult woman in full-body standing pose, weight on her straight left leg, other foot relaxed and bent, holding a small closed book at waist with left hand, chest height camera, head looking to her right; loose pencil silhouette, one muted red line of action, simplified marks and floor.\nTop right — STEP TWO CONSTRUCTION: match exactly the adult woman, same pose, silhouette, frame scale, book and orientation as top-left; add light blue ribcage and pelvic blocks, shoulder/knee locations and a suggestion of how the hand contacts the book, underdrawing with lightly visible gesture.\nBottom left — STEP THREE CLEAN LINE: match exactly the pose, framing, book, woman, and orientation of the top two panels, add measured ink drawing, opaque muted green casual jacket, light crew-neck shirt, charcoal straight trousers and simple shoes; consistent edge hierarchy and convincing folds. Keep this panel primarily black line art with only very pale flat color tints.\nBottom right — STEP FOUR FINISH: exactly the same woman with same pose, anatomy, book and outfit as bottom-left, finished restrained color and clear light from upper viewer left, simplified clusters of lights and shadows, cast floor shadow and a few soft edges. One full figure and small book only.\nDistinct content per quadrant. No content may cross the 50% dividers. Avoid extra limbs and fingers, duplicated faces, floating shoes, anatomical distortions, erroneous or decorative arrows. Make each picture work as its own clear leaf in a drawing textbook.",
+      "items": [
+        {
+          "entry_id": "FDP029",
+          "label": "FDP029",
+          "name": "同一人物 1 · 动态草图"
+        },
+        {
+          "entry_id": "FDP030",
+          "label": "FDP030",
+          "name": "同一人物 2 · 体块打形"
+        },
+        {
+          "entry_id": "FDP031",
+          "label": "FDP031",
+          "name": "同一人物 3 · 清线与衣褶"
+        },
+        {
+          "entry_id": "FDP032",
+          "label": "FDP032",
+          "name": "同一人物 4 · 明暗与上色"
+        }
+      ]
+    }
+  ],
+  "references": []
+}

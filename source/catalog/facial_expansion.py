@@ -469,22 +469,25 @@ block('face_emotions','魅惑目光与含蓄笑意','''
 for e in CATALOG[start:]:e['aliases']+=['魅惑','魅力表情','含蓄魅惑','charming','alluring']
 
 start=len(CATALOG)
-block('face_emotions','含蓄勾引与暧昧邀约','''
-含蓄勾引正视浅笑|inviting direct-gaze smile|成年正脸，双眼稳定看前方、单侧眉轻扬、闭唇小笑，轻度暧昧邀约头像。
-含蓄勾引侧望浅笑|inviting side-glance smile|成年头正面、眼向一侧看、闭唇柔和笑，像邀请对方跟上话题。
-含蓄勾引回眸含笑|inviting look-back smile|成年轻转头回看、眼含笑、嘴闭，肩颈只露完整普通衣领。
-含蓄勾引低头抬眼|inviting lowered-head upward gaze|成年下巴稍收、视线抬起、眉松、闭唇小笑，正常圆瞳清楚。
-含蓄勾引抬眉眨眼|inviting brow-lift wink|成年一眉轻抬、一眼眨、另一眼正常前视，闭唇小笑，玩笑邀约。
-含蓄勾引歪头等待|inviting head-tilt waiting look|成年头轻歪、双眼看前方、嘴角浅扬，像等待回答，非夸张张口。
-含蓄勾引侧脸停望|inviting three-quarter pause|成年三分之四脸、视线看前侧、眉松、唇闭，面部完整可辨。
-含蓄勾引轻抬下巴|inviting lifted-chin smile|成年下巴略抬、目光稳定、嘴角一侧上扬，普通恋爱剧情表演。
-含蓄勾引笑眼期待|inviting smiling-eyes expectation|成年眼尾轻弯、眉内侧微抬、嘴闭浅笑，期待交流的非露骨头像。
-含蓄勾引抿唇含笑|inviting restrained closed-lip smile|成年唇轻抿、两角上扬、眼前视，表现克制笑意，不咬或舔嘴唇。
-含蓄勾引镜框上望|inviting gaze above glasses|成年眼镜略低、双眼从镜框上方看前侧、一眉抬、嘴闭小笑，镜架完整。
-含蓄勾引扶镜框|inviting glasses-adjusting smile|成年一手扶镜腿，正常五指、双眼可见、唇闭微笑，手腕完整。
-含蓄勾引脸旁招手|inviting small wave beside face|成年一手在脸旁轻招手，正常五指自然展开、腕部完整，眼和嘴含笑。
-含蓄勾引脸旁指势|inviting raised-finger gesture|成年一手在脸旁抬起食指与拇指，其余三指自然收起，闭唇浅笑，普通邀约表演。
-含蓄勾引掌托脸侧|inviting palm-at-cheek pose|成年一掌轻贴脸侧、另一侧五官完整、眼看前方、嘴闭浅笑，正常指位。
-含蓄勾引遮笑侧望|inviting hand-covered smile|成年一手轻遮嘴角、正常五指、眼侧望带笑，露少量闭唇笑角，普通暧昧表演。
-''')
-for e in CATALOG[start:]:e['aliases']+=['勾引','含蓄勾引','暧昧邀请','暧昧邀约','inviting','flirty invitation']
+showing_interest = [line.split('|', 1) for line in '''
+EM113|含蓄示好正视浅笑|inviting direct-gaze smile|成年正脸，双眼稳定看前方、单侧眉轻扬、闭唇小笑，轻度暧昧邀约头像。
+EM114|含蓄示好侧望浅笑|inviting side-glance smile|成年头正面、眼向一侧看、闭唇柔和笑，像邀请对方跟上话题。
+EM115|含蓄示好回眸含笑|inviting look-back smile|成年轻转头回看、眼含笑、嘴闭，肩颈只露完整普通衣领。
+EM116|含蓄示好低头抬眼|inviting lowered-head upward gaze|成年下巴稍收、视线抬起、眉松、闭唇小笑，正常圆瞳清楚。
+EM117|含蓄示好抬眉眨眼|inviting brow-lift wink|成年一眉轻抬、一眼眨、另一眼正常前视，闭唇小笑，玩笑邀约。
+EM118|含蓄示好歪头等待|inviting head-tilt waiting look|成年头轻歪、双眼看前方、嘴角浅扬，像等待回答，非夸张张口。
+EM119|含蓄示好侧脸停望|inviting three-quarter pause|成年三分之四脸、视线看前侧、眉松、唇闭，面部完整可辨。
+EM120|含蓄示好轻抬下巴|inviting lifted-chin smile|成年下巴略抬、目光稳定、嘴角一侧上扬，普通恋爱剧情表演。
+EM121|含蓄示好笑眼期待|inviting smiling-eyes expectation|成年眼尾轻弯、眉内侧微抬、嘴闭浅笑，期待交流的非露骨头像。
+EM122|含蓄示好抿唇含笑|inviting restrained closed-lip smile|成年唇轻抿、两角上扬、眼前视，表现克制笑意，不咬或舔嘴唇。
+EM123|含蓄示好镜框上望|inviting gaze above glasses|成年眼镜略低、双眼从镜框上方看前侧、一眉抬、嘴闭小笑，镜架完整。
+EM124|含蓄示好扶镜框|inviting glasses-adjusting smile|成年一手扶镜腿，正常五指、双眼可见、唇闭微笑，手腕完整。
+EM125|含蓄示好脸旁招手|inviting small wave beside face|成年一手在脸旁轻招手，正常五指自然展开、腕部完整，眼和嘴含笑。
+EM126|含蓄示好脸旁指势|inviting raised-finger gesture|成年一手在脸旁抬起食指与拇指，其余三指自然收起，闭唇浅笑，普通邀约表演。
+EM127|含蓄示好掌托脸侧|inviting palm-at-cheek pose|成年一掌轻贴脸侧、另一侧五官完整、眼看前方、嘴闭浅笑，正常指位。
+EM128|含蓄示好遮笑侧望|inviting hand-covered smile|成年一手轻遮嘴角、正常五指、眼侧望带笑，露少量闭唇笑角，普通暧昧表演。
+'''.strip().splitlines()]
+block('face_emotions', '含蓄示好与暧昧邀约', '\n'.join(row for _, row in showing_interest))
+for (identifier, _), entry in zip(showing_interest, CATALOG[start:], strict=True):
+    entry['stable_id'] = identifier
+    entry['aliases'] += ['示好', '含蓄示好', '暧昧邀请', '暧昧邀约', 'inviting', 'flirty invitation']

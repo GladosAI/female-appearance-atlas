@@ -290,10 +290,6 @@ add('body','体型', '''
 宽阔骨架|broad skeletal frame|肩胯与关节跨度较宽，肌肉量可不同。
 ''')
 add('body','绘画比例与局部', '''
-五至六头身风格|five to six head stylization|头部相对身体较大，是画风比例设定。
-六至七头身风格|six to seven head stylization|常用于较简化角色，实际比例需三视图固定。
-七至八头身风格|seven to eight head stylization|头部相对较小，适合常规成人风格设定。
-八头身以上风格|elongated fashion proportions|适度拉长躯干或四肢，属于风格化选择。
 长腿比例|long-leg proportions|下肢相对躯干更长，注意髋点位置。
 长躯干比例|long-torso proportions|躯干相对下肢更长，腰线需配合。
 细长颈部|long slender neck|颈段较长且横向较窄，支撑点仍可信。

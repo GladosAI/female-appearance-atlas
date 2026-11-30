@@ -1,6 +1,6 @@
 {
   "schema": "female-appearance-field-inventory/v1",
-  "entry_count": 7389,
+  "entry_count": 7539,
   "fields": {
     "accessory_anchor": {
       "count": 128,
@@ -27,7 +27,7 @@
       ]
     },
     "added_in": {
-      "count": 6352,
+      "count": 6506,
       "types": [
         "str"
       ]
@@ -51,7 +51,7 @@
       ]
     },
     "age_context": {
-      "count": 2701,
+      "count": 2717,
       "types": [
         "str"
       ]
@@ -84,7 +84,7 @@
       ]
     },
     "aliases": {
-      "count": 5057,
+      "count": 5211,
       "types": [
         "list"
       ]
@@ -114,7 +114,7 @@
       ]
     },
     "anthro_reference": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "bool"
       ]
@@ -223,13 +223,13 @@
       ]
     },
     "category": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
     },
     "category_name": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
@@ -343,7 +343,7 @@
       ]
     },
     "cosplay_reference": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "bool"
       ]
@@ -398,25 +398,25 @@
       ]
     },
     "denier": {
-      "count": 16,
+      "count": 32,
       "types": [
         "int"
       ]
     },
     "description": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
     },
     "design_tip": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
     },
     "dimension": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
@@ -464,7 +464,7 @@
       ]
     },
     "en": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
@@ -512,7 +512,7 @@
       ]
     },
     "facial_reference": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "bool"
       ]
@@ -813,7 +813,7 @@
       ]
     },
     "hosiery_reference": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "bool"
       ]
@@ -855,7 +855,7 @@
       ]
     },
     "id": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
@@ -921,7 +921,7 @@
       ]
     },
     "keywords": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "list"
       ]
@@ -1005,7 +1005,7 @@
       ]
     },
     "name": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
@@ -1017,7 +1017,7 @@
       ]
     },
     "origin": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
@@ -1134,6 +1134,12 @@
       "count": 48,
       "types": [
         "str"
+      ]
+    },
+    "photographic_reference": {
+      "count": 64,
+      "types": [
+        "bool"
       ]
     },
     "pixel_density_reference": {
@@ -1293,7 +1299,7 @@
       ]
     },
     "related_reading": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "list"
       ]
@@ -1353,7 +1359,7 @@
       ]
     },
     "search_query": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "str"
       ]
@@ -1413,7 +1419,7 @@
       ]
     },
     "shoulder_type": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "NoneType",
         "str"
@@ -1534,7 +1540,7 @@
       ]
     },
     "styles": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "list"
       ]
@@ -1588,7 +1594,7 @@
       ]
     },
     "visual": {
-      "count": 7389,
+      "count": 7539,
       "types": [
         "dict"
       ]

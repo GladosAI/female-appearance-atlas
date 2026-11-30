@@ -9,7 +9,7 @@
 .browse-search-form>.btn{flex:0 0 auto;white-space:nowrap;min-width:64px;max-height:48px}
 @media(max-width:560px){.active-filters button,.reset-actions button{min-height:34px}.scope-children button,.tree-section button{min-height:34px}}
 
-#category-title,#board-results-title{scroll-margin-top:24px}
+#category-title,#board-results-title,#reference-entries-title,#body-comparison-title,#age-comparison-title,#category-subdivisions,#board-subdivisions{scroll-margin-top:24px}
 #category-title:focus,#board-results-title:focus{outline:none}
 
 /* Sidebar directory: each disclosure owns its own indicator and indentation. */

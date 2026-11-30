@@ -1,0 +1,60 @@
+{
+  "schema": "female-appearance-retired-rights/v1",
+  "retired_on": "2026-11-29",
+  "content_version": "80.0",
+  "reason": "The black, calf-length dress-form illustration was replaced by original black-and-nude over-the-knee comparisons.",
+  "replacements": [
+    {
+      "board_id": "sheet-so001-so016",
+      "previous_image": "images/sheet-so001-so016.png",
+      "current_image": "images/sheet-so001-so016-over-knee-black-nude.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "images/sheet-so001-so016.png",
+      "kind": "ai-catalog-declaration",
+      "sha256": "4e83f8242a02f03e12725de86e7714d39e03c50c6ba39a565e504682b8d66b49",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "sheet-so001-so016",
+      "model": null,
+      "generated_at": null,
+      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
+      "reviewed_at": "2026-11-03",
+      "evidence_ids": [
+        "E-GENERATED-FILES-20261103",
+        "E-OPENAI-INDIVIDUAL-2026",
+        "E-OPENAI-BUSINESS-2026",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-5c0d530a34b56679"
+      ],
+      "provenance": {
+        "observed_sha256": "4e83f8242a02f03e12725de86e7714d39e03c50c6ba39a565e504682b8d66b49",
+        "status": "generated-file-match",
+        "board_id": "sheet-so001-so016",
+        "prompt_sources": [
+          "source/image-jobs.json#/257/prompt"
+        ],
+        "declared_inputs": []
+      },
+      "generation_tool": "built-in image_gen"
+    }
+  ],
+  "provenance": [
+    {
+      "path": "images/sheet-so001-so016.png",
+      "board_id": "sheet-so001-so016",
+      "sha256": "4e83f8242a02f03e12725de86e7714d39e03c50c6ba39a565e504682b8d66b49",
+      "generated_file_match": true,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": null,
+      "prompt_sources": [
+        "source/image-jobs.json#/257/prompt"
+      ],
+      "declared_inputs": [],
+      "input_scope": "Recorded local image references checked; omitted/unrecorded historical context is not reconstructed."
+    }
+  ]
+}

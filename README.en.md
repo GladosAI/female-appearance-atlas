@@ -4,7 +4,7 @@
 
 [中文](README.md) · **English** · [日本語](README.ja.md)
 
-A searchable visual reference library for game, anime and character design. Content edition 80.0 contains **7,389 illustrated entries, 746 reference sheets and 213 categories**. Browse hairstyles, faces and expressions, body shapes and poses, clothing, accessories, fantasy forms, materials, art styles, camera language and character scenes.
+A searchable visual reference library for game, anime and character design. Content edition 81.0 contains **7,539 illustrated entries, 782 reference sheets and 219 categories**. Browse figure-drawing guides alongside hair, faces, poses, clothing, fantasy forms and other visual references. Choose illustrated or photorealistic references as your preferred style and switch anytime from the top menu.
 
 [Browse in English](https://gladosai.github.io/female-appearance-atlas/?lang=en) · [Source](https://github.com/GladosAI/female-appearance-atlas) · [Downloads](https://github.com/GladosAI/female-appearance-atlas/releases/latest) · [Report an issue](https://github.com/GladosAI/female-appearance-atlas/issues)
 

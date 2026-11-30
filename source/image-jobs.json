@@ -23704,89 +23704,89 @@
     "id": "sheet-em113-em128",
     "edition": 15,
     "category": "face_emotions",
-    "dimension": "含蓄勾引与暧昧邀约",
-    "title": "情绪与眉眼联动 含蓄勾引与暧昧邀约",
+    "dimension": "含蓄示好与暧昧邀约",
+    "title": "情绪与眉眼联动 含蓄示好与暧昧邀约",
     "columns": 4,
     "rows": 4,
     "entries": [
       {
         "id": "EM113",
-        "name": "含蓄勾引正视浅笑",
+        "name": "含蓄示好正视浅笑",
         "en": "inviting direct-gaze smile"
       },
       {
         "id": "EM114",
-        "name": "含蓄勾引侧望浅笑",
+        "name": "含蓄示好侧望浅笑",
         "en": "inviting side-glance smile"
       },
       {
         "id": "EM115",
-        "name": "含蓄勾引回眸含笑",
+        "name": "含蓄示好回眸含笑",
         "en": "inviting look-back smile"
       },
       {
         "id": "EM116",
-        "name": "含蓄勾引低头抬眼",
+        "name": "含蓄示好低头抬眼",
         "en": "inviting lowered-head upward gaze"
       },
       {
         "id": "EM117",
-        "name": "含蓄勾引抬眉眨眼",
+        "name": "含蓄示好抬眉眨眼",
         "en": "inviting brow-lift wink"
       },
       {
         "id": "EM118",
-        "name": "含蓄勾引歪头等待",
+        "name": "含蓄示好歪头等待",
         "en": "inviting head-tilt waiting look"
       },
       {
         "id": "EM119",
-        "name": "含蓄勾引侧脸停望",
+        "name": "含蓄示好侧脸停望",
         "en": "inviting three-quarter pause"
       },
       {
         "id": "EM120",
-        "name": "含蓄勾引轻抬下巴",
+        "name": "含蓄示好轻抬下巴",
         "en": "inviting lifted-chin smile"
       },
       {
         "id": "EM121",
-        "name": "含蓄勾引笑眼期待",
+        "name": "含蓄示好笑眼期待",
         "en": "inviting smiling-eyes expectation"
       },
       {
         "id": "EM122",
-        "name": "含蓄勾引抿唇含笑",
+        "name": "含蓄示好抿唇含笑",
         "en": "inviting restrained closed-lip smile"
       },
       {
         "id": "EM123",
-        "name": "含蓄勾引镜框上望",
+        "name": "含蓄示好镜框上望",
         "en": "inviting gaze above glasses"
       },
       {
         "id": "EM124",
-        "name": "含蓄勾引扶镜框",
+        "name": "含蓄示好扶镜框",
         "en": "inviting glasses-adjusting smile"
       },
       {
         "id": "EM125",
-        "name": "含蓄勾引脸旁招手",
+        "name": "含蓄示好脸旁招手",
         "en": "inviting small wave beside face"
       },
       {
         "id": "EM126",
-        "name": "含蓄勾引脸旁指势",
+        "name": "含蓄示好脸旁指势",
         "en": "inviting raised-finger gesture"
       },
       {
         "id": "EM127",
-        "name": "含蓄勾引掌托脸侧",
+        "name": "含蓄示好掌托脸侧",
         "en": "inviting palm-at-cheek pose"
       },
       {
         "id": "EM128",
-        "name": "含蓄勾引遮笑侧望",
+        "name": "含蓄示好遮笑侧望",
         "en": "inviting hand-covered smile"
       }
     ],

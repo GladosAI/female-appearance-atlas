@@ -101,7 +101,62 @@ const payload={schema:'female-appearance-library/v2',cards:[{id:'qa-reference-ca
    await panel.locator('[data-dimension-choice="all"]').click();assert.equal(await page.locator('#dimension-filter').inputValue(),'all');
   }
  }
+ // Comparison panels and galleries remain visible together at each screen size.
+ for(const viewport of [{width:1365,height:950},{width:390,height:844}]){
+  await page.setViewportSize(viewport);
+  const cases=[
+   {section:'body',route:'body_view',panel:'#body-dimensions',figure:'.body-dimension-art'},
+   {section:'female_life_stages',route:'age_view',panel:'#age-stage-comparison',figure:'.life-scene'},
+  ];
+  for(const {section,route,panel,figure} of cases){
+   await page.goto(base+'?section='+section);
+   const comparison=page.locator(panel),grid=page.locator('#entry-grid');
+   const subdivisions=page.locator('#category-subdivisions'),jump=page.locator('#jump-reference-entries');
+   await comparison.locator(figure).first().waitFor();
+   assert(await grid.locator('.entry').first().isVisible());
+   assert(await subdivisions.isVisible());
+   assert(await page.evaluate(({panel})=>document.querySelector(panel).compareDocumentPosition(document.querySelector('#entry-grid'))&Node.DOCUMENT_POSITION_FOLLOWING,{panel}));
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Comparison stays within the viewport');
+   if(section==='body'){
+    await comparison.locator('[data-body-axis="height"]').click();
+    assert.equal(await comparison.locator('[data-body-axis="height"]').getAttribute('aria-pressed'),'true');
+    assert.equal(new URL(page.url()).searchParams.get('body_axis'),'height');
+    await page.reload();
+    assert.equal(await comparison.locator('[data-body-axis="height"]').getAttribute('aria-pressed'),'true');
+   }else{
+    assert(await comparison.locator('#recumbent-comparison .life-scene').first().isVisible());
+    await comparison.locator('[data-age-zoom="large"]').click();
+    assert.equal(await comparison.getAttribute('data-zoom'),'large');
+   }
+   await jump.click();
+   await page.waitForFunction(()=>document.activeElement.id==='reference-entries-title');
+   const choice=subdivisions.locator('[data-dimension-choice]').nth(1);
+   const dimension=await choice.getAttribute('data-dimension-choice');
+   await choice.click();
+   assert.equal(await page.locator('#dimension-filter').inputValue(),dimension);
+   assert(await comparison.locator(figure).first().isVisible());
+   assert(await grid.locator('.entry').first().isVisible());
+   await page.goto(base+'?section='+section+'&'+route+'=compare');
+   assert(await comparison.locator(figure).first().isVisible());
+   assert(await grid.locator('.entry').first().isVisible());
+   await page.goto(base+'?section='+section+'&'+route+'=entries');
+   await page.waitForFunction(()=>document.activeElement.id==='reference-entries-title');
+   assert(await comparison.locator(figure).first().isVisible());
+  }
+ }
  await page.setViewportSize({width:1365,height:950});
+ const denierIds=[1,161].flatMap(start=>Array.from({length:16},(_,i)=>'SO'+String(start+i).padStart(3,'0')));
+ await page.goto(base+'?section=hosiery');
+ const hosieryCards=page.locator('#entry-grid .title-button[data-detail]');
+ await hosieryCards.nth(denierIds.length).waitFor();
+ assert.deepEqual(await hosieryCards.evaluateAll((cards,count)=>cards.slice(0,count).map(card=>card.dataset.detail),denierIds.length),denierIds);
+ await page.goto(base+'?section=hosiery&view=boards');
+ const hosieryBoards=page.locator('#board-list [data-board]');
+ await hosieryBoards.first().waitFor();
+ const hosieryBoardIds=await hosieryBoards.evaluateAll(boards=>boards.map(board=>board.dataset.board));
+ const blackDenierIndex=hosieryBoardIds.indexOf('sheet-so001-so016');
+ assert(blackDenierIndex>=0);
+ assert.equal(hosieryBoardIds[blackDenierIndex+1],'sheet-so161-so176');
  await page.goto(base.replace(/index\.html$/, '')+'view-relations.html');
  await page.waitForURL(/section=branch_camera_viewpoints/);await page.locator('#entry-grid .entry').first().waitFor();
  assert((await page.locator('#category-title').innerText()).includes('视角、机位与景别'));await page.screenshot({path:path.join(output,'camera-gallery-main-directory.png')});
@@ -137,6 +192,6 @@ const payload={schema:'female-appearance-library/v2',cards:[{id:'qa-reference-ca
  await page.goto(base+'?view=card');await page.locator('#import-file').setInputFiles({name:'comic-panels-v70.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({schema:'female-appearance-card/v1',name:'漫画单格扩展参考',selected:['MC014','MC026','MX017','MX027']}))});await page.locator('#open-card-synthesis').click();
  const newComicPrompt=await page.locator('#synthesis-prompt').inputValue();for(const heading of ['漫画格框、用墨与气氛','漫画动势、符号与气泡'])assert(newComicPrompt.includes(heading+'：'));for(const name of ['竖长格全身展示','回忆意象叠画格','灵魂出窍打击格','画外对白入框格'])assert(newComicPrompt.includes(name));assert(!newComicPrompt.includes('这边！'));assert(!newComicPrompt.includes('配饰与道具：'));
  assert.deepEqual(errors,[]);
- console.log(JSON.stringify({passed:true,checks:['continuous grid, no category blocks','newest-first and adjacent-category sorting','real additions and re-additions first','sorting preserves collections and prompt edits','automatic reopen/reload state','empty selection/text persistence','per-card isolation','mobile 3-column layout','history export/import','offscreen thumbnails deferred','all subdivisions visible and selectable on desktop/mobile in both browse views','main camera gallery and prompt groups'],deferred_thumbnails:pending}));
+ console.log(JSON.stringify({passed:true,checks:['continuous grid, no category blocks','newest-first and adjacent-category sorting','real additions and re-additions first','sorting preserves collections and prompt edits','automatic reopen/reload state','empty selection/text persistence','per-card isolation','mobile 3-column layout','history export/import','offscreen thumbnails deferred','all subdivisions visible and selectable on desktop/mobile in both browse views','comparison and gallery visible together on desktop/mobile with a list shortcut','adjacent black and nude denier sequences in cards and boards','main camera gallery and prompt groups'],deferred_thumbnails:pending}));
  }finally{await browser.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});

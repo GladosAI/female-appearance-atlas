@@ -18482,33 +18482,66 @@
       "generation_tool": "built-in image_gen"
     },
     {
-      "path": "images/sheet-so001-so016.png",
-      "kind": "ai-catalog-declaration",
-      "sha256": "4e83f8242a02f03e12725de86e7714d39e03c50c6ba39a565e504682b8d66b49",
+      "path": "images/sheet-so001-so016-over-knee-black.png",
+      "kind": "ai-generated-reference",
+      "sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
       "status": "cleared",
       "license": "CC-BY-NC-4.0",
       "generation_job": "sheet-so001-so016",
+      "generation_tool": "built-in image_gen",
       "model": null,
-      "generated_at": null,
-      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
-      "reviewed_at": "2026-11-03",
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "notes": "Checked sixteen single-color stocking reference panels, then cropped and packed within the atlas grid.",
       "evidence_ids": [
-        "E-GENERATED-FILES-20261103",
-        "E-OPENAI-INDIVIDUAL-2026",
-        "E-OPENAI-BUSINESS-2026",
+        "E-DENIER-SEPARATE-20261130",
         "E-OWNER-NONCOMMERCIAL-20261103",
-        "E-NC-GRANT-5c0d530a34b56679"
+        "E-NC-GRANT-a0051b5065d4a3fc"
       ],
       "provenance": {
-        "observed_sha256": "4e83f8242a02f03e12725de86e7714d39e03c50c6ba39a565e504682b8d66b49",
-        "status": "generated-file-match",
+        "observed_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+        "status": "generated-crop",
         "board_id": "sheet-so001-so016",
         "prompt_sources": [
-          "source/image-jobs.json#/257/prompt"
+          "source/extra-illustrations.json#/257/prompt"
         ],
-        "declared_inputs": []
-      },
-      "generation_tool": "built-in image_gen"
+        "declared_inputs": [],
+        "input_scope": "Four existing project-owned ImageGen drawings were used for edits. The prepared atlas sheet is assembled from the four checked outputs.",
+        "generated_draft_inputs": [
+          {
+            "label": "Project-owned prior drawing of SO001–SO004",
+            "sha256": "b25acccda88dae0832ad0802cd191ba3f65b7bef6ebd96e7a049f516ae09c194"
+          },
+          {
+            "label": "Edited matching black drawing of SO001–SO004",
+            "sha256": "dc0011452a5d09c7c8515a55bc5682282cde15a7809344e5effd3fdec0d51873"
+          },
+          {
+            "label": "Project-owned prior drawing of SO005–SO008",
+            "sha256": "2714b0c04bc10fd26a22e2b3a5109ff40ab9a394d59f2603395d45c615a9ea3a"
+          },
+          {
+            "label": "Edited matching black drawing of SO005–SO008",
+            "sha256": "d568ed31c3a14492632e3f230933e1e43e633cc5ffadc1a9ea018bf43c534630"
+          },
+          {
+            "label": "Project-owned prior drawing of SO009–SO012",
+            "sha256": "d86b61aaf9c5e21eb49ae97da72f65eaf4e562c2eee329399ce31bef651441b1"
+          },
+          {
+            "label": "Edited matching black drawing of SO009–SO012",
+            "sha256": "af6f652b8e0fd439f92bf4f0456b6060fae1df0e926d1cbb2803af6bea14425e"
+          },
+          {
+            "label": "Project-owned prior drawing of SO013–SO016",
+            "sha256": "75c4d481afe5a3a10ae817493c15971d9db7755b754ac248af4a8031c6c14542"
+          },
+          {
+            "label": "Edited matching black drawing of SO013–SO016",
+            "sha256": "e1c6691748b7734d8de64bc5489cbf3fa293e76482d912df7e61962cc60474dc"
+          }
+        ]
+      }
     },
     {
       "path": "images/sheet-so017-so032.png",
@@ -18569,48 +18602,42 @@
       "generation_tool": "built-in image_gen"
     },
     {
-      "path": "images/sheet-so049-so064-v3.png",
-      "kind": "ai-catalog-declaration",
-      "sha256": "fd3a5684660f22b4c8c81e8abd0b3c38130931aeffce67d545b4b696c043a957",
+      "path": "images/sheet-so049-so064-black-v5.png",
+      "kind": "ai-generated-reference",
+      "sha256": "3ea604c4b8c5531ef9bfc398a667a6e5d199355b928ddc3b44248c0c6dca393f",
       "status": "cleared",
       "license": "CC-BY-NC-4.0",
       "generation_job": "sheet-so049-so064",
+      "generation_tool": "built-in image_gen",
       "model": null,
-      "generated_at": null,
-      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
-      "reviewed_at": "2026-11-03",
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
       "evidence_ids": [
-        "E-GENERATED-FILES-20261103",
-        "E-OPENAI-INDIVIDUAL-2026",
-        "E-OPENAI-BUSINESS-2026",
+        "E-SO053-BACK-INSET-20261130",
         "E-OWNER-NONCOMMERCIAL-20261103",
-        "E-NC-GRANT-c33d3c0e88a14e26"
+        "E-NC-GRANT-076d6f7dbc7fddf5"
       ],
+      "notes": "Only the SO053 rear fitting inset was regenerated using ImageGen.",
       "provenance": {
-        "observed_sha256": "fd3a5684660f22b4c8c81e8abd0b3c38130931aeffce67d545b4b696c043a957",
-        "status": "generated-file-match",
+        "observed_sha256": "3ea604c4b8c5531ef9bfc398a667a6e5d199355b928ddc3b44248c0c6dca393f",
+        "status": "generated-crop",
         "board_id": "sheet-so049-so064",
         "prompt_sources": [
-          "source/image-jobs.json#/260/prompt"
+          "source/extra-illustrations.json#/260/edit_history/3/prompt"
         ],
-        "declared_inputs": [
+        "declared_inputs": [],
+        "generated_draft_inputs": [
           {
-            "path": "images/sheet-so049-so064-v2.png",
-            "exists": true,
-            "sha256": "67705f052c608809e7c8330d181b98e43276a7b29a099db4cdc3a7d5dc356ba3",
-            "generated_file_match": true,
-            "self_pointer": false
+            "label": "Previous project-owned SO053 illustration tile",
+            "sha256": "c1246a8363d30a1686e3b00368f7e2178da4794109bd9f62ea06e51b1a1bbea0"
           },
           {
-            "path": "images/sheet-so049-so064.png",
-            "exists": true,
-            "sha256": "230785d0e659e15bbe27ca081f9445be96482a84f84e3b6eb67e77c3ee2683c5",
-            "generated_file_match": true,
-            "self_pointer": false
+            "label": "ImageGen SO053 rear fitting inset",
+            "sha256": "704da068a1f8f654d8207e1c3b81ca6005f9cf07f5d579deac67580561159aba"
           }
-        ]
-      },
-      "generation_tool": "built-in image_gen"
+        ],
+        "input_scope": "The previous project-owned atlas tile was used for reference. The SO053 rear fitting inset was replaced to show opaque full-coverage underwear."
+      }
     },
     {
       "path": "images/sheet-so065-so080-v2.png",
@@ -24332,6 +24359,1302 @@
           }
         ],
         "input_scope": "Kept the full top row, x=0, y=0, width=1254, height=627, from the original project-owned generated sheet. The flat and low arch panels remain pixel-identical; the bottom row is omitted."
+      }
+    },
+    {
+      "path": "images/sheet-gr001-gr004-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "a348cc00666d62de4a3510165ab638e083cd84bf2f6a0a57e6cfb898883415fc",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-east-asia",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-bf451918a41111bb"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "a348cc00666d62de4a3510165ab638e083cd84bf2f6a0a57e6cfb898883415fc",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-east-asia",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "a6380ed3d701792675a8c212b9e5bb8b2db2c2d36c826497361cb037bd167806"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr005-gr008-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "4305a7124a088a79dcddb5b6e45729201f1db7ccc2edbe8c4b6ff48d81383b8e",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-south-southeast-asia",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-6ee619650d5edb9b"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "4305a7124a088a79dcddb5b6e45729201f1db7ccc2edbe8c4b6ff48d81383b8e",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-south-southeast-asia",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "7edce29a2fc20ac7ff318b5718c8bc05c4570f20747ec45a64018debeb6654a8"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr009-gr012-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "792488c63994fa643e1ee686b933929f7edae40f3c36eef180adcab05e06dbb0",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-asian-highlands-steppe-gulf",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-d07988a334c55b27"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "792488c63994fa643e1ee686b933929f7edae40f3c36eef180adcab05e06dbb0",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-asian-highlands-steppe-gulf",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "3c91cbe14538f017ee4bace6a10e2bdd374f36fd390547cb3daf2219e58dd1e1"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr013-gr016-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "72aa0e91f544092a9038d5af26a982c13f625bf01c14c5853ce4471a616dc6e8",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-north-west-central-africa",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-1683731ac0dfe62c"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "72aa0e91f544092a9038d5af26a982c13f625bf01c14c5853ce4471a616dc6e8",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-north-west-central-africa",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "29f7593bc66453c3f1e1dbed9b4299f9c4fa9c4f8e6a391eeb10dbe3dd605e78"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr017-gr020-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "8fb9721ec11cb34dd8df1b43563ea531366273ce4bc949a2884950e92447e6bd",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-east-southern-africa",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-0367663666b7425b"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "8fb9721ec11cb34dd8df1b43563ea531366273ce4bc949a2884950e92447e6bd",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-east-southern-africa",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/4/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "201f06a9a72f2ddd8a738558c9deed161c0bec82f333e28eefbcb325958d1030"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr021-gr024-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "a05c866c802d1053b4f3022cc7845092baa77b1de29fb682507ece99d3473dc1",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-northern-atlantic-europe",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-c832b03d257d9d10"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "a05c866c802d1053b4f3022cc7845092baa77b1de29fb682507ece99d3473dc1",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-northern-atlantic-europe",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/5/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "ff88acaeaa0170107cfd802d785eadf78a22b78c6d78eb5df2048db486846360"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr025-gr028-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "9aa1d0df2259dbe2bd735b184baf24e6ffd14fdaf5ae214dc482700edac1fa67",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-southern-eastern-europe",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-802193c6e411f3bc"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "9aa1d0df2259dbe2bd735b184baf24e6ffd14fdaf5ae214dc482700edac1fa67",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-southern-eastern-europe",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/6/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "95f9be3fccb0f29051ae96ceaa9f6e6217db473ee06fe97a82ae9d90aa5949a8"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr029-gr032-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "10b545208b93a76f056a432ce3c915547ac0fdede78a6a01226c481a5fd3eef3",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-north-america-caribbean",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-695a6dbbc21896d8"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "10b545208b93a76f056a432ce3c915547ac0fdede78a6a01226c481a5fd3eef3",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-north-america-caribbean",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/7/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "9b291b8cbf2aa9d840c75082ecd6a0bc31544dada5d3f5c2681300b0f4aa6b14"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr033-gr036-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "b9f173b07ddb12dd161d4df3fcd72549878837fdf7bcb43a50fb791cc9c58400",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-south-america",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-e47c27f951c9fc98"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "b9f173b07ddb12dd161d4df3fcd72549878837fdf7bcb43a50fb791cc9c58400",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-south-america",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/8/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "44f4e1ab21c19d2baa211a19c27e63155cd3c4bdbd8e3e074cd58802ee0fe061"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr037-gr040-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "6e79abe96335c395234802c6f409faf5eaccdfae37304acbfff4a064677ee89d",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-oceania",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-584f540b446bb3bb"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "6e79abe96335c395234802c6f409faf5eaccdfae37304acbfff4a064677ee89d",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-oceania",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/9/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "627599009ef5505de1c77639a60a7202e77721be79b178bc96e7a8e01c948d7b"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr041-gr044.png",
+      "kind": "ai-generated-reference",
+      "sha256": "ee569366fc353082bf7fdfcc2ba8131bfc4176057a6eb45a0e240095ad61fb95",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-north-america-extensions",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-420e44b208831e1c"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "ee569366fc353082bf7fdfcc2ba8131bfc4176057a6eb45a0e240095ad61fb95",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-north-america-extensions",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/10/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "7c4cf55973958deebf80c4946462b8cf64d008d813334f7c0ed798c876fc2007"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr045-gr048.png",
+      "kind": "ai-generated-reference",
+      "sha256": "57e3e592d5ef0d85457576fdc0f3860d6540647d2dbea0c8c5cc5ed56c3a1e49",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-asia-extensions",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-ea4d73cea720b772"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "57e3e592d5ef0d85457576fdc0f3860d6540647d2dbea0c8c5cc5ed56c3a1e49",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-asia-extensions",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/11/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "9f0097973de7aaa4fcfbf955d70daf184592746084e81b8879a1c5ce57bc1c9c"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr049-gr052.png",
+      "kind": "ai-generated-reference",
+      "sha256": "1b3d3982e0e3fb5831ddec9cbdf8a2990ede2e8a2e225b19c007ff18ea79b4bb",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-africa-extensions",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-3bdc8903c75a0f80"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "1b3d3982e0e3fb5831ddec9cbdf8a2990ede2e8a2e225b19c007ff18ea79b4bb",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-africa-extensions",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/12/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "72547dcaefc0347dc8724a2031d93347a6f3895f3c587e8cb8994f4989d348da"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr053-gr056.png",
+      "kind": "ai-generated-reference",
+      "sha256": "c9dbbb60e75f1a224dde225837b06bff3a2cf2df6b6a8571a30e1377d6f27a8d",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-europe-extensions",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-1a34bdce97e0e4a9"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "c9dbbb60e75f1a224dde225837b06bff3a2cf2df6b6a8571a30e1377d6f27a8d",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-europe-extensions",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/13/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "5171de577d8906a230c9a9cd45609de6bbd94f9e97c945cdb5571a24fe996c59"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr057-gr060.png",
+      "kind": "ai-generated-reference",
+      "sha256": "2d05f7bb9d99db4d23d0e5626c6fec54621465a58f168083825255ead2238aac",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-south-america-extensions",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-6519e3da1752c1d1"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "2d05f7bb9d99db4d23d0e5626c6fec54621465a58f168083825255ead2238aac",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-south-america-extensions",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/14/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "72ea288a8a57321ebdc820001213505fb61327691f7859ee1ee3da512f53adfb"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-gr061-gr064.png",
+      "kind": "ai-generated-reference",
+      "sha256": "64f567341cd8b9f2b191e47306973884b638b9c196c4e8617ecc0dfe89da04d5",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "regional-portraits-oceania-extensions",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-REGIONAL-PORTRAITS-YOUNG-ADULTS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-847f2b3673dc9726"
+      ],
+      "notes": "Checked subject, ID and quadrant, contemporary clothing, young-adult appearance, and panel boundaries.",
+      "provenance": {
+        "observed_sha256": "64f567341cd8b9f2b191e47306973884b638b9c196c4e8617ecc0dfe89da04d5",
+        "status": "generated-crop",
+        "board_id": "regional-portraits-oceania-extensions",
+        "prompt_sources": [
+          "source/contributions/global-regional-portraits.json#/boards/15/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original text-generated sheet before trimming the dividers",
+            "sha256": "c91677c790f610e3ad735efc007675458c05a241fdd3ef2f28fe3be676daa411"
+          }
+        ],
+        "input_scope": "Text prompt only. No photographs of people, external imagery, or visual references were supplied."
+      }
+    },
+    {
+      "path": "images/sheet-jn001-jn004.png",
+      "kind": "ai-generated-reference",
+      "sha256": "3adfa9c78c4d59daea05506acfeed8dbcecb53120d426b7e1fe62308465e5529",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "mecha-android-frames",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-MECHA-GIRLS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-c5af0c35d89b588d"
+      ],
+      "notes": "Reviewed full contours, identifier order, visible mechanical design and non-overlapping cell crops.",
+      "provenance": {
+        "observed_sha256": "3adfa9c78c4d59daea05506acfeed8dbcecb53120d426b7e1fe62308465e5529",
+        "status": "generated-crop",
+        "board_id": "mecha-android-frames",
+        "prompt_sources": [
+          "source/contributions/mecha-girls.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Text-generated 2×2 sheet before divider trimming",
+            "sha256": "57adf5cf8a6b993d64f4e30dfe82bfb72f4ea3242664e7a5087c1c282f6d2b6d"
+          }
+        ],
+        "input_scope": "Text prompt only. No reference images or external visual assets supplied."
+      }
+    },
+    {
+      "path": "images/sheet-jn005-jn008.png",
+      "kind": "ai-generated-reference",
+      "sha256": "b74879990cb495e40c697c6e63b0e9eb916d42ebe305869ac62880a0d9f889b8",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "mecha-wearable-armor",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-MECHA-GIRLS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-08b219c97b11f842"
+      ],
+      "notes": "Reviewed full contours, identifier order, visible mechanical design and non-overlapping cell crops.",
+      "provenance": {
+        "observed_sha256": "b74879990cb495e40c697c6e63b0e9eb916d42ebe305869ac62880a0d9f889b8",
+        "status": "generated-crop",
+        "board_id": "mecha-wearable-armor",
+        "prompt_sources": [
+          "source/contributions/mecha-girls.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Text-generated 2×2 sheet before divider trimming",
+            "sha256": "4515b762b4b8c2a5d9454c728cc8980d76105b82510aafd86e8b10b011c27f35"
+          }
+        ],
+        "input_scope": "Text prompt only. No reference images or external visual assets supplied."
+      }
+    },
+    {
+      "path": "images/sheet-jn009-jn012.png",
+      "kind": "ai-generated-reference",
+      "sha256": "84474b8469099c7c3788aaa74c2e154e94a0ddbe243ca20ff9f3c85956862704",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "mecha-vehicle-anthros",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-MECHA-GIRLS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-4cba52c0e58f3a25"
+      ],
+      "notes": "Reviewed full contours, identifier order, visible mechanical design and non-overlapping cell crops.",
+      "provenance": {
+        "observed_sha256": "84474b8469099c7c3788aaa74c2e154e94a0ddbe243ca20ff9f3c85956862704",
+        "status": "generated-crop",
+        "board_id": "mecha-vehicle-anthros",
+        "prompt_sources": [
+          "source/contributions/mecha-girls.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Text-generated 2×2 sheet before divider trimming",
+            "sha256": "6fbb80214d7040cbe9ebd7438950a454daa57d8d082f0287da279bdf7fc7492c"
+          }
+        ],
+        "input_scope": "Text prompt only. No reference images or external visual assets supplied."
+      }
+    },
+    {
+      "path": "images/sheet-jn013-jn016.png",
+      "kind": "ai-generated-reference",
+      "sha256": "c90cee0c1641257b2d1ac9443b9318fa38beb8359bcdb1989754181db68ae0a5",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "mecha-retro-and-forms",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-MECHA-GIRLS-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-39ff89d3601ef59e"
+      ],
+      "notes": "Reviewed full contours, identifier order, visible mechanical design and non-overlapping cell crops.",
+      "provenance": {
+        "observed_sha256": "c90cee0c1641257b2d1ac9443b9318fa38beb8359bcdb1989754181db68ae0a5",
+        "status": "generated-crop",
+        "board_id": "mecha-retro-and-forms",
+        "prompt_sources": [
+          "source/contributions/mecha-girls.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Text-generated 2×2 sheet before divider trimming",
+            "sha256": "73680392f41db98ea359d1a9628dc782e7223423efd76f8865f3e7c5b49e2657"
+          }
+        ],
+        "input_scope": "Text prompt only. No reference images or external visual assets supplied."
+      }
+    },
+    {
+      "path": "images/sheet-art-v62-4-fullbody-balanced-v2.png",
+      "kind": "ai-catalog-declaration",
+      "sha256": "2ccf6e6a4c7690cff28f43697503f51705eaffd81d4d207127d67223b0d8f6bd",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "art-v62-4-fullbody",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-6a7351af27a05562"
+      ],
+      "provenance": {
+        "observed_sha256": "2ccf6e6a4c7690cff28f43697503f51705eaffd81d4d207127d67223b0d8f6bd",
+        "status": "generated-file-match",
+        "board_id": "art-v62-4-fullbody",
+        "prompt_sources": [
+          "source/extra-illustrations.json#/620/prompt"
+        ],
+        "declared_inputs": [
+          "images/sheet-art-v62-4-fullbody.png"
+        ]
+      },
+      "generation_tool": "built-in image_gen"
+    },
+    {
+      "path": "images/sheet-art-v62-4-portrait-balanced-v2.png",
+      "kind": "ai-catalog-declaration",
+      "sha256": "5efaf36ad4a914e4dc8b444b732b58c60c28efaebd195123dbe20a6279674ec3",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "art-v62-4-portrait",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-b59f301d861b61c2"
+      ],
+      "provenance": {
+        "observed_sha256": "5efaf36ad4a914e4dc8b444b732b58c60c28efaebd195123dbe20a6279674ec3",
+        "status": "generated-file-match",
+        "board_id": "art-v62-4-portrait",
+        "prompt_sources": [
+          "source/extra-illustrations.json#/619/prompt"
+        ],
+        "declared_inputs": [
+          "images/sheet-art-v62-4-fullbody-balanced-v2.png"
+        ]
+      },
+      "generation_tool": "built-in image_gen"
+    },
+    {
+      "path": "images/sheet-bo019-bo026.png",
+      "kind": "ai-catalog-declaration",
+      "sha256": "dd749336544855fbd957645b1c9516460d8b15ad09ea2d3da0ce2bcf7f70d9f3",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "sheet-bo015-bo026",
+      "model": null,
+      "generated_at": null,
+      "notes": "Project-controlled material licensed for noncommercial sharing and adaptation under CC BY-NC 4.0, within rights held or licensable by the project. Existing source evidence is preserved; no commercial exception or ShareAlike condition is added.",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-2cd19052f1a296e4"
+      ],
+      "provenance": {
+        "observed_sha256": "dd749336544855fbd957645b1c9516460d8b15ad09ea2d3da0ce2bcf7f70d9f3",
+        "status": "generated-crop",
+        "board_id": "sheet-bo015-bo026",
+        "prompt_sources": [
+          "source/image-jobs.json#/21/prompt"
+        ],
+        "declared_inputs": [
+          "images/sheet-bo015-bo026.png"
+        ]
+      },
+      "generation_tool": "built-in image_gen"
+    },
+    {
+      "path": "images/sheet-oh001.png",
+      "kind": "ai-generated-reference",
+      "sha256": "8bed2ceeb4cdd6835056882c6589c0512b946c1b8a25c7519f2eed7647a197ab",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "object-head-crt-pastel",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-HEADPIECE-COSPLAY-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-68c743c48b55419e"
+      ],
+      "notes": "Checked full-body framing, costume or head structure, and each crop against the ordered entries.",
+      "provenance": {
+        "observed_sha256": "8bed2ceeb4cdd6835056882c6589c0512b946c1b8a25c7519f2eed7647a197ab",
+        "status": "generated-crop",
+        "board_id": "object-head-crt-pastel",
+        "prompt_sources": [
+          "source/contributions/headpiece-cosplay.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Selected ImageGen output before divider trimming",
+            "sha256": "e781ef9e148b399520c87fea9b6c443815bf149d9d3a519d74455cafc825a053"
+          }
+        ],
+        "input_scope": "Text prompt only. No external visual reference supplied."
+      }
+    },
+    {
+      "path": "images/sheet-oh003.png",
+      "kind": "ai-generated-reference",
+      "sha256": "30763d6cc475caec2660c3c2ca8ba9e22912788227213350b914b3f67439849a",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "object-head-screen-ai-variants",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-OBJECT-HEAD-MONITOR-CROP-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-123ab8589d2b5cb8"
+      ],
+      "notes": "Identical-pixel crop of the retained OH003 cell.",
+      "provenance": {
+        "observed_sha256": "30763d6cc475caec2660c3c2ca8ba9e22912788227213350b914b3f67439849a",
+        "status": "generated-crop",
+        "board_id": "object-head-screen-ai-variants",
+        "prompt_sources": [
+          "source/contributions/headpiece-cosplay.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Selected ImageGen output before divider trimming",
+            "sha256": "e0970b9392c58f5cd5603361ecb5ddbd392db41f96819421362f96d9b5e9f741"
+          },
+          {
+            "label": "Previously cleared four-cell illustration sheet before selecting OH003",
+            "sha256": "f6d28009a3c8d1289154f839d8bc29592f9dda3e55e3a105fcbc909ef706f0b2"
+          }
+        ],
+        "input_scope": "The active image is the unchanged desktop monitor cell cropped from the earlier project-owned ImageGen sheet."
+      }
+    },
+    {
+      "path": "images/sheet-kig001-kig008.png",
+      "kind": "ai-generated-reference",
+      "sha256": "448bcb1fedaf6216b07205858a9b0f9e1c3680742f0f42d285e6f928787b3423",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "animegao-full-costume-designs",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "evidence_ids": [
+        "E-HEADPIECE-COSPLAY-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-a5d77ecb82b7868c"
+      ],
+      "notes": "Checked full-body framing, costume or head structure, and each crop against the ordered entries.",
+      "provenance": {
+        "observed_sha256": "448bcb1fedaf6216b07205858a9b0f9e1c3680742f0f42d285e6f928787b3423",
+        "status": "generated-crop",
+        "board_id": "animegao-full-costume-designs",
+        "prompt_sources": [
+          "source/contributions/headpiece-cosplay.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Original drawn costume draft",
+            "sha256": "1984ec34ea7e0a8523f243e731dbe7e00e89f523f9c6c1370b97126ec1b4509d"
+          },
+          {
+            "label": "Selected ImageGen output before divider trimming",
+            "sha256": "e7a19df7b028887bafe7eac5122c370659affd6ffe1fe4b8eed4eda95c01ba59"
+          }
+        ],
+        "input_scope": "Original ImageGen-generated costume draft used as the visual reference."
+      }
+    },
+    {
+      "path": "images/sheet-so161-so176-over-knee-nude.png",
+      "kind": "ai-generated-reference",
+      "sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "sheet-so161-so176",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "notes": "Checked sixteen single-color stocking reference panels, then cropped and packed within the atlas grid.",
+      "evidence_ids": [
+        "E-DENIER-SEPARATE-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-1149010dfe73df18"
+      ],
+      "provenance": {
+        "observed_sha256": "393950163f54b414cff3bd0577049c6b2e80f52b77417eb1edcc7f15e4e9a73e",
+        "status": "generated-crop",
+        "board_id": "sheet-so161-so176",
+        "prompt_sources": [
+          "source/contributions/denier-over-knee-nude.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Four existing project-owned ImageGen drawings were used for edits. The prepared atlas sheet is assembled from the four checked outputs.",
+        "generated_draft_inputs": [
+          {
+            "label": "Project-owned prior drawing of SO161–SO164",
+            "sha256": "b25acccda88dae0832ad0802cd191ba3f65b7bef6ebd96e7a049f516ae09c194"
+          },
+          {
+            "label": "Edited matching nude drawing of SO161–SO164",
+            "sha256": "2002403379ba9380f5a3b9b8e9247346ebe125f429492626f4b97740947a309b"
+          },
+          {
+            "label": "Project-owned prior drawing of SO165–SO168",
+            "sha256": "2714b0c04bc10fd26a22e2b3a5109ff40ab9a394d59f2603395d45c615a9ea3a"
+          },
+          {
+            "label": "Edited matching nude drawing of SO165–SO168",
+            "sha256": "4c00e11f5c0d4a2ca32bd9bac761f9d26b34aa60eb2d8c0e47f64291c0c94fb1"
+          },
+          {
+            "label": "Project-owned prior drawing of SO169–SO172",
+            "sha256": "d86b61aaf9c5e21eb49ae97da72f65eaf4e562c2eee329399ce31bef651441b1"
+          },
+          {
+            "label": "Edited matching nude drawing of SO169–SO172",
+            "sha256": "02e25b4ccd82faca8c4ed194c30310dfb428d106681999024138f9eb059273e6"
+          },
+          {
+            "label": "Project-owned prior drawing of SO173–SO176",
+            "sha256": "75c4d481afe5a3a10ae817493c15971d9db7755b754ac248af4a8031c6c14542"
+          },
+          {
+            "label": "Edited matching nude drawing of SO173–SO176",
+            "sha256": "aa09a68f874e2b29167d52d4ce6bd0d97632e0bc31ff0b18c145dbdf15bd6b58"
+          }
+        ]
+      }
+    },
+    {
+      "path": "images/sheet-srw001-srw004-v2.png",
+      "kind": "ai-generated-reference",
+      "sha256": "c9da3c169a09b4a889e4d58f78b2bf25a25468abc262f1cc3f36aa212add422c",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "fantasy-peoples-water",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FANTASY-PEOPLES-AQUATIC-V2-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-2dfbe59a90d18126"
+      ],
+      "notes": "Original fantasy aquatic character redraw, cropped and verified as four complete figures.",
+      "provenance": {
+        "observed_sha256": "c9da3c169a09b4a889e4d58f78b2bf25a25468abc262f1cc3f36aa212add422c",
+        "status": "generated-crop",
+        "board_id": "fantasy-peoples-water",
+        "prompt_sources": [
+          "source/contributions/fantasy-peoples.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "New ImageGen fishfolk anatomy illustration before divider trimming",
+            "sha256": "4746acf8bbd94f4a9ae6b882b5ec2e85dc359fe990d2581bc73eb211ad937a03"
+          }
+        ],
+        "input_scope": "The new drawing was generated using original text instructions only."
+      }
+    },
+    {
+      "path": "images/sheet-srw005-srw008.png",
+      "kind": "ai-generated-reference",
+      "sha256": "f1b37ef2849ab4b00af7b4ed229ed1ae3f671456464b86c7e8eb45c09c5eeacb",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "fantasy-peoples-swarm",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FANTASY-PEOPLES-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-bf6c75df7561e85a"
+      ],
+      "notes": "Original concepts. Trimmed dividers after verifying the costumes and complete silhouettes.",
+      "provenance": {
+        "observed_sha256": "f1b37ef2849ab4b00af7b4ed229ed1ae3f671456464b86c7e8eb45c09c5eeacb",
+        "status": "generated-crop",
+        "board_id": "fantasy-peoples-swarm",
+        "prompt_sources": [
+          "source/contributions/fantasy-peoples.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Untrimmed original ImageGen drawing",
+            "sha256": "423ba3187be548c4b9771d1877fd6b2c2099eee64ddbb2deb5db0232be9f6f0f"
+          }
+        ],
+        "input_scope": "Original text-conditioned design. No image or third-party asset was supplied."
+      }
+    },
+    {
+      "path": "images/sheet-srw009-srw012.png",
+      "kind": "ai-generated-reference",
+      "sha256": "7589342a559696eb60045c355d336fbc57db1b5ebb7569f246de1f7f020c59ce",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "fantasy-peoples-frontier",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FANTASY-PEOPLES-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-1f3947b249f98705"
+      ],
+      "notes": "Original concepts. Trimmed dividers after verifying the costumes and complete silhouettes.",
+      "provenance": {
+        "observed_sha256": "7589342a559696eb60045c355d336fbc57db1b5ebb7569f246de1f7f020c59ce",
+        "status": "generated-crop",
+        "board_id": "fantasy-peoples-frontier",
+        "prompt_sources": [
+          "source/contributions/fantasy-peoples.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Untrimmed original ImageGen drawing",
+            "sha256": "0067790a6130ae65b1be90df049589fa9eca79338612cab0b994db00e38c5cdd"
+          }
+        ],
+        "input_scope": "Original text-conditioned design. No image or third-party asset was supplied."
+      }
+    },
+    {
+      "path": "images/sheet-srw013-srw016.png",
+      "kind": "ai-generated-reference",
+      "sha256": "740c2969671572262605c987e0b556ed3e179d91e21df45ec971268c919a1059",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "fantasy-peoples-elves",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FANTASY-PEOPLES-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-875e4b46443065e6"
+      ],
+      "notes": "Original concepts. Trimmed dividers after verifying the costumes and complete silhouettes.",
+      "provenance": {
+        "observed_sha256": "740c2969671572262605c987e0b556ed3e179d91e21df45ec971268c919a1059",
+        "status": "generated-crop",
+        "board_id": "fantasy-peoples-elves",
+        "prompt_sources": [
+          "source/contributions/fantasy-peoples.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "generated_draft_inputs": [
+          {
+            "label": "Untrimmed original ImageGen drawing",
+            "sha256": "55d2108b4a3c53c62ecc4f9d09756d11c7de8dca934b56e7bcebfc571d4915e2"
+          }
+        ],
+        "input_scope": "Original text-conditioned design. No image or third-party asset was supplied."
+      }
+    },
+    {
+      "path": "images/sheet-fdp001-fdp004.png",
+      "kind": "ai-generated-reference",
+      "sha256": "c4d60f1a82e90adb50205b0777023c3d0aa1c981188c4f9b891da681d6a75d46",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-gesture",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-cb197bd234c46250"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "c4d60f1a82e90adb50205b0777023c3d0aa1c981188c4f9b891da681d6a75d46",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-gesture",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
+      }
+    },
+    {
+      "path": "images/sheet-fdp005-fdp008.png",
+      "kind": "ai-generated-reference",
+      "sha256": "c156172d0e8840f28bfbc546b900f3f7bdce5e89ce1b8be8e6900092c32d6763",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-construction",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-39c086abf415f3cf"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "c156172d0e8840f28bfbc546b900f3f7bdce5e89ce1b8be8e6900092c32d6763",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-construction",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
+      }
+    },
+    {
+      "path": "images/sheet-fdp009-fdp012.png",
+      "kind": "ai-generated-reference",
+      "sha256": "b1c76a211c2d1088a27cd1975db2a2e5a2d2195e6fa7bc1489041a6e13f15178",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-anatomy",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-4516292b9d6c372d"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "b1c76a211c2d1088a27cd1975db2a2e5a2d2195e6fa7bc1489041a6e13f15178",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-anatomy",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
+      }
+    },
+    {
+      "path": "images/sheet-fdp013-fdp016.png",
+      "kind": "ai-generated-reference",
+      "sha256": "dc8a8d13b89cf3a90f4787007ca1396c1b544ee10c4fc72bf14a8e092e48169f",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-line-perspective",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-6ae01a112456f7fa"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "dc8a8d13b89cf3a90f4787007ca1396c1b544ee10c4fc72bf14a8e092e48169f",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-line-perspective",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
+      }
+    },
+    {
+      "path": "images/sheet-fdp017-fdp020.png",
+      "kind": "ai-generated-reference",
+      "sha256": "03891d3ad789ed4604099564764f998352330126621a70e5a7e0d381dcd2587e",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-face-hair-hands",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-93c646f55e4c16fc"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "03891d3ad789ed4604099564764f998352330126621a70e5a7e0d381dcd2587e",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-face-hair-hands",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/4/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
+      }
+    },
+    {
+      "path": "images/sheet-fdp021-fdp024.png",
+      "kind": "ai-generated-reference",
+      "sha256": "d650062e61b0483981e5e02b29dae7f669f95be0a98d9ffe31cc0a9dd79da81c",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-values-clothing",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-af37e2f575256e6c"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "d650062e61b0483981e5e02b29dae7f669f95be0a98d9ffe31cc0a9dd79da81c",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-values-clothing",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/5/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
+      }
+    },
+    {
+      "path": "images/sheet-fdp025-fdp028.png",
+      "kind": "ai-generated-reference",
+      "sha256": "07d9b6cba50a5019472f692eb5da2102899ede24d52c5459eeebb11a76858367",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-form-and-style",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-b887533c27938908"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "07d9b6cba50a5019472f692eb5da2102899ede24d52c5459eeebb11a76858367",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-form-and-style",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/6/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
+      }
+    },
+    {
+      "path": "images/sheet-fdp029-fdp032.png",
+      "kind": "ai-generated-reference",
+      "sha256": "e883cfd0baaf269687dd9f47c39e914c9a97a59164a3e7b4af227299d7942641",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "figure-drawing-practice",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "evidence_ids": [
+        "E-FIGURE-DRAWING-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-3f1cef6c64fab912"
+      ],
+      "notes": "Reviewed the lesson subject, relative placement, full intended details and slice boundaries.",
+      "provenance": {
+        "observed_sha256": "e883cfd0baaf269687dd9f47c39e914c9a97a59164a3e7b4af227299d7942641",
+        "status": "generated-file-match",
+        "board_id": "figure-drawing-practice",
+        "prompt_sources": [
+          "source/contributions/figure-drawing-process.json#/boards/7/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
       }
     }
   ],

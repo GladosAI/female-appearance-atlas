@@ -1,0 +1,558 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-11-29-mecha-girls",
+  "date": "2026-11-29",
+  "catalog_version": "81.0",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 16,
+    "visuals": 16,
+    "categories": [
+      "mecha_girls"
+    ],
+    "category_counts": {
+      "mecha_girls": 16
+    }
+  },
+  "method": "Reviewed each silhouette, readable mechanical feature, panel ID and visible extremities. Measured central dividers and compared the packed cells against their input crops.",
+  "issues": [],
+  "changed_entries": [],
+  "added_entries": [
+    "JN001",
+    "JN002",
+    "JN003",
+    "JN004",
+    "JN005",
+    "JN006",
+    "JN007",
+    "JN008",
+    "JN009",
+    "JN010",
+    "JN011",
+    "JN012",
+    "JN013",
+    "JN014",
+    "JN015",
+    "JN016"
+  ],
+  "export_representatives": [
+    "JN001",
+    "JN006",
+    "JN009",
+    "JN015"
+  ],
+  "records": [
+    {
+      "entry_id": "JN001",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn001-jn004.png",
+      "image_sha256": "3adfa9c78c4d59daea05506acfeed8dbcecb53120d426b7e1fe62308465e5529",
+      "visual_at_review": {
+        "board": "mecha-android-frames",
+        "image": "images/sheet-jn001-jn004.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN001",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        0,
+        508,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN002",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn001-jn004.png",
+      "image_sha256": "3adfa9c78c4d59daea05506acfeed8dbcecb53120d426b7e1fe62308465e5529",
+      "visual_at_review": {
+        "board": "mecha-android-frames",
+        "image": "images/sheet-jn001-jn004.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN002",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        0,
+        1024,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN003",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn001-jn004.png",
+      "image_sha256": "3adfa9c78c4d59daea05506acfeed8dbcecb53120d426b7e1fe62308465e5529",
+      "visual_at_review": {
+        "board": "mecha-android-frames",
+        "image": "images/sheet-jn001-jn004.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN003",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        772,
+        508,
+        1535
+      ]
+    },
+    {
+      "entry_id": "JN004",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn001-jn004.png",
+      "image_sha256": "3adfa9c78c4d59daea05506acfeed8dbcecb53120d426b7e1fe62308465e5529",
+      "visual_at_review": {
+        "board": "mecha-android-frames",
+        "image": "images/sheet-jn001-jn004.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN004",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1024,
+        1535
+      ]
+    },
+    {
+      "entry_id": "JN005",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn005-jn008.png",
+      "image_sha256": "b74879990cb495e40c697c6e63b0e9eb916d42ebe305869ac62880a0d9f889b8",
+      "visual_at_review": {
+        "board": "mecha-wearable-armor",
+        "image": "images/sheet-jn005-jn008.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN005",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        0,
+        508,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN006",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn005-jn008.png",
+      "image_sha256": "b74879990cb495e40c697c6e63b0e9eb916d42ebe305869ac62880a0d9f889b8",
+      "visual_at_review": {
+        "board": "mecha-wearable-armor",
+        "image": "images/sheet-jn005-jn008.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN006",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        0,
+        1024,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN007",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn005-jn008.png",
+      "image_sha256": "b74879990cb495e40c697c6e63b0e9eb916d42ebe305869ac62880a0d9f889b8",
+      "visual_at_review": {
+        "board": "mecha-wearable-armor",
+        "image": "images/sheet-jn005-jn008.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN007",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        772,
+        508,
+        1535
+      ]
+    },
+    {
+      "entry_id": "JN008",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn005-jn008.png",
+      "image_sha256": "b74879990cb495e40c697c6e63b0e9eb916d42ebe305869ac62880a0d9f889b8",
+      "visual_at_review": {
+        "board": "mecha-wearable-armor",
+        "image": "images/sheet-jn005-jn008.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN008",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1024,
+        1535
+      ]
+    },
+    {
+      "entry_id": "JN009",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn009-jn012.png",
+      "image_sha256": "84474b8469099c7c3788aaa74c2e154e94a0ddbe243ca20ff9f3c85956862704",
+      "visual_at_review": {
+        "board": "mecha-vehicle-anthros",
+        "image": "images/sheet-jn009-jn012.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN009",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        0,
+        508,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN010",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn009-jn012.png",
+      "image_sha256": "84474b8469099c7c3788aaa74c2e154e94a0ddbe243ca20ff9f3c85956862704",
+      "visual_at_review": {
+        "board": "mecha-vehicle-anthros",
+        "image": "images/sheet-jn009-jn012.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN010",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        0,
+        1024,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN011",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn009-jn012.png",
+      "image_sha256": "84474b8469099c7c3788aaa74c2e154e94a0ddbe243ca20ff9f3c85956862704",
+      "visual_at_review": {
+        "board": "mecha-vehicle-anthros",
+        "image": "images/sheet-jn009-jn012.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN011",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        772,
+        508,
+        1535
+      ]
+    },
+    {
+      "entry_id": "JN012",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn009-jn012.png",
+      "image_sha256": "84474b8469099c7c3788aaa74c2e154e94a0ddbe243ca20ff9f3c85956862704",
+      "visual_at_review": {
+        "board": "mecha-vehicle-anthros",
+        "image": "images/sheet-jn009-jn012.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN012",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1024,
+        1535
+      ]
+    },
+    {
+      "entry_id": "JN013",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn013-jn016.png",
+      "image_sha256": "c90cee0c1641257b2d1ac9443b9318fa38beb8359bcdb1989754181db68ae0a5",
+      "visual_at_review": {
+        "board": "mecha-retro-and-forms",
+        "image": "images/sheet-jn013-jn016.png",
+        "column": 0,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN013",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        0,
+        508,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN014",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn013-jn016.png",
+      "image_sha256": "c90cee0c1641257b2d1ac9443b9318fa38beb8359bcdb1989754181db68ae0a5",
+      "visual_at_review": {
+        "board": "mecha-retro-and-forms",
+        "image": "images/sheet-jn013-jn016.png",
+        "column": 1,
+        "row": 0,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN014",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 0,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        0,
+        1024,
+        763
+      ]
+    },
+    {
+      "entry_id": "JN015",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn013-jn016.png",
+      "image_sha256": "c90cee0c1641257b2d1ac9443b9318fa38beb8359bcdb1989754181db68ae0a5",
+      "visual_at_review": {
+        "board": "mecha-retro-and-forms",
+        "image": "images/sheet-jn013-jn016.png",
+        "column": 0,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN015",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 0,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        0,
+        772,
+        508,
+        1535
+      ]
+    },
+    {
+      "entry_id": "JN016",
+      "category": "mecha_girls",
+      "field": "visual",
+      "result": "new-image-reviewed",
+      "image": "images/sheet-jn013-jn016.png",
+      "image_sha256": "c90cee0c1641257b2d1ac9443b9318fa38beb8359bcdb1989754181db68ae0a5",
+      "visual_at_review": {
+        "board": "mecha-retro-and-forms",
+        "image": "images/sheet-jn013-jn016.png",
+        "column": 1,
+        "row": 1,
+        "columns": 2,
+        "rows": 2,
+        "label": "JN016",
+        "aspect": 0.6657929226736566,
+        "crop": {
+          "x": 508,
+          "y": 763,
+          "width": 508,
+          "height": 763,
+          "sheet_width": 1016,
+          "sheet_height": 1526
+        }
+      },
+      "input_crop_box": [
+        516,
+        772,
+        1024,
+        1535
+      ]
+    }
+  ]
+}

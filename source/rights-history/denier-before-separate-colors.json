@@ -1,0 +1,138 @@
+{
+  "schema": "female-appearance-retired-rights/v1",
+  "retired_on": "2026-11-30",
+  "content_version": "80.0",
+  "reason": "The prior split-color reference was superseded by two sets of matching-pair images.",
+  "replacements": [
+    {
+      "board_id": "sheet-so001-so016",
+      "previous_image": "images/sheet-so001-so016-over-knee-black-nude.png",
+      "current_image": "images/sheet-so001-so016-over-knee-black.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "images/sheet-so001-so016-over-knee-black-nude.png",
+      "kind": "ai-generated-reference",
+      "sha256": "0e4a5d2d457aadd3420ac9bf292309b9d64dd1e1613dff81144237e36cae4efb",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "sheet-so001-so016",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-29",
+      "reviewed_at": "2026-11-29",
+      "notes": "Sixteen original two-color over-the-knee stocking illustrations, assembled from four checked ImageGen outputs.",
+      "evidence_ids": [
+        "E-DENIER-OVER-KNEE-20261129",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-fb04f93d29a424a7"
+      ],
+      "provenance": {
+        "observed_sha256": "0e4a5d2d457aadd3420ac9bf292309b9d64dd1e1613dff81144237e36cae4efb",
+        "status": "generated-crop",
+        "board_id": "sheet-so001-so016",
+        "prompt_sources": [
+          "source/extra-illustrations.json#/257/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "The only visual inputs were original ImageGen outputs from this project. The current drawing uses internal photoreal fitting references for composition.",
+        "generated_draft_inputs": [
+          {
+            "label": "Existing FW023 generated fitting reference, cropped before supplying to image_gen",
+            "sha256": "9582171811d725b33aafba29d5b7ea3c73b79ad257f464403ae00315089f8b50"
+          },
+          {
+            "label": "Original ImageGen photo input SO001, SO002, SO003, SO004",
+            "sha256": "39fd0558b5cb727d5570fe6e0ce2020eb2422217370629c9128540a866188c4c"
+          },
+          {
+            "label": "Original ImageGen photo input SO005, SO006, SO007, SO008",
+            "sha256": "c39f5f0d72de555fc4a2a0bcc66923cf062ef9f347f9c4155c7c9af24f955849"
+          },
+          {
+            "label": "Original ImageGen photo input SO009, SO010, SO011, SO012",
+            "sha256": "1249e1f6b5320a89a121c4b340d2f208b211c0ced3d14d20f324c089c6c59902"
+          },
+          {
+            "label": "Original ImageGen photo input SO013, SO014, SO015, SO016",
+            "sha256": "63830b524f4c6c53dabbcb1934f407f5cd16f5a3b72e7ebaaa30a49ea76be211"
+          },
+          {
+            "label": "Original ImageGen illustration output SO001, SO002, SO003, SO004",
+            "sha256": "b25acccda88dae0832ad0802cd191ba3f65b7bef6ebd96e7a049f516ae09c194"
+          },
+          {
+            "label": "Original ImageGen illustration output SO005, SO006, SO007, SO008",
+            "sha256": "2714b0c04bc10fd26a22e2b3a5109ff40ab9a394d59f2603395d45c615a9ea3a"
+          },
+          {
+            "label": "Original ImageGen illustration output SO009, SO010, SO011, SO012",
+            "sha256": "d86b61aaf9c5e21eb49ae97da72f65eaf4e562c2eee329399ce31bef651441b1"
+          },
+          {
+            "label": "Original ImageGen illustration output SO013, SO014, SO015, SO016",
+            "sha256": "75c4d481afe5a3a10ae817493c15971d9db7755b754ac248af4a8031c6c14542"
+          }
+        ]
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "images/sheet-so001-so016-over-knee-black-nude.png",
+      "sha256": "0e4a5d2d457aadd3420ac9bf292309b9d64dd1e1613dff81144237e36cae4efb",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-29",
+      "observed_sha256": "0e4a5d2d457aadd3420ac9bf292309b9d64dd1e1613dff81144237e36cae4efb",
+      "status": "generated-crop",
+      "board_id": "sheet-so001-so016",
+      "prompt_sources": [
+        "source/extra-illustrations.json#/257/prompt"
+      ],
+      "declared_inputs": [],
+      "input_scope": "The only visual inputs were original ImageGen outputs from this project. The current drawing uses internal photoreal fitting references for composition.",
+      "generated_draft_inputs": [
+        {
+          "label": "Existing FW023 generated fitting reference, cropped before supplying to image_gen",
+          "sha256": "9582171811d725b33aafba29d5b7ea3c73b79ad257f464403ae00315089f8b50"
+        },
+        {
+          "label": "Original ImageGen photo input SO001, SO002, SO003, SO004",
+          "sha256": "39fd0558b5cb727d5570fe6e0ce2020eb2422217370629c9128540a866188c4c"
+        },
+        {
+          "label": "Original ImageGen photo input SO005, SO006, SO007, SO008",
+          "sha256": "c39f5f0d72de555fc4a2a0bcc66923cf062ef9f347f9c4155c7c9af24f955849"
+        },
+        {
+          "label": "Original ImageGen photo input SO009, SO010, SO011, SO012",
+          "sha256": "1249e1f6b5320a89a121c4b340d2f208b211c0ced3d14d20f324c089c6c59902"
+        },
+        {
+          "label": "Original ImageGen photo input SO013, SO014, SO015, SO016",
+          "sha256": "63830b524f4c6c53dabbcb1934f407f5cd16f5a3b72e7ebaaa30a49ea76be211"
+        },
+        {
+          "label": "Original ImageGen illustration output SO001, SO002, SO003, SO004",
+          "sha256": "b25acccda88dae0832ad0802cd191ba3f65b7bef6ebd96e7a049f516ae09c194"
+        },
+        {
+          "label": "Original ImageGen illustration output SO005, SO006, SO007, SO008",
+          "sha256": "2714b0c04bc10fd26a22e2b3a5109ff40ab9a394d59f2603395d45c615a9ea3a"
+        },
+        {
+          "label": "Original ImageGen illustration output SO009, SO010, SO011, SO012",
+          "sha256": "d86b61aaf9c5e21eb49ae97da72f65eaf4e562c2eee329399ce31bef651441b1"
+        },
+        {
+          "label": "Original ImageGen illustration output SO013, SO014, SO015, SO016",
+          "sha256": "75c4d481afe5a3a10ae817493c15971d9db7755b754ac248af4a8031c6c14542"
+        }
+      ]
+    }
+  ],
+  "previous_generation_prompt": "SO001–SO004\nUse case: illustration-story. Create one refined hand-drawn fashion-reference illustration with delicate clean lines and restrained matte anime-style shading contact sheet of four two-color over-the-knee hosiery comparisons. Image 1 is our original four-cell photo master. Recreate it as a warm ivory character-drawing atlas illustration using clean fine pencil-like outlines and softly layered matte cel color. Match all four exact numeral labels, cuff heights, black versus beige, opacity order, feet and proportion, and carry the original geometry over without exaggerating the leg length. The finished drawing must clearly look illustrated throughout, with visible fine outlines around the garment and no photographic background or photographic skin texture. Make a square 2-by-2 sheet, strictly four equal square cells, separated by just two straight fine dark gray lines crossing all the way at x=50% and y=50%, no gutters. All four cells have identical height and scale, consistent matte light gray-ivory illustrated backdrop and soft neutral shadows. \nEach cell contains exactly ONE fictional adult female fitting model, age 25+, viewed standing straight from the bottom hem of dark opaque athletic shorts to both complete toe ends. Show only lower body. Just a narrow sliver of the normal shorts hem and a visible natural skin gap. Crop at upper thigh below hips; no waist, torso, hands or face. Natural legs and anatomy like the reference, conventional balanced adult leg lengths, do not make legs unnaturally thin or long. Feet relaxed flat on the floor, toe tips pointing toward the camera, a slight gap between feet, no shoes. Both stockings full length from the toe ends up to an identical plain straight cuff about one palm-width ABOVE the kneecap, with the knees clearly covered and the cuffs well below the shorts. No knee-high socks, thigh-high leather boots, lace, garters or straps. Plain tightly knit hosiery with narrow matte cuffs. IMPORTANT: One black stocking on the leg at viewer LEFT and one nude skin-tone sandy beige stocking on the leg at viewer RIGHT, on the same model. Two legs total per cell. Even at the thinnest grade the beige stocking MUST be clearly recognizable as a garment. Show a subtly darker continuous warm-beige cuff ring on the skin, a clean beige toe seam and a faint transparent tan color below the cuff. High D beige should read as real warm beige fabric, never pink, gray, bare flesh or off-white. \nTop left: small upper-left label \"6D\". Both socks represent 6D at ultra-sheer, black only a very light smoky tint, nude almost transparent light sand.\nTop right: small upper-left label \"8D\". Both socks represent 8D at ultra-sheer, slightly deeper smoky black tint, nearly transparent light sand nude.\nBottom left: small upper-left label \"10D\". Both socks represent 10D at very sheer, soft charcoal-gray tint and light sandy beige.\nBottom right: small upper-left label \"12D\". Both socks represent 12D at very sheer with a slightly clearer charcoal tint and warm sand nude.\nDenier progression is an illustrative material comparison. Keep the two textiles the same approximate sheerness per cell, both colors visibly distinguishable. Use consistent warm and natural skin tone above the cuff throughout. The denier labels are the only text, reserved in upper-left background away from the legs. No decorative swatch, other text, logos, and no photo elements across edges. Include safe clear margin beneath the full toe ends in every cell.\n\nSO005–SO008\nUse case: illustration-story. Create one refined hand-drawn fashion-reference illustration with delicate clean lines and restrained matte anime-style shading contact sheet of four two-color over-the-knee hosiery comparisons. Image 1 is our original four-cell photo master. Recreate it as a warm ivory character-drawing atlas illustration using clean fine pencil-like outlines and softly layered matte cel color. Match all four exact numeral labels, cuff heights, black versus beige, opacity order, feet and proportion, and carry the original geometry over without exaggerating the leg length. The finished drawing must clearly look illustrated throughout, with visible fine outlines around the garment and no photographic background or photographic skin texture. Make a square 2-by-2 sheet, strictly four equal square cells, separated by just two straight fine dark gray lines crossing all the way at x=50% and y=50%, no gutters. All four cells have identical height and scale, consistent matte light gray-ivory illustrated backdrop and soft neutral shadows. \nEach cell contains exactly ONE fictional adult female fitting model, age 25+, viewed standing straight from the bottom hem of dark opaque athletic shorts to both complete toe ends. Show only lower body. Just a narrow sliver of the normal shorts hem and a visible natural skin gap. Crop at upper thigh below hips; no waist, torso, hands or face. Natural legs and anatomy like the reference, conventional balanced adult leg lengths, do not make legs unnaturally thin or long. Feet relaxed flat on the floor, toe tips pointing toward the camera, a slight gap between feet, no shoes. Both stockings full length from the toe ends up to an identical plain straight cuff about one palm-width ABOVE the kneecap, with the knees clearly covered and the cuffs well below the shorts. No knee-high socks, thigh-high leather boots, lace, garters or straps. Plain tightly knit hosiery with narrow matte cuffs. IMPORTANT: One black stocking on the leg at viewer LEFT and one nude skin-tone sandy beige stocking on the leg at viewer RIGHT, on the same model. Two legs total per cell. Even at the thinnest grade the beige stocking MUST be clearly recognizable as a garment. Show a subtly darker continuous warm-beige cuff ring on the skin, a clean beige toe seam and a faint transparent tan color below the cuff. High D beige should read as real warm beige fabric, never pink, gray, bare flesh or off-white. \nTop left: small upper-left label \"15D\". Both socks represent 15D at sheer with a distinct light charcoal tint and transparent warm sand nude.\nTop right: small upper-left label \"20D\". Both socks represent 20D at sheer medium charcoal black tint and light sandy beige nude.\nBottom left: small upper-left label \"25D\". Both socks represent 25D at somewhat more covered sheer black and lightly colored sandy beige nude.\nBottom right: small upper-left label \"30D\". Both socks represent 30D at semi-sheer charcoal black and semi-sheer light sandy beige nude.\nDenier progression is an illustrative material comparison. Keep the two textiles the same approximate sheerness per cell, both colors visibly distinguishable. Use consistent warm and natural skin tone above the cuff throughout. The denier labels are the only text, reserved in upper-left background away from the legs. No decorative swatch, other text, logos, and no photo elements across edges. Include safe clear margin beneath the full toe ends in every cell.\n\nSO009–SO012\nUse case: illustration-story. Create one refined hand-drawn fashion-reference illustration with delicate clean lines and restrained matte anime-style shading contact sheet of four two-color over-the-knee hosiery comparisons. Image 1 is our original four-cell photo master. Recreate it as a warm ivory character-drawing atlas illustration using clean fine pencil-like outlines and softly layered matte cel color. Match all four exact numeral labels, cuff heights, black versus beige, opacity order, feet and proportion, and carry the original geometry over without exaggerating the leg length. The finished drawing must clearly look illustrated throughout, with visible fine outlines around the garment and no photographic background or photographic skin texture. Make a square 2-by-2 sheet, strictly four equal square cells, separated by just two straight fine dark gray lines crossing all the way at x=50% and y=50%, no gutters. All four cells have identical height and scale, consistent matte light gray-ivory illustrated backdrop and soft neutral shadows. \nEach cell contains exactly ONE fictional adult female fitting model, age 25+, viewed standing straight from the bottom hem of dark opaque athletic shorts to both complete toe ends. Show only lower body. Just a narrow sliver of the normal shorts hem and a visible natural skin gap. Crop at upper thigh below hips; no waist, torso, hands or face. Natural legs and anatomy like the reference, conventional balanced adult leg lengths, do not make legs unnaturally thin or long. Feet relaxed flat on the floor, toe tips pointing toward the camera, a slight gap between feet, no shoes. Both stockings full length from the toe ends up to an identical plain straight cuff about one palm-width ABOVE the kneecap, with the knees clearly covered and the cuffs well below the shorts. No knee-high socks, thigh-high leather boots, lace, garters or straps. Plain tightly knit hosiery with narrow matte cuffs. IMPORTANT: One black stocking on the leg at viewer LEFT and one nude skin-tone sandy beige stocking on the leg at viewer RIGHT, on the same model. Two legs total per cell. Even at the thinnest grade the beige stocking MUST be clearly recognizable as a garment. Show a subtly darker continuous warm-beige cuff ring on the skin, a clean beige toe seam and a faint transparent tan color below the cuff. High D beige should read as real warm beige fabric, never pink, gray, bare flesh or off-white. \nTop left: small upper-left label \"40D\". Both socks represent 40D at semi-sheer medium-dark charcoal and translucent sandy tan nude.\nTop right: small upper-left label \"50D\". Both socks represent 50D at semi-opaque darker charcoal black and semi-opaque sandy tan nude.\nBottom left: small upper-left label \"60D\". Both socks represent 60D at mostly opaque soft black and mostly opaque warm beige.\nBottom right: small upper-left label \"80D\". Both socks represent 80D at high coverage matte black and high coverage warm beige, with some soft tonal detail.\nDenier progression is an illustrative material comparison. Keep the two textiles the same approximate sheerness per cell, both colors visibly distinguishable. Use consistent warm and natural skin tone above the cuff throughout. The denier labels are the only text, reserved in upper-left background away from the legs. No decorative swatch, other text, logos, and no photo elements across edges. Include safe clear margin beneath the full toe ends in every cell.\n\nSO013–SO016\nUse case: illustration-story. Create one refined hand-drawn fashion-reference illustration with delicate clean lines and restrained matte anime-style shading contact sheet of four two-color over-the-knee hosiery comparisons. Image 1 is our original four-cell photo master. Recreate it as a warm ivory character-drawing atlas illustration using clean fine pencil-like outlines and softly layered matte cel color. Match all four exact numeral labels, cuff heights, black versus beige, opacity order, feet and proportion, and carry the original geometry over without exaggerating the leg length. The finished drawing must clearly look illustrated throughout, with visible fine outlines around the garment and no photographic background or photographic skin texture. Make a square 2-by-2 sheet, strictly four equal square cells, separated by just two straight fine dark gray lines crossing all the way at x=50% and y=50%, no gutters. All four cells have identical height and scale, consistent matte light gray-ivory illustrated backdrop and soft neutral shadows. \nEach cell contains exactly ONE fictional adult female fitting model, age 25+, viewed standing straight from the bottom hem of dark opaque athletic shorts to both complete toe ends. Show only lower body. Just a narrow sliver of the normal shorts hem and a visible natural skin gap. Crop at upper thigh below hips; no waist, torso, hands or face. Natural legs and anatomy like the reference, conventional balanced adult leg lengths, do not make legs unnaturally thin or long. Feet relaxed flat on the floor, toe tips pointing toward the camera, a slight gap between feet, no shoes. Both stockings full length from the toe ends up to an identical plain straight cuff about one palm-width ABOVE the kneecap, with the knees clearly covered and the cuffs well below the shorts. No knee-high socks, thigh-high leather boots, lace, garters or straps. Plain tightly knit hosiery with narrow matte cuffs. IMPORTANT: One black stocking on the leg at viewer LEFT and one nude skin-tone sandy beige stocking on the leg at viewer RIGHT, on the same model. Two legs total per cell. Even at the thinnest grade the beige stocking MUST be clearly recognizable as a garment. Show a subtly darker continuous warm-beige cuff ring on the skin, a clean beige toe seam and a faint transparent tan color below the cuff. High D beige should read as real warm beige fabric, never pink, gray, bare flesh or off-white. \nTop left: small upper-left label \"100D\". Both socks represent 100D at opaque matte graphite-black and opaque medium sand nude.\nTop right: small upper-left label \"120D\". Both socks represent 120D at opaque dark matte black and clear warm sand nude.\nBottom left: small upper-left label \"150D\". Both socks represent 150D at opaque dense black and dense muted tan nude.\nBottom right: small upper-left label \"200D\". Both socks represent 200D at opaque dense nearly-black and opaque medium warm-beige nude, both matte smooth knit.\nDenier progression is an illustrative material comparison. Keep the two textiles the same approximate sheerness per cell, both colors visibly distinguishable. Use consistent warm and natural skin tone above the cuff throughout. The denier labels are the only text, reserved in upper-left background away from the legs. No decorative swatch, other text, logos, and no photo elements across edges. Include safe clear margin beneath the full toe ends in every cell."
+}

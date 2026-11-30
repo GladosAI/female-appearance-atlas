@@ -2,7 +2,7 @@
 
 **女性角色外观图鉴**
 
-面向游戏与动漫角色设计。服装专辑包含 3429 条服装、护甲与套装参考。画风领域覆盖动画、游戏、摄影模拟、绘画和印刷等96种表现参考，并可切换全身图与人像近景。共 9 个领域、56 个分组、213 个类别和 7389 个词条，每个词条均有可点击图例。包含 746 张分类图页、六张服饰实物照片、211 个参考入口与 71 套造型组合。
+面向游戏与动漫角色设计。服装专辑包含 3445 条服装、护甲与套装参考。画风领域覆盖动画、游戏、摄影模拟、绘画和印刷等96种表现参考，并可切换全身图与人像近景。共 9 个领域、57 个分组、219 个类别和 7539 个词条，每个词条均有可点击图例。包含 782 张分类图页、六张服饰实物照片、220 个参考入口与 71 套造型组合。
 
 打开 [可搜索图鉴](../index.html) 查看卡片，按中文、英文、编号或描述搜索，并可将词条加入外观卡。发型、服饰和身体外观分开组织；头部视角、成年年龄表现与配色单列为创作参考，避免混作天然外貌分类。
 
@@ -40,10 +40,11 @@
 | 脸部与表情 | [疲劳不适与环境状态](#face_states) | 128 | 以眼睑、眉线、嘴角、肤色和汗滴表现疲劳、病中与环境状态；另有睡眠、昏迷、长眠剧情表演各16项。后者是非血腥角色设定，不能凭面部外观判断真实意识或生命状态。 |
 | 脸部与表情 | [妆面痕迹与覆盖物](#face_overlays) | 80 | 妆痕泪汗、污迹、眼罩绷带，以及口罩、防毒面具与一般面具的成年佩戴图例；比较覆盖区域、眼窗、滤盒和固定带。装饰面具与呼吸防护器分开标记。 |
 | 脸部与表情 | [眼色光效与机械面部](#face_augments) | 32 | 异色虹膜、目光光效和原创科幻义眼分列；机械面部以完整外壳、面板接缝与正常面孔组合。 |
-| 身体与动作 | [体型与比例](#body) | 90 | 默认并排比较成年角色的正面与侧身，切换罩杯、身高、肩宽、腰围与臀围，所有数值以厘米标明；尺寸是虚构角色设定，罩杯采用注明来源的日系华歌尔参考表。全部词条保留健身型、梨形、高低肩等轮廓与体态参考。 |
+| 身体与动作 | [体型与比例](#body) | 86 | 并排比较虚构成年角色的身高、肩宽、胸围、腰围和臀围。罩杯采用日系华歌尔参考表。下方可浏览体型、比例和体态词条。 |
 | 身体与动作 | [腿型与下肢比例](#leg_shapes) | 20 | 对照腿线、腿长比例、局部轮廓与足尖朝向。足尖朝向与膝踝对位分开，可按角色需要搭配。图例用于角色设计。 |
-| 身体与动作 | [年龄阶段与正侧面对照](#female_life_stages) | 96 | 按年龄顺序并排比较正面与侧身，观察完整衣着下的躯干、四肢和姿态变化。16个阶段各有两种视角；站姿使用统一示意标尺与脚底基线，婴幼儿卧姿另组。原有面容、全身与尺寸设定可切换到全部词条查看。 |
+| 身体与动作 | [年龄阶段与正侧面对照](#female_life_stages) | 96 | 站姿使用同一标尺比较正面和侧身，婴幼儿卧姿单独呈现。下方可浏览各年龄段的面容、全身轮廓与比例。 |
 | 身体与动作 | [成年年龄外观](#age) | 12 | 年龄感由骨架、软组织、皮肤和造型共同形成；每种年龄都可有多种体型。 |
+| 身体与动作 | [全球地区女性参考](#regional_portraits) | 64 | 按地区浏览以年轻成年女性为主的虚构写实肖像，观察日常穿着和生活环境。同一国家或地区可有多种人物外貌和生活方式。 |
 | 身体与动作 | [体态与动作](#pose) | 300 | 共300项基础体态与动作参考，含镜头摆姿、俏皮与礼服、椅面沙发与地面构图、行走避让、舞台唱歌、手机与穿戴操作、家务、门窗、运动、施法与双人互动。卡片标明视角、动作阶段和主要支撑；原有坐蹲跪起身48项保留。另有24项柔韧姿态与48项摄影摆姿单列。 |
 | 身体与动作 | [摄影摆姿与合影](#photo_poses) | 48 | 48项镜头前摆姿，按自拍、镜面、半身、全身、坐姿、墙窗边、街拍、裙装、道具、氛围及双人三人合影浏览。图例标明半身或全身景别、机位高度、视线与支撑；半身图按标注景别取景，手与拍摄道具完整保留。 |
 | 身体与动作 | [柔韧、伸展与舞蹈姿态](#flexibility_poses) | 24 | 24个完整衣着的成年女性姿态，分为立姿伸展、坐姿前屈、劈叉压腿、后弯支撑、单足平衡和地面过渡。观察身体曲线、关节方向和接触支撑点；用于绘画与角色动作设计。 |
@@ -53,7 +54,6 @@
 | 身体与动作 | [指甲形状与甲面造型](#nails) | 20 | 以成年手部近景展示；甲面贴合指端，不用指甲长度代替手指长度。 |
 | 身体与动作 | [皮肤局部纹理与痕迹](#skin_details) | 16 | 16项面颈、手部、四肢的自然局部纹理，包含毛孔、细纹、关节褶皱、细毛、雀斑、胎记与晒痕。细节略作放大便于绘画观察，不作医学诊断。 |
 | 身体与动作 | [皮肤装饰与妆面图案](#body_art) | 32 | 彩绘与纹身为成年角色的原创装饰示意；记录图案、位置、对称性和可见轮廓。 |
-| 身体与动作 | [机械单侧义肢造型](#prosthetic_styling) | 16 | 16项单侧机械义肢外观：8项手臂、8项腿部，保留另一侧自然肢体；显示完整连接外壳、衣物关系及关节轮廓。 |
 | 服装单件与日常穿搭 | [上装](#tops) | 99 | 上装记录长度、松量、闭合方式与袖型；袖领细节在服装结构类组合。 |
 | 服装单件与日常穿搭 | [裙装与裤装](#bottoms) | 98 | 腰位、长度、裤腿或裙摆形状分开记录；活动范围由结构决定。 |
 | 服装单件与日常穿搭 | [连身服装](#onepiece) | 136 | 先确定整件服装的轮廓、腰线与开合方式，再叠加装饰。 |
@@ -65,7 +65,7 @@
 | 服装单件与日常穿搭 | [泳装与海滩服装](#swimwear) | 38 | 按连体、分体、袖长、裤裙和水上活动分列，图例展示具体剪裁与连接方式。 |
 | 服装单件与日常穿搭 | [日间居家与家务穿搭](#day_home_outfits) | 8 | 8套日间居家、家务、阅读、轻活动和取件叠穿；以完整内搭、舒适面料与活动余量比较。睡衣与居家夜服另有原类别。 |
 | 服装单件与日常穿搭 | [鞋履与靴型](#footwear) | 122 | 平底与经典细分、鞋跟与礼装、凉鞋、靴型、运动休闲、舞蹈冰轮及文化灵感鞋。观察完整鞋头、后跟、外底、开口和固定方式。 |
-| 服装单件与日常穿搭 | [袜类与袜裤](#hosiery) | 167 | D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及运动舞蹈袜和鞋袜叠穿；D数不能单独决定透感。完整观察袜口、足尖与鞋口重叠。 |
+| 服装单件与日常穿搭 | [袜类与袜裤](#hosiery) | 183 | 比较D数、袜长、织法、袜口固定、连裤结构与花纹。每个D数分别提供一双黑色和一双肉色过膝丝袜图例。 |
 | 服装单件与日常穿搭 | [手套与手部服饰](#gloves) | 61 | 基础指型、礼仪与季节材质，扩展薄纱装饰、运动日常、舞台和幻想甲片；物件或佩戴图保留完整袖口和指尖。 |
 | 服装单件与日常穿搭 | [春季日常穿搭](#spring_outfits) | 74 | 春季原创整套搭配，按通勤城市、休闲校园、运动出游、裙装叠穿比较；记录衣物层次、材质、鞋履与包袋。季节是创作主题，实际可按地域和气候增减层次。 |
 | 服装单件与日常穿搭 | [夏季日常穿搭](#summer_outfits) | 75 | 夏季原创整套搭配，按通勤城市、休闲校园、运动出游、裙装叠穿比较；记录衣物层次、材质、鞋履与包袋。季节是创作主题，实际可按地域和气候增减层次。 |
@@ -170,22 +170,28 @@
 | 幻想形态与Cosplay | [兽脸吻部与毛纹](#anthro_heads) | 32 | 按吻部长度、鼻垫、耳形、颊毛和面部毛纹比较；保留成年角色头部与完整耳根。 |
 | 幻想形态与Cosplay | [耳尾爪足与兽化肢体](#anthro_parts) | 32 | 比较自然耳尾根部、手掌、足部、蹄与鳞羽的幻想结构；肢体是创作改编，须保持关节和支撑连贯。 |
 | 幻想形态与Cosplay | [兽娘与福瑞物种原型](#anthro_species) | 32 | 哺乳类与鳞羽、水生、昆虫、幻想拟人原型分别整理；各为原创成年女性角色，物种形态与服装可另配。 |
+| 幻想形态与Cosplay | [特殊种族女性](#fantasy_peoples) | 16 | 以原创成年角色展示水生人形、异星虫裔、兽裔与精灵，比较耳鳍、甲壳、四肢、面部和服装轮廓。 |
 | 幻想形态与Cosplay | [完全动物体态与四足装饰](#quadruped_forms) | 4 | 完整动物头颈、横向躯干与四条动物腿，四足着地，仅增加帽子、发结、领巾或短披饰；不含人形上身、人手或直立人形骨盆。与双足福瑞及半人马分别浏览。 |
 | 幻想形态与Cosplay | [半人形与复合躯体](#hybrid_body_forms) | 32 | 32项人形上身与非人下身的原创连接方案，分为蛇尾、水生尾体、四足兽体与鸟身、节肢触腕等四组。用全身图比较连接高度、轮廓、支撑与运动部位。属于幻想身体形态，人物采用成年形象；服装与身体结构分开理解。 |
 | 幻想形态与Cosplay | [幻想外观扩展](#fantasy) | 36 | 额外器官与装置要有接点、活动范围和遮挡；区分生长器官与可穿戴饰件。 |
 | 幻想形态与Cosplay | [液态、流体与凝胶人形](#liquid_humanoids) | 8 | 水、凝胶、液态金属、墨与熔流等成年女性幻想形态。比较流动边缘、反光、黏度和人形完整度；液态材质不等于科学物性说明。 |
+| 幻想形态与Cosplay | [异头造型](#object_heads) | 2 | 比较复古电视与桌面显示器的外壳、屏幕表情和颈部连接方式。 |
+| 幻想形态与Cosplay | [机械义肢](#prosthetic_styling) | 16 | 16项单侧机械义肢外观：8项手臂、8项腿部，保留另一侧自然肢体；显示完整连接外壳、衣物关系及关节轮廓。 |
+| 幻想形态与Cosplay | [机娘与机械拟人](#mecha_girls) | 16 | 按仿生机体、穿戴式装甲、载具拟人和复古异形机构对照原创全身造型。观察硬质外壳、可动部位和外挂连接。 |
 | 幻想形态与Cosplay | [Cosplay整套服装](#cosplay_outfits) | 64 | 原创角色原型套装，比较假发、衣物、装饰与道具的整套轮廓；服装本体与外挂件分辨。 |
 | 幻想形态与Cosplay | [角色妆面与外观改造](#cosplay_looks) | 32 | 成年脸部妆面和可穿戴外观件分列；图例着重外轮廓、标记位置和造型边缘。 |
 | 幻想形态与Cosplay | [假发与拼接造型](#cosplay_wigs) | 32 | 区分发套、发网、前额边缘、发片和造型结构；展示完整发束及其连接根部。 |
 | 幻想形态与Cosplay | [角色头饰与面部道具](#cosplay_headgear) | 16 | 冠、帽、耳角、额框与面罩按完整物件观察；头箍、夹具、带具和头部定位明确。 |
 | 幻想形态与Cosplay | [角色身体装饰与外挂件](#cosplay_accessories) | 32 | 领肩、胸腰、四肢及背部尾翼外装分列；比较成对件、层次和安装位置。 |
 | 幻想形态与Cosplay | [角色手持与场景道具](#cosplay_props) | 32 | 魔法、日常、科幻与冒险道具，均为原创外观物件；观察手柄、环口、体积与携带结构。 |
+| 幻想形态与Cosplay | [动漫脸头套Cosplay](#cosplay_animegao) | 8 | 原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。 |
 | 幻想形态与Cosplay | [穿戴固定与外装结构](#cosplay_build) | 32 | 扣件、连接带、底托、关节覆盖和可拆分外壳，以完成件及装配关系示意展示。 |
 | 幻想形态与Cosplay | [角色展示与动作](#cosplay_presentation) | 16 | 成年扮演者的站姿、手势、回望与道具呈现，优先保留服装、头饰和外挂件的可见关系。 |
 | 材质、纹样与配色 | [材质与纹样](#materials) | 39 | 材质用厚薄、软硬、重量、光泽描述；纹样按平面位置和重复尺度记录。 |
 | 材质、纹样与配色 | [衣物图案与排列](#clothing_prints) | 80 | 将几何、植物、叙事题材和衣物上的排布分开；图案均为原创印花效果，不混同织纹或刺绣构造。 |
 | 材质、纹样与配色 | [印花表现方式](#print_styles) | 32 | 比较审美、线条、色块、笔触与表面效果；是可组合的视觉参考，图例不代表真实生产工艺配方。 |
 | 材质、纹样与配色 | [服装配色方案](#palettes) | 32 | 在一致服装上比较主辅重点色；每组有色块与应用图，比例可自由调整。 |
+| 画风与视觉表现 | [女性人物绘画过程](#figure_drawing_process) | 32 | 先看动态和承重，再搭体块、定位骨点、处理线条与透视。随后画五官、衣褶和明暗，最后用同一位拿书人物练习从草图到上色。词条详情包含观察要点和动手练习。 |
 | 画风与视觉表现 | [动漫与动画画风](#art_animation) | 15 | 比较动漫的线条、色块、人物比例与视觉语言；“头身比画风”提供风格化成年角色全身对照，比例是近似示意。 |
 | 画风与视觉表现 | [游戏与数字角色画风](#art_game) | 16 | 比较游戏原画、像素、三维角色与立绘。像素尺寸对照以16、32、64、128级模拟由粗到细的视觉效果，配图不是相应尺寸的原生像素素材。 |
 | 画风与视觉表现 | [各地漫画与动画表现](#art_comics) | 7 | 比较不同漫画出版传统和数字动画的线条、色彩与叙事习惯。 配图为原创生成的风格示意。 |
@@ -1529,7 +1535,7 @@
 
 ![情绪与眉眼联动 魅惑目光与含蓄笑意](../images/sheet-em097-em112.png)
 
-![情绪与眉眼联动 含蓄勾引与暧昧邀约](../images/sheet-em113-em128.png)
+![情绪与眉眼联动 含蓄示好与暧昧邀约](../images/sheet-em113-em128.png)
 
 | 编号 | 中文 | English | 可见特征 |
 | --- | --- | --- | --- |
@@ -1645,22 +1651,22 @@
 | EM110 | 魅惑指尖托下巴 | charming fingertip-chin pose | 成年一手食指与拇指轻托下巴、其他三指自然，眉松、闭唇微笑。 |
 | EM111 | 魅惑轻偏头凝视 | charming tilted-head gaze | 成年头向一侧轻偏、双眼正常凝视、嘴角克制小幅扬起，成熟比例。 |
 | EM112 | 魅惑轻笑垂眼 | charming slight-smile lowered gaze | 成年目光稍向下、眼睑放松、闭唇柔和浅笑，额和鼻完整。 |
-| EM113 | 含蓄勾引正视浅笑 | inviting direct-gaze smile | 成年正脸，双眼稳定看前方、单侧眉轻扬、闭唇小笑，轻度暧昧邀约头像。 |
-| EM114 | 含蓄勾引侧望浅笑 | inviting side-glance smile | 成年头正面、眼向一侧看、闭唇柔和笑，像邀请对方跟上话题。 |
-| EM115 | 含蓄勾引回眸含笑 | inviting look-back smile | 成年轻转头回看、眼含笑、嘴闭，肩颈只露完整普通衣领。 |
-| EM116 | 含蓄勾引低头抬眼 | inviting lowered-head upward gaze | 成年下巴稍收、视线抬起、眉松、闭唇小笑，正常圆瞳清楚。 |
-| EM117 | 含蓄勾引抬眉眨眼 | inviting brow-lift wink | 成年一眉轻抬、一眼眨、另一眼正常前视，闭唇小笑，玩笑邀约。 |
-| EM118 | 含蓄勾引歪头等待 | inviting head-tilt waiting look | 成年头轻歪、双眼看前方、嘴角浅扬，像等待回答，非夸张张口。 |
-| EM119 | 含蓄勾引侧脸停望 | inviting three-quarter pause | 成年三分之四脸、视线看前侧、眉松、唇闭，面部完整可辨。 |
-| EM120 | 含蓄勾引轻抬下巴 | inviting lifted-chin smile | 成年下巴略抬、目光稳定、嘴角一侧上扬，普通恋爱剧情表演。 |
-| EM121 | 含蓄勾引笑眼期待 | inviting smiling-eyes expectation | 成年眼尾轻弯、眉内侧微抬、嘴闭浅笑，期待交流的非露骨头像。 |
-| EM122 | 含蓄勾引抿唇含笑 | inviting restrained closed-lip smile | 成年唇轻抿、两角上扬、眼前视，表现克制笑意，不咬或舔嘴唇。 |
-| EM123 | 含蓄勾引镜框上望 | inviting gaze above glasses | 成年眼镜略低、双眼从镜框上方看前侧、一眉抬、嘴闭小笑，镜架完整。 |
-| EM124 | 含蓄勾引扶镜框 | inviting glasses-adjusting smile | 成年一手扶镜腿，正常五指、双眼可见、唇闭微笑，手腕完整。 |
-| EM125 | 含蓄勾引脸旁招手 | inviting small wave beside face | 成年一手在脸旁轻招手，正常五指自然展开、腕部完整，眼和嘴含笑。 |
-| EM126 | 含蓄勾引脸旁指势 | inviting raised-finger gesture | 成年一手在脸旁抬起食指与拇指，其余三指自然收起，闭唇浅笑，普通邀约表演。 |
-| EM127 | 含蓄勾引掌托脸侧 | inviting palm-at-cheek pose | 成年一掌轻贴脸侧、另一侧五官完整、眼看前方、嘴闭浅笑，正常指位。 |
-| EM128 | 含蓄勾引遮笑侧望 | inviting hand-covered smile | 成年一手轻遮嘴角、正常五指、眼侧望带笑，露少量闭唇笑角，普通暧昧表演。 |
+| EM113 | 含蓄示好正视浅笑 | inviting direct-gaze smile | 成年正脸，双眼稳定看前方、单侧眉轻扬、闭唇小笑，轻度暧昧邀约头像。 |
+| EM114 | 含蓄示好侧望浅笑 | inviting side-glance smile | 成年头正面、眼向一侧看、闭唇柔和笑，像邀请对方跟上话题。 |
+| EM115 | 含蓄示好回眸含笑 | inviting look-back smile | 成年轻转头回看、眼含笑、嘴闭，肩颈只露完整普通衣领。 |
+| EM116 | 含蓄示好低头抬眼 | inviting lowered-head upward gaze | 成年下巴稍收、视线抬起、眉松、闭唇小笑，正常圆瞳清楚。 |
+| EM117 | 含蓄示好抬眉眨眼 | inviting brow-lift wink | 成年一眉轻抬、一眼眨、另一眼正常前视，闭唇小笑，玩笑邀约。 |
+| EM118 | 含蓄示好歪头等待 | inviting head-tilt waiting look | 成年头轻歪、双眼看前方、嘴角浅扬，像等待回答，非夸张张口。 |
+| EM119 | 含蓄示好侧脸停望 | inviting three-quarter pause | 成年三分之四脸、视线看前侧、眉松、唇闭，面部完整可辨。 |
+| EM120 | 含蓄示好轻抬下巴 | inviting lifted-chin smile | 成年下巴略抬、目光稳定、嘴角一侧上扬，普通恋爱剧情表演。 |
+| EM121 | 含蓄示好笑眼期待 | inviting smiling-eyes expectation | 成年眼尾轻弯、眉内侧微抬、嘴闭浅笑，期待交流的非露骨头像。 |
+| EM122 | 含蓄示好抿唇含笑 | inviting restrained closed-lip smile | 成年唇轻抿、两角上扬、眼前视，表现克制笑意，不咬或舔嘴唇。 |
+| EM123 | 含蓄示好镜框上望 | inviting gaze above glasses | 成年眼镜略低、双眼从镜框上方看前侧、一眉抬、嘴闭小笑，镜架完整。 |
+| EM124 | 含蓄示好扶镜框 | inviting glasses-adjusting smile | 成年一手扶镜腿，正常五指、双眼可见、唇闭微笑，手腕完整。 |
+| EM125 | 含蓄示好脸旁招手 | inviting small wave beside face | 成年一手在脸旁轻招手，正常五指自然展开、腕部完整，眼和嘴含笑。 |
+| EM126 | 含蓄示好脸旁指势 | inviting raised-finger gesture | 成年一手在脸旁抬起食指与拇指，其余三指自然收起，闭唇浅笑，普通邀约表演。 |
+| EM127 | 含蓄示好掌托脸侧 | inviting palm-at-cheek pose | 成年一掌轻贴脸侧、另一侧五官完整、眼看前方、嘴闭浅笑，正常指位。 |
+| EM128 | 含蓄示好遮笑侧望 | inviting hand-covered smile | 成年一手轻遮嘴角、正常五指、眼侧望带笑，露少量闭唇笑角，普通暧昧表演。 |
 | EX029 | 平静正面凝视 | calm direct gaze | 成年正脸直视前方，双眼自然睁开，眉位放松，嘴唇轻闭。 |
 | EX030 | 专注前倾凝视 | intensely focused gaze | 头略向前，眉头轻收，视线固定在正前方，嘴唇收紧但不愤怒。 |
 | EX031 | 冷静侧目凝视 | cool sideways gaze | 脸朝前而双眼看向侧方，眼睑略压低，嘴角平直，目光方向明确。 |
@@ -2139,19 +2145,19 @@
 
 ## 身体与动作
 
-体型、腿型与年龄对照，动作与持物、局部形态和机械义肢。
+体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。
 
 <a id="body"></a>
 
 ### 体型与比例
 
-默认并排比较成年角色的正面与侧身，切换罩杯、身高、肩宽、腰围与臀围，所有数值以厘米标明；尺寸是虚构角色设定，罩杯采用注明来源的日系华歌尔参考表。全部词条保留健身型、梨形、高低肩等轮廓与体态参考。
+并排比较虚构成年角色的身高、肩宽、胸围、腰围和臀围。罩杯采用日系华歌尔参考表。下方可浏览体型、比例和体态词条。
 
 ![体型与姿态示意](../images/body-pose.png)
 
 ![体型与比例 体型](../images/sheet-bo009-bo014.png)
 
-![体型与比例 绘画比例与局部](../images/sheet-bo015-bo026.png)
+![体型与比例 绘画比例与局部](../images/sheet-bo019-bo026.png)
 
 ![体型与比例 成年身型与体态·正面](../images/sheet-bo027-bo042-v2.png)
 
@@ -2177,10 +2183,6 @@
 | BO012 | 厚实躯干 | thick torso build | 胸廓与腹部前后或横向体积较大。 |
 | BO013 | 细窄骨架 | narrow skeletal frame | 肩胯与关节宽度偏窄，软组织量可不同。 |
 | BO014 | 宽阔骨架 | broad skeletal frame | 肩胯与关节跨度较宽，肌肉量可不同。 |
-| BO015 | 五至六头身风格 | five to six head stylization | 头部相对身体较大，是画风比例设定。 |
-| BO016 | 六至七头身风格 | six to seven head stylization | 常用于较简化角色，实际比例需三视图固定。 |
-| BO017 | 七至八头身风格 | seven to eight head stylization | 头部相对较小，适合常规成人风格设定。 |
-| BO018 | 八头身以上风格 | elongated fashion proportions | 适度拉长躯干或四肢，属于风格化选择。 |
 | BO019 | 长腿比例 | long-leg proportions | 下肢相对躯干更长，注意髋点位置。 |
 | BO020 | 长躯干比例 | long-torso proportions | 躯干相对下肢更长，腰线需配合。 |
 | BO021 | 细长颈部 | long slender neck | 颈段较长且横向较窄，支撑点仍可信。 |
@@ -2295,7 +2297,7 @@
 
 ### 年龄阶段与正侧面对照
 
-按年龄顺序并排比较正面与侧身，观察完整衣着下的躯干、四肢和姿态变化。16个阶段各有两种视角；站姿使用统一示意标尺与脚底基线，婴幼儿卧姿另组。原有面容、全身与尺寸设定可切换到全部词条查看。
+站姿使用同一标尺比较正面和侧身，婴幼儿卧姿单独呈现。下方可浏览各年龄段的面容、全身轮廓与比例。
 
 ![女性各年龄段 年龄阶段头部与面容](../images/sheet-lf001-lf016.png)
 
@@ -2434,6 +2436,113 @@
 | AG012 | 成年魔女成熟感 | adult mature witch styling | 成熟面部、固定标记与幻想服饰共同设计。 |
 
 相关阅读：[How to Draw Expressive Faces](https://www.clipstudio.net/how-to-draw/archives/157239)、[How to draw people step by step](https://www.adobe.com/creativecloud/illustration/discover/how-to-draw-people.html)。
+
+<a id="regional_portraits"></a>
+
+### 全球地区女性参考
+
+按地区浏览以年轻成年女性为主的虚构写实肖像，观察日常穿着和生活环境。同一国家或地区可有多种人物外貌和生活方式。
+
+![非洲日常人物补充](../images/sheet-gr049-gr052.png)
+
+![亚洲日常人物补充](../images/sheet-gr045-gr048.png)
+
+![亚洲高原、草原与海湾](../images/sheet-gr009-gr012-v2.png)
+
+![东亚日常人物](../images/sheet-gr001-gr004-v2.png)
+
+![东非、印度洋与南部非洲](../images/sheet-gr017-gr020-v2.png)
+
+![欧洲日常人物补充](../images/sheet-gr053-gr056.png)
+
+![北美及加勒比](../images/sheet-gr029-gr032-v2.png)
+
+![北美、中美与加勒比日常人物](../images/sheet-gr041-gr044.png)
+
+![北非、西非与中非](../images/sheet-gr013-gr016-v2.png)
+
+![北欧、北大西洋与波罗的海](../images/sheet-gr021-gr024-v2.png)
+
+![澳大利亚北部与太平洋岛屿](../images/sheet-gr037-gr040-v2.png)
+
+![澳大利亚与太平洋日常人物](../images/sheet-gr061-gr064.png)
+
+![高原、河流与南美沿海](../images/sheet-gr033-gr036-v2.png)
+
+![南美日常人物补充](../images/sheet-gr057-gr060.png)
+
+![南亚与东南亚](../images/sheet-gr005-gr008-v2.png)
+
+![伊比利亚、亚速尔、巴尔干与喀尔巴阡](../images/sheet-gr025-gr028-v2.png)
+
+| 编号 | 中文 | English | 可见特征 |
+| --- | --- | --- | --- |
+| GR001 | 中国·街区通勤 | China · Neighborhood commute | 在梧桐街区工作的平面设计师，短直发、窄下巴，穿白衬衫和深蓝长裤。 |
+| GR004 | 中国·市集日常 | China · Market day | 从骑楼街买完菜回家的居民，暖色肤调、自然微卷发，穿轻薄棉麻衫。 |
+| GR009 | 中国·青藏高原 | China · Tibetan Plateau | 高原城郊的步行者，暖棕肤色、颧部清楚，穿砖红防风外套和素色长裤。 |
+| GR002 | 韩国 | South Korea | 在社区图书馆工作的馆员，细长眼、侧分低马尾，穿浅灰针织开衫。 |
+| GR003 | 日本 | Japan | 雨后街巷里的书店店员，面颊圆润，黑色齐肩发配苔绿色短外套。 |
+| GR005 | 越南 | Vietnam | 湖边晨练后休息的女性，肤色偏暖、面颊柔和，穿轻便的青色棉外套。 |
+| GR045 | 泰国 | Thailand | 街坊花店的帮工，深色头发扎起，白棉衫和低饱和绿围裙便于整理花材。 |
+| GR046 | 菲律宾 | Philippines | 年轻的音频制作人，深色波浪发扎低，穿浅蓝衬衫和浅色长裤走过水岸。 |
+| GR006 | 印度尼西亚 | Indonesia | 在社区手工坊教课的女性，带笑的圆脸，素色头巾和蜡染半裙是这次出门的搭配。 |
+| GR007 | 印度 | India | 往返渡口的海岸城市居民，深色卷发扎低，穿藏青长上衣配浅色披巾。 |
+| GR047 | 巴基斯坦 | Pakistan | 建筑专业毕业生，深色波浪发，穿淡紫长衫，肩上松搭一条浅色披巾。 |
+| GR008 | 尼泊尔 | Nepal | 在砖砌街区通勤的女性，面部轮廓扎实，酒红色针织衫外搭灰色夹克。 |
+| GR010 | 蒙古国 | Mongolia | 草原城市里下班的女性，眉形平直、头发粗黑，穿深色羊毛外套。 |
+| GR011 | 哈萨克斯坦 | Kazakhstan | 山麓城区的工程师，杏形眼、深棕齐肩发，穿烟蓝衬衣和褐色夹克。 |
+| GR012 | 阿曼 | Oman | 在海湾山城生活的女性，面部轮廓偏长，穿浅沙色长外衣和蓝灰头巾。 |
+| GR048 | 土耳其 | Türkiye | 陶艺工作室员工，深色卷短发，沙色工装衬衫外搭靛蓝围裙。 |
+| GR013 | 摩洛哥·阿马齐格 | Morocco · Amazigh | 山地村镇的社区工作者，卷发收在素色围巾里，厚针织衫适合凉爽山风。 |
+| GR014 | 埃及 | Egypt | 在滨海街区散步的女性，肤色暖橄榄调，黑卷发配宽松蓝衬衫。 |
+| GR051 | 突尼斯 | Tunisia | 骑自行车出门的年轻女性，深色微卷短发，浅蓝衬衫配炭灰长裤。 |
+| GR015 | 塞内加尔 | Senegal | 海滨城市的小店主，深肤色、短扭辫，穿饱和度适中的黄色棉衬衫。 |
+| GR050 | 加纳 | Ghana | 印刷店的图文制作助理，齐肩编发，穿靛蓝棉衫和浅色长裤。 |
+| GR049 | 尼日利亚 | Nigeria | 在排练空间工作的年轻录音师，短扭辫，靛蓝工装夹克内搭浅色 T 恤。 |
+| GR016 | 刚果民主共和国 | Democratic Republic of the Congo | 住在大河旁的平面设计师，长脸和高扎细辫，蓝色西装配浅色内搭。 |
+| GR017 | 埃塞俄比亚 | Ethiopia | 高地城市的咖啡店经营者，细卷发，米白色披肩搭配绿色衬衣。 |
+| GR018 | 肯尼亚·斯瓦希里海岸 | Kenya · Swahili Coast | 海岸街区的编辑，深棕肤色，素色头巾与轻薄的海蓝长上衣形成不同层次。 |
+| GR019 | 马达加斯加 | Madagascar | 高地城市的摄影师，短波浪发，暖棕肤色，薄针织罩衫适合晨间层搭。 |
+| GR052 | 博茨瓦纳 | Botswana | 苗圃的园艺助理，自然卷发束起，穿卡其工装衬衫和橄榄色长裤。 |
+| GR020 | 南非 | South Africa | 在山海之间通勤的插画师，肤色中等偏深，自然蓬松卷发，搭浅色工作夹克。 |
+| GR053 | 英国 | United Kingdom | 图书馆的研究生馆员，深色低马尾，深蓝雨衣内搭细条纹针织衫。 |
+| GR023 | 爱尔兰 | Ireland | 在海湾附近生活的书商，深栗卷发、小片雀斑，穿苔绿色短雨衣。 |
+| GR054 | 法国 | France | 织物修复实习生，深棕头发松松挽起，浅蓝衬衫外罩深蓝工作围裙。 |
+| GR055 | 德国 | Germany | 自行车工坊的维修技师，栗色短发和雀斑，穿深绿帆布工装夹克。 |
+| GR056 | 意大利 | Italy | 建筑设计助理，黑色卷短发，在石拱廊里穿沙色亚麻夹克和深色长裤。 |
+| GR025 | 西班牙 | Spain | 在白墙街巷通勤的译者，橄榄肤色和黑卷发，穿深红宽松衬衣。 |
+| GR026 | 葡萄牙·亚速尔群岛 | Portugal · Azores | 火山岛的花店店主，栗色低马尾、暖中性色皮肤，穿便于活动的牛仔工作衫。 |
+| GR021 | 北欧·萨米 | Northern Europe · Sámi | 伊纳里一带的图书馆工作人员，浅棕头发、鼻梁有雀斑，穿当代防风外套。 |
+| GR022 | 冰岛 | Iceland | 港区设计师，深金色短发、窄长脸，以粗针织衫和防风衣应对海风。 |
+| GR024 | 拉脱维亚 | Latvia | 波罗的海城市的建筑师，灰褐色齐肩发、轮廓平直，穿浅驼色大衣。 |
+| GR027 | 波斯尼亚和黑塞哥维那 | Bosnia and Herzegovina | 山谷城市的年轻纪录片工作者，深色侧分发、眉形鲜明，穿橄榄色工作夹克。 |
+| GR028 | 罗马尼亚 | Romania | 山城的园艺师，浅肤、烟棕短发，穿栗色羊毛衫和便于户外工作的夹克。 |
+| GR041 | 美国·社区日常 | United States · Neighborhood life | 社区书店的店员，短卷发自然拢起，牛仔衬衫外搭，在店外翻看一本书。 |
+| GR042 | 美国·户外休闲 | United States · Outdoor leisure | 周末到山麓徒步的年轻女性，深色马尾搭配鼠尾草绿防风外套，在步道边休息。 |
+| GR030 | 加拿大 | Canada | 雨雾城市的公交通勤者，卷发和雀斑，穿亮一点的防水短外套。 |
+| GR029 | 加拿大·北极因纽特 | Canada · Arctic Inuit | 伊魁特的社区电台制作人，黑色直发、暖棕肤色，穿当代保暖外套。 |
+| GR031 | 墨西哥·萨波特克 | Mexico · Zapotec | 住在山谷城市的陶艺老师，深棕肤色、编发盘起，日常素色衬衣上加工作围裙。 |
+| GR043 | 危地马拉 | Guatemala | 山间街区的文具店店员，齐肩深色微卷发，穿藏青棉衫和宽松长裤。 |
+| GR044 | 古巴 | Cuba | 学习声音剪辑的年轻女性，短黑卷发，浅珊瑚色亚麻衬衫外搭素色 T 恤。 |
+| GR032 | 牙买加 | Jamaica | 金斯敦的社区音乐策划人，深肤色、细长锁发（locs），穿浅青棉质开衫。 |
+| GR057 | 阿根廷 | Argentina | 乐器维修学徒，栗色波浪发，棉衫和浅棕长裤适合工作台前活动。 |
+| GR058 | 哥伦比亚 | Colombia | 景观设计助理，深色卷发扎高，米白工装衬衫搭配低饱和蓝长裤。 |
+| GR059 | 厄瓜多尔 | Ecuador | 社区咖啡店员工，黑发编成长辫，砖红色针织开衫内搭蓝色棉衫。 |
+| GR033 | 秘鲁·安第斯克丘亚 | Peru · Andean Quechua | 住在高原城市的克丘亚女性，黑色粗辫，深绿夹克搭暖色织纹披肩。 |
+| GR034 | 巴西·亚马孙河流域 | Brazil · Amazon basin | 大河沿岸的船务协调员，自然卷盘起，穿通风的浅蓝工作衫。 |
+| GR035 | 巴西·东北沿海 | Brazil · Northeastern coast | 巴伊亚的非裔巴西女性，深肤色、自然卷短发，配橘红亚麻衬衣。 |
+| GR036 | 智利·巴塔哥尼亚 | Chile · Patagonia | 南端港市的气象观测员，棕色及肩发，穿厚实的蓝灰色防风外套。 |
+| GR060 | 乌拉圭 | Uruguay | 学习版画的年轻女性，浅棕短发，穿深蓝帆布外套站在工作室外。 |
+| GR061 | 澳大利亚 | Australia | 海边步道的公园工作人员，有雀斑和赤棕马尾，穿橄榄色工作衬衫。 |
+| GR037 | 澳大利亚·托雷斯海峡岛民 | Australia · Torres Strait Islander | 星期四岛的海洋环境工作者，短自然卷、深棕肤色，穿靛蓝户外衬衣。 |
+| GR038 | 新西兰·毛利 | New Zealand · Māori | 惠灵顿的图书馆员，肩长黑发和暖棕肤色，深青风衣是海风天的日常外套。 |
+| GR062 | 巴布亚新几内亚 | Papua New Guinea | 社区图书馆的工作人员，自然短卷发，穿浅绿棉质衬衫和深色长裤。 |
+| GR039 | 斐济 | Fiji | 苏瓦的室内设计师，深色肤调，自然卷挽起，穿宽松白衬衣。 |
+| GR063 | 瓦努阿图 | Vanuatu | 在市集摊位工作的菜农，天然短卷发，穿浆果红棉衬衣和浅色长裤。 |
+| GR064 | 帕劳 | Palau | 海洋教育工作者，深色头发束起，青绿色长袖搭配灰色工装裤。 |
+| GR040 | 萨摩亚 | Samoa | 阿皮亚的社区园艺志愿者，暖棕肤色、厚黑波浪发，穿轻薄花纹衬衫。 |
+
+相关阅读：[Standard Country or Area Codes for Statistical Use (M49)](https://unstats.un.org/unsd/methodology/m49/overview)。
 
 <a id="pose"></a>
 
@@ -3181,35 +3290,6 @@
 | AT030 | 踝侧小环纹身 | ankle-side ring tattoo design | 成年踝侧几个原创细线小环，图形贴皮，不是金属脚链。 |
 | AT031 | 肩背花形纹身贴 | upper-back floral tattoo decal | 成年上背肩外局部原创花形贴纹，周围为不透明上衣边缘。 |
 | AT032 | 原创几何魔纹贴 | original geometric magic decal | 成年前臂上原创环线魔纹，平面颜料或贴纹，不表现发光伤口。 |
-
-<a id="prosthetic_styling"></a>
-
-### 机械单侧义肢造型
-
-16项单侧机械义肢外观：8项手臂、8项腿部，保留另一侧自然肢体；显示完整连接外壳、衣物关系及关节轮廓。
-
-![机械单侧义肢造型 机械单侧肢体与外壳](../images/sheet-px001-px016.png)
-
-| 编号 | 中文 | English | 可见特征 |
-| --- | --- | --- | --- |
-| PX001 | 左前臂机械义肢日常装 | left-forearm prosthesis everyday look | 成年女性穿灰色短袖上衣与黑长裤；仅左肘以下为完整银灰机械义肢和五指手；右臂自然；黑色鞋。 |
-| PX002 | 右前臂机械义肢外套装 | right-forearm prosthesis jacket look | 成年女性穿卷袖蓝色夹克与长裤；仅右前臂为深灰机械义肢和五指手；完整套筒连接在肘下；左臂自然；白色鞋。 |
-| PX003 | 左全臂机械义肢造型 | left-full-arm prosthesis look | 成年女性穿完整高领无袖上衣与黑长裤；仅左臂从完整肩部外套筒连接至五指机械手；右臂自然；黑色鞋。 |
-| PX004 | 右全臂机械义肢造型 | right-full-arm prosthesis look | 成年女性穿完整高领无袖灰衫与蓝色长裤；仅右臂有完整肩套筒、机械肘和五指手；左臂自然；白色鞋。 |
-| PX005 | 左仿生外壳前臂义肢 | left-biopanel forearm prosthesis | 成年女性穿白色短袖衬衣与灰长裤；仅左前臂为米白流线外壳义肢，五指轮廓清楚；右臂自然；灰色鞋。 |
-| PX006 | 右工业风前臂义肢 | right-industrial forearm prosthesis | 成年女性穿深绿短袖工装与黑长裤；仅右前臂为深灰分片机械义肢，外部关节和五指手完整；左臂自然；黑色靴。 |
-| PX007 | 左轻量全臂义肢外观 | left-lightweight full-arm prosthesis | 成年女性穿米灰高领无袖上衣与长裤；仅左臂为完整浅灰外壳义肢、机械肘与五指手；右臂自然；白色鞋。 |
-| PX008 | 右科幻全臂义肢外观 | right-sci-fi full-arm prosthesis | 成年女性穿深灰高领无袖上衣与长裤；仅右臂为完整黑白几何机械义肢和五指手；左臂自然；黑色鞋。 |
-| PX009 | 左小腿机械义肢日常装 | left-below-knee prosthesis everyday look | 成年女性穿灰色短袖上衣与及膝短裤；仅左膝下为完整银灰机械小腿与脚部；右腿自然穿鞋；左脚外壳有鞋形轮廓。 |
-| PX010 | 右小腿机械义肢日常装 | right-below-knee prosthesis everyday look | 成年女性穿白色短袖衬衣与及膝短裤；仅右膝下为完整黑灰机械小腿与脚部；左腿自然穿鞋；连接套筒覆盖完整。 |
-| PX011 | 左大腿机械义肢造型 | left-above-knee prosthesis look | 成年女性穿深蓝短袖上衣与不透明及大腿中段短裤；仅左侧有完整上段套筒、机械膝、小腿与脚；右腿自然穿鞋。 |
-| PX012 | 右大腿机械义肢造型 | right-above-knee prosthesis look | 成年女性穿灰色短袖上衣与不透明及大腿中段短裤；仅右侧有完整上段套筒、机械膝、小腿与脚；左腿自然穿鞋。 |
-| PX013 | 左白色外壳小腿义肢 | left-white-shell lower-leg prosthesis | 成年女性穿米白短袖上衣与灰色及膝短裤；仅左膝下为奶白流线外壳义肢与完整脚形；右腿自然穿白鞋。 |
-| PX014 | 右工业外壳小腿义肢 | right-industrial lower-leg prosthesis | 成年女性穿深绿短袖工装与及膝短裤；仅右膝下为深灰外壳和完整机械脚；左腿自然穿黑色靴；完整连接无创口。 |
-| PX015 | 左科幻全腿义肢外观 | left-sci-fi full-leg prosthesis | 成年女性穿黑色短袖上衣与不透明及大腿中段短裤；仅左侧为完整浅灰上段套筒、机械膝小腿与脚；右腿自然穿鞋。 |
-| PX016 | 右简洁全腿义肢外观 | right-minimal full-leg prosthesis | 成年女性穿灰蓝短袖上衣与不透明及大腿中段短裤；仅右侧为完整黑灰上段套筒、机械膝小腿与脚；左腿自然穿鞋。 |
-
-相关阅读：[How to draw people step by step](https://www.adobe.com/creativecloud/illustration/discover/how-to-draw-people.html)、[Theatre & Performance 舞台服装与道具](https://www.vam.ac.uk/collections/theatre-performance)。
 
 ## 服装单件与日常穿搭
 
@@ -4246,7 +4326,7 @@
 
 ### 袜类与袜裤
 
-D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及运动舞蹈袜和鞋袜叠穿；D数不能单独决定透感。完整观察袜口、足尖与鞋口重叠。
+比较D数、袜长、织法、袜口固定、连裤结构与花纹。每个D数分别提供一双黑色和一双肉色过膝丝袜图例。
 
 ![配饰示意](../images/accessories.png)
 
@@ -4264,17 +4344,19 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 
 ![鞋袜与手套 袜与手套](../images/sheet-fw021-fw032.png)
 
-![袜类与袜裤 丝袜D数与透感参考](../images/sheet-so001-so016.png)
+![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black.png)
 
 ![袜类与袜裤 袜长与趾部轮廓](../images/sheet-so017-so032.png)
 
 ![袜类与袜裤 针织材质与日常袜](../images/sheet-so033-so048.png)
 
-![袜类与袜裤 吊带袜与自持袜结构](../images/sheet-so049-so064-v3.png)
+![袜类与袜裤 吊带袜与自持袜结构](../images/sheet-so049-so064-black-v5.png)
 
 ![袜类与袜裤 连裤袜与打底袜裤版型](../images/sheet-so065-so080-v2.png)
 
 ![袜类与袜裤 网眼花纹与装饰袜](../images/sheet-so081-so096.png)
+
+![过膝丝袜D数与透感 · 肉色](../images/sheet-so161-so176-over-knee-nude.png)
 
 ![运动、舞蹈与分区袜型 · 8项](../images/sheet-so105-so112.png)
 
@@ -4291,22 +4373,22 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 | FW025 | 连裤袜 | tights | 腰部到脚部连续覆盖，材质与不透明度另记。 |
 | FW026 | 网格袜 | fishnet tights | 开放网格沿体积转，低清画面宜简化。 |
 | FW027 | 护腿套 | leg warmers | 覆盖部分小腿或踝部，可与袜鞋叠加。 |
-| SO001 | 6D丝袜纱线参考 | 6 denier hosiery reference | 同尺度中性灰小腿模上极轻的黑色薄袜示意，袜口和脚尖完整，附小袜料片。 |
-| SO002 | 8D丝袜纱线参考 | 8 denier hosiery reference | 同尺度灰腿模上很薄的黑色细袜示意，灰底仍明显，薄袜边缘清楚。 |
-| SO003 | 10D丝袜纱线参考 | 10 denier hosiery reference | 同尺度灰腿模上轻薄黑色丝感袜，薄膜色感可见，小袜料片显示细密织纹。 |
-| SO004 | 12D丝袜纱线参考 | 12 denier hosiery reference | 同尺度灰腿模上轻薄黑色袜料，袜口与趾端薄边清楚，作为12D纱线视觉例。 |
-| SO005 | 15D丝袜纱线参考 | 15 denier hosiery reference | 同尺度灰腿模上黑色薄丝袜，浅灰底仍可见，脚背与踝弯连续包覆。 |
-| SO006 | 20D丝袜纱线参考 | 20 denier hosiery reference | 同尺度灰腿模上黑色丝袜有较清楚覆盖色，膝下袜口、足跟和足尖完整。 |
-| SO007 | 25D丝袜纱线参考 | 25 denier hosiery reference | 同尺度灰腿模上黑色细袜有轻柔遮盖，配小幅织纹片；透感是创作示意。 |
-| SO008 | 30D丝袜纱线参考 | 30 denier hosiery reference | 同尺度灰腿模上黑色半透袜料，踝部体积仍读得出，小袜料片边完整。 |
-| SO009 | 40D丝袜纱线参考 | 40 denier hosiery reference | 同尺度灰腿模上黑色袜料覆盖更浓，足背有克制浅高光，观察过渡与袜口。 |
-| SO010 | 50D丝袜纱线参考 | 50 denier hosiery reference | 同尺度灰腿模上偏密黑色丝感袜，整体覆盖深，配织纹片显示连续细织面。 |
-| SO011 | 60D丝袜纱线参考 | 60 denier hosiery reference | 同尺度灰腿模上较密黑色袜料，平滑表面与细袜口清楚，脚形以阴影表现。 |
-| SO012 | 80D丝袜纱线参考 | 80 denier hosiery reference | 同尺度灰腿模上黑色不透明风格袜，平整覆盖面，足跟和脚尖弧面完整。 |
-| SO013 | 100D丝袜纱线参考 | 100 denier hosiery reference | 同尺度灰腿模上密实黑色丝感袜，较厚袜口和均匀细织面；不标称绝对透光率。 |
-| SO014 | 120D丝感袜料参考 | 120 denier silky hosiery reference | 同尺度灰腿模上密实深黑袜料，袜口、脚尖及小织纹片展示细密外观。 |
-| SO015 | 150D丝感袜料参考 | 150 denier silky hosiery reference | 同尺度灰腿模上高D深黑袜料，厚实边缘与柔和面光，具体透感由织法另定。 |
-| SO016 | 200D丝感袜料参考 | 200 denier silky hosiery reference | 同尺度灰腿模上高D密实袜料，轮廓靠面光和折线区分，附独立小织纹片。 |
+| SO001 | 6D 黑色过膝丝袜 | 6 denier black over-the-knee stockings | 极薄黑色织面略带烟灰，膝部和足背肤色仍清楚。 |
+| SO002 | 8D 黑色过膝丝袜 | 8 denier black over-the-knee stockings | 淡烟灰透感，膝上双侧袜口平齐。 |
+| SO003 | 10D 黑色过膝丝袜 | 10 denier black over-the-knee stockings | 轻薄黑色在小腿形成柔和阴影，脚尖仍透出肤色。 |
+| SO004 | 12D 黑色过膝丝袜 | 12 denier black over-the-knee stockings | 细薄黑色织面从膝上连续包到脚尖，膝盖起伏清晰。 |
+| SO005 | 15D 黑色过膝丝袜 | 15 denier black over-the-knee stockings | 黑色袜面呈柔和炭灰，膝盖和脚踝仍有透肤感。 |
+| SO006 | 20D 黑色过膝丝袜 | 20 denier black over-the-knee stockings | 黑色遮盖更显眼，小腿和脚背保留自然光影。 |
+| SO007 | 25D 黑色过膝丝袜 | 25 denier black over-the-knee stockings | 观察两只黑色袜筒的细密织面和膝上窄袜口。 |
+| SO008 | 30D 黑色过膝丝袜 | 30 denier black over-the-knee stockings | 偏深的半透黑色，袜面保留膝与踝部明暗。 |
+| SO009 | 40D 黑色过膝丝袜 | 40 denier black over-the-knee stockings | 黑色覆盖加深，可观察膝部到脚背的连续过渡。 |
+| SO010 | 50D 黑色过膝丝袜 | 50 denier black over-the-knee stockings | 较深的黑色织面，脚背和包趾边仍可辨认。 |
+| SO011 | 60D 黑色过膝丝袜 | 60 denier black over-the-knee stockings | 黑色织面覆盖较强，柔和明暗表现两腿轮廓。 |
+| SO012 | 80D 黑色过膝丝袜 | 80 denier black over-the-knee stockings | 均匀的高覆盖黑色，膝上袜口和包足轮廓完整。 |
+| SO013 | 100D 黑色过膝丝袜 | 100 denier black over-the-knee stockings | 密织哑光黑色，脚踝和脚尖靠轮廓与光影区分。 |
+| SO014 | 120D 黑色过膝丝袜 | 120 denier black over-the-knee stockings | 深黑织面覆盖均匀，保留窄袜口与脚背柔光。 |
+| SO015 | 150D 黑色过膝丝袜 | 150 denier black over-the-knee stockings | 密实深黑袜面连续包覆，可看袜口、踝弯和脚尖。 |
+| SO016 | 200D 黑色过膝丝袜 | 200 denier black over-the-knee stockings | 近黑色高覆盖织面，从膝上袜口连续包到完整脚尖。 |
 | SO017 | 浅口隐形船袜 | shallow no-show liner socks | 一对完整低口船袜产品，袜口绕脚背低处，脚尖与足跟袋连成一体，附灰脚模位置小图。 |
 | SO018 | 深口隐形船袜 | deep-cut liner socks | 一对完整船袜产品，脚背开口比浅口更小，足跟较高，开口边与袜底清楚。 |
 | SO019 | 袜后跟防滑小耳短袜 | heel-tab ankle socks | 一对低帮短袜，后袜口高出一枚软小耳，前袜口低，足尖足跟完整。 |
@@ -4411,6 +4493,22 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 | SO118 | 后缝丝袜配后空鞋 | seamed hosiery with slingbacks | 后缝线通过脚跟转面，后绊带压在袜面上。 |
 | SO119 | 条纹长袜配厚底平鞋 | striped socks with platform shoes | 横条袜纹与厚底鞋侧壁形成轮廓对照。 |
 | SO120 | 拼色袜裤配低跟鞋 | color-block tights with low heels | 左右拼色连续延伸至鞋口，裙裤不遮挡观察区。 |
+| SO161 | 6D 肉色过膝丝袜 | 6 denier nude over-the-knee stockings | 极薄暖米色织面轻透，膝上细袜口和包趾边仍清楚。 |
+| SO162 | 8D 肉色过膝丝袜 | 8 denier nude over-the-knee stockings | 肉色接近自然肤色，稍深的袜口标出两只袜子的高度。 |
+| SO163 | 10D 肉色过膝丝袜 | 10 denier nude over-the-knee stockings | 暖米色袜面轻薄，可透过织面看到膝与脚背的肤色。 |
+| SO164 | 12D 肉色过膝丝袜 | 12 denier nude over-the-knee stockings | 淡肉色从膝上延伸到包足脚尖，织面仍有明显透感。 |
+| SO165 | 15D 肉色过膝丝袜 | 15 denier nude over-the-knee stockings | 暖米色织面与袜口上方的皮肤形成轻微对比。 |
+| SO166 | 20D 肉色过膝丝袜 | 20 denier nude over-the-knee stockings | 膝部和脚踝仍有透肤感，肉色织面覆盖均匀。 |
+| SO167 | 25D 肉色过膝丝袜 | 25 denier nude over-the-knee stockings | 暖肉色呈轻覆感，可看两只袜子的膝上平口和脚尖。 |
+| SO168 | 30D 肉色过膝丝袜 | 30 denier nude over-the-knee stockings | 肉色织面和袜口上方的皮肤有轻微色差，膝踝明暗自然。 |
+| SO169 | 40D 肉色过膝丝袜 | 40 denier nude over-the-knee stockings | 暖沙色袜面覆盖更明显，可观察膝到踝的明暗过渡。 |
+| SO170 | 50D 肉色过膝丝袜 | 50 denier nude over-the-knee stockings | 偏暖肉色织面更均匀，脚背曲面与包趾边可辨。 |
+| SO171 | 60D 肉色过膝丝袜 | 60 denier nude over-the-knee stockings | 暖米色覆盖较强，柔和光影保留膝、踝和足背轮廓。 |
+| SO172 | 80D 肉色过膝丝袜 | 80 denier nude over-the-knee stockings | 肉色呈高覆盖效果，双侧膝上窄袜口清楚。 |
+| SO173 | 100D 肉色过膝丝袜 | 100 denier nude over-the-knee stockings | 密织的暖米色呈哑光，脚踝与脚尖由柔光表现。 |
+| SO174 | 120D 肉色过膝丝袜 | 120 denier nude over-the-knee stockings | 暖肉色织面覆盖均匀，可看平直袜口和脚背缓慢过渡。 |
+| SO175 | 150D 肉色过膝丝袜 | 150 denier nude over-the-knee stockings | 密实暖沙色包覆到脚尖，袜口与踝弯仍清楚。 |
+| SO176 | 200D 肉色过膝丝袜 | 200 denier nude over-the-knee stockings | 高覆盖暖米色连续包到完整脚尖，着色均匀。 |
 | SO121 | 珍珠针圆粒中筒袜 | seed-stitch crew socks | 细小凸粒均匀铺满袜筒与脚背，罗纹袜口收束出清楚边界。 |
 | SO122 | 华夫格针织短袜 | waffle-knit ankle socks | 方形凹格织纹覆盖短袜鞋面，袜口、袜尖与后跟用实织区收边。 |
 | SO123 | 镂空叶脉长袜 | leaf-openwork knee socks | 长袜筒身竖排大叶形透孔，实织袜口和趾跟延续整体轮廓。 |
@@ -9470,7 +9568,7 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 
 ## 幻想形态与Cosplay
 
-区分角色自然兽化部件、幻想形态，以及可穿脱的角色扮演装备。
+收录兽化部件、机械义肢、机械拟人与其他幻想形态，以及可穿脱的角色扮演装备。
 
 <a id="anthro_levels"></a>
 
@@ -9664,6 +9762,39 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 
 相关阅读：[Drawing Anthro Characters 拟人程度与部件设计](https://tips.clip-studio.com/en-us/articles/11366)、[Creating Diverse Animal Anthropomorphic Characters 多物种拟人角色](https://tips.clip-studio.com/en-us/articles/7826)。
 
+<a id="fantasy_peoples"></a>
+
+### 特殊种族女性
+
+以原创成年角色展示水生人形、异星虫裔、兽裔与精灵，比较耳鳍、甲壳、四肢、面部和服装轮廓。
+
+![精灵诸族 · 原创全身图例](../images/sheet-srw013-srw016.png)
+
+![兽裔、巨魔与岩民 · 原创全身图例](../images/sheet-srw009-srw012.png)
+
+![异星虫裔与虫巢女王 · 原创全身图例](../images/sheet-srw005-srw008.png)
+
+![水生人形 · 原创全身图例](../images/sheet-srw001-srw004-v2.png)
+
+| 编号 | 中文 | English | 可见特征 |
+| --- | --- | --- | --- |
+| SRW001 | 浅礁鳃纹族·巡礁员 | Reef-gill people · Reef ranger | 青绿色鱼鳞从颈部延续到四肢，珊瑚色帆鳍由头顶连向后颈。弧形鳃盖、前臂鳍和宽蹼足构成巡礁员的轮廓。 |
+| SRW002 | 深潮灯鳃族·观测员 | Deep-current lantern-gill people · Observer | 蓝紫头冠向后分出两片大鳍。头鳍、鳃缘和四肢布满浅蓝发光斑，腰边挂着观测透镜。 |
+| SRW003 | 河口蹼裔·摆渡员 | Estuary webfolk · Ferrier | 河鱼般的宽吻长有细须，头至颈后排着短骨鳍。橄榄金色的重叠鳞片、宽臂鳍和大蹼足让轮廓更结实。 |
+| SRW004 | 冰海鳍耳族·航路向导 | Polar fin-eared people · Passage guide | 银蓝鳞片带深色斑纹，两片长头鳍向后掠出，颊后有褶状鳃盖。前臂和小腿的浅色透明鳍同宽蹼足呼应。 |
+| SRW005 | 琥珀鞘翼女王 | Amber elytra queen | 头部具有短触角，背部是闭合的琥珀色鞘翼，胸腹用分片甲壳结构表现虫裔轮廓。 |
+| SRW006 | 晶棘虫裔女王 | Crystal-spined swarm queen | 背甲两侧伸出扁平晶棘，高领硬质甲片延续甲壳轮廓，保留清楚的人形面部。 |
+| SRW007 | 孵巢母后 | Brood-nest matriarch | 上半身保留人形面部，下身由椭圆虫腹和六条关节足承重，腹侧呈规律的发光斑。 |
+| SRW008 | 丝囊虫裔织官 | Silk-gland insectfolk · Weaving keeper | 胸肩像蚕蛾的厚绒，背部有丝囊形垂褶，触角与前臂分节为柔质造型提供对比。 |
+| SRW009 | 墨泉獠牙兽裔·锻匠 | Inkspring orc kin · Smith | 宽肩厚掌与下排短獠牙构成兽裔特征，青橄榄肤色搭配耐热围裙和护袖。 |
+| SRW010 | 赤峡长肢巨魔裔·引路人 | Red-canyon troll kin · Trail guide | 长前臂和向外展开的尖耳拉开轮廓，赭褐皮肤配短牙与粗布披肩。 |
+| SRW011 | 黑岩蹄裔·石阶卫 | Basalt hoofkin · Terrace guard | 石灰灰肤色和弯角相衬，腿部用反曲轮廓与分趾蹄体现站姿。 |
+| SRW012 | 石肤矮人·矿脉辨识师 | Stone-skin dwarf · Vein reader | 成年矮人保留紧凑身形与宽厚双手，皮肤像细颗粒砂岩，配多口袋工作服。 |
+| SRW013 | 古林精灵·种园看护者 | Oldwood elf · Seed-garden keeper | 暖深肤色、上挑尖耳与细长手指，配松针色织物和木质种子匣。 |
+| SRW014 | 暮色精灵·观星员 | Twilight elf · Stargazer | 深梅灰色皮肤配短银发和向外舒展的尖耳，深靛长外套标出修长身形。 |
+| SRW015 | 日辉精灵·光学工匠 | Sunlit elf · Optical artisan | 金褐肤色和短尖耳搭配黄铜护目镜、暖白工装与耐磨袖套。 |
+| SRW016 | 霜原精灵·边境信使 | Frostplain elf · Frontier courier | 蓝灰皮肤配低位后掠尖耳，浅毛领、层叠长外套和绑带靴适合寒地。 |
+
 <a id="quadruped_forms"></a>
 
 ### 完全动物体态与四足装饰
@@ -9807,6 +9938,83 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 | LH008 | 玄武熔流液态女性 | basalt-and-molten-flow female humanoid | 深色冷却外壳与橙金熔流细线；衣甲形覆盖、发梢流动，身形偏稳重。 |
 
 相关阅读：[Theatre & Performance 舞台服装与道具](https://www.vam.ac.uk/collections/theatre-performance)。
+
+<a id="object_heads"></a>
+
+### 异头造型
+
+比较复古电视与桌面显示器的外壳、屏幕表情和颈部连接方式。
+
+![复古电视屏幕异头](../images/sheet-oh001.png)
+
+![桌面显示器电脑助手 · 全身图例](../images/sheet-oh003.png)
+
+| 编号 | 中文 | English | 可见特征 |
+| --- | --- | --- | --- |
+| OH001 | 电视屏幕异头 | CRT television object head | 奶油色复古电视外壳配蓝色像素笑脸，浅蓝白甜系荷叶边裙和串珠配饰。 |
+| OH003 | 桌面显示器电脑助手 | Desktop monitor assistant | 米白色旧式显示器用几何符号表达情绪，搭配薄荷绿工作服和手持终端。 |
+
+<a id="prosthetic_styling"></a>
+
+### 机械义肢
+
+16项单侧机械义肢外观：8项手臂、8项腿部，保留另一侧自然肢体；显示完整连接外壳、衣物关系及关节轮廓。
+
+![机械单侧义肢造型 机械单侧肢体与外壳](../images/sheet-px001-px016.png)
+
+| 编号 | 中文 | English | 可见特征 |
+| --- | --- | --- | --- |
+| PX001 | 左前臂机械义肢日常装 | left-forearm prosthesis everyday look | 成年女性穿灰色短袖上衣与黑长裤；仅左肘以下为完整银灰机械义肢和五指手；右臂自然；黑色鞋。 |
+| PX002 | 右前臂机械义肢外套装 | right-forearm prosthesis jacket look | 成年女性穿卷袖蓝色夹克与长裤；仅右前臂为深灰机械义肢和五指手；完整套筒连接在肘下；左臂自然；白色鞋。 |
+| PX003 | 左全臂机械义肢造型 | left-full-arm prosthesis look | 成年女性穿完整高领无袖上衣与黑长裤；仅左臂从完整肩部外套筒连接至五指机械手；右臂自然；黑色鞋。 |
+| PX004 | 右全臂机械义肢造型 | right-full-arm prosthesis look | 成年女性穿完整高领无袖灰衫与蓝色长裤；仅右臂有完整肩套筒、机械肘和五指手；左臂自然；白色鞋。 |
+| PX005 | 左仿生外壳前臂义肢 | left-biopanel forearm prosthesis | 成年女性穿白色短袖衬衣与灰长裤；仅左前臂为米白流线外壳义肢，五指轮廓清楚；右臂自然；灰色鞋。 |
+| PX006 | 右工业风前臂义肢 | right-industrial forearm prosthesis | 成年女性穿深绿短袖工装与黑长裤；仅右前臂为深灰分片机械义肢，外部关节和五指手完整；左臂自然；黑色靴。 |
+| PX007 | 左轻量全臂义肢外观 | left-lightweight full-arm prosthesis | 成年女性穿米灰高领无袖上衣与长裤；仅左臂为完整浅灰外壳义肢、机械肘与五指手；右臂自然；白色鞋。 |
+| PX008 | 右科幻全臂义肢外观 | right-sci-fi full-arm prosthesis | 成年女性穿深灰高领无袖上衣与长裤；仅右臂为完整黑白几何机械义肢和五指手；左臂自然；黑色鞋。 |
+| PX009 | 左小腿机械义肢日常装 | left-below-knee prosthesis everyday look | 成年女性穿灰色短袖上衣与及膝短裤；仅左膝下为完整银灰机械小腿与脚部；右腿自然穿鞋；左脚外壳有鞋形轮廓。 |
+| PX010 | 右小腿机械义肢日常装 | right-below-knee prosthesis everyday look | 成年女性穿白色短袖衬衣与及膝短裤；仅右膝下为完整黑灰机械小腿与脚部；左腿自然穿鞋；连接套筒覆盖完整。 |
+| PX011 | 左大腿机械义肢造型 | left-above-knee prosthesis look | 成年女性穿深蓝短袖上衣与不透明及大腿中段短裤；仅左侧有完整上段套筒、机械膝、小腿与脚；右腿自然穿鞋。 |
+| PX012 | 右大腿机械义肢造型 | right-above-knee prosthesis look | 成年女性穿灰色短袖上衣与不透明及大腿中段短裤；仅右侧有完整上段套筒、机械膝、小腿与脚；左腿自然穿鞋。 |
+| PX013 | 左白色外壳小腿义肢 | left-white-shell lower-leg prosthesis | 成年女性穿米白短袖上衣与灰色及膝短裤；仅左膝下为奶白流线外壳义肢与完整脚形；右腿自然穿白鞋。 |
+| PX014 | 右工业外壳小腿义肢 | right-industrial lower-leg prosthesis | 成年女性穿深绿短袖工装与及膝短裤；仅右膝下为深灰外壳和完整机械脚；左腿自然穿黑色靴；完整连接无创口。 |
+| PX015 | 左科幻全腿义肢外观 | left-sci-fi full-leg prosthesis | 成年女性穿黑色短袖上衣与不透明及大腿中段短裤；仅左侧为完整浅灰上段套筒、机械膝小腿与脚；右腿自然穿鞋。 |
+| PX016 | 右简洁全腿义肢外观 | right-minimal full-leg prosthesis | 成年女性穿灰蓝短袖上衣与不透明及大腿中段短裤；仅右侧为完整黑灰上段套筒、机械膝小腿与脚；左腿自然穿鞋。 |
+
+相关阅读：[How to draw people step by step](https://www.adobe.com/creativecloud/illustration/discover/how-to-draw-people.html)、[Theatre & Performance 舞台服装与道具](https://www.vam.ac.uk/collections/theatre-performance)。
+
+<a id="mecha_girls"></a>
+
+### 机娘与机械拟人
+
+按仿生机体、穿戴式装甲、载具拟人和复古异形机构对照原创全身造型。观察硬质外壳、可动部位和外挂连接。
+
+![机娘 · 仿生与机器人机体](../images/sheet-jn001-jn004.png)
+
+![机娘 · 复古与异形机构](../images/sheet-jn013-jn016.png)
+
+![机娘 · 载具与设施拟人](../images/sheet-jn009-jn012.png)
+
+![机娘 · 穿戴式装甲](../images/sheet-jn005-jn008.png)
+
+| 编号 | 中文 | English | 可见特征 |
+| --- | --- | --- | --- |
+| JN001 | 瓷白外壳仿生机娘 | porcelain-shell android woman | 保留人脸和短发，瓷白外壳与深灰软节分区，肩膝的细缝沿肢体轮廓展开。 |
+| JN002 | 外露骨架维修机娘 | open-frame maintenance android | 维修机体的前臂、小腿和侧腰露出框架，橙色护板集中在肩、胸与髋外侧。 |
+| JN003 | 圆头服务机娘 | round-headed service robot woman | 圆壳头部嵌入一块表情屏，双肩和小腿呈圆鼓轮廓，关节处保留深色环带。 |
+| JN004 | 可换背舱作业机娘 | swappable-backpack android woman | 背部固定一只可替换舱盒，以斜后方轮廓展示舱盒、背轨和双肩固定点。 |
+| JN005 | 轻型步行外骨骼机娘 | lightweight mobility exosuit woman | 外骨骼沿腰、膝和靴底形成细长外框，内层为完整深色连体服。 |
+| JN006 | 重型救援装甲机娘 | heavy rescue exosuit woman | 救援外壳集中在肩、前臂与胫部，厚底承载靴和亮黄警示块拉开体量。 |
+| JN007 | 密闭勘探装甲机娘 | sealed exploration suit woman | 头罩、胸壳和靴口通过密封软节衔接，面罩能看见脸，背部是紧凑密封舱。 |
+| JN008 | 展开式肩背装甲机娘 | deployable shoulder armor woman | 肩板从背架两侧外翻，前臂护板和腿部装甲保持收拢，突出开合机构。 |
+| JN009 | 喷气翼机娘 | jet-wing mecha woman | 后掠翼由肩背框架托住，双小腿尾端有短喷口，翼尖与脚尖均完整显示。 |
+| JN010 | 双浮筒海巡机娘 | twin-float maritime mecha woman | 一对流线浮筒沿髋侧向后延伸，蓝白壳片与橙色边条形成海巡配色。 |
+| JN011 | 履带工程机娘 | tracked engineering mecha woman | 小腿外壳接入两组宽履带，角色上半身保持直立，强调低重心和分体结构。 |
+| JN012 | 卫星阵列机娘 | solar-array satellite mecha woman | 两侧各伸出一片深蓝方格太阳能板，转轴连接背架，细天线位于头侧。 |
+| JN013 | 黄铜发条机娘 | brass clockwork automaton woman | 黄铜圆节与陶瓷护片交替，背侧有发条钥匙，关节装饰顺着脚踝和肘外侧排列。 |
+| JN014 | 真空管复古机娘 | vacuum-tube retro android woman | 珊瑚红外壳搭奶油色嵌片，几支琥珀色玻璃管固定在背脊外的框架内。 |
+| JN015 | 四足平台机娘 | quadruped-platform mecha woman | 人形上身连接低矮机械平台，四根支腿错位落地，从斜前方能辨认各自支点。 |
+| JN016 | 环形悬浮核心机娘 | ring-core hovering mecha woman | 腰下改为一圈环形框架与中央光核，底部留出空隙和软阴影表现悬浮。 |
 
 <a id="cosplay_outfits"></a>
 
@@ -10107,6 +10315,25 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 | CR032 | 圆框大型时钟Cos道具 | large clock-frame costume prop | 原创圆壳空白刻度盘、装饰双针与侧把手，完整正面和侧厚。 |
 
 相关阅读：[Cosplay crafting resources 创作与外装入口](https://www.kamuicosplay.com/faq/)、[Theatre & Performance 舞台服装与道具](https://www.vam.ac.uk/collections/theatre-performance)。
+
+<a id="cosplay_animegao"></a>
+
+### 动漫脸头套Cosplay
+
+原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。
+
+![动漫脸头套Cosplay · 全身图例](../images/sheet-kig001-kig008.png)
+
+| 编号 | 中文 | English | 可见特征 |
+| --- | --- | --- | --- |
+| KIG001 | 白金魔法少女动漫脸头套 | white-and-gold magical-girl anime mask cosplay | 奶金长发、白贝雷帽和圆眼动漫脸头套，搭配白金多层裙和星杖。 |
+| KIG002 | 蓝白海洋女仆动漫脸头套 | blue-and-white ocean maid anime mask cosplay | 蓝色长发配贝壳边头箍，白围裙小巧，裙摆饰有波浪线。 |
+| KIG003 | 蜜桃咖啡店动漫脸头套 | peach café attendant anime mask cosplay | 暖棕短波波头和下垂眼头套，蜜桃色围裙缀有糕点形胸针。 |
+| KIG004 | 黑红哥特人偶动漫脸头套 | black-and-red gothic doll anime mask cosplay | 长直黑发和收窄眼形突出人偶感，黑蕾丝领与酒红裙层呼应。 |
+| KIG005 | 薄荷电子偶像动漫脸头套 | mint electronic idol anime mask cosplay | 薄荷色不对称短发与方形单侧耳罩围住动漫脸头套，银白夹克配炭灰灯笼裤。 |
+| KIG006 | 林间兔耳动漫脸头套 | woodland bunny anime mask cosplay | 栗色低辫和软布兔耳配椭圆动漫脸头套，苔绿披肩搭配奶油色长裙。 |
+| KIG007 | 双色小丑动漫脸头套 | two-tone jester anime mask cosplay | 紫色短发、杏形眼和双色铃铛帽构成头套，泡袖与菱格拼片突出舞台服轮廓。 |
+| KIG008 | 灯祭浴衣动漫脸头套 | lantern festival yukata anime mask cosplay | 深棕盘发、橙色花簪和柔和笑眼配深青浴衣。绘画版持折扇，写实版持提灯。 |
 
 <a id="cosplay_build"></a>
 
@@ -10443,6 +10670,63 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 
 按画风、媒介与视觉语言浏览；包括场景与人物活动、游戏角色原稿、漫画单格、影视分镜与关键帧，以及视角和镜头语言。
 
+<a id="figure_drawing_process"></a>
+
+### 女性人物绘画过程
+
+先看动态和承重，再搭体块、定位骨点、处理线条与透视。随后画五官、衣褶和明暗，最后用同一位拿书人物练习从草图到上色。词条详情包含观察要点和动手练习。
+
+![女性人物绘画过程 · 骨点与肌肉](../images/sheet-fdp009-fdp012.png)
+
+![女性人物绘画过程 · 体块与比例](../images/sheet-fdp005-fdp008.png)
+
+![女性人物绘画过程 · 头脸、头发与手脚](../images/sheet-fdp017-fdp020.png)
+
+![女性人物绘画过程 · 局部结构、色彩与风格化](../images/sheet-fdp025-fdp028.png)
+
+![女性人物绘画过程 · 动态与重心](../images/sheet-fdp001-fdp004.png)
+
+![女性人物绘画过程 · 线条与透视](../images/sheet-fdp013-fdp016.png)
+
+![女性人物绘画过程 · 同一人物四步练习](../images/sheet-fdp029-fdp032.png)
+
+![女性人物绘画过程 · 明暗、边缘与衣褶](../images/sheet-fdp021-fdp024.png)
+
+| 编号 | 中文 | English | 可见特征 |
+| --- | --- | --- | --- |
+| FDP001 | 动作线与动态速写 | Line of action and gesture sketch | 先用一条长线概括侧伸动作的方向，再用短线找头、肩、骨盆与落脚点。长线表达整体动势，可以稍微离开背部轮廓。 |
+| FDP002 | 单腿承重与重垂线 | One-leg balance and the plumb line | 看骨盆如何向支撑腿上方移，另一腿只以脚尖轻触。图中垂线用来检查站姿的重量有没有落在支撑范围。 |
+| FDP003 | 坐姿的接触与支撑 | Contact and support in sitting | 从侧面找坐面、臀腿接触和脚底落地。椅面承受主要重量，鞋底与地面的接触能解释双脚的位置。 |
+| FDP004 | 走路的着地与经过 | Walk cycle contact and passing poses | 侧面并排看着地和经过两个关键帧。着地时两脚前后分开，经过时摆动腿收回到承重腿附近。 |
+| FDP005 | 胸廓与骨盆体块 | Rib cage and pelvis as masses | 用椭圆体概括胸廓，用短箱体概括骨盆，分别给两者画中线与侧面。转体时，两块可以朝向不同方向。 |
+| FDP006 | 头身比与分段比例 | Head units and body segments | 从对齐的脚底往上看，对照较大的头部和较接近观察写生的比例，同时记录肩、胯和膝。图中的人物总高有差别，比较时要先按各自的头高换算。 |
+| FDP007 | 肩宽、躯干与体型 | Shoulder breadth, torso and build | 让不同体型的人物保持相近画幅身高，对照肩宽、躯干长度和软组织对侧轮廓的影响。 |
+| FDP008 | 侧弯的压缩与拉伸 | Compression and stretch in a side bend | 侧弯时，一侧肋缘向骨盆靠拢，腰侧距离缩短。伸展侧拉开，外轮廓通常更长。 |
+| FDP009 | 用骨点定位关节 | Locating joints with bony landmarks | 锁骨端、肘尖、髌骨与踝骨帮助确定关节和方向。厚衣物会遮住部分骨点，可借相邻轮廓推断。 |
+| FDP010 | 伸肘与屈肘的肌肉变化 | Muscles during elbow extension and flexion | 并排看同一条手臂伸直和屈肘的上臂前侧轮廓。屈肘时可适度强调肌腹，上臂和前臂仍在肘区相接。 |
+| FDP011 | 撑臂时的肩肘连接 | Shoulder and elbow in a bracing arm | 手掌支在凳面时，观察掌面、手腕、肘和肩形成的支撑关系，以及靠近肩部的轮廓变化。 |
+| FDP012 | 坐下时的软组织挤压 | Soft-tissue compression in sitting | 同一条腿的受压面会贴合座面，附近轮廓与裤料出现程度不一的形变。保留椅面下方的接触阴影。 |
+| FDP013 | 交叠处的线重 | Line weight at overlaps | 手臂叠在上身前时，在遮挡处用一段更重的线。转向光源的肩面或平缓转折可以用更轻的线。 |
+| FDP014 | 轮廓的直曲节奏 | Straight and curved contour rhythm | 顺着肩、胯、膝与小腿读轮廓。长曲线交代饱满转面，短折线提示关节或衣物转折。 |
+| FDP015 | 朝向镜头的前臂缩短 | Forearm foreshortening toward the viewer | 伸向镜头的手比远侧肩线更贴近观者，前臂在画面上的长度被压缩。手、腕与前臂的交叠提供深度线索。 |
+| FDP016 | 同一人物的三视图对照 | Three views of the same character | 正面、三分之四侧面和正侧面使用同一角色的发型与五官。比较眼线、鼻底、下颌和耳朵怎样随朝向变化。 |
+| FDP017 | 头部中线与眼线 | Head centerline and eye line | 在转向后的头部画出包住颅体的中线和眼线。鼻梁与下巴随中线转动，远侧五官的可见宽度随之减少。 |
+| FDP018 | 自然浅笑的五官联动 | How the features work in a subtle smile | 比较同一人物的放松表情和闭口浅笑。观察嘴角的幅度、脸颊抬起以及下眼睑随之发生的微小变化。 |
+| FDP019 | 头发的体积与发束 | Hair masses and lock direction | 先看发型外边缘和几组大体积，再沿发根到发梢找分束方向。保留少量发丝提示层次和转向。 |
+| FDP020 | 手掌体块与鞋楦 | Palm block and shoe last | 用扁块概括手掌，沿指根弧线分出手指。用前脚掌的楔形和后跟的块体定出鞋头方向与鞋底平面。 |
+| FDP021 | 三值归纳与光向 | Three-value grouping and light direction | 用亮、中、暗三个等级归纳脸和衣服。鼻影和下颌投影交代光从哪边来，亮区与暗区各自保持整体。 |
+| FDP022 | 明暗交界的软硬边 | Hard and soft edges in shading | 鼻子的短投影和领口交叠可用硬边，脸颊向侧面转去的区域常用较柔和的过渡。 |
+| FDP023 | 布料固定点与肘部褶皱 | Fabric anchors and elbow folds | 衬衫袖受肩缝和袖口约束。弯肘时内侧的布被挤成短而密的褶，外侧形成更加舒展的拉伸面。 |
+| FDP024 | 轻薄与厚重布料的垂坠 | Drape in light and heavy fabrics | 观察同一姿态里的两条裙子。轻薄织物的垂褶通常细密，厚呢料的主要折面更宽，体积也更整。 |
+| FDP025 | 胸廓转向与胸前衣料 | Rib-cage turn and drape at the chest | 对照斜侧面和正侧面。先确定胸廓和前胸的朝向，再观察上衣贴合、悬垂形成的转折。衣料支撑和松量会改变外轮廓。 |
+| FDP026 | 抬臂时的肩带与上衣 | Shoulder girdle and fabric when raising an arm | 举手时肩胛与上臂一起参与动作。顺着颈肩、上臂到肘看连续的方向，腋下和肩缝的轮廓也会跟着改变。 |
+| FDP027 | 用灰度核对色块 | Checking color masses in grayscale | 并排比较同一头像的低饱和着色与灰度归纳。颜色可以有冷暖变化，大体的亮暗分组仍可保持。 |
+| FDP028 | 同一姿势的写生与动漫化 | One pose in observational and anime styles | 把同一站姿画成观察写生与动漫两版。头部和五官可以简化，保留支撑脚的落点、关节朝向和衣服的主要转折。 |
+| FDP029 | 同一人物 1 · 动态草图 | Same figure 1 · Gesture sketch | 从站姿、承重脚和手里的书抓住动作。画出头、肩、胯和双脚的关系，先让人物稳稳站在地上。 |
+| FDP030 | 同一人物 2 · 体块打形 | Same figure 2 · Construction drawing | 承接前一格的站姿，用胸廓和骨盆补空间朝向，定位肘、膝、脚踝与握书的手。 |
+| FDP031 | 同一人物 3 · 清线与衣褶 | Same figure 3 · Clean lines and folds | 保留身体重心和书的位置，整理头发、外套、裤脚和鞋的轮廓。只在关键遮挡处和接触处加重线条。 |
+| FDP032 | 同一人物 4 · 明暗与上色 | Same figure 4 · Values and color | 同一人物进入完成稿。绿外套、长裤和书用简明的色块归纳，画面左上光源形成一组一致的投影。 |
+
 <a id="art_animation"></a>
 
 ### 动漫与动画画风
@@ -10461,7 +10745,7 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 
 ![画风扩充 2 · 人像近景](../images/sheet-art-v61-2-portrait.png)
 
-![成年角色头身比对照 · 人像近景](../images/sheet-art-v62-4-portrait.png)
+![成年角色头身比对照 · 人像近景](../images/sheet-art-v62-4-portrait-balanced-v2.png)
 
 | 编号 | 中文 | English | 可见特征 |
 | --- | --- | --- | --- |
@@ -10479,7 +10763,7 @@ D数参考、袜长、材质、吊带与自持结构、袜裤、图案，以及�
 | XA012 | 约两头身成人Q版 | two head tall adult chibi proportions | 头部明显放大，躯干与四肢压缩为约两头身的成人角色Q版形态。 |
 | XA013 | 约三头身成人卡通 | three head tall adult cartoon proportions | 保留较大的头部与简化身体，整体约三头身。 |
 | XA014 | 约五头身风格化角色 | five head tall stylized proportions | 头部相对突出但四肢比Q版更舒展，整体约五头身。 |
-| XA015 | 约八头身写实角色 | eight head tall realistic character proportions | 头部相对较小、四肢较修长，以约八头身表示理想化写实比例。 |
+| XA015 | 约八头身写实角色 | eight head tall realistic character proportions | 用略小的头部表现约八头身。躯干保留自然长度，胯点在全身中段，膝位与站姿接近自然比例。 |
 
 <a id="art_game"></a>
 

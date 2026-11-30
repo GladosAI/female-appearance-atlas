@@ -2218,6 +2218,105 @@
     "checked": "2026-11-03"
   },
   {
+    "id": "R212",
+    "title": "Standard Country or Area Codes for Statistical Use (M49)",
+    "publisher": "United Nations Statistics Division",
+    "url": "https://unstats.un.org/unsd/methodology/m49/overview",
+    "kind": "地理与社区资料",
+    "topics": "世界分区",
+    "summary": "用于核对主要地理分区和次区域名称。图鉴另按浏览习惯把美洲分为北美及加勒比和南美。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R213",
+    "title": "Sámi Museum and Nature Centre Siida",
+    "publisher": "Siida",
+    "url": "https://siida.fi/en/",
+    "kind": "地理与社区资料",
+    "topics": "萨普米、伊纳里",
+    "summary": "介绍萨米家园萨普米及伊纳里的萨米博物馆，可补充当代文化背景。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R214",
+    "title": "Iqaluit",
+    "publisher": "Government of Nunavut",
+    "url": "https://www.gov.nu.ca/en/communities/iqaluit",
+    "kind": "地理与社区资料",
+    "topics": "努纳武特、伊魁特",
+    "summary": "介绍伊魁特的区位、海岸社区环境以及当地知识。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R215",
+    "title": "Weaving knowledge: Torres Strait’s first land and sea conference",
+    "publisher": "Torres Strait Regional Authority",
+    "url": "https://www.tsra.gov.au/news/weaving-knowledge-torres-straits-first-land-and-sea-conference-connects-culture-and-science/",
+    "kind": "地理与社区资料",
+    "topics": "托雷斯海峡、星期四岛",
+    "summary": "介绍在星期四岛举行的海陆环境交流活动和托雷斯海峡岛民的社区参与。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R216",
+    "title": "The Agdal system sustaining landscapes and livelihoods in Arganeraie Biosphere Reserve",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/articles/agdal-system-sustaining-landscapes-and-livelihoods-arganeraie-biosphere-reserve",
+    "kind": "地理与社区资料",
+    "topics": "摩洛哥高阿特拉斯、阿马齐格",
+    "summary": "提供阿马齐格社区与阿特拉斯山区的地理及文化背景。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R217",
+    "title": "Fort Jesus, Mombasa",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1295",
+    "kind": "地理与社区资料",
+    "topics": "蒙巴萨、斯瓦希里海岸",
+    "summary": "介绍蒙巴萨海岸、老城与当地历史背景。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R218",
+    "title": "City of Cuzco",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/273/",
+    "kind": "地理与社区资料",
+    "topics": "库斯科、秘鲁安第斯山区",
+    "summary": "提供库斯科所在的安第斯谷地与城市历史背景。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R219",
+    "title": "Historic Centre of Oaxaca and Archaeological Site of Monte Albán",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/415/",
+    "kind": "地理与社区资料",
+    "topics": "瓦哈卡谷地",
+    "summary": "提供瓦哈卡谷地的地理和萨波特克文化背景。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "R220",
+    "title": "Wellington’s Te Ara O Nga Tupuna Maori Heritage Trail",
+    "publisher": "Wellington City Council",
+    "url": "https://wellington.govt.nz/-/media/recreation/enjoy-the-outdoors/walks-and-walkways/files/heritage-trails/teara.pdf",
+    "kind": "地理与社区资料",
+    "topics": "新西兰、惠灵顿、毛利",
+    "summary": "提供惠灵顿港的毛利地名与当地文化背景。",
+    "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+    "checked": "2026-11-29"
+  },
+  {
     "id": "R209",
     "title": "《洛丽塔裙》素材",
     "publisher": "美术课件",

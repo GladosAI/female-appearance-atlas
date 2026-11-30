@@ -1,0 +1,2420 @@
+{
+  "schema": "female-appearance-contribution/v1",
+  "entries": [
+    {
+      "stable_id": "GR001",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "中国·街区通勤",
+      "en": "China · Neighborhood commute",
+      "description": "在梧桐街区工作的平面设计师，短直发、窄下巴，穿白衬衫和深蓝长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "Jiangnan",
+        "上海市",
+        "中国华东",
+        "江南・上海",
+        "Asia",
+        "アジア",
+        "江南·上海",
+        "Jiangnan · Shanghai",
+        "中国",
+        "China",
+        "中国女性",
+        "中国・街区での通勤"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR004",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "中国·市集日常",
+      "en": "China · Market day",
+      "description": "从骑楼街买完菜回家的居民，暖色肤调、自然微卷发，穿轻薄棉麻衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "广东",
+        "广府",
+        "中国华南",
+        "嶺南・広州",
+        "Asia",
+        "アジア",
+        "岭南·广州",
+        "Lingnan · Guangzhou",
+        "中国",
+        "China",
+        "中国女性",
+        "中国・市場での日常"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR009",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "中国·青藏高原",
+      "en": "China · Tibetan Plateau",
+      "description": "高原城郊的步行者，暖棕肤色、颧部清楚，穿砖红防风外套和素色长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "西藏",
+        "青藏",
+        "Tibetan Plateau",
+        "チベット高原・ラサ",
+        "Asia",
+        "アジア",
+        "青藏高原·拉萨",
+        "Tibetan Plateau · Lhasa",
+        "中国",
+        "China",
+        "高原",
+        "中国・チベット高原"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR002",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "韩国",
+      "en": "South Korea",
+      "description": "在社区图书馆工作的馆员，细长眼、侧分低马尾，穿浅灰针织开衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "韩国",
+        "首爾",
+        "汉江",
+        "韓国・ソウル",
+        "Asia",
+        "アジア",
+        "韩国·首尔",
+        "South Korea · Seoul",
+        "韓国"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR003",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "日本",
+      "en": "Japan",
+      "description": "雨后街巷里的书店店员，面颊圆润，黑色齐肩发配苔绿色短外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "日本",
+        "关西",
+        "京都府",
+        "日本の関西・京都",
+        "Asia",
+        "アジア",
+        "日本关西·京都",
+        "Kansai, Japan · Kyoto"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR005",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "越南",
+      "en": "Vietnam",
+      "description": "湖边晨练后休息的女性，肤色偏暖、面颊柔和，穿轻便的青色棉外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "越南",
+        "红河三角洲",
+        "ベトナム北部・ハノイ",
+        "Asia",
+        "アジア",
+        "越南北部·河内",
+        "Northern Vietnam · Hanoi",
+        "ベトナム"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR045",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "泰国",
+      "en": "Thailand",
+      "description": "街坊花店的帮工，深色头发扎起，白棉衫和低饱和绿围裙便于整理花材。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "タイ",
+        "Asia",
+        "アジア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR046",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "菲律宾",
+      "en": "Philippines",
+      "description": "年轻的音频制作人，深色波浪发扎低，穿浅蓝衬衫和浅色长裤走过水岸。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "フィリピン",
+        "Asia",
+        "アジア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR006",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "印度尼西亚",
+      "en": "Indonesia",
+      "description": "在社区手工坊教课的女性，带笑的圆脸，素色头巾和蜡染半裙是这次出门的搭配。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "印度尼西亚",
+        "爪哇岛",
+        "蜡染",
+        "batik",
+        "インドネシアのジャワ島・ジョグジャカルタ",
+        "Asia",
+        "アジア",
+        "印尼爪哇·日惹",
+        "Java, Indonesia · Yogyakarta",
+        "インドネシア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR007",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "印度",
+      "en": "India",
+      "description": "往返渡口的海岸城市居民，深色卷发扎低，穿藏青长上衣配浅色披巾。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "喀拉拉",
+        "科奇",
+        "马拉巴尔海岸",
+        "インドのケーララ沿岸・コチ",
+        "Asia",
+        "アジア",
+        "印度西南海岸·科钦",
+        "Kerala Coast, India · Kochi",
+        "インド"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR047",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "巴基斯坦",
+      "en": "Pakistan",
+      "description": "建筑专业毕业生，深色波浪发，穿淡紫长衫，肩上松搭一条浅色披巾。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "パキスタン",
+        "Asia",
+        "アジア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR008",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "尼泊尔",
+      "en": "Nepal",
+      "description": "在砖砌街区通勤的女性，面部轮廓扎实，酒红色针织衫外搭灰色夹克。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "尼泊尔",
+        "加德满都",
+        "喜马拉雅",
+        "ネパール・カトマンズ盆地",
+        "Asia",
+        "アジア",
+        "尼泊尔·加德满都谷地",
+        "Nepal · Kathmandu Valley",
+        "ネパール"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR010",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "蒙古国",
+      "en": "Mongolia",
+      "description": "草原城市里下班的女性，眉形平直、头发粗黑，穿深色羊毛外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "蒙古",
+        "乌兰巴托",
+        "草原",
+        "モンゴル高原・ウランバートル",
+        "Asia",
+        "アジア",
+        "蒙古高原·乌兰巴托",
+        "Mongolian Plateau · Ulaanbaatar",
+        "モンゴル"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR011",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "哈萨克斯坦",
+      "en": "Kazakhstan",
+      "description": "山麓城区的工程师，杏形眼、深棕齐肩发，穿烟蓝衬衣和褐色夹克。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "哈萨克斯坦",
+        "天山",
+        "Kazakhstan",
+        "中央アジア・アルマトイ",
+        "Asia",
+        "アジア",
+        "中亚·阿拉木图",
+        "Central Asia · Almaty",
+        "カザフスタン"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR012",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "阿曼",
+      "en": "Oman",
+      "description": "在海湾山城生活的女性，面部轮廓偏长，穿浅沙色长外衣和蓝灰头巾。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "阿曼",
+        "海湾",
+        "Oman",
+        "アラビア半島・マスカット",
+        "Asia",
+        "アジア",
+        "阿拉伯半岛·马斯喀特",
+        "Arabian Peninsula · Muscat",
+        "オマーン"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR048",
+      "category": "regional_portraits",
+      "dimension": "亚洲",
+      "name": "土耳其",
+      "en": "Türkiye",
+      "description": "陶艺工作室员工，深色卷短发，沙色工装衬衫外搭靛蓝围裙。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "Turkey",
+        "Turkiye",
+        "トルコ",
+        "Asia",
+        "アジア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR013",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "摩洛哥·阿马齐格",
+      "en": "Morocco · Amazigh",
+      "description": "山地村镇的社区工作者，卷发收在素色围巾里，厚针织衫适合凉爽山风。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "摩洛哥",
+        "阿特拉斯山",
+        "阿马齐格",
+        "Amazigh",
+        "モロッコの高アトラス・アマジグの女性",
+        "Africa",
+        "アフリカ",
+        "摩洛哥高阿特拉斯·阿马齐格女性",
+        "High Atlas, Morocco · Amazigh woman",
+        "モロッコ・アマジグ"
+      ],
+      "reference_ids": [
+        "R212",
+        "R216"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR014",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "埃及",
+      "en": "Egypt",
+      "description": "在滨海街区散步的女性，肤色暖橄榄调，黑卷发配宽松蓝衬衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "埃及",
+        "地中海",
+        "Alexandria",
+        "エジプト北岸・アレクサンドリア",
+        "Africa",
+        "アフリカ",
+        "埃及北岸·亚历山大",
+        "Northern Egypt · Alexandria",
+        "エジプト"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR051",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "突尼斯",
+      "en": "Tunisia",
+      "description": "骑自行车出门的年轻女性，深色微卷短发，浅蓝衬衫配炭灰长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "チュニジア",
+        "Africa",
+        "アフリカ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR015",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "塞内加尔",
+      "en": "Senegal",
+      "description": "海滨城市的小店主，深肤色、短扭辫，穿饱和度适中的黄色棉衬衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "塞内加尔",
+        "达喀尔半岛",
+        "セネガル・ダカール",
+        "Africa",
+        "アフリカ",
+        "塞内加尔·达喀尔",
+        "Senegal · Dakar",
+        "セネガル"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR050",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "加纳",
+      "en": "Ghana",
+      "description": "印刷店的图文制作助理，齐肩编发，穿靛蓝棉衫和浅色长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "ガーナ",
+        "Africa",
+        "アフリカ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR049",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "尼日利亚",
+      "en": "Nigeria",
+      "description": "在排练空间工作的年轻录音师，短扭辫，靛蓝工装夹克内搭浅色 T 恤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "ナイジェリア",
+        "Africa",
+        "アフリカ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR016",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "刚果民主共和国",
+      "en": "Democratic Republic of the Congo",
+      "description": "住在大河旁的平面设计师，长脸和高扎细辫，蓝色西装配浅色内搭。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "刚果民主共和国",
+        "中非",
+        "金夏沙",
+        "コンゴ盆地・キンシャサ",
+        "Africa",
+        "アフリカ",
+        "刚果河流域·金沙萨",
+        "Congo Basin · Kinshasa",
+        "コンゴ民主共和国"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR017",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "埃塞俄比亚",
+      "en": "Ethiopia",
+      "description": "高地城市的咖啡店经营者，细卷发，米白色披肩搭配绿色衬衣。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "埃塞俄比亚",
+        "东非高地",
+        "Addis Ababa",
+        "エチオピア高地・アディスアベバ",
+        "Africa",
+        "アフリカ",
+        "埃塞俄比亚高地·亚的斯亚贝巴",
+        "Ethiopian Highlands · Addis Ababa",
+        "エチオピア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR018",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "肯尼亚·斯瓦希里海岸",
+      "en": "Kenya · Swahili Coast",
+      "description": "海岸街区的编辑，深棕肤色，素色头巾与轻薄的海蓝长上衣形成不同层次。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "肯尼亚",
+        "斯瓦希里",
+        "Swahili",
+        "Mombasa",
+        "スワヒリ海岸・モンバサ",
+        "Africa",
+        "アフリカ",
+        "斯瓦希里海岸·蒙巴萨",
+        "Swahili Coast · Mombasa",
+        "ケニア・スワヒリ海岸"
+      ],
+      "reference_ids": [
+        "R212",
+        "R217"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR019",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "马达加斯加",
+      "en": "Madagascar",
+      "description": "高地城市的摄影师，短波浪发，暖棕肤色，薄针织罩衫适合晨间层搭。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "马达加斯加",
+        "安塔那那利佛",
+        "Malagasy",
+        "マダガスカル中央高地・アンタナナリボ",
+        "Africa",
+        "アフリカ",
+        "马达加斯加中央高地·塔那那利佛",
+        "Madagascar Highlands · Antananarivo",
+        "マダガスカル"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR052",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "博茨瓦纳",
+      "en": "Botswana",
+      "description": "苗圃的园艺助理，自然卷发束起，穿卡其工装衬衫和橄榄色长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "ボツワナ",
+        "Africa",
+        "アフリカ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR020",
+      "category": "regional_portraits",
+      "dimension": "非洲",
+      "name": "南非",
+      "en": "South Africa",
+      "description": "在山海之间通勤的插画师，肤色中等偏深，自然蓬松卷发，搭浅色工作夹克。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "南非",
+        "开普半岛",
+        "南アフリカ・ケープタウン",
+        "Africa",
+        "アフリカ",
+        "南非·开普敦",
+        "South Africa · Cape Town",
+        "南アフリカ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR053",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "英国",
+      "en": "United Kingdom",
+      "description": "图书馆的研究生馆员，深色低马尾，深蓝雨衣内搭细条纹针织衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "UK",
+        "Great Britain",
+        "Britain",
+        "イギリス",
+        "Europe",
+        "ヨーロッパ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR023",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "爱尔兰",
+      "en": "Ireland",
+      "description": "在海湾附近生活的书商，深栗卷发、小片雀斑，穿苔绿色短雨衣。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "爱尔兰",
+        "大西洋海岸",
+        "アイルランド西岸・ゴールウェイ",
+        "Europe",
+        "ヨーロッパ",
+        "爱尔兰西岸·戈尔韦",
+        "West Coast of Ireland · Galway",
+        "アイルランド"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR054",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "法国",
+      "en": "France",
+      "description": "织物修复实习生，深棕头发松松挽起，浅蓝衬衫外罩深蓝工作围裙。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "フランス",
+        "Europe",
+        "ヨーロッパ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR055",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "德国",
+      "en": "Germany",
+      "description": "自行车工坊的维修技师，栗色短发和雀斑，穿深绿帆布工装夹克。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "ドイツ",
+        "Europe",
+        "ヨーロッパ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR056",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "意大利",
+      "en": "Italy",
+      "description": "建筑设计助理，黑色卷短发，在石拱廊里穿沙色亚麻夹克和深色长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "イタリア",
+        "Europe",
+        "ヨーロッパ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR025",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "西班牙",
+      "en": "Spain",
+      "description": "在白墙街巷通勤的译者，橄榄肤色和黑卷发，穿深红宽松衬衣。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "西班牙",
+        "安达卢西亚",
+        "伊比利亚",
+        "イベリア南部・グラナダ",
+        "Europe",
+        "ヨーロッパ",
+        "伊比利亚南部·格拉纳达",
+        "Southern Iberia · Granada",
+        "スペイン"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR026",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "葡萄牙·亚速尔群岛",
+      "en": "Portugal · Azores",
+      "description": "火山岛的花店店主，栗色低马尾、暖中性色皮肤，穿便于活动的牛仔工作衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "葡萄牙",
+        "亚速尔",
+        "Azorean",
+        "アゾレス諸島・ポンタ・デルガダ",
+        "Europe",
+        "ヨーロッパ",
+        "亚速尔群岛·蓬塔德尔加达",
+        "Azores · Ponta Delgada",
+        "ポルトガル・アゾレス諸島"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR021",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "北欧·萨米",
+      "en": "Northern Europe · Sámi",
+      "description": "伊纳里一带的图书馆工作人员，浅棕头发、鼻梁有雀斑，穿当代防风外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "萨米",
+        "萨普米",
+        "Sápmi",
+        "伊纳里",
+        "北欧サーミ地域・サーミの女性",
+        "Europe",
+        "ヨーロッパ",
+        "北欧萨普米·萨米女性",
+        "Northern Sápmi · Sámi woman",
+        "北欧・サーミ"
+      ],
+      "reference_ids": [
+        "R212",
+        "R213"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR022",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "冰岛",
+      "en": "Iceland",
+      "description": "港区设计师，深金色短发、窄长脸，以粗针织衫和防风衣应对海风。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "冰岛",
+        "Reykjavik",
+        "北大西洋・レイキャビク",
+        "Europe",
+        "ヨーロッパ",
+        "北大西洋·雷克雅未克",
+        "North Atlantic · Reykjavík",
+        "アイスランド"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR024",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "拉脱维亚",
+      "en": "Latvia",
+      "description": "波罗的海城市的建筑师，灰褐色齐肩发、轮廓平直，穿浅驼色大衣。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "拉脱维亚",
+        "波罗的海三国",
+        "バルト海沿岸・リガ",
+        "Europe",
+        "ヨーロッパ",
+        "波罗的海·里加",
+        "Baltic Coast · Riga",
+        "ラトビア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR027",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "波斯尼亚和黑塞哥维那",
+      "en": "Bosnia and Herzegovina",
+      "description": "山谷城市的年轻纪录片工作者，深色侧分发、眉形鲜明，穿橄榄色工作夹克。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "波斯尼亚和黑塞哥维那",
+        "波黑",
+        "Sarajevo",
+        "バルカン・サラエヴォ",
+        "Europe",
+        "ヨーロッパ",
+        "巴尔干·萨拉热窝",
+        "Balkans · Sarajevo",
+        "ボスニア・ヘルツェゴビナ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR028",
+      "category": "regional_portraits",
+      "dimension": "欧洲",
+      "name": "罗马尼亚",
+      "en": "Romania",
+      "description": "山城的园艺师，浅肤、烟棕短发，穿栗色羊毛衫和便于户外工作的夹克。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "罗马尼亚",
+        "喀尔巴阡",
+        "Brasov",
+        "カルパティア山地・ブラショフ",
+        "Europe",
+        "ヨーロッパ",
+        "喀尔巴阡山区·布拉索夫",
+        "Carpathians · Brașov",
+        "ルーマニア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR041",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "美国·社区日常",
+      "en": "United States · Neighborhood life",
+      "description": "社区书店的店员，短卷发自然拢起，牛仔衬衫外搭，在店外翻看一本书。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "美国",
+        "美国女性",
+        "美利坚合众国",
+        "America",
+        "USA",
+        "US",
+        "アメリカ合衆国",
+        "アメリカ・近所の日常",
+        "North America and Caribbean",
+        "北米・カリブ海地域"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR042",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "美国·户外休闲",
+      "en": "United States · Outdoor leisure",
+      "description": "周末到山麓徒步的年轻女性，深色马尾搭配鼠尾草绿防风外套，在步道边休息。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "美国",
+        "美国女性",
+        "美利坚合众国",
+        "America",
+        "USA",
+        "US",
+        "アメリカ合衆国",
+        "アメリカ・アウトドア",
+        "North America and Caribbean",
+        "北米・カリブ海地域"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR030",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "加拿大",
+      "en": "Canada",
+      "description": "雨雾城市的公交通勤者，卷发和雀斑，穿亮一点的防水短外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "加拿大",
+        "加拿大西岸",
+        "Vancouver",
+        "太平洋岸北西部・バンクーバー",
+        "North America and Caribbean",
+        "北米・カリブ海地域",
+        "太平洋西北·温哥华",
+        "Pacific Northwest · Vancouver",
+        "カナダ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR029",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "加拿大·北极因纽特",
+      "en": "Canada · Arctic Inuit",
+      "description": "伊魁特的社区电台制作人，黑色直发、暖棕肤色，穿当代保暖外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "因纽特",
+        "伊魁特",
+        "Iqaluit",
+        "Nunavut",
+        "カナダ北極圏・ヌナブトのイヌイットの女性",
+        "North America and Caribbean",
+        "北米・カリブ海地域",
+        "加拿大北极·努纳武特因纽特女性",
+        "Canadian Arctic · Inuit woman in Nunavut",
+        "カナダ・北極圏のイヌイット"
+      ],
+      "reference_ids": [
+        "R212",
+        "R214"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR031",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "墨西哥·萨波特克",
+      "en": "Mexico · Zapotec",
+      "description": "住在山谷城市的陶艺老师，深棕肤色、编发盘起，日常素色衬衣上加工作围裙。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "墨西哥",
+        "瓦哈卡谷地",
+        "Oaxaca",
+        "メキシコ南部・オアハカ",
+        "North America and Caribbean",
+        "北米・カリブ海地域",
+        "墨西哥南部·瓦哈卡",
+        "Southern Mexico · Oaxaca",
+        "メキシコ・サポテカ"
+      ],
+      "reference_ids": [
+        "R212",
+        "R219"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR043",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "危地马拉",
+      "en": "Guatemala",
+      "description": "山间街区的文具店店员，齐肩深色微卷发，穿藏青棉衫和宽松长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "グアテマラ",
+        "North America and Caribbean",
+        "北米・カリブ海地域"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR044",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "古巴",
+      "en": "Cuba",
+      "description": "学习声音剪辑的年轻女性，短黑卷发，浅珊瑚色亚麻衬衫外搭素色 T 恤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "キューバ",
+        "North America and Caribbean",
+        "北米・カリブ海地域"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR032",
+      "category": "regional_portraits",
+      "dimension": "北美及加勒比",
+      "name": "牙买加",
+      "en": "Jamaica",
+      "description": "金斯敦的社区音乐策划人，深肤色、细长锁发（locs），穿浅青棉质开衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "牙买加",
+        "西印度群岛",
+        "Kingston",
+        "カリブ海・ジャマイカのキングストン",
+        "North America and Caribbean",
+        "北米・カリブ海地域",
+        "加勒比·牙买加金斯敦",
+        "Caribbean · Kingston, Jamaica",
+        "ジャマイカ"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR057",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "阿根廷",
+      "en": "Argentina",
+      "description": "乐器维修学徒，栗色波浪发，棉衫和浅棕长裤适合工作台前活动。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "アルゼンチン",
+        "South America",
+        "南米"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR058",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "哥伦比亚",
+      "en": "Colombia",
+      "description": "景观设计助理，深色卷发扎高，米白工装衬衫搭配低饱和蓝长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "コロンビア",
+        "South America",
+        "南米"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR059",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "厄瓜多尔",
+      "en": "Ecuador",
+      "description": "社区咖啡店员工，黑发编成长辫，砖红色针织开衫内搭蓝色棉衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "エクアドル",
+        "South America",
+        "南米"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR033",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "秘鲁·安第斯克丘亚",
+      "en": "Peru · Andean Quechua",
+      "description": "住在高原城市的克丘亚女性，黑色粗辫，深绿夹克搭暖色织纹披肩。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "秘鲁",
+        "克丘亚",
+        "安第斯山区",
+        "Quechua",
+        "アンデス高地・クスコ",
+        "South America",
+        "南米",
+        "安第斯高原·库斯科",
+        "Andean Highlands · Cusco",
+        "ペルー・アンデスのケチュア"
+      ],
+      "reference_ids": [
+        "R212",
+        "R218"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR034",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "巴西·亚马孙河流域",
+      "en": "Brazil · Amazon basin",
+      "description": "大河沿岸的船务协调员，自然卷盘起，穿通风的浅蓝工作衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "巴西亚马孙",
+        "亚马逊",
+        "Manaus",
+        "アマゾン盆地・マナウス",
+        "South America",
+        "南米",
+        "亚马孙河流域·马瑙斯",
+        "Amazon Basin · Manaus",
+        "ブラジル・アマゾン川流域"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR035",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "巴西·东北沿海",
+      "en": "Brazil · Northeastern coast",
+      "description": "巴伊亚的非裔巴西女性，深肤色、自然卷短发，配橘红亚麻衬衣。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "巴伊亚",
+        "非裔巴西",
+        "Salvador",
+        "ブラジル北東岸・バイーアのサルヴァドール",
+        "South America",
+        "南米",
+        "巴西东北海岸·萨尔瓦多",
+        "Northeast Brazil · Salvador, Bahia",
+        "ブラジル・北東部沿岸"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR036",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "智利·巴塔哥尼亚",
+      "en": "Chile · Patagonia",
+      "description": "南端港市的气象观测员，棕色及肩发，穿厚实的蓝灰色防风外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "智利",
+        "麦哲伦海峡",
+        "巴塔哥尼亞",
+        "パタゴニア・プンタアレナス",
+        "South America",
+        "南米",
+        "巴塔哥尼亚·蓬塔阿雷纳斯",
+        "Patagonia · Punta Arenas",
+        "チリ・パタゴニア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR060",
+      "category": "regional_portraits",
+      "dimension": "南美",
+      "name": "乌拉圭",
+      "en": "Uruguay",
+      "description": "学习版画的年轻女性，浅棕短发，穿深蓝帆布外套站在工作室外。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "ウルグアイ",
+        "South America",
+        "南米"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR061",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "澳大利亚",
+      "en": "Australia",
+      "description": "海边步道的公园工作人员，有雀斑和赤棕马尾，穿橄榄色工作衬衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "オーストラリア",
+        "Oceania",
+        "オセアニア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR037",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "澳大利亚·托雷斯海峡岛民",
+      "en": "Australia · Torres Strait Islander",
+      "description": "星期四岛的海洋环境工作者，短自然卷、深棕肤色，穿靛蓝户外衬衣。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "澳大利亚",
+        "星期四岛",
+        "Waiben",
+        "Torres Strait",
+        "オーストラリア北部・トレス海峡諸島民の女性",
+        "Oceania",
+        "オセアニア",
+        "澳大利亚北部·托雷斯海峡岛民女性",
+        "Northern Australia · Torres Strait Islander woman",
+        "オーストラリア・トレス海峡諸島民"
+      ],
+      "reference_ids": [
+        "R212",
+        "R215"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR038",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "新西兰·毛利",
+      "en": "New Zealand · Māori",
+      "description": "惠灵顿的图书馆员，肩长黑发和暖棕肤色，深青风衣是海风天的日常外套。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "新西兰",
+        "毛利",
+        "奥特亚罗瓦",
+        "Maori",
+        "Wellington",
+        "アオテアロア・ニュージーランド／ウェリントンのマオリの女性",
+        "Oceania",
+        "オセアニア",
+        "新西兰·惠灵顿毛利女性",
+        "Aotearoa New Zealand · Māori woman in Wellington",
+        "Aotearoa",
+        "ニュージーランド・マオリ"
+      ],
+      "reference_ids": [
+        "R212",
+        "R220"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR062",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "巴布亚新几内亚",
+      "en": "Papua New Guinea",
+      "description": "社区图书馆的工作人员，自然短卷发，穿浅绿棉质衬衫和深色长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "パプアニューギニア",
+        "Oceania",
+        "オセアニア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR039",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "斐济",
+      "en": "Fiji",
+      "description": "苏瓦的室内设计师，深色肤调，自然卷挽起，穿宽松白衬衣。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "斐济",
+        "美拉尼西亚",
+        "iTaukei",
+        "Suva",
+        "メラネシア・フィジーのスバ",
+        "Oceania",
+        "オセアニア",
+        "美拉尼西亚·斐济苏瓦",
+        "Melanesia · Suva, Fiji",
+        "フィジー"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR063",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "瓦努阿图",
+      "en": "Vanuatu",
+      "description": "在市集摊位工作的菜农，天然短卷发，穿浆果红棉衬衣和浅色长裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "バヌアツ",
+        "Oceania",
+        "オセアニア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR064",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "帕劳",
+      "en": "Palau",
+      "description": "海洋教育工作者，深色头发束起，青绿色长袖搭配灰色工装裤。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "パラオ",
+        "Oceania",
+        "オセアニア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "GR040",
+      "category": "regional_portraits",
+      "dimension": "大洋洲",
+      "name": "萨摩亚",
+      "en": "Samoa",
+      "description": "阿皮亚的社区园艺志愿者，暖棕肤色、厚黑波浪发，穿轻薄花纹衬衫。",
+      "note": "可参考这个角色的五官、肤色、发型和穿搭。人物的家乡和文化背景由角色设定交代。",
+      "aliases": [
+        "萨摩亚",
+        "波利尼西亚",
+        "Apia",
+        "ポリネシア・サモアのアピア",
+        "Oceania",
+        "オセアニア",
+        "波利尼西亚·萨摩亚阿皮亚",
+        "Polynesia · Apia, Samoa",
+        "サモア"
+      ],
+      "reference_ids": [
+        "R212"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "added_in": "81.0"
+    }
+  ],
+  "boards": [
+    {
+      "id": "regional-portraits-east-asia",
+      "category": "regional_portraits",
+      "title": "东亚日常人物",
+      "image": "images/sheet-gr001-gr004-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR001 — 25-year-old, blunt black bob, gently tapered chin, warm fair complexion, white Oxford blouse and deep navy trousers, dappled plane-tree street with subtle brick shikumen frames, holding a paper notebook.\nTOP RIGHT GR002 — 24-year-old librarian, narrow dark eyes, low side-parted ponytail, silver-gray cardigan and dark midi skirt, modern Seoul community library window and city blocks.\nBOTTOM LEFT GR003 — 26-year-old bookseller, rounded cheeks and shoulder-length black hair, moss green short jacket and cream trousers, quiet Kyoto lane with wet pavers and understated wooden storefront.\nBOTTOM RIGHT GR004 — 23-year-old Guangzhou resident, warm medium skin, oval face, short soft natural waves, breathable terracotta linen blouse, lightweight trousers, canvas market bag, shaded Lingnan qilou arcade.",
+      "items": [
+        {
+          "entry_id": "GR001",
+          "label": "GR001",
+          "name": "中国·街区通勤"
+        },
+        {
+          "entry_id": "GR002",
+          "label": "GR002",
+          "name": "韩国"
+        },
+        {
+          "entry_id": "GR003",
+          "label": "GR003",
+          "name": "日本"
+        },
+        {
+          "entry_id": "GR004",
+          "label": "GR004",
+          "name": "中国·市集日常"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-south-southeast-asia",
+      "category": "regional_portraits",
+      "title": "南亚与东南亚",
+      "image": "images/sheet-gr005-gr008-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR005 — 25-year-old warm golden medium skin, soft cheeks, sleek dark hair in a low bun, light teal cotton jacket and practical pants on a tree-lined lakeside path in Hanoi at morning.\nTOP RIGHT GR006 — 28-year-old community craft instructor, warm medium brown complexion, round friendly face, plain dusty sage hijab and modest ivory long-sleeve top over a muted brown Javanese everyday batik skirt, open-air neighborhood workshop patio.\nBOTTOM LEFT GR007 — 25-year-old Kochi resident, deep warm brown skin, low tied dark curls, long indigo everyday cotton kurta and light gray dupatta draped loosely, ferry harbor rail, soft coast light.\nBOTTOM RIGHT GR008 — 24-year-old commuter from Kathmandu Valley, medium olive-brown complexion, strong jaw, loosely tied dark hair, burgundy sweater and gray commuter jacket in a lived-in Kathmandu brick lane.",
+      "items": [
+        {
+          "entry_id": "GR005",
+          "label": "GR005",
+          "name": "越南"
+        },
+        {
+          "entry_id": "GR006",
+          "label": "GR006",
+          "name": "印度尼西亚"
+        },
+        {
+          "entry_id": "GR007",
+          "label": "GR007",
+          "name": "印度"
+        },
+        {
+          "entry_id": "GR008",
+          "label": "GR008",
+          "name": "尼泊尔"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-asian-highlands-steppe-gulf",
+      "category": "regional_portraits",
+      "title": "亚洲高原、草原与海湾",
+      "image": "images/sheet-gr009-gr012-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR009 — 25-year-old Tibetan local, warm sun-touched medium brown skin, defined cheekbones, dark neatly braided hair, brick-red windbreaker and simple trousers, modest ordinary Lhasa outskirts with high plateau hills.\nTOP RIGHT GR010 — 26-year-old Mongolian woman, medium tan skin, thick dark hair, straight brows and a broad soft face, dark modern wool coat with blue knitted scarf, bus stop at the hilly edge of Ulaanbaatar.\nBOTTOM LEFT GR011 — 28-year-old Kazakh woman engineer in Almaty, almond shaped eyes, shoulder length dark chestnut hair and warm beige complexion, dusty-blue shirt under light brown jacket, leafy street with soft distant mountains.\nBOTTOM RIGHT GR012 — 26-year-old Omani architect with warm olive-brown skin, longer face, soft blue-gray hijab and a light sand-colored ankle-length contemporary modest coat, limestone Muscat street with a soft glimpse of the arid hills.",
+      "items": [
+        {
+          "entry_id": "GR009",
+          "label": "GR009",
+          "name": "中国·青藏高原"
+        },
+        {
+          "entry_id": "GR010",
+          "label": "GR010",
+          "name": "蒙古国"
+        },
+        {
+          "entry_id": "GR011",
+          "label": "GR011",
+          "name": "哈萨克斯坦"
+        },
+        {
+          "entry_id": "GR012",
+          "label": "GR012",
+          "name": "阿曼"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-north-west-central-africa",
+      "category": "regional_portraits",
+      "title": "北非、西非与中非",
+      "image": "images/sheet-gr013-gr016-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR013 — 28-year-old Amazigh community worker in a Moroccan High Atlas village with olive-brown skin, warm attentive eyes, curly hair partly tucked in a plain maroon wool scarf, dark substantial knit, terraced hillside buildings.\nTOP RIGHT GR014 — 25-year-old woman in Alexandria walking along the urban Mediterranean waterfront, olive warm skin, chin-length dark loose curls with a slightly aquiline profile, loose maritime blue button-down shirt and white cotton trousers, city waterfront rail.\nBOTTOM LEFT GR015 — 24-year-old Senegalese shop owner in Dakar, dark brown complexion, short neat natural twists, mustard cotton shirt and olive dark trousers on a shaded coastal neighborhood market lane without signage.\nBOTTOM RIGHT GR016 — 26-year-old Congolese graphic designer, long face and dark umber skin, high braided bun, plain cobalt unstructured blazer over pale shirt, Kinshasa riverside promenade with ordinary city life blurred.",
+      "items": [
+        {
+          "entry_id": "GR013",
+          "label": "GR013",
+          "name": "摩洛哥·阿马齐格"
+        },
+        {
+          "entry_id": "GR014",
+          "label": "GR014",
+          "name": "埃及"
+        },
+        {
+          "entry_id": "GR015",
+          "label": "GR015",
+          "name": "塞内加尔"
+        },
+        {
+          "entry_id": "GR016",
+          "label": "GR016",
+          "name": "刚果民主共和国"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-east-southern-africa",
+      "category": "regional_portraits",
+      "title": "东非、印度洋与南部非洲",
+      "image": "images/sheet-gr017-gr020-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR017 — 27-year-old Ethiopian woman running a neighborhood coffee shop, medium mahogany skin, fine tight curls, oval face and gentle smile, off-white woven wrap and muted green shirt, Addis hillside shop street.\nTOP RIGHT GR018 — 25-year-old Kenyan Swahili editor with deep brown skin, strong rounded cheekbones, plain light coral headscarf and airy dark ocean-blue long tunic, coastal Mombasa courtyard with pale textured wall.\nBOTTOM LEFT GR019 — 28-year-old Malagasy photographer, warm golden brown skin, short wavy bob and rounded jaw, ochre fine-knit cardigan over slate shirt, public stair street overlooking the tiled roofs of Antananarivo.\nBOTTOM RIGHT GR020 — 25-year-old fictional Cape Town illustrator from the city's mixed communities, medium-deep neutral brown skin, full natural curls, lightly freckled cheek, ivory canvas work jacket over muted coral, neighborhood street with Table Mountain out of focus.",
+      "items": [
+        {
+          "entry_id": "GR017",
+          "label": "GR017",
+          "name": "埃塞俄比亚"
+        },
+        {
+          "entry_id": "GR018",
+          "label": "GR018",
+          "name": "肯尼亚·斯瓦希里海岸"
+        },
+        {
+          "entry_id": "GR019",
+          "label": "GR019",
+          "name": "马达加斯加"
+        },
+        {
+          "entry_id": "GR020",
+          "label": "GR020",
+          "name": "南非"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-northern-atlantic-europe",
+      "category": "regional_portraits",
+      "title": "北欧、北大西洋与波罗的海",
+      "image": "images/sheet-gr021-gr024-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR021 — 27-year-old Sámi library worker living around Inari in Northern Sápmi, lightly freckled warm fair skin, light brown shoulder-length hair, understated modern slate-blue weather jacket and chunky gray sweater beside birches and a northern lake; no ceremonial dress or sacred markings.\nTOP RIGHT GR022 — 25-year-old Icelandic harbor-district designer, fair pink-toned skin, short dark-blond hair and long face, chunky cream knit under a rust shell jacket, soft Reykjavík coastal architecture and overcast sky.\nBOTTOM LEFT GR023 — 26-year-old woman bookseller in Galway, fair skin with scattered light freckles, deep auburn curls, soft candid smile, moss raincoat and a pleated skirt in a windy harbor lane.\nBOTTOM RIGHT GR024 — 26-year-old Latvian architect, fair beige skin, ash brown shoulder-length straight hair, straight jaw, light camel tailored coat and cream textured knit, textured townhouses in Riga.",
+      "items": [
+        {
+          "entry_id": "GR021",
+          "label": "GR021",
+          "name": "北欧·萨米"
+        },
+        {
+          "entry_id": "GR022",
+          "label": "GR022",
+          "name": "冰岛"
+        },
+        {
+          "entry_id": "GR023",
+          "label": "GR023",
+          "name": "爱尔兰"
+        },
+        {
+          "entry_id": "GR024",
+          "label": "GR024",
+          "name": "拉脱维亚"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-southern-eastern-europe",
+      "category": "regional_portraits",
+      "title": "伊比利亚、亚速尔、巴尔干与喀尔巴阡",
+      "image": "images/sheet-gr025-gr028-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR025 — 25-year-old Andalusian translator, warm olive complexion and short dark curls, strong nose and gentle brows, deep red loose blouse and beige trousers on a sunlit whitewashed Granada lane.\nTOP RIGHT GR026 — 28-year-old Azorean flower shop owner, warm neutral beige skin, chestnut ponytail, casual denim overshirt, flower bucket behind her, Ponta Delgada volcanic black stone and white architectural trim.\nBOTTOM LEFT GR027 — 27-year-old Bosnian documentary worker, medium light olive skin, side parted dark hair, clear full brows, current olive utility jacket and soft ivory scarf, contemporary Sarajevo cafe street with hillside neighborhoods.\nBOTTOM RIGHT GR028 — 28-year-old Romanian horticulturist, light skin, ash brown short hair, chestnut wool sweater and practical dark work jacket, Brașov foothill urban greenhouse deck with wooded hillside.",
+      "items": [
+        {
+          "entry_id": "GR025",
+          "label": "GR025",
+          "name": "西班牙"
+        },
+        {
+          "entry_id": "GR026",
+          "label": "GR026",
+          "name": "葡萄牙·亚速尔群岛"
+        },
+        {
+          "entry_id": "GR027",
+          "label": "GR027",
+          "name": "波斯尼亚和黑塞哥维那"
+        },
+        {
+          "entry_id": "GR028",
+          "label": "GR028",
+          "name": "罗马尼亚"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-north-america-caribbean",
+      "category": "regional_portraits",
+      "title": "北美及加勒比",
+      "image": "images/sheet-gr029-gr032-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR029 — 26-year-old Inuit community radio producer in Iqaluit, warm brown skin, straight black hair and soft face outline, plum contemporary parka over light zip vest, ordinary colorful stilted buildings and coast in soft Arctic daylight; no invented ceremonial markings.\nTOP RIGHT GR030 — 25-year-old Vancouver transit commuter from a mixed-family background, medium beige skin with freckles and dark curly crop, bright wheat-yellow waterproof jacket and charcoal pants, wet modern streets and evergreens.\nBOTTOM LEFT GR031 — 28-year-old Zapotec ceramic-arts teacher in Oaxaca Valley, deep brown skin, black braids pinned up naturally, cotton ivory blouse beneath olive work apron, a few unfired pots blurred on ordinary courtyard worktable, no sacred garments.\nBOTTOM RIGHT GR032 — 24-year-old Jamaican woman working in a community arts space, deep warm brown skin, fine natural locs around shoulder length, light mint cotton overshirt and dark trousers, ordinary Kingston block with soft tropical shade.",
+      "items": [
+        {
+          "entry_id": "GR029",
+          "label": "GR029",
+          "name": "加拿大·北极因纽特"
+        },
+        {
+          "entry_id": "GR030",
+          "label": "GR030",
+          "name": "加拿大"
+        },
+        {
+          "entry_id": "GR031",
+          "label": "GR031",
+          "name": "墨西哥·萨波特克"
+        },
+        {
+          "entry_id": "GR032",
+          "label": "GR032",
+          "name": "牙买加"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-south-america",
+      "category": "regional_portraits",
+      "title": "高原、河流与南美沿海",
+      "image": "images/sheet-gr033-gr036-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR033 — 26-year-old Quechua woman in Cusco who teaches at an adult education center, warm copper-brown complexion, thick long dark braids, deep green everyday jacket and plain red-brown woven shawl, stone lane in Cusco and muted highland light, no ceremonial styling.\nTOP RIGHT GR034 — 25-year-old resident of Manaus with medium brown skin and lifted dark natural curls, relaxed attentive expression, light blue cotton work shirt, practical dark trousers beside an Amazon river city ferry jetty, lush greenery across the water.\nBOTTOM LEFT GR035 — 24-year-old Afro-Brazilian camera assistant in Salvador, deep brown skin, short springy natural curls, lively face and rust-orange linen shirt with crisp collar, lived-in Salvador coastal street and gently warm light.\nBOTTOM RIGHT GR036 — 28-year-old Chilean weather observer, cool medium olive complexion, shoulder-length chestnut hair, dense blue-gray windproof jacket, outdoor Punta Arenas harbor with flat overcast southern light.",
+      "items": [
+        {
+          "entry_id": "GR033",
+          "label": "GR033",
+          "name": "秘鲁·安第斯克丘亚"
+        },
+        {
+          "entry_id": "GR034",
+          "label": "GR034",
+          "name": "巴西·亚马孙河流域"
+        },
+        {
+          "entry_id": "GR035",
+          "label": "GR035",
+          "name": "巴西·东北沿海"
+        },
+        {
+          "entry_id": "GR036",
+          "label": "GR036",
+          "name": "智利·巴塔哥尼亚"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-oceania",
+      "category": "regional_portraits",
+      "title": "澳大利亚北部与太平洋岛屿",
+      "image": "images/sheet-gr037-gr040-v2.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR037 — 27-year-old Torres Strait Islander woman who works in marine conservation on Waiben/Thursday Island, deep brown skin, short natural curls, contemporary indigo cotton field shirt and canvas pants, ordinary jetty and turquoise water behind; no sacred or fabricated markings.\nTOP RIGHT GR038 — 25-year-old Māori woman librarian from Wellington with warm brown skin and shoulder-length thick dark hair, deep teal contemporary windcoat, soft hill-city harbor light; no moko, sacred imagery or ornamental costume.\nBOTTOM LEFT GR039 — 24-year-old iTaukei Fijian interior designer in Suva, deep warm brown skin, dark natural coils gathered up, loose white cotton blouse and grass-green cloth skirt, modern Suva street in lush wet tropical light.\nBOTTOM RIGHT GR040 — 26-year-old Samoan community garden volunteer, dark golden-brown skin, thick black waves, cheerful warm expression, lightweight everyday floral print blouse and a simple dark skirt, ordinary village garden path outside Apia without ceremonial garments.",
+      "items": [
+        {
+          "entry_id": "GR037",
+          "label": "GR037",
+          "name": "澳大利亚·托雷斯海峡岛民"
+        },
+        {
+          "entry_id": "GR038",
+          "label": "GR038",
+          "name": "新西兰·毛利"
+        },
+        {
+          "entry_id": "GR039",
+          "label": "GR039",
+          "name": "斐济"
+        },
+        {
+          "entry_id": "GR040",
+          "label": "GR040",
+          "name": "萨摩亚"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-north-america-extensions",
+      "category": "regional_portraits",
+      "title": "北美、中美与加勒比日常人物",
+      "image": "images/sheet-gr041-gr044.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR041 — 24-year-old Black American neighborhood bookstore assistant, dark brown complexion, natural springy curls gathered loosely, fine freckles, denim overshirt and dark trousers, returning a book beside an ordinary brick-front bookstore in an urban neighborhood.\nTOP RIGHT GR042 — 26-year-old Mexican American day hiker, medium tan complexion, dark ponytail, sage windbreaker over white crew neck shirt and brown hiking trousers, quiet foothill overlook with a water bottle resting on the railing, relaxed focused gaze.\nBOTTOM LEFT GR043 — 25-year-old Guatemalan stationery shop employee, medium warm tan skin, shoulder-length dark waves tucked behind an ear, navy cotton shirt and loose charcoal trousers, quiet brick and plaster storefront in a hilly neighborhood, serene neutral mouth.\nBOTTOM RIGHT GR044 — 24-year-old Cuban sound-editing student, light warm brown skin, short black curls, open muted coral linen overshirt over a plain ecru t-shirt with blue jeans, shaded pastel facade and simple balcony, a small candid smile.",
+      "items": [
+        {
+          "entry_id": "GR041",
+          "label": "GR041",
+          "name": "美国·社区日常"
+        },
+        {
+          "entry_id": "GR042",
+          "label": "GR042",
+          "name": "美国·户外休闲"
+        },
+        {
+          "entry_id": "GR043",
+          "label": "GR043",
+          "name": "危地马拉"
+        },
+        {
+          "entry_id": "GR044",
+          "label": "GR044",
+          "name": "古巴"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-asia-extensions",
+      "category": "regional_portraits",
+      "title": "亚洲日常人物补充",
+      "image": "images/sheet-gr045-gr048.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR045 — 23-year-old Thai florist assistant with warm light-brown complexion and tied-back dark hair, white cotton work shirt and subdued green apron, a partly shaded neighborhood plant shop with leaf silhouettes, relaxed natural eyes.\nTOP RIGHT GR046 — 26-year-old Filipino audio producer with warm medium brown skin, long wavy black hair tied low, sky blue chambray shirt and cream trousers, contemporary waterside market walk, at ease with a tiny genuine smile.\nBOTTOM LEFT GR047 — 25-year-old Pakistani architecture graduate, olive-brown skin, dark natural wavy hair, dusty lavender collarless everyday kurta with a pale loose shoulder scarf and cream trousers, brick shaded college courtyard, absorbed attentive gaze.\nBOTTOM RIGHT GR048 — 27-year-old Turkish ceramic studio worker, light olive skin, dark curly bob, sand work shirt and indigo canvas apron, shelf of unglazed pottery and soft courtyard light, down-to-earth relaxed posture.",
+      "items": [
+        {
+          "entry_id": "GR045",
+          "label": "GR045",
+          "name": "泰国"
+        },
+        {
+          "entry_id": "GR046",
+          "label": "GR046",
+          "name": "菲律宾"
+        },
+        {
+          "entry_id": "GR047",
+          "label": "GR047",
+          "name": "巴基斯坦"
+        },
+        {
+          "entry_id": "GR048",
+          "label": "GR048",
+          "name": "土耳其"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-africa-extensions",
+      "category": "regional_portraits",
+      "title": "非洲日常人物补充",
+      "image": "images/sheet-gr049-gr052.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR049 — 24-year-old Nigerian sound engineer, warm dark skin, neat short natural twists, indigo chore jacket over ivory tee and straight trousers, daytime outside a low-key rehearsal space, attentive expression.\nTOP RIGHT GR050 — 26-year-old Ghanaian graphic production assistant, deep brown skin and neat shoulder-length braids, muted indigo cotton blouse and light trousers, daylight at a small print shop with stacks of blank paper, slight quiet smile.\nBOTTOM LEFT GR051 — 25-year-old Tunisian bicycle commuter, medium olive complexion and dark wavy crop, loose pale-blue collared shirt and charcoal trousers, resting one hand on the handlebar with a sun-warmed stucco lane behind, neutral expression.\nBOTTOM RIGHT GR052 — 27-year-old Motswana horticulture assistant, deep warm brown skin and a natural coily puff, khaki utility overshirt and olive trousers, local garden nursery with pots under a shade canopy, relaxed eyes at the camera.",
+      "items": [
+        {
+          "entry_id": "GR049",
+          "label": "GR049",
+          "name": "尼日利亚"
+        },
+        {
+          "entry_id": "GR050",
+          "label": "GR050",
+          "name": "加纳"
+        },
+        {
+          "entry_id": "GR051",
+          "label": "GR051",
+          "name": "突尼斯"
+        },
+        {
+          "entry_id": "GR052",
+          "label": "GR052",
+          "name": "博茨瓦纳"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-europe-extensions",
+      "category": "regional_portraits",
+      "title": "欧洲日常人物补充",
+      "image": "images/sheet-gr053-gr056.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR053 — 25-year-old British South Asian postgraduate librarian, medium brown skin and dark wavy low ponytail, navy rainjacket over a fine striped knit, outside a local red-brick library in diffuse overcast daylight.\nTOP RIGHT GR054 — 24-year-old French textile restoration trainee, medium-light olive skin, dark brown loose bun, navy work apron over pale blue shirt, simple studio with textiles out of focus, natural attention just off camera.\nBOTTOM LEFT GR055 — 27-year-old German bicycle mechanic, fair freckled skin and short chestnut hair, dark green canvas work jacket over pale crewneck, open bicycle workshop with a wheel in the background, quietly focused.\nBOTTOM RIGHT GR056 — 26-year-old Italian architecture assistant with light tan skin and a black curly bob, sand linen jacket and black trousers, daylight along a stone arcade, a subtle smile and relaxed shoulders.",
+      "items": [
+        {
+          "entry_id": "GR053",
+          "label": "GR053",
+          "name": "英国"
+        },
+        {
+          "entry_id": "GR054",
+          "label": "GR054",
+          "name": "法国"
+        },
+        {
+          "entry_id": "GR055",
+          "label": "GR055",
+          "name": "德国"
+        },
+        {
+          "entry_id": "GR056",
+          "label": "GR056",
+          "name": "意大利"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-south-america-extensions",
+      "category": "regional_portraits",
+      "title": "南美日常人物补充",
+      "image": "images/sheet-gr057-gr060.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR057 — 24-year-old Argentinian instrument repair apprentice with light olive skin and chestnut wavy hair, faded charcoal shirt and sand trousers, workbench with a guitar blurred in background, relaxed thoughtful gaze.\nTOP RIGHT GR058 — 26-year-old Colombian landscape-design assistant with medium golden-brown skin and dark curls tied high, cream utility shirt and muted blue trousers, public garden path on a hillside, distinctly natural barely-there smile.\nBOTTOM LEFT GR059 — 25-year-old Ecuadorian neighborhood café worker with warm brown skin and a black low braid, russet knit cardigan over simple blue cotton top, a few everyday tables in a daylight courtyard, focused soft gaze.\nBOTTOM RIGHT GR060 — 27-year-old Uruguayan printmaking student, beige complexion and dark blond bob, navy loose canvas coat over a light gray round neckline, calm outdoor studio steps and a low cloud sky, quietly positive expression.",
+      "items": [
+        {
+          "entry_id": "GR057",
+          "label": "GR057",
+          "name": "阿根廷"
+        },
+        {
+          "entry_id": "GR058",
+          "label": "GR058",
+          "name": "哥伦比亚"
+        },
+        {
+          "entry_id": "GR059",
+          "label": "GR059",
+          "name": "厄瓜多尔"
+        },
+        {
+          "entry_id": "GR060",
+          "label": "GR060",
+          "name": "乌拉圭"
+        }
+      ]
+    },
+    {
+      "id": "regional-portraits-oceania-extensions",
+      "category": "regional_portraits",
+      "title": "澳大利亚与太平洋日常人物",
+      "image": "images/sheet-gr061-gr064.png",
+      "width": 1012,
+      "height": 1524,
+      "columns": 2,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        506,
+        1012
+      ],
+      "row_boundaries": [
+        0,
+        762,
+        1524
+      ],
+      "origin": "AI 生成的原创写实肖像",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: photorealistic-natural. Create an original fictional street and everyday portrait atlas contact sheet with exactly TWO equal columns and TWO equal rows. The 1024 by 1536 portrait-format image consists of four independent full bleed 512-by-768 portrait panels. Use thin, perfectly straight neutral dividers at exact x=512 and y=768. Standard upright level camera, soft real ambient light, candid editorial photography. Every model is one distinct contemporary young adult woman age 22–29, naturally dressed in complete opaque ordinary clothes. Keep natural human proportions, facial asymmetry and realistic skin texture. Relaxed closed lips, easy attentive eyes, a subtle real smile in a minority of panels. Vary individual face shapes, hair and skin shades without treating any appearance as typical or prescriptive for a country. Use each cultural identification only as a fictional character background, not to exaggerate appearance or add ceremonial dress. Keep hair, crown of head, arms or hands if visible and down to mid-thigh framed comfortably. Show eye-level environmental portraiture with relaxed 3/4 or front angles and no close selfie. Show only the single exact alphanumeric ID per quadrant, in its upper-left corner. No geographical text, brand names, logos, flags, fake signage or captions. Avoid spectacle, skin smoothing, exaggerated youth or glamour campaigns. One woman per panel, no others in focus. The positions and identities are:\nTOP LEFT GR061 — 25-year-old Australian park worker, lightly freckled fair skin and dark auburn ponytail, muted olive field shirt and brown work trousers, sunny boardwalk through coastal scrub, easy natural pose.\nTOP RIGHT GR062 — 26-year-old Papua New Guinean community-library worker, deep brown skin and short natural tight coils, pale green cotton blouse and dark trousers, shaded veranda with shelves and plants beyond, expressive gentle eyes.\nBOTTOM LEFT GR063 — 24-year-old ni-Vanuatu market gardener with rich dark brown skin and short natural textured hair, simple raspberry cotton button-down and pale trousers, covered produce stall with leafy greens blurred, relaxed calm confidence.\nBOTTOM RIGHT GR064 — 27-year-old Palauan marine education worker with medium warm brown skin and shoulder-length dark hair tied back, faded teal long sleeves and gray utility trousers, casual harbor walkway with unobtrusive sea and neighboring boats, a natural glance to the side.",
+      "items": [
+        {
+          "entry_id": "GR061",
+          "label": "GR061",
+          "name": "澳大利亚"
+        },
+        {
+          "entry_id": "GR062",
+          "label": "GR062",
+          "name": "巴布亚新几内亚"
+        },
+        {
+          "entry_id": "GR063",
+          "label": "GR063",
+          "name": "瓦努阿图"
+        },
+        {
+          "entry_id": "GR064",
+          "label": "GR064",
+          "name": "帕劳"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R212",
+      "title": "Standard Country or Area Codes for Statistical Use (M49)",
+      "publisher": "United Nations Statistics Division",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview",
+      "kind": "地理与社区资料",
+      "topics": "世界分区",
+      "summary": "用于核对主要地理分区和次区域名称。图鉴另按浏览习惯把美洲分为北美及加勒比和南美。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R213",
+      "title": "Sámi Museum and Nature Centre Siida",
+      "publisher": "Siida",
+      "url": "https://siida.fi/en/",
+      "kind": "地理与社区资料",
+      "topics": "萨普米、伊纳里",
+      "summary": "介绍萨米家园萨普米及伊纳里的萨米博物馆，可补充当代文化背景。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R214",
+      "title": "Iqaluit",
+      "publisher": "Government of Nunavut",
+      "url": "https://www.gov.nu.ca/en/communities/iqaluit",
+      "kind": "地理与社区资料",
+      "topics": "努纳武特、伊魁特",
+      "summary": "介绍伊魁特的区位、海岸社区环境以及当地知识。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R215",
+      "title": "Weaving knowledge: Torres Strait’s first land and sea conference",
+      "publisher": "Torres Strait Regional Authority",
+      "url": "https://www.tsra.gov.au/news/weaving-knowledge-torres-straits-first-land-and-sea-conference-connects-culture-and-science/",
+      "kind": "地理与社区资料",
+      "topics": "托雷斯海峡、星期四岛",
+      "summary": "介绍在星期四岛举行的海陆环境交流活动和托雷斯海峡岛民的社区参与。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R216",
+      "title": "The Agdal system sustaining landscapes and livelihoods in Arganeraie Biosphere Reserve",
+      "publisher": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/agdal-system-sustaining-landscapes-and-livelihoods-arganeraie-biosphere-reserve",
+      "kind": "地理与社区资料",
+      "topics": "摩洛哥高阿特拉斯、阿马齐格",
+      "summary": "提供阿马齐格社区与阿特拉斯山区的地理及文化背景。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R217",
+      "title": "Fort Jesus, Mombasa",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1295",
+      "kind": "地理与社区资料",
+      "topics": "蒙巴萨、斯瓦希里海岸",
+      "summary": "介绍蒙巴萨海岸、老城与当地历史背景。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R218",
+      "title": "City of Cuzco",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/273/",
+      "kind": "地理与社区资料",
+      "topics": "库斯科、秘鲁安第斯山区",
+      "summary": "提供库斯科所在的安第斯谷地与城市历史背景。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R219",
+      "title": "Historic Centre of Oaxaca and Archaeological Site of Monte Albán",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/415/",
+      "kind": "地理与社区资料",
+      "topics": "瓦哈卡谷地",
+      "summary": "提供瓦哈卡谷地的地理和萨波特克文化背景。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "R220",
+      "title": "Wellington’s Te Ara O Nga Tupuna Maori Heritage Trail",
+      "publisher": "Wellington City Council",
+      "url": "https://wellington.govt.nz/-/media/recreation/enjoy-the-outdoors/walks-and-walkways/files/heritage-trails/teara.pdf",
+      "kind": "地理与社区资料",
+      "topics": "新西兰、惠灵顿、毛利",
+      "summary": "提供惠灵顿港的毛利地名与当地文化背景。",
+      "rights": "背景阅读链接。图鉴图片由文字提示生成。",
+      "checked": "2026-11-29"
+    }
+  ]
+}

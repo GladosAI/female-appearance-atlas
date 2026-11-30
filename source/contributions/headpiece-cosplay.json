@@ -1,0 +1,372 @@
+{
+  "schema": "female-appearance-contribution/v1",
+  "entries": [
+    {
+      "stable_id": "OH001",
+      "category": "object_heads",
+      "dimension": "电视与显示器",
+      "name": "电视屏幕异头",
+      "en": "CRT television object head",
+      "description": "奶油色复古电视外壳配蓝色像素笑脸，浅蓝白甜系荷叶边裙和串珠配饰。",
+      "note": "比较复古电视与桌面显示器的外壳、屏幕表情和颈部连接方式。",
+      "aliases": [
+        "异头",
+        "物件头",
+        "object head",
+        "異形頭",
+        "电视头",
+        "屏幕头",
+        "复古电脑头",
+        "TV head",
+        "monitor head",
+        "CRTテレビの異形頭"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "OH003",
+      "category": "object_heads",
+      "dimension": "电视与显示器",
+      "name": "桌面显示器电脑助手",
+      "en": "Desktop monitor assistant",
+      "description": "米白色旧式显示器用几何符号表达情绪，搭配薄荷绿工作服和手持终端。",
+      "note": "比较复古电视与桌面显示器的外壳、屏幕表情和颈部连接方式。",
+      "aliases": [
+        "异头",
+        "物件头",
+        "object head",
+        "異形頭",
+        "显示器头",
+        "桌面电脑头",
+        "CRT",
+        "电脑助手",
+        "desktop computer head",
+        "デスクトップモニター型アシスタント"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG001",
+      "category": "cosplay_animegao",
+      "dimension": "甜系、女仆与哥特",
+      "name": "白金魔法少女动漫脸头套",
+      "en": "white-and-gold magical-girl anime mask cosplay",
+      "description": "奶金长发、白贝雷帽和圆眼动漫脸头套，搭配白金多层裙和星杖。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "魔法少女头套",
+        "白贝雷帽",
+        "白金の魔法少女アニメ顔着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG002",
+      "category": "cosplay_animegao",
+      "dimension": "甜系、女仆与哥特",
+      "name": "蓝白海洋女仆动漫脸头套",
+      "en": "blue-and-white ocean maid anime mask cosplay",
+      "description": "蓝色长发配贝壳边头箍，白围裙小巧，裙摆饰有波浪线。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "蓝发女仆头套",
+        "海洋女仆",
+        "青白の海モチーフメイド着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG003",
+      "category": "cosplay_animegao",
+      "dimension": "甜系、女仆与哥特",
+      "name": "蜜桃咖啡店动漫脸头套",
+      "en": "peach café attendant anime mask cosplay",
+      "description": "暖棕短波波头和下垂眼头套，蜜桃色围裙缀有糕点形胸针。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "咖啡店头套",
+        "甜品店女仆",
+        "ピーチ色カフェ店員のアニメ顔着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG004",
+      "category": "cosplay_animegao",
+      "dimension": "甜系、女仆与哥特",
+      "name": "黑红哥特人偶动漫脸头套",
+      "en": "black-and-red gothic doll anime mask cosplay",
+      "description": "长直黑发和收窄眼形突出人偶感，黑蕾丝领与酒红裙层呼应。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "哥特人偶头套",
+        "哥特洛丽塔",
+        "黒赤ゴシックドールのアニメ顔着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG005",
+      "category": "cosplay_animegao",
+      "dimension": "舞台、自然与祭典",
+      "name": "薄荷电子偶像动漫脸头套",
+      "en": "mint electronic idol anime mask cosplay",
+      "description": "薄荷色不对称短发与方形单侧耳罩围住动漫脸头套，银白夹克配炭灰灯笼裤。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "电子偶像头套",
+        "赛博偶像",
+        "ミント色電子アイドルのアニメ顔着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG006",
+      "category": "cosplay_animegao",
+      "dimension": "舞台、自然与祭典",
+      "name": "林间兔耳动漫脸头套",
+      "en": "woodland bunny anime mask cosplay",
+      "description": "栗色低辫和软布兔耳配椭圆动漫脸头套，苔绿披肩搭配奶油色长裙。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "兔耳人偶头套",
+        "森林系",
+        "森のウサギ耳アニメ顔着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG007",
+      "category": "cosplay_animegao",
+      "dimension": "舞台、自然与祭典",
+      "name": "双色小丑动漫脸头套",
+      "en": "two-tone jester anime mask cosplay",
+      "description": "紫色短发、杏形眼和双色铃铛帽构成头套，泡袖与菱格拼片突出舞台服轮廓。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "小丑头套",
+        "小丑人偶",
+        "二色の道化師アニメ顔着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    },
+    {
+      "stable_id": "KIG008",
+      "category": "cosplay_animegao",
+      "dimension": "舞台、自然与祭典",
+      "name": "灯祭浴衣动漫脸头套",
+      "en": "lantern festival yukata anime mask cosplay",
+      "description": "深棕盘发、橙色花簪和柔和笑眼配深青浴衣。绘画版持折扇，写实版持提灯。",
+      "note": "原创成年角色扮演图例，展示硬壳动漫脸头套、假发与整套服装的搭配。可对照面壳边缘、颈口遮挡和不同主题的全身轮廓。",
+      "aliases": [
+        "动漫头套",
+        "动漫脸头套",
+        "人偶头套",
+        "动漫面具",
+        "Animegao",
+        "Kigurumi",
+        "アニメ顔着ぐるみ",
+        "浴衣头套",
+        "夏日祭头套",
+        "灯祭りの浴衣アニメ顔着ぐるみ"
+      ],
+      "origin": "editorial",
+      "added_in": "81.0"
+    }
+  ],
+  "boards": [
+    {
+      "id": "object-head-crt-pastel",
+      "category": "object_heads",
+      "dimension": "全身图例",
+      "title": "复古电视屏幕异头",
+      "image": "images/sheet-oh001.png",
+      "width": 380,
+      "height": 507,
+      "columns": 1,
+      "rows": 1,
+      "column_boundaries": [
+        0,
+        380
+      ],
+      "row_boundaries": [
+        0,
+        507
+      ],
+      "origin": "AI生成的原创全身角色造型图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: illustration-story. Produce an original clothing and character-design atlas sheet. EXACTLY four columns by two rows (eight independent portrait cells), landscape 3:2 canvas. One original fully clothed adult woman or feminine adult character, age 25+, per cell. Full head prop including tips, hair and all accessories through both shoes visible with breathing room. No body, tool, sleeve or object crosses the straight dark grid rules at precisely 1/4, 1/2, 3/4 width and 1/2 height. All eight panels use an even muted warm-white studio background and floor, clear silhouettes, clean modern Japanese anime character design, elegant fine linework and soft restrained cel shading, authentic fabric texture, believable proportions. Simple mostly front-facing three-quarter catalog poses. Each cell contains one figure only. No title, extra cells, insets, labels, letters, numbers or licensed characters.\nEvery inanimate object occupies the entire head position above the neck, visibly replaces the head silhouette. No human face, head or hair is visible behind the objects. Design each as a complete wearable convention disguise with neck mounting concealed by a high collar when useful; body remains normal human anatomy.\nTop row cell 1: cream retro CRT TV with curved square dark glass, two short antennae and electric-blue pixel smile; powder-blue and ivory ruffled knee-length sweet Lolita-inspired dress, large powder-blue bow and tiny beads, white socks and black Mary Janes.\nTop row cell 2: walnut arched mantel clock completely replacing the head, ivory round dial and dark clock hands, aged brass bezel and tiny hour marks with no readable text; tawny academic waistcoat, cream blouse, dark olive pleated below-knee skirt and oxford shoes.\nTop row cell 3: hexagonal vintage brass lantern as the whole head, glowing amber frosted glass, small loop above and kind contained light; midnight navy cape over a high-neck dark blue ankle-length skirt outfit, copper trim and lace-up boots.\nTop row cell 4: white elongated cylindrical outdoor CCTV camera head with a projecting rain hood and prominent dark front glass optic; sage gray practical utility jumpsuit with full long sleeves, light gray utility belt, black boots, and no weapons.\nBottom row cell 1: burgundy red tabletop rotary telephone as whole head, unmistakable horizontal handset across the very top and round dial on front with holes, short coiled cord neatly arranged on side, ivory collared blouse and plum 1960s-inspired below-knee A-line skirt.\nBottom row cell 2: round clear aquarium globe that is the whole head, subtle blue waterline and two stylized tiny ornamental fish shapes with blue aquarium plants, no human face visible through it; silver-blue knee-length raincoat, opaque light gray leggings and rubber boots.\nBottom row cell 3: compact vertical black traffic signal housing replacing the head, three symmetric stacked red amber and green circular lights with hoods; charcoal rain shell and cargo trousers with narrow fluorescent yellow reflective accents and boots.\nBottom row cell 4: oversize pale blush double camellia bloom literally replacing head, layered petals with no facial markings and dark green sepals at neck; moss green long-sleeve belted tea dress and cream flats.",
+      "items": [
+        {
+          "entry_id": "OH001",
+          "label": "OH001",
+          "name": "电视屏幕异头"
+        }
+      ]
+    },
+    {
+      "id": "object-head-screen-ai-variants",
+      "category": "object_heads",
+      "dimension": "全身图例",
+      "title": "桌面显示器电脑助手 · 全身图例",
+      "image": "images/sheet-oh003.png",
+      "width": 508,
+      "height": 739,
+      "columns": 1,
+      "rows": 1,
+      "column_boundaries": [
+        0,
+        508
+      ],
+      "row_boundaries": [
+        0,
+        739
+      ],
+      "origin": "AI生成的原创全身角色造型图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Design a portrait-format 2x2 contact sheet of four new, clearly distinct ORIGINAL female object-head costumes. Four equal cells, straight divider centered, every panel independent. Contemporary Japanese anime illustration, crisp linework, controlled colored shadows and clean neutral warm gray studio backgrounds. All four adults are fully clothed and standing head to shoes, camera at a neutral height and generous margin within each frame. These are four wearable costumes, with screen appliances mounted where the head would otherwise be. No visible human face beneath shells. Top left: lead singer of an original Japanese electro-rock band, compact pill-shaped wide LED visor with a vivid mint mouth waveform and white eyes perfectly legible on the glass, wireless mic on stand held in one hand in front of torso, black and amethyst cropped leather-look jacket over an opaque black shirt, black tapered stage trousers, bright mint piping, chunky boots. Top right: friendly desktop computer assistant, an actual tall off-white early-1990s computer monitor with teal simple geometric dot eyes and slight smile, mint tunic with square pocket, graphite skirt to knee, opaque gray tights and simple shoes, small handheld terminal. Bottom left: industrial AI operator, original deep-blue and graphite stacked asymmetrical cubic head shell with one amber camera iris, head supported by a compact structural collar, broad utility shoulders, teal matte one-piece work suit, practical boots, small chest cable hardware, no white oval faceplate, no game motifs. Bottom right: museum guide robot with two independently mounted vertical LCD panels angled slightly inward, one showing blue round eyes and the other violet wayfinding arrows, rust-red knee-length structured vest over slate top and pants, dark ankle boots, small guide tablet. The visual emphasis is the distinct silhouettes and what each screen communicates. No typography, no background objects, no brand marks, no names, no copied characters.",
+      "items": [
+        {
+          "entry_id": "OH003",
+          "label": "OH003",
+          "name": "桌面显示器电脑助手"
+        }
+      ],
+      "qa_date": "2026-11-30",
+      "qa_notes": "The single retained OH003 cell was extracted at its existing atlas boundaries and checked for identical pixels."
+    },
+    {
+      "id": "animegao-full-costume-designs",
+      "category": "cosplay_animegao",
+      "dimension": "全身图例",
+      "title": "动漫脸头套Cosplay · 全身图例",
+      "image": "images/sheet-kig001-kig008.png",
+      "width": 1512,
+      "height": 1012,
+      "columns": 4,
+      "rows": 2,
+      "column_boundaries": [
+        0,
+        378,
+        756,
+        1134,
+        1512
+      ],
+      "row_boundaries": [
+        0,
+        505,
+        1012
+      ],
+      "origin": "AI生成的原创全身角色造型图",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-11-29",
+      "qa_status": "visually_reviewed",
+      "prompt": "Use case: precise-object-edit. Image 1 is the original eight-panel costume art to refine. Retain the four-column, two-row grid, off-white background, drawing style, eight full-body poses and all outfits (with one exception in the bottom-left). Draw a separable animegao hard full-head costume in every cell so that these read as adult cosplayers in wearable headpieces, not unmasked fantasy people. Subtle but legible physical clues: a visible pale molded-shell edge at the lower jaw and along side near wig, a small realistic dark shadow between shell chin and matching fabric neck liner, glassy printed eyes and painted mouth, wig fully over temple perimeter, adult body proportions. Keep face designs individually expressive. Fix the bottom-left mint cyber idol to an ORIGINAL asymmetrical short bob wig in subdued mint green with a dark cool-blue underlayer, silver over-ear headset with one square earcup and violet edge, roomy silver-white bomber jacket over a lavender graphic-free shirt, opaque charcoal balloon trousers with a single mint stripe, cobalt sneakers; NO twin ponytails, short skirt, necktie or franchise likeness. Keep the other seven props and costume color designs. Full head including accessories and all feet within each panel. All stylized adult cosplayers are 25+. No logos, text or labels.",
+      "items": [
+        {
+          "entry_id": "KIG001",
+          "label": "KIG001",
+          "name": "白金魔法少女动漫脸头套"
+        },
+        {
+          "entry_id": "KIG002",
+          "label": "KIG002",
+          "name": "蓝白海洋女仆动漫脸头套"
+        },
+        {
+          "entry_id": "KIG003",
+          "label": "KIG003",
+          "name": "蜜桃咖啡店动漫脸头套"
+        },
+        {
+          "entry_id": "KIG004",
+          "label": "KIG004",
+          "name": "黑红哥特人偶动漫脸头套"
+        },
+        {
+          "entry_id": "KIG005",
+          "label": "KIG005",
+          "name": "薄荷电子偶像动漫脸头套"
+        },
+        {
+          "entry_id": "KIG006",
+          "label": "KIG006",
+          "name": "林间兔耳动漫脸头套"
+        },
+        {
+          "entry_id": "KIG007",
+          "label": "KIG007",
+          "name": "双色小丑动漫脸头套"
+        },
+        {
+          "entry_id": "KIG008",
+          "label": "KIG008",
+          "name": "灯祭浴衣动漫脸头套"
+        }
+      ]
+    }
+  ],
+  "references": []
+}
