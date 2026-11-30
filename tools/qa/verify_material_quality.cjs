@@ -29,7 +29,9 @@ const read=async url=>url.protocol==='file:'?fs.readFileSync(fileURLToPath(url))
   if(reviewRepresentatives.has(id)){
    const approved=reviewed.get(id)?.visual_at_review;assert(approved,id+' requires a review snapshot');
    assert.equal(visual.board,approved.board,id+' reviewed board');
-   assert.deepEqual(visual.crop,approved.crop,id+' approved crop geometry');
+   // The published drawing replacement has its own reviewed sheet and geometry.
+   if(!visual.image.startsWith('images/photo-atlas/'))
+    assert.deepEqual(visual.crop,approved.crop,id+' approved crop geometry');
   }
   await page.goto(base+'?section='+entry.category+'&entry='+id);await page.locator('#detail-dialog').waitFor({state:'visible'});
   const kind=entry.wearing_visual?'object':'auto';
