@@ -296,6 +296,24 @@
           "url": "https://github.com/GladosAI/female-appearance-atlas/releases/download/v81.0/female-appearance-atlas-offline-copy.zip"
         }
       ]
+    },
+    "v81.1": {
+      "content_version": "81.1",
+      "inventory_sha256": "fe97985df91adfd8271bd32547656903ae01d9c3dbd9a040dfe9e1593dc6d774",
+      "assets": [
+        {
+          "file": "female-appearance-atlas-images.zip",
+          "bytes": 1617808311,
+          "sha256": "ae8d7be14957eaefbece8cbc48c9ca9d9a47b84ac54f052cac08f3e7eee4f9dd",
+          "url": "https://github.com/GladosAI/female-appearance-atlas/releases/download/v81.1/female-appearance-atlas-images.zip"
+        },
+        {
+          "file": "female-appearance-atlas-offline-copy.zip",
+          "bytes": 1337308197,
+          "sha256": "021432b57110668956a6780c6ea200df69556d2cfa611821893c0a41d1a567dd",
+          "url": "https://github.com/GladosAI/female-appearance-atlas/releases/download/v81.1/female-appearance-atlas-offline-copy.zip"
+        }
+      ]
     }
   }
 }

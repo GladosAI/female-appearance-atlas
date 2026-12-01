@@ -1,18 +1,18 @@
 {
   "schema": "female-appearance-data-manifest/v1",
-  "catalog_version": "81.0",
+  "catalog_version": "81.1",
   "files": {
     "data/catalog.json": {
-      "bytes": 19805725,
-      "sha256": "9b1a20f462cb135548b3150b487f42b956bfdfb659a14ccdcfb16aad47ffca40"
+      "bytes": 19807507,
+      "sha256": "cce880882dc61dbde5f9929c870417e56b7324ad77606af321c27367656a4f94"
     },
     "data/navigation.json": {
       "bytes": 74825,
       "sha256": "b02f8dd11c0da9ea1a3b6f3cd9639efd6ad8ed09f02c4b1bbee5b240123fb2fe"
     },
     "data/agent-index.jsonl": {
-      "bytes": 4672482,
-      "sha256": "64a718f5d67affc7c2270f97f8542aa4f2763c4522f61b45c9680bdf2cdbe8b2"
+      "bytes": 4672610,
+      "sha256": "0315e5aa3c6b9e2cbda258a11c8b22940c2ff90b7f798b7be72af29a451ca6f6"
     }
   }
 }

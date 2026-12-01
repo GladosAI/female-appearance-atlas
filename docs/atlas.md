@@ -4344,7 +4344,7 @@
 
 ![鞋袜与手套 袜与手套](../images/sheet-fw021-fw032.png)
 
-![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black.png)
+![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black-40d-50d.png)
 
 ![袜类与袜裤 袜长与趾部轮廓](../images/sheet-so017-so032.png)
 

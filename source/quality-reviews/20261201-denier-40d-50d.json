@@ -1,0 +1,504 @@
+{
+  "schema": "female-appearance-quality-review/v1",
+  "batch": "2026-12-01-denier-40d-50d",
+  "catalog_version": "81.1",
+  "date": "2026-12-01",
+  "reviewer": "Codex AI-assisted visual review",
+  "scope": {
+    "entries": 4,
+    "visuals": 8,
+    "categories": [
+      "hosiery"
+    ]
+  },
+  "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles.",
+  "issues": [
+    {
+      "id": "Q-HOSIERY-DENIER-40D-50D",
+      "type": "image-content",
+      "status": "fixed",
+      "entries": [
+        "SO009",
+        "SO010"
+      ]
+    }
+  ],
+  "changed_entries": [
+    "SO009",
+    "SO010"
+  ],
+  "export_representatives": [
+    "SO009",
+    "SO010"
+  ],
+  "anchors": [
+    "SO008",
+    "SO009",
+    "SO010",
+    "SO011"
+  ],
+  "luminance_samples": {
+    "drawing": [
+      93.3,
+      88.3,
+      83.9,
+      78.2
+    ],
+    "photoreal": [
+      67,
+      62.6,
+      58.3,
+      53.9
+    ]
+  },
+  "generation_prompts": {
+    "photo": {
+      "entries": [
+        "SO009",
+        "SO010"
+      ],
+      "prompt": "Use case: precise-object-edit\nAsset type: matched adjacent 40D and 50D black over-the-knee stocking atlas tiles, in real photographic studio reference, existing leg anatomy and natural knit and skin texture.\nImage 1 is the only edit target. It is a wide 2:1 diptych with 40D left and 50D right. Image 2 contains the unchanged reference anchors, 30D on the left and 60D on the right. Compare both grades visually before editing. Modify only the two black stockings in each target tile. In the left target tile make the 40D stockings clearly darker and less see-through than the 30D anchor, but visibly lighter than the 50D tile. The right target tile 50D lies halfway between corrected 40D and the darker 60D anchor. The ordered visual progression is 30D, 40D, 50D, 60D from lighter and slightly more see-through to darker and denser. Use neutral smoke-black fabric without the original warm brown cast, typical mid-calf grey levels around 63 for 40D and 58 for 50D on a 0–255 display scale. Maintain subtle calf, knee, ankle, and foot shading and a believable knit; neither 40D nor 50D is true solid black. Keep the pose, dimensions and shape of the legs including the inner gap, cuff location, complete toes, black shorts hem, exposed skin, floor, shadows, studio backdrop, and the exact 40D and 50D labels unchanged. Keep exactly two square tiles side by side, no padding, equal dimensions, thin center seam, 2:1 canvas. Reproduce the existing composition and crop as closely as possible. Do not introduce any characters or objects."
+    },
+    "drawing": {
+      "entries": [
+        "SO009",
+        "SO010"
+      ],
+      "prompt": "Use case: precise-object-edit\nAsset type: matched adjacent 40D and 50D black over-the-knee stocking atlas tiles, in matching softly shaded clean fashion illustration with fine existing linework, not photography.\nImage 1 is the only edit target. It is a wide 2:1 diptych with 40D left and 50D right. Image 2 contains the unchanged reference anchors, 30D on the left and 60D on the right. Compare both grades visually before editing. Modify only the two black stockings in each target tile. In the left target tile make the 40D stockings clearly darker and less see-through than the 30D anchor, but visibly lighter than the 50D tile. The right target tile 50D lies halfway between corrected 40D and the darker 60D anchor. The ordered visual progression is 30D, 40D, 50D, 60D from lighter and slightly more see-through to darker and denser. Use neutral smoke-black fabric without the original warm brown cast, typical mid-calf grey levels around 88 for 40D and 83 for 50D on a 0–255 display scale. Maintain subtle calf, knee, ankle, and foot shading and a believable knit; neither 40D nor 50D is true solid black. Keep the pose, dimensions and shape of the legs including the inner gap, cuff location, complete toes, black shorts hem, exposed skin, floor, shadows, studio backdrop, and the exact 40D and 50D labels unchanged. Keep exactly two square tiles side by side, no padding, equal dimensions, thin center seam, 2:1 canvas. Reproduce the existing composition and crop as closely as possible. Do not introduce any characters or objects."
+    }
+  },
+  "records": [
+    {
+      "entry_id": "SO001",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 0,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO001",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO002",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 1,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO002",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO003",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 2,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO003",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO004",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 3,
+        "row": 0,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO004",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 0,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO005",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 0,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO005",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO006",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 1,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO006",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO007",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 2,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO007",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO008",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 3,
+        "row": 1,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO008",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 622,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO009",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 0,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO009",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO010",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "replaced-and-reviewed",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 1,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO010",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO011",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 2,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO011",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO012",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 3,
+        "row": 2,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO012",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 1244,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO013",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 0,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO013",
+        "aspect": 1,
+        "crop": {
+          "x": 0,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO014",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 1,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO014",
+        "aspect": 1,
+        "crop": {
+          "x": 622,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO015",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 2,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO015",
+        "aspect": 1,
+        "crop": {
+          "x": 1244,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    },
+    {
+      "entry_id": "SO016",
+      "category": "hosiery",
+      "field": "visual",
+      "result": "unchanged-pixels",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "image_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "visual_at_review": {
+        "board": "sheet-so001-so016",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+        "column": 3,
+        "row": 3,
+        "columns": 4,
+        "rows": 4,
+        "label": "SO016",
+        "aspect": 1,
+        "crop": {
+          "x": 1866,
+          "y": 1866,
+          "width": 622,
+          "height": 622,
+          "sheet_width": 2488,
+          "sheet_height": 2488
+        }
+      },
+      "method": "Compared 30D–60D in illustrated and photoreal styles, sampled the same six calf regions, and verified complete pairs, cuffs, feet, model framing, and unchanged tiles."
+    }
+  ]
+}

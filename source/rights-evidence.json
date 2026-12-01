@@ -11447,6 +11447,37 @@
           "source_sha256": "e883cfd0baaf269687dd9f47c39e914c9a97a59164a3e7b4af227299d7942641"
         }
       ]
+    },
+    {
+      "id": "E-HOSIERY-DENIER-40D-50D-20261201",
+      "kind": "generated-output-receipt",
+      "checked": "2026-12-01",
+      "title": "Black 40D and 50D denier tone progression correction",
+      "source": "Built-in ImageGen edits using only prior project-owned illustration and photograph crops, followed by controlled fabric tone matching and visual verification.",
+      "assets": [
+        {
+          "path": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+          "local_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+          "source_sha256": "c06a83426e5c403668ac6f139e18fc6f892a90da2a4050454c57027fa213f70d"
+        }
+      ],
+      "web_photoreal_source": {
+        "sha256": "5ddb8ae66e567f018e3054c86f8ec9aac814cdb0fc32291a5c560e338e264dbd",
+        "generated_output_sha256": "36dd12f029759d71ae6fa0135b4dd5d5f379000e16fe834969c0d6024e251ec7",
+        "target_sha256": "813ed16403393620979ffdf6ec76c42c62d5106e60e6e14420c5c0d6d4cf1115",
+        "anchors_sha256": "a5aaff5afb6f262ef27dc76946f4e1c2306691ff8b5b057fc37f5ff35e23334d",
+        "license": "CC-BY-NC-4.0"
+      }
+    },
+    {
+      "id": "E-NC-GRANT-51a41e141447d62d",
+      "kind": "owner-asset-license-grant",
+      "checked": "2026-12-01",
+      "asset": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
+      "local_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
+      "license": "CC-BY-NC-4.0",
+      "authorization": "E-OWNER-NONCOMMERCIAL-20261103",
+      "permission_basis": "Project-owned atlas revision authorized for publication by the owner on 2026-12-01 under the existing noncommercial material policy."
     }
   ]
 }

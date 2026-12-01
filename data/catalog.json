@@ -2,8 +2,8 @@
   "meta": {
     "title": "女性之美",
     "subtitle": "女性角色外观图鉴",
-    "date": "2026-11-30",
-    "version": "81.0",
+    "date": "2026-12-01",
+    "version": "81.1",
     "entry_count": 7539,
     "category_count": 219,
     "clothing_count": 3445,
@@ -103,8 +103,8 @@
     "scope": "覆盖常见外貌、服饰、职业与幻想创作部件；视角、成年年龄表现与配色为独立创作参考分类；青少年服装按校园、日常和活动另列。",
     "provenance": "词条独立编排；动漫图为 AI 生成的创作示意，六张实物照片另有原始馆藏记录。相关阅读是延伸入口，不代表每项均为文献引用。",
     "layout_version": "32.0",
-    "last_content_version": "81.0",
-    "new_count": 154,
+    "last_content_version": "81.1",
+    "new_count": 0,
     "style_family_count": 30,
     "shoulder_count": 73,
     "hair_count": 531,
@@ -189946,7 +189946,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 0,
         "row": 0,
         "columns": 4,
@@ -190031,7 +190031,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 1,
         "row": 0,
         "columns": 4,
@@ -190116,7 +190116,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 2,
         "row": 0,
         "columns": 4,
@@ -190201,7 +190201,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 3,
         "row": 0,
         "columns": 4,
@@ -190286,7 +190286,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 0,
         "row": 1,
         "columns": 4,
@@ -190371,7 +190371,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 1,
         "row": 1,
         "columns": 4,
@@ -190456,7 +190456,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 2,
         "row": 1,
         "columns": 4,
@@ -190541,7 +190541,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 3,
         "row": 1,
         "columns": 4,
@@ -190626,7 +190626,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 0,
         "row": 2,
         "columns": 4,
@@ -190711,7 +190711,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 1,
         "row": 2,
         "columns": 4,
@@ -190796,7 +190796,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 2,
         "row": 2,
         "columns": 4,
@@ -190881,7 +190881,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 3,
         "row": 2,
         "columns": 4,
@@ -190966,7 +190966,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 0,
         "row": 3,
         "columns": 4,
@@ -191051,7 +191051,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 1,
         "row": 3,
         "columns": 4,
@@ -191136,7 +191136,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 2,
         "row": 3,
         "columns": 4,
@@ -191221,7 +191221,7 @@
       "anthro_reference": false,
       "visual": {
         "board": "sheet-so001-so016",
-        "image": "images/sheet-so001-so016-over-knee-black.png",
+        "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
         "column": 3,
         "row": 3,
         "columns": 4,
@@ -466613,16 +466613,16 @@
       "category": "hosiery",
       "dimension": "丝袜D数与透感参考",
       "title": "过膝丝袜D数与透感 · 黑色",
-      "image": "images/sheet-so001-so016-over-knee-black.png",
+      "image": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
       "columns": 4,
       "rows": 4,
       "width": 2488,
       "height": 2488,
       "origin": "AI-generated concept illustration",
       "qa_status": "visually_reviewed",
-      "qa_date": "2026-11-30",
-      "qa_notes": "Each tile has one complete matching black over-the-knee pair. Labels, cuff alignment, and uncropped feet were verified.",
-      "prompt": "SO001–SO004\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 6D, 8D, 10D, 12D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO005–SO008\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 15D, 20D, 25D, 30D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO009–SO012\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 40D, 50D, 60D, 80D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO013–SO016\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 100D, 120D, 150D, 200D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.",
+      "qa_date": "2026-12-01",
+      "qa_notes": "SO009 and SO010: compared 30D, 40D, 50D and 60D at equal scale using six calf samples. Both legs and feet are complete. The other fourteen cells are pixel-identical to the prior sheet.",
+      "prompt": "SO001–SO004\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 6D, 8D, 10D, 12D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO005–SO008\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 15D, 20D, 25D, 30D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO009–SO012\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 40D, 50D, 60D, 80D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO013–SO016\nUse case: precise-object-edit. Image 1 is the four-cell atlas sheet to edit. Output a square clean softly shaded fashion illustration with the same fine contours as the reference with the exact existing four equal square cells, one thin straight divider at x=50% and y=50%. In EVERY cell turn this into a single pair of matching solid-color over-the-knee stockings by recoloring the stocking on the right-hand leg in the image to match the left-hand black stocking already worn on the other leg. Copy the original black knit tint and its sheerness, cuff, toe shading and exposure to the changed stocking, matching each cell individually. Preserve natural shading from actual leg form. After the edit exactly two black stockings, one worn on each leg, are present in every cell. The two stockings must visibly match in hue, sheerness and cuff height within each cell. Keep very sheer low grades smoky black rather than blue or brown, and preserve full opaque charcoal-black at the high grades. Preserve the 100D, 120D, 150D, 200D labels in exact row-major order, subject anatomy, adult 25+ proportions, straight front stance, light backdrop, dark opaque shorts hem barely visible at the top, cuff location clearly above the knees, and complete toes with floor margin. The feet are flat and face forward. No other edits, objects, hands, partial feet, second color, mismatched pair, extra labels, watermark, or changes to the original grid.\n\nSO009 / SO010 · 2026-12-01\nUse case: precise-object-edit\nAsset type: matched adjacent 40D and 50D black over-the-knee stocking atlas tiles, in matching softly shaded clean fashion illustration with fine existing linework, not photography.\nImage 1 is the only edit target. It is a wide 2:1 diptych with 40D left and 50D right. Image 2 contains the unchanged reference anchors, 30D on the left and 60D on the right. Compare both grades visually before editing. Modify only the two black stockings in each target tile. In the left target tile make the 40D stockings clearly darker and less see-through than the 30D anchor, but visibly lighter than the 50D tile. The right target tile 50D lies halfway between corrected 40D and the darker 60D anchor. The ordered visual progression is 30D, 40D, 50D, 60D from lighter and slightly more see-through to darker and denser. Use neutral smoke-black fabric without the original warm brown cast, typical mid-calf grey levels around 88 for 40D and 83 for 50D on a 0–255 display scale. Maintain subtle calf, knee, ankle, and foot shading and a believable knit; neither 40D nor 50D is true solid black. Keep the pose, dimensions and shape of the legs including the inner gap, cuff location, complete toes, black shorts hem, exposed skin, floor, shadows, studio backdrop, and the exact 40D and 50D labels unchanged. Keep exactly two square tiles side by side, no padding, equal dimensions, thin center seam, 2:1 canvas. Reproduce the existing composition and crop as closely as possible. Do not introduce any characters or objects.",
       "items": [
         {
           "entry_id": "SO001",
@@ -510612,7 +510612,7 @@
     "images/sheet-sm017-sm032-v2.png": "images/export-data/44c702230637-917c2fed5e5e.js",
     "images/sheet-sm033-sm048.png": "images/export-data/e57a0b0b45f5-5a5c57e102da.js",
     "images/sheet-sm049-sm064.png": "images/export-data/5dfb6ddd76fd-8904dc975af7.js",
-    "images/sheet-so001-so016-over-knee-black.png": "images/export-data/a0051b5065d4-067bcc26bfb1.js",
+    "images/sheet-so001-so016-over-knee-black-40d-50d.png": "images/export-data/51a41e141447-06da0294dfac.js",
     "images/sheet-so017-so032.png": "images/export-data/02496a4a2866-0597d943d900.js",
     "images/sheet-so033-so048.png": "images/export-data/799544a92f8f-f463e85ee150.js",
     "images/sheet-so049-so064-black-v5.png": "images/export-data/076d6f7dbc7f-3ea604c4b8c5.js",
