@@ -49,7 +49,7 @@ D是纱线线密度，透感还受织法、颜色和拉伸影响；图例是设�
 
 ## 丝袜D数与透感参考 · 32 项
 
-![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black.png)
+![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black-40d-50d.png)
 
 ![过膝丝袜D数与透感 · 肉色](../images/sheet-so161-so176-over-knee-nude.png)
 

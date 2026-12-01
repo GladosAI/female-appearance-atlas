@@ -837,7 +837,7 @@ AI 图为原创创作示意；历史、地域和专业防护样式用于角色�
 
 ![鞋袜与手套 袜与手套](../images/sheet-fw021-fw032.png)
 
-![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black.png)
+![过膝丝袜D数与透感 · 黑色](../images/sheet-so001-so016-over-knee-black-40d-50d.png)
 
 ![过膝丝袜D数与透感 · 肉色](../images/sheet-so161-so176-over-knee-nude.png)
 

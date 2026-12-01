@@ -1,0 +1,129 @@
+{
+  "schema": "female-appearance-retired-rights/v1",
+  "retired_on": "2026-12-01",
+  "content_version": "81.0",
+  "reason": "The black 40D and 50D artwork was corrected to the adjacent tone progression.",
+  "replacements": [
+    {
+      "board_id": "sheet-so001-so016",
+      "previous_image": "images/sheet-so001-so016-over-knee-black.png",
+      "current_image": "images/sheet-so001-so016-over-knee-black-40d-50d.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "images/sheet-so001-so016-over-knee-black.png",
+      "kind": "ai-generated-reference",
+      "sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "status": "cleared",
+      "license": "CC-BY-NC-4.0",
+      "generation_job": "sheet-so001-so016",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-11-30",
+      "reviewed_at": "2026-11-30",
+      "notes": "Checked sixteen single-color stocking reference panels, then cropped and packed within the atlas grid.",
+      "evidence_ids": [
+        "E-DENIER-SEPARATE-20261130",
+        "E-OWNER-NONCOMMERCIAL-20261103",
+        "E-NC-GRANT-a0051b5065d4a3fc"
+      ],
+      "provenance": {
+        "observed_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+        "status": "generated-crop",
+        "board_id": "sheet-so001-so016",
+        "prompt_sources": [
+          "source/extra-illustrations.json#/257/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Four existing project-owned ImageGen drawings were used for edits. The prepared atlas sheet is assembled from the four checked outputs.",
+        "generated_draft_inputs": [
+          {
+            "label": "Project-owned prior drawing of SO001–SO004",
+            "sha256": "b25acccda88dae0832ad0802cd191ba3f65b7bef6ebd96e7a049f516ae09c194"
+          },
+          {
+            "label": "Edited matching black drawing of SO001–SO004",
+            "sha256": "dc0011452a5d09c7c8515a55bc5682282cde15a7809344e5effd3fdec0d51873"
+          },
+          {
+            "label": "Project-owned prior drawing of SO005–SO008",
+            "sha256": "2714b0c04bc10fd26a22e2b3a5109ff40ab9a394d59f2603395d45c615a9ea3a"
+          },
+          {
+            "label": "Edited matching black drawing of SO005–SO008",
+            "sha256": "d568ed31c3a14492632e3f230933e1e43e633cc5ffadc1a9ea018bf43c534630"
+          },
+          {
+            "label": "Project-owned prior drawing of SO009–SO012",
+            "sha256": "d86b61aaf9c5e21eb49ae97da72f65eaf4e562c2eee329399ce31bef651441b1"
+          },
+          {
+            "label": "Edited matching black drawing of SO009–SO012",
+            "sha256": "af6f652b8e0fd439f92bf4f0456b6060fae1df0e926d1cbb2803af6bea14425e"
+          },
+          {
+            "label": "Project-owned prior drawing of SO013–SO016",
+            "sha256": "75c4d481afe5a3a10ae817493c15971d9db7755b754ac248af4a8031c6c14542"
+          },
+          {
+            "label": "Edited matching black drawing of SO013–SO016",
+            "sha256": "e1c6691748b7734d8de64bc5489cbf3fa293e76482d912df7e61962cc60474dc"
+          }
+        ]
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "images/sheet-so001-so016-over-knee-black.png",
+      "sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "generated_file_match": false,
+      "tool": "built-in image_gen",
+      "model": null,
+      "declared_generation_date": "2026-11-30",
+      "observed_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "status": "generated-crop",
+      "board_id": "sheet-so001-so016",
+      "prompt_sources": [
+        "source/extra-illustrations.json#/257/prompt"
+      ],
+      "declared_inputs": [],
+      "input_scope": "Four existing project-owned ImageGen drawings were used for edits. The prepared atlas sheet is assembled from the four checked outputs.",
+      "generated_draft_inputs": [
+        {
+          "label": "Project-owned prior drawing of SO001–SO004",
+          "sha256": "b25acccda88dae0832ad0802cd191ba3f65b7bef6ebd96e7a049f516ae09c194"
+        },
+        {
+          "label": "Edited matching black drawing of SO001–SO004",
+          "sha256": "dc0011452a5d09c7c8515a55bc5682282cde15a7809344e5effd3fdec0d51873"
+        },
+        {
+          "label": "Project-owned prior drawing of SO005–SO008",
+          "sha256": "2714b0c04bc10fd26a22e2b3a5109ff40ab9a394d59f2603395d45c615a9ea3a"
+        },
+        {
+          "label": "Edited matching black drawing of SO005–SO008",
+          "sha256": "d568ed31c3a14492632e3f230933e1e43e633cc5ffadc1a9ea018bf43c534630"
+        },
+        {
+          "label": "Project-owned prior drawing of SO009–SO012",
+          "sha256": "d86b61aaf9c5e21eb49ae97da72f65eaf4e562c2eee329399ce31bef651441b1"
+        },
+        {
+          "label": "Edited matching black drawing of SO009–SO012",
+          "sha256": "af6f652b8e0fd439f92bf4f0456b6060fae1df0e926d1cbb2803af6bea14425e"
+        },
+        {
+          "label": "Project-owned prior drawing of SO013–SO016",
+          "sha256": "75c4d481afe5a3a10ae817493c15971d9db7755b754ac248af4a8031c6c14542"
+        },
+        {
+          "label": "Edited matching black drawing of SO013–SO016",
+          "sha256": "e1c6691748b7734d8de64bc5489cbf3fa293e76482d912df7e61962cc60474dc"
+        }
+      ]
+    }
+  ]
+}

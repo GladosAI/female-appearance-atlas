@@ -18395,63 +18395,43 @@
       "generation_tool": "built-in image_gen"
     },
     {
-      "path": "images/sheet-so001-so016-over-knee-black.png",
+      "path": "images/sheet-so001-so016-over-knee-black-40d-50d.png",
       "kind": "ai-generated-reference",
-      "sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+      "sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
       "status": "cleared",
       "license": "CC-BY-NC-4.0",
       "generation_job": "sheet-so001-so016",
       "generation_tool": "built-in image_gen",
       "model": null,
-      "generated_at": "2026-11-30",
-      "reviewed_at": "2026-11-30",
-      "notes": "Checked sixteen single-color stocking reference panels, then cropped and packed within the atlas grid.",
+      "generated_at": "2026-12-01",
+      "reviewed_at": "2026-12-01",
+      "notes": "SO009 and SO010: compared 30D, 40D, 50D and 60D at equal scale using six calf samples. Both legs and feet are complete. The other fourteen cells are pixel-identical to the prior sheet.",
       "evidence_ids": [
-        "E-DENIER-SEPARATE-20261130",
+        "E-HOSIERY-DENIER-40D-50D-20261201",
         "E-OWNER-NONCOMMERCIAL-20261103",
-        "E-NC-GRANT-a0051b5065d4a3fc"
+        "E-NC-GRANT-51a41e141447d62d"
       ],
       "provenance": {
-        "observed_sha256": "067bcc26bfb10bc8f9b18ab300b0d317991ed85a3318e73ee2a4c0c7e39ae464",
+        "observed_sha256": "06da0294dfacfe7b4a36b81d0a750bb85c2262e582e61f1d1b5b20cbc1034221",
         "status": "generated-crop",
         "board_id": "sheet-so001-so016",
         "prompt_sources": [
           "source/extra-illustrations.json#/257/prompt"
         ],
         "declared_inputs": [],
-        "input_scope": "Four existing project-owned ImageGen drawings were used for edits. The prepared atlas sheet is assembled from the four checked outputs.",
+        "input_scope": "Two pairs of tiles cropped from the prior project-owned drawing were the only visual inputs. The edited 40D and 50D cells were repacked; 40D fabric tones were calibrated against the two adjacent anchor cells.",
         "generated_draft_inputs": [
           {
-            "label": "Project-owned prior drawing of SO001–SO004",
-            "sha256": "b25acccda88dae0832ad0802cd191ba3f65b7bef6ebd96e7a049f516ae09c194"
+            "label": "Original 40D and 50D drawing edit target",
+            "sha256": "15f6a5667354fcf92d8c10cc2b6db2bb5ce7bd1594b38df2acc71af0a5b1e137"
           },
           {
-            "label": "Edited matching black drawing of SO001–SO004",
-            "sha256": "dc0011452a5d09c7c8515a55bc5682282cde15a7809344e5effd3fdec0d51873"
+            "label": "Original 30D and 60D drawing anchors",
+            "sha256": "687c4862b9e5a3b76ffcfc0f36b458b15f3b5bb7cd2033d2f8b07d3bb40384da"
           },
           {
-            "label": "Project-owned prior drawing of SO005–SO008",
-            "sha256": "2714b0c04bc10fd26a22e2b3a5109ff40ab9a394d59f2603395d45c615a9ea3a"
-          },
-          {
-            "label": "Edited matching black drawing of SO005–SO008",
-            "sha256": "d568ed31c3a14492632e3f230933e1e43e633cc5ffadc1a9ea018bf43c534630"
-          },
-          {
-            "label": "Project-owned prior drawing of SO009–SO012",
-            "sha256": "d86b61aaf9c5e21eb49ae97da72f65eaf4e562c2eee329399ce31bef651441b1"
-          },
-          {
-            "label": "Edited matching black drawing of SO009–SO012",
-            "sha256": "af6f652b8e0fd439f92bf4f0456b6060fae1df0e926d1cbb2803af6bea14425e"
-          },
-          {
-            "label": "Project-owned prior drawing of SO013–SO016",
-            "sha256": "75c4d481afe5a3a10ae817493c15971d9db7755b754ac248af4a8031c6c14542"
-          },
-          {
-            "label": "Edited matching black drawing of SO013–SO016",
-            "sha256": "e1c6691748b7734d8de64bc5489cbf3fa293e76482d912df7e61962cc60474dc"
+            "label": "ImageGen output for the revised illustrated 40D and 50D tiles",
+            "sha256": "c06a83426e5c403668ac6f139e18fc6f892a90da2a4050454c57027fa213f70d"
           }
         ]
       }
