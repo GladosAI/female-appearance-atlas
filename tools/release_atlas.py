@@ -9,7 +9,7 @@ import subprocess
 import sys
 import zipfile
 from build_provenance import application_info
-from web_delivery import write_runtime, write_hashed
+from web_delivery import VISUAL_FIELDS, write_runtime, write_hashed
 from localization_delivery import prepare_web_locales
 from style_release import load_style_release, apply_style_release
 
@@ -113,9 +113,14 @@ def build_web(output, image_mode='original', style_archive=None, checksums=None)
         apply_style_release(full_data, style)
     data = runtime_data(full_data)
     nav = json_payload(html, 'atlas-navigation')
-    images = sorted(({board['image'] for board in data['boards']} |
-                    {ref['image'] for ref in data['references'] if ref.get('image')})
-                    - (style['installed'] if style else set()))
+    image_paths = {board['image'] for board in data['boards']}
+    image_paths.update(ref['image'] for ref in data['references'] if ref.get('image'))
+    if style:
+        # Some original photographs become alternates after an illustrated sheet replaces them.
+        image_paths.update(visual['image'] for variants in style['alternates'].values()
+                           for slot, visual in variants.items() if slot in VISUAL_FIELDS)
+        image_paths.difference_update(style['installed'])
+    images = sorted(image_paths)
     mapping = {}
     if image_mode == 'webp':
         job = ROOT / '.work/web-image-job.json'

@@ -15,6 +15,18 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
  await page.goto(base+'/index.html?section=hair_with_accessories');await page.locator('#entry-grid .entry').first().waitFor();
  if(await page.locator('#image-display-select').count()){
   const chooser=page.locator('dialog:has([data-image-style])');
+  const examples=chooser.locator('.image-style-example .thumb');
+  assert.equal(await examples.count(),2,'Show one example for each style');
+  await examples.evaluateAll(tiles=>Promise.all(tiles.map(async tile=>{
+   const url=getComputedStyle(tile).backgroundImage.match(/^url\("(.+)"\)$/)?.[1];
+   if(!url)throw Error('Style example has no image URL');
+   const image=new Image();
+   image.src=url;
+   await image.decode();
+  })));
+  const alternateImages=await page.evaluate(()=>[...new Set(Object.values(window.ATLAS_LOCAL_PHOTOREAL.entries)
+   .flatMap(variants=>Object.values(variants).map(visual=>visual.image)))]);
+  for(const image of alternateImages)assert(fs.existsSync(path.join(web,image)),image);
   await chooser.locator('[data-image-style="drawing"]').click();
   assert.equal(await page.locator('#image-display-select').inputValue(),'drawing');
  }
