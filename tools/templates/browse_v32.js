@@ -72,12 +72,14 @@ function score(e,q=query){const n=normalize(q),translated=globalThis.ATLAS_LOCAL
 function getResults({scope=category,dimension=$('dimension-filter').value,style=styleFilter,q=query}={}){
  const ts=tokensFor(q);return D.entries.filter(e=>matchesCategory(e,scope)&&(dimension==='all'||!dimension||e.dimension===dimension)&&(!style||clothingCategories.has(e.category)&&e.styles.includes(style))&&ts.every(t=>matchesToken(e,t)));
 }
+const directoryEntryOrder=new Map(D.categories.flatMap(c=>(c.directory_order||[]).map((id,i)=>[id,i])));
 function sortResults(arr){return arr.sort((a,b)=>{
  if(sortOrder==='relevance'&&query){const diff=score(b)-score(a);if(diff)return diff}
  if(sortOrder==='name')return entryName(a).localeCompare(entryName(b),AtlasI18n.localeTag());if(sortOrder==='id')return a.id.localeCompare(b.id,undefined,{numeric:true});
  if(mode==='illustrated')return (boardOrder.get(a.visual?.board)??9999)-(boardOrder.get(b.visual?.board)??9999)||a.visual.row*a.visual.columns+a.visual.column-(b.visual.row*b.visual.columns+b.visual.column);
  return categoryOrder.get(a.category)-categoryOrder.get(b.category)
   ||Number(Boolean(b.denier))-Number(Boolean(a.denier))
+  ||(directoryEntryOrder.get(a.id)??Number.MAX_SAFE_INTEGER)-(directoryEntryOrder.get(b.id)??Number.MAX_SAFE_INTEGER)
   ||a.id.localeCompare(b.id,undefined,{numeric:true});
 })}
 function categoryButton(id,label,count){return `<button data-category="${id}"><span>${esc(localizedText(label))}</span><small>${count}</small></button>`}

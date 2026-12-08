@@ -23,6 +23,8 @@
 
 详情页按当前图例的图页或已复核的本地版本读取生成记录。合成图页沿用生成时的整页提示词，局部修图按涉及的编号显示。在线版在展开「生成提示词」时读取对应的提示词文件。
 
+女性头部肖像册的详情显示当前头像的原始生成设定。英文使用图页提示词中对应的一段，中文和日文使用该段译文。新增图页可在共用要求之后按格子顺序另起行写 `HPA 编号:` 和各自的文字，例如 `HPA025:`。用 `python tools/portrait_prompt_cells.py source/contributions/female-head-appearance.json` 提取各段，登记到词条和语言包。构建时会核对英文原文和图页编号。
+
 ## 公共核心
 
 场景重绘可沿用 `tools/prepare_scenes_v71.py register --edition 73`：计划的 `replace_existing` 更新原贡献文件，`board_ids` 保留图页身份，`image_paths` 指向新的版本文件，`prompt_header` 指定本批画风与年龄语境，`review_checks` 列出登记前必须实际完成的复核项，`entry_aliases` 补充指定词条检索入口。重绘不得改写永久编号或最初 `added_in`。当前资源的权利记录只列现用图片；被替换的来源与哈希保存在 `source/rights-history/`，旧授权证据和既有Release保留。
@@ -30,12 +32,14 @@
 - `id`：永久、不复用、不随排序/分类而变化。初始 6,963 个已发布编号全部登记；旧记录即使退休仍留在登记表。
 - `category`：主归属类别，一个词条只有一个主类别；主题和风格可以跨类别集合。
 - `dimension`：类别内细分，不是完整的冲突判断规则。
+- 类别可用 `directory_order` 列出希望优先展示的永久词条编号。网页词条卡片的「目录顺序」按此排列，其他词条按编号排列。
 - `leg_shapes` 属于“身体与动作 → 体型、比例与年龄”。类别内按膝踝对位、腿长与分段比例、大腿与小腿轮廓、膝部与脚踝轮廓、足尖朝向细分。足尖朝向只描述站立时脚掌指向，与 O 型腿、X 型腿等膝踝对位分开；重心、步态等动作变化仍归“姿态”，鞋袜造型单独归档。既有全身体型参考（如 `BO019` 长腿比例）继续保留原分类与编号。
 - 脚部结构沿用“身体与动作 → 手足、甲面与皮肤细节 → 足部形态与绘画”（`feet`）。常见脚型分别按“脚趾长度排列”“前掌宽度”和“足弓高度”查找；与 `leg_shapes` 中的“足尖朝向”（脚掌朝哪边）分开。`FT017`–`FT020` 及 `FT012` 保留编号和旧名检索；“足弓高度”用同一站立侧视角对照扁平足和低足弓。旧图 `FT011` 仍归“整体轮廓与局部结构”。
 - `name` / `en` / `aliases`：中文主名、英文和检索别名。别名不是另一个词条。
 - `description` / `design_tip`：编辑描述与设计要点；不自动灌入用户导出提示词。
 - `related_reading`：references 中存在的来源 ID。相关阅读不自动等于图片来源或图片授权。
 - `visual`：主图；可选 `wearing_visual` / `fullbody_visual`。每个 visual 指向有效 board，并具有完整裁剪依据。
+- `casting_views`：虚拟影视演员选角的补充画面，`front`、`three-quarter`、`performance` 分别对应正面、四分之三侧面和表演近景。贡献图页的四个格子按 `main`、`front`、`three-quarter`、`performance` 标记 `casting_view`，共用一个演员词条编号。列表读取 `visual`，详情可分别查看和下载四个裁剪。
 - `camera_reference` / `cinematic_reference`：通用视角或镜头语言参考，供拍摄专题与提示词类别消费；不把它们误归为人物配饰。
 - `sequence_reference`：主图是同一词条的三格分镜；`sequence_labels` 为三个阶段标题，`sequence_order` 固定为 `left-to-right`。浏览卡片、详情与外观卡展示阶段顺序，提示词仍只导出词条名称。一个网格单元保存完整三格，不能把三格分配给三个词条。
 - `visual_language_reference`：漫画单格或影视设计画面的参考，详情使用“画面设计要点”，AI提示词按实际类别列名。`single_panel_reference` 表示每项是一幅独立画面，不与三格顺序字段混用；`comic_panel_reference` 和 `film_design_reference` 分别供对应专题汇集。画中画只属于该单幅内部设计，不新增外部词条或切割成另一项。

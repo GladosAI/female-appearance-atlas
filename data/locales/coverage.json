@@ -3,80 +3,80 @@
   "locales": {
     "en": {
       "locale": "en",
-      "entries": 7539,
+      "entries": 7635,
       "fields": {
         "name": {
-          "translated": 7539,
+          "translated": 7635,
           "missing": 0,
           "stale": 0,
           "untracked": 0,
-          "draft": 7369,
+          "draft": 7465,
           "reviewed": 170
         },
         "description": {
-          "translated": 7539,
+          "translated": 7635,
           "missing": 0,
           "stale": 0,
           "untracked": 0,
-          "draft": 7369,
+          "draft": 7465,
           "reviewed": 170
         },
         "design_tip": {
-          "translated": 7539,
+          "translated": 7635,
           "missing": 0,
           "stale": 0,
           "untracked": 0,
-          "draft": 7369,
+          "draft": 7465,
           "reviewed": 170
         }
       },
       "messages": {
-        "total": 9753,
-        "translated": 9753,
+        "total": 9847,
+        "translated": 9847,
         "missing": 0
       },
       "message_review": {
         "reviewed": 742,
-        "draft": 9011
+        "draft": 9105
       }
     },
     "ja": {
       "locale": "ja",
-      "entries": 7539,
+      "entries": 7635,
       "fields": {
         "name": {
-          "translated": 7539,
+          "translated": 7635,
           "missing": 0,
           "stale": 0,
           "untracked": 0,
-          "draft": 153,
+          "draft": 249,
           "reviewed": 7386
         },
         "description": {
-          "translated": 7539,
+          "translated": 7635,
           "missing": 0,
           "stale": 0,
           "untracked": 0,
-          "draft": 7364,
+          "draft": 7460,
           "reviewed": 175
         },
         "design_tip": {
-          "translated": 7539,
+          "translated": 7635,
           "missing": 0,
           "stale": 0,
           "untracked": 0,
-          "draft": 7364,
+          "draft": 7460,
           "reviewed": 175
         }
       },
       "messages": {
-        "total": 9753,
-        "translated": 9753,
+        "total": 9847,
+        "translated": 9847,
         "missing": 0
       },
       "message_review": {
         "reviewed": 742,
-        "draft": 9011
+        "draft": 9105
       }
     }
   }

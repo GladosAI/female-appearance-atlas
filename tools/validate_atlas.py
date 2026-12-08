@@ -8,6 +8,7 @@ import re
 import struct
 import sys
 from urllib.parse import urlsplit
+from portrait_prompt_cells import CASTING_CATEGORY, CASTING_VIEWS
 
 ROOT = Path(__file__).resolve().parents[1]
 VISUALS = ('visual', 'wearing_visual', 'fullbody_visual')
@@ -105,8 +106,20 @@ def validate(data, navigation, root=ROOT, assets=True, registry=None):
         check(all(rid in refs for rid in entry.get('related_reading', [])), eid + ': unknown reading reference')
         check(all(style in styles for style in entry.get('styles',[])),eid+': unknown style')
         check(bool(entry.get('visual')), eid + ': missing primary visual')
-        for field in VISUALS:
-            visual = entry.get(field)
+        visuals = [entry.get(field) for field in VISUALS]
+        if entry.get('category') == CASTING_CATEGORY:
+            views = entry.get('casting_views', {})
+            check(set(views) == set(CASTING_VIEWS[1:]), eid + ': missing casting views')
+            primary = entry.get('visual') or {}
+            for view in CASTING_VIEWS[1:]:
+                image = views.get(view) or {}
+                position = CASTING_VIEWS.index(view)
+                check(image.get('board') == primary.get('board')
+                      and (image.get('row'), image.get('column')) == divmod(position, 2),
+                      eid + ': incorrect casting view ' + view)
+            check((primary.get('row'), primary.get('column')) == (0, 0), eid + ': incorrect casting main view')
+            visuals.extend(views.values())
+        for visual in visuals:
             if not visual:
                 continue
             board = boards.get(visual.get('board'))

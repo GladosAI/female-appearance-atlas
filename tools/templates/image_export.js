@@ -41,6 +41,7 @@ if(photorealEntries){
 function photorealVisual(e,kind='auto'){
  const original=entryVisual(e,kind);
  if(!original)return null;
+ if(e.casting_views?.[kind])return original;
  const slot=original===e.fullbody_visual?'fullbody_visual':original===e.wearing_visual?'wearing_visual':'visual';
  const variant=photorealEntries?.[e.id]?.[slot];
  if(variant?.board===original.board)return variant;
@@ -215,7 +216,8 @@ function imagePromptDisclosure(){
 }
 async function refreshImagePrompt(disclosure){
  if(!disclosure?.open)return;
- const figure=disclosure.closest('.detail-image-item');
+ const figure=disclosure.closest('.detail-image-item')||disclosure.closest('.detail-image')?.querySelector('.detail-image-item');
+ if(!figure)return;
  const entry=E.get(figure.dataset.visualEntry);
  const kind=figure.dataset.visualKind;
  const version=figure.querySelector('[data-image-export]').dataset.exportVersion;
@@ -229,7 +231,9 @@ async function refreshImagePrompt(disclosure){
  try{
   const records=await imagePromptRecords(entry,visual);
   if(!disclosure.isConnected||imagePromptRequests.get(disclosure)!==request)return;
-  content.innerHTML=records.length?records.map(([kind,text])=>
+  const scope=entry.category==='female_head_appearance'&&records.some(([kind])=>kind==='sheet')
+   ? `<p class="image-generation-scope">${esc(uiFormat('原始提示词用于整张图页。当前头像对应第 {row} 行第 {column} 列。',{row:visual.row+1,column:visual.column+1}))}</p>`:'';
+  content.innerHTML=records.length?scope+records.map(([kind,text])=>
    `<div class="image-generation-kind">${labels[kind]}</div><pre>${esc(text)}</pre>`).join(''):esc(labels.empty);
   disclosure.dataset.promptVersion=version;
  }catch{
@@ -239,7 +243,7 @@ async function refreshImagePrompt(disclosure){
 document.addEventListener('toggle',event=>{
  if(event.target.matches?.('details[data-image-generation]'))refreshImagePrompt(event.target);
 },true);
-function detailImageFigure(e,kind,label=''){
+function detailImageFigure(e,kind,label='',includePrompt=true){
  const original=entryVisual(e,kind),variant=photorealVisual(e,kind);
  const hasAlternate=Boolean(variant&&variant!==original);
  const labels=detailVersionLabels[AtlasI18n.locale]||detailVersionLabels.zh;
@@ -248,9 +252,9 @@ function detailImageFigure(e,kind,label=''){
  const animated=original?.presentation==='animation';
  const originalLabel=labels[animated?3:1];
  const toggle=hasAlternate?`<div class="detail-image-version" role="group" aria-label="${labels[0]}" data-i18n-skip><button type="button" aria-pressed="${!photo}" data-image-version="original">${originalLabel}</button><button type="button" aria-pressed="${photo}" data-image-version="photoreal">${labels[2]}</button></div>`:'';
- const image=thumb(e,kind,photo?variant:original,photo?labels[2]:animated?originalLabel:'');
+ const image=thumb(e,kind,photo?variant:original,photo?labels[2]:animated?originalLabel:label);
  const art=hasAlternate?`<div class="detail-image-tile">${image}</div>`:image;
- return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${label}</figcaption>`:''}${toggle}${art}${detailImageActions(e,kind,version)}${imagePromptDisclosure()}</figure>`;
+ return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${esc(label)}</figcaption>`:''}${toggle}${art}${detailImageActions(e,kind,version)}${includePrompt?imagePromptDisclosure():''}</figure>`;
 }
 function switchDetailImageVersion(button){
  if(button.getAttribute('aria-pressed')==='true')return;
@@ -285,7 +289,7 @@ async function exportDetailImage(button){
   }else{
    const blob=await entryImagePNG(e,kind,version),url=URL.createObjectURL(blob),a=document.createElement('a');
    const clothing=isClothingWearingReference(e);
-   const suffix={fullbody:'全身',object:e.fullbody_visual?'近景':e.wearing_visual?(clothing?'结构':'物件'):'',wearing:clothing?'上身':'佩戴'}[kind]||'';
+   const suffix=(e.casting_views?castingImageLabels:{fullbody:'全身',object:e.fullbody_visual?'近景':e.wearing_visual?(clothing?'结构':'物件'):'',wearing:clothing?'上身':'佩戴'})[kind]||'';
    a.href=url;a.download=(e.id+'-'+e.name+(suffix?'-'+suffix:'')+(version==='photoreal'?'-真人写实':'')).replace(/[<>:"/\\|?*\u0000-\u001f]/g,'_')+'.png';
    (button.closest('dialog')||document.body).append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
    showImageExportStatus(status,'下载已开始',true);

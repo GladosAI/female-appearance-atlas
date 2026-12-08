@@ -11,6 +11,7 @@ from theme_palettes import apply_theme_palettes
 from brand_assets import apply_brand_assets
 from image_exports import prepare_image_exports
 from project_data import contribution_data, assign_ids, write_json, export_collaboration_data
+from portrait_prompt_cells import CASTING_CATEGORY
 from catalog_content import CATALOG,CATEGORIES
 import expansion_content
 import clothing_expansion
@@ -299,7 +300,8 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
         e['cosplay_reference']=e['category'].startswith('cosplay_') or e['category'] in ['special_costumes','masks']
         if e['cosplay_reference']:e['keywords']=list(dict.fromkeys(e['keywords']+['Cosplay','cos','coser','角色扮演']))
     for e in entries:
-        e['facial_reference']=e['category'] in lips_expansion_v35.NEW_CATEGORIES or e['category'] in eye_makeup_expansion.NEW_CATEGORIES or e['category'] in facial_expansion.NEW_FACE_CATEGORIES or e['category'] in ['face','anime_face_types','features','expression','face_views','eyes','anthro_heads'] or e['id'] in ['SK009','SK010','SK013'] or (e['category']=='body_art' and (int(e['id'][2:])<=16 or 25<=int(e['id'][2:])<=28)) or (e['category']=='cosplay_looks' and int(e['id'][2:])<=28)
+        e['facial_reference']=e['category'] in lips_expansion_v35.NEW_CATEGORIES or e['category'] in eye_makeup_expansion.NEW_CATEGORIES or e['category'] in facial_expansion.NEW_FACE_CATEGORIES or e['category'] in ['face','female_head_appearance','anime_face_types','features','expression','face_views','eyes','anthro_heads'] or e['id'] in ['SK009','SK010','SK013'] or (e['category']=='body_art' and (int(e['id'][2:])<=16 or 25<=int(e['id'][2:])<=28)) or (e['category']=='cosplay_looks' and int(e['id'][2:])<=28)
+        e['facial_reference'] |= e['category'] == CASTING_CATEGORY
     for e in entries:e['hosiery_reference']=e['category']=='hosiery' or e['id'] in hosiery_expansion.LEGACY_HOSIERY_IDS
     for e in entries:
         e['anthro_reference']=e['category'] in anthro_expansion.ANTHRO_CATEGORIES or e['id'] in anthro_expansion.LEGACY_ANTHRO_IDS or bool(e.get('hybrid_reference')) or bool(e.get('quadruped_reference'))
@@ -311,11 +313,16 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
         for i,item in enumerate(b['items']):
             e=by_id[item['entry_id']];assert item['name']==e['name'],item
             field='wearing_visual' if b.get('role')=='wearing_reference' else 'fullbody_visual' if b.get('role')=='fullbody_reference' else 'visual'
-            e[field]={'board':b['id'],'image':b['image'],'column':i%b['columns'],'row':i//b['columns'],'columns':b['columns'],'rows':b['rows'],'label':item['label'],'aspect':(b['width']/b['columns'])/(b['height']/b['rows'])}
+            visual={'board':b['id'],'image':b['image'],'column':i%b['columns'],'row':i//b['columns'],'columns':b['columns'],'rows':b['rows'],'label':item['label'],'aspect':(b['width']/b['columns'])/(b['height']/b['rows'])}
             if b.get('column_boundaries') and b.get('row_boundaries'):
                 col=i%b['columns'];row=i//b['columns'];xs=b['column_boundaries'];ys=b['row_boundaries']
                 rect={'x':xs[col],'y':ys[row],'width':xs[col+1]-xs[col],'height':ys[row+1]-ys[row],'sheet_width':b['width'],'sheet_height':b['height']}
-                e[field]['crop']=rect;e[field]['aspect']=rect['width']/rect['height']
+                visual['crop']=rect;visual['aspect']=rect['width']/rect['height']
+            view = item.get('casting_view') if b.get('category') == CASTING_CATEGORY else None
+            if view and view != 'main':
+                e.setdefault('casting_views', {})[view] = visual
+            else:
+                e[field] = visual
     dimension_path=ROOT/'source/body-dimension-figures.json'
     dimension_bounds={r['id']:r for r in json.loads(dimension_path.read_text(encoding='utf-8'))} if dimension_path.exists() else {}
     for e in entries:

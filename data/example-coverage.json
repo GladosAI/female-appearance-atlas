@@ -4,7 +4,7 @@
   "unique_entries": 332,
   "min_entries": 5,
   "max_entries": 8,
-  "category_count": 219,
+  "category_count": 221,
   "covered_categories": 125,
   "section_count": 57,
   "covered_sections": 46,
@@ -37,7 +37,7 @@
     {
       "id": "face_design",
       "name": "脸部与表情",
-      "category_count": 20,
+      "category_count": 22,
       "covered_categories": 12,
       "sections": [
         {
@@ -1154,6 +1154,8 @@
     "scene_community": [],
     "scene_culture_visit": [],
     "anime_face_types": [],
+    "screen_casting": [],
+    "female_head_appearance": [],
     "leg_shapes": [],
     "regional_portraits": [],
     "mecha_girls": [],
@@ -1250,6 +1252,8 @@
     "scene_community",
     "scene_culture_visit",
     "anime_face_types",
+    "screen_casting",
+    "female_head_appearance",
     "leg_shapes",
     "regional_portraits",
     "mecha_girls",

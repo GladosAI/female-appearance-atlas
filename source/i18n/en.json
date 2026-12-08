@@ -9773,7 +9773,101 @@
     "局部结构、色彩与风格化": "Form, color & stylization",
     "女性人物绘画过程 · 局部结构、色彩与风格化": "Drawing women · Form, color & stylization",
     "同一人物四步练习": "Four-step figure study",
-    "女性人物绘画过程 · 同一人物四步练习": "Drawing women · Four-step figure study"
+    "女性人物绘画过程 · 同一人物四步练习": "Drawing women · Four-step figure study",
+    "女性头部肖像册": "Women's face portrait album",
+    "正面肖像": "Frontal portraits",
+    "女性头部肖像册 · HPA001–HPA006": "Women's face portrait album · HPA001–HPA006",
+    "女性头部肖像册 · HPA007–HPA012": "Women's face portrait album · HPA007–HPA012",
+    "女性头部肖像册 · HPA013–HPA018": "Women's face portrait album · HPA013–HPA018",
+    "女性头部肖像册 · HPA019–HPA024": "Women's face portrait album · HPA019–HPA024",
+    "虚拟肖像": "Fictional portrait",
+    "查看详情 ↗": "View profile ↗",
+    "原始提示词用于整张图页。当前头像对应第 {row} 行第 {column} 列。": "The original prompt covers the whole sheet. This portrait is in row {row}, column {column}.",
+    "虚拟肖像册。头像由 AI 生成，姓名、年龄及人物资料均为虚构设定。点击姓名或照片，可查看该头像的原始生成设定。": "Fictional portrait album. The images are AI-generated, and the names, ages, and profiles are fictional. Select a name or photo to see the original prompt for that portrait.",
+    "原始生成设定": "Original portrait prompt",
+    "中国地区女性肖像 · HPA025–HPA030": "Fictional Chinese women · HPA025–HPA030",
+    "中国地区女性肖像 · HPA031–HPA036": "Fictional Chinese women · HPA031–HPA036",
+    "虚拟影视演员选角": "Virtual screen casting",
+    "用于 AI 影视创作的虚构演员肖像。打开主照，可并排查看同一人的正面、四分之三侧面和表演近景，并单张下载作为角色参考。": "Fictional actors for AI film and video projects. Open a lead photo to compare frontal, three-quarter, and performance views of the same actor. Each shot can be downloaded as a character reference.",
+    "选角主照": "Casting headshot",
+    "正面参考": "Frontal reference",
+    "表演近景": "Performance close-up",
+    "都市轻喜剧": "Contemporary urban comedy",
+    "唐星予 · 影视选角照": "Xingyu Tang · Casting portraits",
+    "悬疑调查": "Investigative mystery",
+    "许疏影 · 影视选角照": "Shuying Xu · Casting portraits",
+    "现实家庭剧情": "Realist family drama",
+    "林景宜 · 影视选角照": "Jingyi Lin · Casting portraits",
+    "独立青春剧情": "Independent coming-of-age drama",
+    "江明微 · 影视选角照": "Mingwei Jiang · Casting portraits",
+    "职场剧情": "Workplace drama",
+    "乔岚宁 · 影视选角照": "Lanning Qiao · Casting portraits",
+    "年代剧情": "Period drama",
+    "温静仪 · 影视选角照": "Jingyi Wen · Casting portraits",
+    "写实动作剧情": "Grounded action drama",
+    "沈澄 · 影视选角照": "Cheng Shen · Casting portraits",
+    "黑色幽默": "Dark comedy",
+    "顾声声 · 影视选角照": "Shengsheng Gu · Casting portraits",
+    "独立爱情剧情": "Independent romance",
+    "苏阿芮 · 影视选角照": "Arui Su · Casting portraits",
+    "社会写实剧情": "Social-realist drama",
+    "蒋秋容 · 影视选角照": "Qiurong Jiang · Casting portraits",
+    "黑色悬疑电影": "Neo-noir mystery",
+    "夏妍书 · 影视选角照": "Yanshu Xia · Casting portraits",
+    "年代冒险剧情": "Historical adventure drama",
+    "罗景舟 · 影视选角照": "Jingzhou Luo · Casting portraits",
+    "法庭剧情": "Courtroom drama",
+    "吕知棠 · 影视选角照": "Zhitang Lü · Casting portraits",
+    "温情公路片": "Warm road movie",
+    "任晴野 · 影视选角照": "Qingye Ren · Casting portraits",
+    "都市奇幻剧情": "Urban fantasy drama",
+    "白见苒 · 影视选角照": "Jianran Bai · Casting portraits",
+    "灾后群像剧情": "Post-disaster community drama",
+    "周叙宁 · 影视选角照": "Xuning Zhou · Casting portraits",
+    "李榆真 · 影视选角照": "Yuzhen Li · Casting portraits",
+    "郑鹤蓝 · 影视选角照": "Helan Zheng · Casting portraits",
+    "程冬汀 · 影视选角照": "Dongting Cheng · Casting portraits",
+    "章遥夕 · 影视选角照": "Yaoxi Zhang · Casting portraits",
+    "舒越 · 影视选角照": "Yue Shu · Casting portraits",
+    "杜春岚 · 影视选角照": "Chunlan Du · Casting portraits",
+    "叶行枝 · 影视选角照": "Xingzhi Ye · Casting portraits",
+    "卢温澜 · 影视选角照": "Wenlan Lu · Casting portraits",
+    "孟清潭 · 影视选角照": "Qingtan Meng · Casting portraits",
+    "何知露 · 影视选角照": "Zhilu He · Casting portraits",
+    "闻乔月 · 影视选角照": "Qiaoyue Wen · Casting portraits",
+    "秦声仪 · 影视选角照": "Shengyi Qin · Casting portraits",
+    "顾云鹭 · 影视选角照": "Yunlu Gu · Casting portraits",
+    "尤清野 · 影视选角照": "Qingye You · Casting portraits",
+    "江初晴 · 影视选角照": "Chuqing Jiang · Casting portraits",
+    "殷见夏 · 影视选角照": "Jianxia Yin · Casting portraits",
+    "方初橙 · 影视选角照": "Chucheng Fang · Casting portraits",
+    "许明漪 · 影视选角照": "Mingyi Xu · Casting portraits",
+    "梁栖光 · 影视选角照": "Qiguang Liang · Casting portraits",
+    "季蓁然 · 影视选角照": "Zhenran Ji · Casting portraits",
+    "唐溪月 · 影视选角照": "Xiyue Tang · Casting portraits",
+    "姚晴禾 · 影视选角照": "Qinghe Yao · Casting portraits",
+    "程念露 · 影视选角照": "Nianlu Cheng · Casting portraits",
+    "叶澄歌 · 影视选角照": "Chengge Ye · Casting portraits",
+    "秦听雪 · 影视选角照": "Tingxue Qin · Casting portraits",
+    "苏照晚 · 影视选角照": "Zhaowan Su · Casting portraits",
+    "纪映川 · 影视选角照": "Yingchuan Ji · Casting portraits",
+    "夏鹿鸣 · 影视选角照": "Luming Xia · Casting portraits",
+    "林禾真 · 影视选角照": "Hezhen Lin · Casting portraits",
+    "沈晚宁 · 影视选角照": "Wanning Shen · Casting portraits",
+    "祝云舒 · 影视选角照": "Yunshu Zhu · Casting portraits",
+    "温知玥 · 影视选角照": "Zhiyue Wen · Casting portraits",
+    "陈闻乔 · 影视选角照": "Wenqiao Chen · Casting portraits",
+    "贺晴初 · 影视选角照": "Qingchu He · Casting portraits",
+    "许苒之 · 影视选角照": "Ranzhi Xu · Casting portraits",
+    "江曼宜 · 影视选角照": "Manyi Jiang · Casting portraits",
+    "林疏南 · 影视选角照": "Shunan Lin · Casting portraits",
+    "傅映溪 · 影视选角照": "Yingxi Fu · Casting portraits",
+    "罗知遥 · 影视选角照": "Zhiyao Luo · Casting portraits",
+    "陆星棠 · 影视选角照": "Xingtang Lu · Casting portraits",
+    "顾青予 · 影视选角照": "Qingyu Gu · Casting portraits",
+    "段清翎 · 影视选角照": "Qingling Duan · Casting portraits",
+    "程晚笙 · 影视选角照": "Wansheng Cheng · Casting portraits",
+    "钟云岫 · 影视选角照": "Yunxiu Zhong · Casting portraits"
   },
   "entries": {
     "HC001": {
@@ -47470,6 +47564,486 @@
       "name": "Same figure 4 · Values and color",
       "description": "Finish the same figure with simple color masses in the green jacket, trousers and book. One light from the upper left ties the cast shadows together.",
       "design_tip": "Revisit FDP021–FDP022 and reduce the finish to three values to check the light. Shrink the image to check the silhouette, stance, book and face."
+    },
+    "HPA001": {
+      "name": "Sawa Mizuno",
+      "description": "East Asian Japanese woman, age 27, short charcoal side-swept textured pixie, oval face with partly hooded almond eyes and rose lip tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA002": {
+      "name": "Zhihe Shao",
+      "description": "East Asian Chinese woman, age 31, center-parted chestnut straight chin-length bob, tapered heart-shaped outline, sleek brows and terracotta tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA003": {
+      "name": "Nisali Jayasinghe",
+      "description": "South Asian Sri Lankan woman, age 32, deep warm brown skin, short natural very tight black curls above the ears, broad rounded chin, soft almond eyes and sheer cocoa gloss.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA004": {
+      "name": "Aigerim Oraz",
+      "description": "Central Asian Kazakh woman, age 29, ash-blond dyed side-parted short crop with darker roots, softly rectangular face, subtle freckles, taupe eyeshadow.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA005": {
+      "name": "Seo-yun Han",
+      "description": "East Asian Korean woman, age 24, glossy black blunt French bob with short straight bangs, rounded cheeks, horizontal brows, muted berry pink lipstick.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA006": {
+      "name": "Thu Mai Lê",
+      "description": "Southeast Asian Vietnamese woman, age 34, dark brown layered collar-length side-parted lob, softly square jaw, deep brown eyes, light peach blush.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA007": {
+      "name": "Yingning Qiao",
+      "description": "East Asian Chinese woman, age 28, long straight black hair with a precise center part and gentle movement near shoulders, long oval face, elongated almond eyes, rose nude lips.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA008": {
+      "name": "Minh An Trần",
+      "description": "Southeast Asian Vietnamese woman, age 29, warm caramel-dyed large loose waves with deep side part and darker roots, a sprinkling of freckles and rounded cheeks, peach tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA009": {
+      "name": "Leila Navidi",
+      "description": "West Asian Iranian woman, age 31, long dyed auburn curls framing the shoulders, wide cheekbones and tapered chin, soft brown shadow and muted plum lips.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA010": {
+      "name": "Mavluda Karimova",
+      "description": "Central Asian Uzbek woman, age 26, long ash-brown layered shag with airy curtain fringe, gently heart-shaped face, light hazel eyes, apricot blush.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA011": {
+      "name": "Anika Rao",
+      "description": "South Asian Indian woman, age 32, dramatic but soft dark brown long S-waves, deep off-center part, defined cheekbones, deep brown eyes, soft taupe shadow and pink-brown lipstick.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA012": {
+      "name": "Pitchaya Wattana",
+      "description": "Southeast Asian Thai woman, age 25, very long chestnut-brown straight hair and see-through wispy fringe, tapered oval face with full straight eyebrows and nearly bare makeup.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA013": {
+      "name": "Ines Dela Cruz",
+      "description": "Southeast Asian Filipina woman, age 28, sleek high black ponytail clearly curving down behind one shoulder, firm jaw, straight brows and beige rose lips.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA014": {
+      "name": "Misumi Tachibana",
+      "description": "East Asian Japanese woman, age 29, loosely tied low chestnut ponytail swept into view over one shoulder, a softly tapered oval face with brown eyes, faint rose lip color.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA015": {
+      "name": "Deniz Aksoy",
+      "description": "West Asian Turkish woman, age 37, a dark brown wavy half-up style leaving long waves down the sides, long narrow face, clearly defined cheekbones, gentle plum lip tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA016": {
+      "name": "Tania Rahman",
+      "description": "South Asian Bangladeshi woman, age 28, two visible dark mahogany braids over both shoulders, rounded cheeks, warm brown eyes, sheer warm blush.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA017": {
+      "name": "Aizada Sulaimanova",
+      "description": "Central Asian Kyrgyz woman, age 30, thick dyed copper side braid lying in front of just one shoulder, warm complexion with subtle nose freckles, high cheekbones and cinnamon lips.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA018": {
+      "name": "Maya Pranata",
+      "description": "Southeast Asian Indonesian woman, age 26, dark bubble ponytail with three rounded segments hanging over one shoulder, oval face, arched eyebrows, dark eyes and berry lip tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA019": {
+      "name": "Yanqiu Xu",
+      "description": "East Asian Chinese woman, age 35, polished black low knot, knot edge readable near the back of the neck, precise center part, broad cheekbones and natural dark brows, red-brown lips.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA020": {
+      "name": "Nour Haddad",
+      "description": "West Asian Lebanese woman, age 28, loose tinted auburn high bun with visible clearance above it, wispy temple strands, heart shaped freckled face, light hazel eyes and sheer balm.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA021": {
+      "name": "Mayumi Hasegawa",
+      "description": "East Asian Japanese woman, age 49, rolled gray-brown chignon swept back with silver strands, naturally mature oval face with fine natural expression lines, soft mauve lipstick.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA022": {
+      "name": "Kavya Menon",
+      "description": "South Asian Indian woman, age 31, high rounded puff of naturally curly dark hair held above the crown, with plenty of clearance above complete puff; rich warm brown complexion, almond eyes, softly squared jaw, sheer warm blush.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA023": {
+      "name": "Sara Ismail",
+      "description": "Southeast Asian Malaysian woman, age 32, short rounded natural very tight dark curls in a full airy circular halo, full hair outline visible with margins; warm medium brown complexion, broad cheekbones and warm copper shadow.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA024": {
+      "name": "Farida Rahimova",
+      "description": "Central Asian Tajik woman, age 30, clear dark chestnut braided crown wrapping across the top of her head, crown fits completely with margin, rounded face, curved brows and soft plum tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA025": {
+      "name": "Jianyue Lin",
+      "description": "Chinese woman from North China, age 26, dark straight jaw-length bob with a side part and one ear tucked clear, soft long oval face, elongated single-lidded dark eyes, low straight brows and peach-nude lip tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA026": {
+      "name": "Jixue Zhao",
+      "description": "Chinese woman from Northeast China, age 28, chestnut hair tied back in a loose low ponytail visible over one shoulder, broad cheekbones and a softly square jaw, open rounded dark eyes, muted berry-pink lips and minimal eye makeup.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA027": {
+      "name": "Tang Gu",
+      "description": "Chinese woman from East China, age 24, dark brown collarbone-length layered hair with a light wispy fringe, gently heart-shaped outline, rounded nose tip, a few light freckles, warm peach blush and muted pink lips.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA028": {
+      "name": "Yinghe Zhou",
+      "description": "Chinese woman from Central China, age 29, shoulder-length chestnut hair in shallow waves with an off-center part, rounded cheeks, slightly downturned almond eyes, a slightly broad nasal base, thin brown liner and terracotta lip color.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA029": {
+      "name": "Tinglan Ye",
+      "description": "Chinese woman from South China, age 30, sleek black chin-length bob with a diagonal side part, long narrow face, softly arched brows and slightly hooded dark eyes, peach-toned natural complexion and a muted coral lip wash.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA030": {
+      "name": "Qinglan Lu",
+      "description": "Chinese woman from Southwest China, age 25, fine loose dark twin braids over the shoulders, softly rounded square jaw, small round-tipped nose and brown eyes, with light rose lip tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA031": {
+      "name": "Yuning Qin",
+      "description": "Chinese woman from Northwest China, age 31, smooth center-parted black hair in a low ponytail brought over one shoulder, straight brows, prominent cheekbones and slightly elongated eyes, soft taupe eye shadow and cinnamon lip color.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA032": {
+      "name": "Yuqiao Shen",
+      "description": "Chinese woman from East China, age 27, short textured charcoal pixie with side-swept bangs and both ears partly visible, gently tapered face, narrow nose, minimal makeup and a translucent berry lip balm.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA033": {
+      "name": "Zhixia Peng",
+      "description": "Chinese woman from Southwest China, age 33, high loosely gathered curly puff of dark hair with room above the crown, low softly curved brows, rounded face, wider nose base, full lips, warm medium brown skin and delicate copper-brown eye shadow.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA034": {
+      "name": "Muyao Tang",
+      "description": "Chinese woman from South China, age 26, long dark wavy hair half-up with a visible side sweep and one loose temple strand, diamond-like outline, distinct cheekbones, open almond eyes and muted coral lip tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA035": {
+      "name": "Zhiqiu Song",
+      "description": "Chinese woman from North China, age 38, neat dark low bun with a smooth side part, slightly long softly rectangular face, fine natural lines at the outer corners of the dark eyes and muted mauve lips.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "HPA036": {
+      "name": "Songying Liang",
+      "description": "Chinese woman from Central China, age 46, shoulder-length dark brown hair with a few silver strands and softly flipped ends, softly oval face, fine sparse brows, deep-set brown eyes and warm brown lip tint.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA001": {
+      "name": "Xingyu Tang",
+      "description": "A fictional 27-year-old adult Chinese woman with a heart-oval face, expressive dark almond eyes, a subtle dimple on her left cheek when smiling, straight dark brows, and a chin-to-jaw-length dark brown textured bob tucked at one ear. Simple ivory knit crewneck. Screen presence: warm, witty and quick to react, suited to contemporary ensemble comedy.\n\nLower RIGHT, an intimate film close-up, crop around shoulders with all hair above forehead still inside the frame. An off-camera colleague has just improvised a funny line; she looks at them and lets an authentic laugh just begin, the dimple visible, controlled and believable. Readable natural cinema light.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA002": {
+      "name": "Shuying Xu",
+      "description": "A fictional 31-year-old adult Chinese woman with a long angular oval face, defined cheekbones, narrow dark eyes under straight brows, an aquiline bridge with a soft tip, and dark center-parted hair secured in a neat low bun. Simple ink-blue crewneck. Screen presence: restrained and alert, suited to slow-burn investigation and psychological mystery.\n\nLower RIGHT, an intimate film close-up, crop around shoulders with all hair above forehead still inside the frame. She has just noticed that someone is silently lying; slight shift of the gaze to an off-camera eyeline and a tiny tightening of the mouth, composed and alert. Readable natural cinema light.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA003": {
+      "name": "Jingyi Lin",
+      "description": "A fictional 35-year-old adult Chinese woman with a softly square jaw, broader cheekbones, rounded warm-brown eyes, an asymmetrical brow lift in expression, shoulder-length dark loose waves parted off-center and minimal makeup. Plain muted rust-red top. Screen presence: warm, grounded, quietly assertive, suited to social-realist and family dramas.\n\nLower RIGHT, an intimate film close-up, crop around shoulders with all hair above forehead still inside the frame. She listens to a loved one apologize and decides to hold her ground; her eyes soften, one eyebrow slightly rises and the jaw stays steady; looks just off-camera. Readable natural cinema light.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA004": {
+      "name": "Mingwei Jiang",
+      "description": "A fictional 26-year-old adult Chinese woman with a short softly rounded face, compact straight nose with three subtle freckles across its bridge, slightly upturned dark eyes, thick brows, and collarbone-length straight black hair including a few loose wisps beside the temples. Plain deep teal crewneck. Screen presence: poised with an undercurrent of curiosity, suited to coming-of-age stories about adults and intimate independent dramas.\n\nLower RIGHT, an intimate film close-up, crop around shoulders with all hair above forehead still inside the frame. She hears a name from her past and her concentration momentarily breaks; eyes turn off camera, brows rise very slightly, lips part a little, held in a natural close-up. Readable natural cinema light.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA005": {
+      "name": "Lanning Qiao",
+      "description": "A fictional 34-year-old adult Chinese woman with a softly square face, broad forehead, almond-shaped dark brown eyes, softly angled brows and a wide, clearly defined mouth. Glossy black hair brushed straight back into a tidy mid-height ponytail. A simple charcoal tailored jacket over a soft gray round-neck top. Screen presence: direct, steady and self-possessed, suited to workplace drama and tense negotiation scenes.\n\nLower RIGHT, a cinematic head-and-shoulders close-up with space above the hair. The other person has just interrupted her during a negotiation. She keeps her eyes on that person just off camera, straightens slightly and pauses before answering. Lower eyelids tighten a touch, jaw stays relaxed, no angry scowl.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA006": {
+      "name": "Jingyi Wen",
+      "description": "A fictional 43-year-old adult Chinese woman with an oval face, large deep-set dark eyes, rounded cheekbones, fine outer-eye lines and naturally full lips. Dark brown hair with a visible silver strand at one temple, neatly set in soft waves and gathered low at the back. Plain dark plum collared blouse, minimal matte makeup. Screen presence: poised and quietly expressive, suited to period melodrama and restrained farewell scenes.\n\nLower RIGHT, a cinematic head-and-shoulders close-up with space above the hair. In a period drama farewell moment, she hears that the other person is leaving and keeps her composure. She holds a still gaze just off camera, lips barely part on an intake of breath, with a slight glint in her eyes and no tears falling.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA007": {
+      "name": "Cheng Shen",
+      "description": "A fictional 25-year-old adult Chinese woman with warm medium-tan skin, a straight strong nose, noticeable cheekbones, brown eyes beneath thick level brows and a compact angular jaw. Short raven-black textured crop with a clearly visible nape and ears. Plain moss-green crewneck. Screen presence: alert, physical and quick to focus, suited to grounded action drama.\n\nLower RIGHT, a cinematic head-and-shoulders close-up with space above the hair. She hears an unexpected nearby sound in a quiet setting. She has just turned toward it, still poised and with a concentrated offscreen gaze. Eyes open naturally, lips lightly pressed, no exaggerated fright.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA008": {
+      "name": "Shengsheng Gu",
+      "description": "A fictional 29-year-old adult Chinese woman with a slender oval face, almond-shaped eyes with slightly hooded lids, a straight delicate nose, a small asymmetry at the corners of her mouth, and softly arched straight-edged brows. A blunt jaw-length blue-black bob and a neat short fringe. Plain pale blue crewneck, understated makeup. Screen presence: observant and dryly funny, suited to deadpan and dark comedy.\n\nLower RIGHT, a cinematic head-and-shoulders close-up with space above the hair. She has heard a confidently absurd remark and almost lets a smile slip. She looks toward the off-camera speaker, lifting one eyebrow slightly and raising one mouth corner while the rest of her face remains composed. Keep it subtle and human.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA009": {
+      "name": "Arui Su",
+      "description": "Fictional 28-year-old adult Chinese woman, an elongated heart-shaped face, wide brown eyes with soft tapered inner corners, gently sloped brows, a narrow straight nose, and a small beauty mark below the outer corner of her right eye. Shoulder-length dark copper-brown curls, with one side tucked behind an ear, and a simple dusty lilac blouse. Screen presence: quietly confident and emotionally open, suited to an intimate independent romance.\n\nLower RIGHT, cinematic head-and-shoulders reaction close-up, full crown visible. She sees someone she had stopped expecting. Her gaze settles just past the lens; her face opens a little, the lower lids soften and an unforced smile gradually appears. Keep the reaction intimate rather than broad.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA010": {
+      "name": "Qiurong Jiang",
+      "description": "Fictional 52-year-old adult Chinese woman, with a rounded-square face, an open forehead, dark brown deep-set eyes, low straight eyebrows, a wide lower nose, naturally fine lines around her eyes and a smile line deeper on one side. Her short softly layered black hair has silver at the temples. Plain petrol-blue chore jacket over an oatmeal crewneck. Screen presence: grounded, observant, and quietly resolute, suited to social-realist ensemble dramas.\n\nLower RIGHT, cinematic head-and-shoulders reaction close-up, full crown visible. Another person across the table finally acknowledges a problem she has raised for a long time. She keeps her gaze on them, loosens her chin and lets out a small relieved breath, with only the start of a half-smile.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA011": {
+      "name": "Yanshu Xia",
+      "description": "Fictional 30-year-old adult Chinese woman with a softly diamond-shaped face, defined wide cheekbones, a slight cleft in the chin, long dark eyes, one subtly higher eyebrow and a full upper lip. Shiny chestnut-black hair smoothed into a tight low side part with a low ponytail. Simple black mock-neck top. Screen presence: magnetic, self-possessed and a little inscrutable, suited to a contemporary neo-noir mystery.\n\nLower RIGHT, cinematic head-and-shoulders reaction close-up, full crown visible. She catches a contradiction in someone else's story. Her gaze slides sideways, then holds; one brow lifts a fraction as her lips settle into a neutral line. Natural eye motion with the face still composed.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA012": {
+      "name": "Jingzhou Luo",
+      "description": "Fictional 33-year-old adult Chinese woman with warm bronze skin, a broad oval face, strong cheekbones, a lightly aquiline nose, medium-full lips and slightly downturned dark eyes. Thick black hair in one loose side braid laid over the shoulder. Plain faded indigo mandarin-collar work shirt and no jewelry. Screen presence: resourceful and upbeat under pressure, suited to historical adventure drama.\n\nLower RIGHT, cinematic head-and-shoulders reaction close-up, full crown visible. She sees her travelling companion arrive just in time. Eyes track offscreen, brows lift in recognition and a small lopsided grin begins, with restrained relief and excitement.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA013": {
+      "name": "Zhitang Lü",
+      "description": "A fictional 37-year-old adult Chinese woman with a wide diamond-shaped face, a prominent straight nose, low gently arched brows, deep brown slightly hooded eyes, and softly defined thin lips. Dark straight hair in a tidy low side-parted chignon, a single subtle silver strand at one temple. Simple off-white collared blouse and matte graphite jacket. Screen presence: lucid and composed under scrutiny, suited to courtroom drama.\n\nLower RIGHT, cinematic head-and-shoulders acting close-up with the full hair crown visible. In court she hears a witness correct their own statement. She stops before speaking, looks steadily toward the off-camera witness, raises her chin a fraction and takes a quiet preparatory breath, outwardly composed.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA014": {
+      "name": "Qingye Ren",
+      "description": "A fictional 24-year-old adult Chinese woman with a softly rounded heart-shaped face, large clear dark brown eyes, a small rounded nose, scattered fine freckles on both cheeks and a slightly asymmetric broad smile. A loose natural dark-brown shag with soft curtain fringe just touching the shoulders. Plain ochre crew-neck over an ecru undershirt at the collar. Screen presence: warm, spontaneous, and curious, suited to an understated road movie about an adult finding her direction.\n\nLower RIGHT, cinematic head-and-shoulders acting close-up with the full hair crown visible. An off-camera travelling companion says something unexpectedly kind. She looks toward them, her eyebrows lift slightly and the smile breaks through naturally, with the warmth of a brief shared joke.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA015": {
+      "name": "Jianran Bai",
+      "description": "A fictional 32-year-old adult Chinese woman with a narrow oblong face, high clear cheekbones, a small upturned nose, slightly deep-set almond eyes, dark elegant brows and a defined cupid's bow. Deep espresso long straight hair with one thin muted silver braid near the temple, no accessories. Plain matte plum crewneck and very subtle plum-brown eyeliner. Screen presence: quietly curious and a little enigmatic, suited to restrained urban fantasy.\n\nLower RIGHT, cinematic head-and-shoulders acting close-up with the full hair crown visible. She notices an unexplained glint reflected just outside the frame. Eyes track it first and then her head turns a little, her lips part slightly as curiosity gives way to recognition; the turning gaze is clear and the reaction remains small.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA016": {
+      "name": "Xuning Zhou",
+      "description": "A fictional 48-year-old adult Chinese woman with warm medium-olive skin, a broad oval face, gently squared jaw, softly downturned dark brown eyes, natural outer-eye lines and a wider nose. Short naturally wavy dark brown hair, graying along both temples. Plain dark teal work shirt worn open at the neck over an oatmeal crewneck. Screen presence: dependable and solicitous, suited to a community ensemble drama about rebuilding after a disaster.\n\nLower RIGHT, cinematic head-and-shoulders acting close-up with the full hair crown visible. During community rebuilding she sees an exhausted neighbour finally sit down to rest. Her forehead relaxes, her head turns slightly toward the person and a brief empathetic half-smile appears, as if silently reassuring them.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA017": {
+      "name": "Yuzhen Li",
+      "description": "Fictional 26-year-old adult Chinese woman. A heart-shaped face with rounded cheeks, a short tapered chin, lively dark brown eyes and a tiny natural gap between the upper front teeth that only shows when she smiles. Chestnut-brown hair in a high loose updo with two soft curls at the temples. Muted coral cardigan over a plain ivory crewneck. Direct, witty and affectionate, suited to contemporary urban ensemble comedy.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up, with the same generous crown-to-frame margin. An off-camera friend has just admitted to an absurd mistake; she glances over, tries to press down her smile for half a beat and then lets a small genuine laugh show.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA018": {
+      "name": "Helan Zheng",
+      "description": "Fictional 44-year-old adult Chinese woman. A long rectangular face, prominent straight nose, medium olive skin, gently creased outer eyes and a composed wide mouth. Short softly graying chestnut-black French crop, with neat translucent round dark-rimmed glasses. Slate-blue tailored jacket over a plain ecru shell. Grounded, clear-spoken, and empathetic under scrutiny, suited to courtroom drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. She hears a witness hesitate before finishing a difficult sentence. She continues to listen, lets her eyebrows soften and gives a very small encouraging nod, still focused on the person off camera.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA019": {
+      "name": "Dongting Cheng",
+      "description": "Fictional 32-year-old adult Chinese woman. A soft oval face, almond-shaped dark eyes with slightly lowered outer corners, a rounded nose tip and straight fine brows. Black hair in a smooth center-parted low bun, with a slight vintage finger wave beside each temple. Plain cream stand-collar blouse beneath a muted moss knit vest. Reserved, precise, and quietly hopeful, suited to period drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. A letter has confirmed long-awaited good news. She lifts her gaze toward someone off camera, takes a small breath and almost smiles, then tries to regain her composure.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA020": {
+      "name": "Yaoxi Zhang",
+      "description": "Fictional 23-year-old adult Chinese woman. An angular oval face, high brows, dark rounded eyes, narrow straight nose and a strong tapered chin. Short textured dark hair, cropped at the sides with a longer swept fringe. Frayed-looking dark denim shirt layered over a plain light-gray crewneck. Curious and a little rebellious, suited to an independent coming-of-age film about adults.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. A friend blurts out unexpected good news. Eyes widen slightly, mouth briefly opens and she leans forward by a small amount, an unguarded reaction without caricature.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA021": {
+      "name": "Yue Shu",
+      "description": "Fictional 39-year-old adult Chinese woman. A broad oval face, rounded high cheekbones, long deep brown eyes and a relaxed full mouth. Dark loose mid-length waves with one muted honey-brown lock near the temple. Unpatterned saffron-brown collarless shirt. Open and patient, with an easy grin, suited to a humane road movie.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. The usually reserved passenger beside her has finally begun to hum along. She glances off camera and smiles with a quiet sense of shared ease, without turning very far.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA022": {
+      "name": "Chunlan Du",
+      "description": "Fictional 58-year-old adult Chinese woman. A round full face, large dark warm eyes, soft low brows, a wide nose and natural smile lines. Thick salt-and-pepper hair gathered in a braided low bun, visible from the angle view. Plain muted wine-colored crewneck and minimal makeup. Affectionate, stubborn, and unexpectedly funny, suited to realistic family drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. After a long disagreement, an adult family member reaches out to reconcile. Her mouth begins to form a dry reply, then settles into a small relieved smile and a softening gaze.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA023": {
+      "name": "Xingzhi Ye",
+      "description": "Fictional 28-year-old adult Chinese woman. A compact angular face, high cheekbones, straight dark brows, one small beauty mark near the jawline, and warm tan skin. Asymmetric dark-brown short curly bob with a close-cropped side; no jewelry. Plain charcoal olive crewneck. Physically assured and alert, suited to grounded action drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. In the middle of a hurried departure, she hears someone call her name behind her. Her eyes move first and she turns back a fraction, lips pressed very lightly, focused without exaggerated alarm.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA024": {
+      "name": "Wenlan Lu",
+      "description": "Fictional 36-year-old adult Chinese woman. A rounded oval face, low softly curved brows, long dark eyes, soft full lips and a gently broad nasal bridge. Burgundy-tinted black shoulder-length straight hair with a light blunt fringe. Black blazer over a plain muted indigo knit. Dry-witted and self-contained, suited to a restrained neo-noir mystery.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. A phone starts to vibrate off screen in a moment of silence. She looks toward it quickly, then lets her gaze settle and lowers her chin a touch while keeping her mouth neutral.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA025": {
+      "name": "Qingtan Meng",
+      "description": "Fictional 30-year-old adult Chinese woman. A soft diamond-shaped face, dark wide-set almond eyes, a lightly upturned nose, natural bronzed-brown complexion and full lips. Very dark tightly curled medium-length hair shaped into a compact cloud, leave extra room above the curls. Plain deep indigo crewneck. Curious and inwardly amused, suited to a realistic urban fantasy drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. She hears a distant unexpected note that no one else reacts to. She glances above the other person's shoulder; one eyebrow lifts slightly and a tiny wondering smile appears, with no visible effects.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA026": {
+      "name": "Zhilu He",
+      "description": "Fictional 47-year-old adult Chinese woman. An oval face with a long lower half, rounded deep-set brown eyes, fine straight eyebrows, a softly prominent nose and a warm medium-deep brown complexion. Black hair with fine silver strands in one low braid. Plain rust-orange cotton blouse. Practical and resilient, with dry warmth, suited to social-realist drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. A community plan has just fallen through and everyone is quiet. She looks toward her neighbour rather than the camera, exhales and gives a wry shallow half-smile, as though ready to start again.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA027": {
+      "name": "Qiaoyue Wen",
+      "description": "Fictional 25-year-old adult Chinese woman. A gently long oval face, softly asymmetrical dark almond eyes, arched dark brows, a small beauty mark near the edge of the upper lip, and a narrow nose with a round tip. Dark straight hair pulled into a sleek high ponytail. Plain pale teal mock-neck blouse. Quietly expressive and unguarded, suited to intimate independent romance.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. After a hesitant confession from someone just off camera she looks at them, presses her lips together for a moment and then lets a slight answering smile show, eyes softening.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA028": {
+      "name": "Shengyi Qin",
+      "description": "Fictional 64-year-old adult Chinese woman. A broad tapering face with expressive natural cheek lines, small bright dark eyes under fine gently angled brows, a softly square jaw and full relaxed lips. Short silver-black natural curls with plenty of space above the crown. Plain aubergine cotton collared shirt. Calm and observant, suited to a community drama about post-disaster recovery.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. Someone off camera tells her that an old family photograph has been recovered intact. She takes a small caught breath and her face opens gently, eyes bright with restrained relief rather than tears.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA029": {
+      "name": "Yunlu Gu",
+      "description": "Fictional 34-year-old adult Chinese woman. A softly square jaw, wide brow, bright dark brown almond-shaped eyes, thick flat brows and a small rounded nose. Long glossy medium-brown straight hair in a low braided ponytail, two neat face-framing strands tucked back. Muted brick-coral blouse. Alert, collaborative and lightly amused, suited to workplace ensemble drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. A new colleague offers an insight that changes her mind. She turns her eyes toward the speaker, raises both brows a little then eases into a small approving smile, ready to listen.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA030": {
+      "name": "Qingye You",
+      "description": "Fictional 42-year-old adult Chinese woman. A broad angular oval face with a prominent nose, warm tan freckled skin, pointed cheekbones, a small asymmetry in the brow line and almond-shaped brown eyes. Short dark loose waves swept back with one temple visible. Plain brick-brown canvas jacket and a simple ochre neck scarf. Resourceful, wry and energetic, suited to a period adventure drama.\n\nLower RIGHT, naturalistic cinematic head-and-shoulders acting close-up. The first unexpected drops of rain arrive after a long dry day. She looks up just past camera and laughs very briefly with relief, eyebrows lifting, a human reaction to rain with no visible droplets.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA031": {
+      "name": "Chuqing Jiang",
+      "description": "Fictional 19-year-old adult Chinese woman. A softly oval face with a rounded chin, large lucid dark-brown eyes, delicate straight brows, a naturally rosy nose and cheeks, and softly defined lips. Lustrous black hair in a relaxed mid-height ponytail with two light face-framing strands. Sky-blue cotton cardigan over an ivory crewneck, a touch of pink blush and no heavy eye makeup. Screen presence: bright, earnest and alert, suited to an independent coming-of-age story about a young adult.\n\nLower RIGHT, film-like head-and-shoulders reaction close-up. She opens a message saying the small band has accepted her as its new singer. The message itself stays off camera. Her eyes brighten first, then widen slightly, and a delighted smile begins as she looks toward the person beside her.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA032": {
+      "name": "Jianxia Yin",
+      "description": "Fictional 20-year-old adult Chinese woman. A youthful rounded-heart face, visible light freckles across the upper cheeks and nose, bright clear brown eyes, curved brows, a rounded nose tip and a slightly wide natural smile. Shoulder-length raven-black hair with airy layered ends, an off-center part and one side loosely tucked behind the ear. Light sea-green jersey over a slim cream collar. Screen presence: adventurous, warm and open, suited to a light road movie about a young adult.\n\nLower RIGHT, film-like head-and-shoulders reaction close-up. She sees the sea for the first time from a stop on the road. Her focus lands high and off camera, a quiet breath opens her lips, then a broad natural smile arrives. Keep the background plain throughout.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA033": {
+      "name": "Chucheng Fang",
+      "description": "Fictional 22-year-old adult Chinese woman. A gently heart-shaped face with soft cheeks and a small pointed chin, dark almond eyes that crinkle when she smiles, an upturned nose tip and a distinct cupid's bow. Short dark warm-brown bob curled lightly inward along the jaw with a swept fringe, held by one simple ivory hair clip. Pale rose knit crewneck, peach-toned blush and a soft rose lip tint. Screen presence: thoughtful and playfully self-possessed, suited to an intimate independent romance.\n\nLower RIGHT, film-like head-and-shoulders reaction close-up. The other person reveals they kept a handwritten note she had thought forgotten. She looks up at them, tries to keep her composure, then lets a small disbelieving smile slip, the warmth showing first around her eyes.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA034": {
+      "name": "Mingyi Xu",
+      "description": "Fictional 25-year-old adult Chinese woman. A graceful oval face with defined rounded cheekbones, deep brown almond eyes, full natural lips, a slim straight nose and warm medium-tan skin. Long espresso hair with soft glossy waves and a deep side part, tiny matching gold hoop earrings. Refined dark teal blouse with a modest square neckline and covered shoulders. Muted vermilion lip color and subtle warm highlight. Screen presence: radiant, socially assured and quick-witted, suited to urbane ensemble comedy.\n\nLower RIGHT, film-like head-and-shoulders reaction close-up. An off-camera friend finally laughs at her dry joke. She holds their gaze, lets the corner of her mouth rise, then gives a brief bright laugh; the change is spontaneous and warm, without a posed smile.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA035": {
+      "name": "Qiguang Liang",
+      "description": "Fictional 28-year-old adult Chinese woman. A sculpted diamond-shaped face, clear high cheekbones, dark elongated eyes, straight elegantly angled brows, a gentle jaw taper and cherry-colored lips with a defined cupid's bow. Sleek chin-length black vintage finger-wave bob, a deep side part and thin espresso winged eyeliner. Plain black satin high-neck blouse. Screen presence: cool, poised and charismatic, suited to contemporary neo-noir mystery.\n\nLower RIGHT, film-like head-and-shoulders reaction close-up. She hears a name that unexpectedly changes what she knows. Her gaze flicks toward the speaker, then holds; her lower lids tense slightly and her lips return to neutral. Quiet intensity and no exaggerated surprise.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA036": {
+      "name": "Zhenran Ji",
+      "description": "Fictional 31-year-old adult Chinese woman. A long oval face, softly lifted cheekbones, deep-set light brown eyes, dark arched brows, a straight nose with a soft tip and warm rose-brown lips. Long dark mahogany hair with quiet soft waves half-tied at the back, no high updo, with small matching pearl stud earrings. Plain matte plum crewneck and diffused bronze eye shadow. Screen presence: elegant, quietly magnetic and full of curiosity, suited to restrained urban fantasy.\n\nLower RIGHT, film-like head-and-shoulders reaction close-up. She recognizes a melody she hasn't heard in years. The sound is implied and nobody else is in frame. She shifts her eyes just off camera, takes an almost imperceptible breath, then gives a soft knowing smile with slightly illuminated eyes.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA037": {
+      "name": "Xiyue Tang",
+      "description": "Fictional 19-year-old adult Chinese woman. Soft heart-shaped face with apple cheeks and a small oval chin, dark almond eyes, thick naturally straight brows, small round nose and a deep smile crease on one cheek. Dark near-black hair in two loose low braids, with a light off-center fringe. Plain muted blueberry-blue knit crewneck. Very light peach blush. Bright, attentive and a little self-deprecating, suited to an independent coming-of-age story about young adults.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. She hears a rehearsal partner tell her that the line she improvised actually worked. First comes a slightly disbelieving blink, then she looks sideways at the partner and gives an unguarded small laugh.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA038": {
+      "name": "Qinghe Yao",
+      "description": "Fictional 21-year-old adult Chinese woman. Rounded oval face, softly broad nose, warm medium-brown skin, wide-set dark eyes, naturally thick brows and a broad spontaneous smile. Short, lightly curled chestnut-brown bob parted to one side. Moss-green cotton collared jacket over a soft ivory crewneck, one pair of tiny brass stud earrings. Energetic, warm and curious, suited to a human-scale road movie.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. A travelling companion unexpectedly remembers the exact phrase on an old roadside sign they had laughed at. She recognizes the shared joke, glances toward the speaker and opens into a spontaneous grin.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA039": {
+      "name": "Nianlu Cheng",
+      "description": "Fictional 22-year-old adult Chinese woman. A softly elongated oval face with a small tapered jaw, slightly downturned dark doe eyes, a straight delicate nose with a round tip and a defined small mouth. Long smooth black hair half-tied low at the back, with a fine airy fringe. Plain light lavender-gray round-neck sweater, soft muted rose lip tint. Thoughtful and quietly playful, suited to intimate independent romance.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. After an awkward pause, she realizes the other person understood what she meant. She raises her eyes toward them, takes a little breath and lets a small relieved smile slip, without changing her posture.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA040": {
+      "name": "Chengge Ye",
+      "description": "Fictional 25-year-old adult Chinese woman. Oval face with broad high rounded cheekbones, rich medium tan skin, lively brown almond eyes, a softly prominent nose, and a full, clearly shaped smile. Warm copper-brown hair in a glossy jaw-length asymmetrical bob swept behind one ear, with two small matching gold drop earrings. Plain deep jade square-neck blouse that covers both shoulders, satin-finish warm coral lipstick and a light golden highlight. Bright, elegant and quick-witted, suited to an urbane ensemble comedy.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. She realizes that she and her off-camera friend have brought the exact same gift. Eyes move toward the friend and one mouth corner lifts, then she breaks into a lively brief shared laugh. No objects visible.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA041": {
+      "name": "Tingxue Qin",
+      "description": "Fictional 27-year-old adult Chinese woman. A defined angular oval face, strong gently hollowed cheekbones, medium neutral skin, deep-set narrow dark eyes, slightly asymmetric straight brows, a slim straight nose and a crisp dark-rose mouth. Very dark long straight hair with a center part pulled into a neat low braid. Plain graphite high-neck blouse, precise soft-brown liner and muted dark-rose lip color. Cool, deliberate and intensely present, suited to a neo-noir mystery.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. Someone off camera is explaining away an unusual sound with too much confidence. Her gaze settles on them, one brow rises a fraction, and she keeps an even mouth line. Convey skepticism with a subtle expression and steady eyes.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA042": {
+      "name": "Zhaowan Su",
+      "description": "Fictional 30-year-old adult Chinese woman. An elongated heart-shaped face with a smooth jawline, softly lifted cheekbones, clear brown eyes, arching dark brows, and a full rounded upper lip. Dark walnut-brown hair side-parted and swept into a loose low roll, with matched small brushed-gold stud earrings. Plain muted plum stand-collar blouse with one small covered button. Warm berry lip stain and delicate brown eye makeup. Refined, composed and quietly magnetic, suited to period drama.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. After many years she learns that a misunderstood friend kept a dance card that meant something to them both. She looks toward the person off camera, eyes warm first and lips opening before a restrained smile appears. No visible prop.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA043": {
+      "name": "Yingchuan Ji",
+      "description": "Fictional 19-year-old adult Chinese woman. A soft oval face with full cheeks, clear round dark-brown eyes, thick level brows, a short straight nose and a wide natural smile. Warm light-to-medium tan skin with a few freckles across the nose. Short black layered pixie with a lightly swept fringe and ears visible. Simple rust-orange zip-neck athletic top closed to the collarbone over a white crewneck, no marks or accessories. Sunny, energetic and good-humoured, suited to a coming-of-age film about young adult athletes.\n\nLower RIGHT, realistic cinematic head-and-shoulders acting close-up. Her off-camera training partner says she has just beaten her own lap time. She looks toward them, her brows lift a little, and a bright surprised smile breaks through. No equipment or other person shown.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA044": {
+      "name": "Luming Xia",
+      "description": "Fictional 20-year-old adult Chinese woman. A gently rounded oval face, smooth jawline, soft dark almond eyes under curved brows, a low round nose tip, and naturally rose-brown lips. Long straight ink-black hair, mid-parted and loosely tied back low, with two wisps beside the temples and one very small amber clip. Plain oatmeal crewneck and muted periwinkle cardigan, natural barely-there makeup. Gentle, inward and observant, suited to a quiet road movie about a young adult.\n\nLower RIGHT, realistic cinematic head-and-shoulders acting close-up. At the end of a long trip, she discovers that an old friend has patiently waited for her. Her eyes settle to one side, a tiny breath parts her lips and then her face softens into a small grateful smile.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA045": {
+      "name": "Hezhen Lin",
+      "description": "Fictional 22-year-old adult Chinese woman. A rounded-square face with rounded cheekbones, dark round almond eyes, tidy flat brows, a rounded nose and one small dimple near the left corner of the mouth when she smiles. A jaw-length dark chestnut bob with diffuse gentle curls and a loose sweeping fringe. Wears a top in muted sea-glass green with a simple contrasting ivory collar and no jewellery. Nimble, mischievous and friendly, suited to a young adult ensemble light comedy.\n\nLower RIGHT, realistic cinematic head-and-shoulders acting close-up. She and someone off camera say the same word at exactly the same moment. Her attempt at a mock-serious face lasts half a beat, then the dimple appears as she turns her eyes toward the other person and smiles.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA046": {
+      "name": "Wanning Shen",
+      "description": "Fictional 26-year-old adult Chinese woman. A sculpted angular oval face, warm olive complexion, high rounded cheekbones, narrow dark eyes, precisely shaped dark brows, and a defined rosewood mouth. An asymmetric smooth dark-chocolate pixie with one side brushed close and one side gently swept across the forehead. Small matching flat gold ear studs. Ivory collarless tailored jacket over a deep espresso mock-neck top, diffused taupe eye colour and rosewood lips. Stylish, self-possessed and quick, suited to a modern workplace ensemble.\n\nLower RIGHT, realistic cinematic head-and-shoulders acting close-up. A junior colleague proposes a better idea than hers in the middle of a meeting. She looks toward them, both brows lift a little, and the face opens into a brief approving smile, clear and unpatronising.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA047": {
+      "name": "Yunshu Zhu",
+      "description": "Fictional 28-year-old adult Chinese woman. A heart-shaped face with a clean jaw taper, naturally high cheeks, warm clear brown eyes, a delicately rounded nose tip and a defined cupid's bow. Dark warm-brown hair with polished medium-length vintage waves gathered loosely on one side at the nape. Matching small pearl studs, an oxblood stand-collar blouse in matte cloth, subtly defined lashes and soft warm raspberry lip stain. Elegant and emotionally lucid, suited to a romantic period drama.\n\nLower RIGHT, realistic cinematic head-and-shoulders acting close-up. She hears that someone still has the key to a home she thought she would never see again. Her gaze lifts to the person off camera, one little breath shows in slightly parted lips, and relief starts to show around her eyes before a restrained smile. No visual props.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA048": {
+      "name": "Zhiyue Wen",
+      "description": "Fictional 30-year-old adult Chinese woman. A defined broad oval face, bright deep brown almond eyes with one slightly higher brow, smooth high cheekbones, a prominent straight nose and deep mulberry lips. Glossy long raven-black hair pulled into a neat low braided ponytail, no tall bun or stray hair crossing the eyes. Plain deep cobalt blue stand-neck blouse, one pair of simple small silver earrings and soft plum-gray eye liner. Mesmerising, warm and quietly enigmatic, suited to understated urban fantasy.\n\nLower RIGHT, realistic cinematic head-and-shoulders acting close-up. She hears a long-familiar name spoken in a recording from many years ago. First her eyes move lightly toward the source, then her chin lifts a fraction and something almost like recognition softens her mouth. No visible device or magical effect.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA049": {
+      "name": "Wenqiao Chen",
+      "description": "Fictional 19-year-old adult Chinese woman. A gently tapering oval face, gently raised cheekbones, wide dark brown almond eyes, subtle straight brows, a small straight nose, and a natural pink mouth. Straight dark-brown collarbone-length hair with an open centre part and one side tucked behind an ear. Plain charcoal-blue zip cardigan over ivory cotton, almost no makeup. Quiet, youthful and perceptive, suited to a psychological mystery about young adults.\n\nLower RIGHT naturalistic cinematic head-and-shoulders acting close-up. She notices that the hallway light has briefly come on when no one was expected. She makes a small shift of gaze just past camera and her lips part slightly, surprised but still composed. No hallway or light fixture appears.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA050": {
+      "name": "Qingchu He",
+      "description": "Fictional 20-year-old adult Chinese woman. A rounded heart-shaped face, soft high cheeks, warm medium-brown complexion, dark eyes that curve when she smiles, arched thick brows, and a rounded nose tip. Dark chocolate jaw-length curls, a soft off-centre part, and one small matte yellow hairpin. Plain sunflower-yellow crewneck knit over an ivory inner collar. Natural soft blush and rose balm. Joyful, quick to respond and a little earnest, suited to an independent coming-of-age film about a young adult dancer.\n\nLower RIGHT naturalistic cinematic head-and-shoulders acting close-up. An off-camera rehearsal partner says they finally heard the same rhythm. She holds their gaze a beat, takes a quick breath, then brightens with a broad spontaneous smile. No second person or dance action shown.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA051": {
+      "name": "Ranzhi Xu",
+      "description": "Fictional 22-year-old adult Chinese woman. A softly square face, short rounded chin, narrow bright dark-brown eyes, softly angled dark brows, button nose, and one cheek dimple when she smiles. Short smooth near-black blunt bob, a chin-length shape with softly turned ends and uneven wispy fringe. Plain dusty coral shirt with round cream collar, minimal lipstick in a muted terracotta shade. Dryly playful and watchful, suited to understated dark comedy.\n\nLower RIGHT naturalistic cinematic head-and-shoulders acting close-up. An off-camera acquaintance makes an absurdly formal remark about an ordinary cafe order. She looks to the person, presses her lips together briefly and raises one eyebrow, and a one-sided smile exposes the dimple.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA052": {
+      "name": "Manyi Jiang",
+      "description": "Fictional 25-year-old adult Chinese woman. An expressive soft diamond face with clean rounded cheekbones, wide luminous deep brown eyes, a defined cupid's bow and warm medium tan skin. Long shiny chestnut-brown waves in a relaxed deep side part, with two small matching pearl-drop earrings. Plain muted deep-emerald draped blouse with an opaque high neckline, softly luminous muted wine-berry lips and delicate warm brown eye makeup. Polished, emotionally open and magnetic, suited to an intimate romantic drama.\n\nLower RIGHT naturalistic cinematic head-and-shoulders acting close-up. Before an unseen concert begins, someone at her side gives her a quiet word of encouragement. The eyes soften first, followed by a slight exhale and a confident grateful smile aimed just off camera.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA053": {
+      "name": "Shunan Lin",
+      "description": "Fictional 28-year-old adult Chinese woman. A crisp angular oval face, high cheekbones, narrow dark eyes with slightly hooded lids, full straight brows, a long straight nose and clearly defined dark rose lips. Very dark straight hair pulled into a sleek low twisted bun with a diagonal side part, no jewellery. Plain oyster-gray fitted jacket over a slate-blue crewneck, muted dark rose lipstick and precise soft graphite liner. Composed, direct and sharp, suited to courtroom drama.\n\nLower RIGHT naturalistic cinematic head-and-shoulders acting close-up. An off-camera witness corrects a small but important detail. Her gaze settles on them and her lower eyelids tighten slightly before she gives a cool, subtle nod. Anatomy and expression remain natural.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA054": {
+      "name": "Yingxi Fu",
+      "description": "Fictional 30-year-old adult Chinese woman. A broad soft heart-shaped face, warm light olive skin, pronounced high cheekbones, brown eyes with a gentle upward flick at the outer corners, thick curved brows and a rounded upper lip. Warm chestnut-auburn hair in loosely waved half-up shoulder-length hair with a single neat curl at the temple, a pair of tiny brushed-brass studs. Plain deep plum collarless wool jacket over an off-white stand collar and soft russet lip stain. Warm, resourceful and elegant, suited to a period adventure drama.\n\nLower RIGHT naturalistic cinematic head-and-shoulders acting close-up. She hears that the travelling party has finally reached the town they had been trying to find. Her eyes follow the off-camera speaker, brows lift and a small laugh of relief starts to show. No props or scenery appear.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA055": {
+      "name": "Zhiyao Luo",
+      "description": "Fictional 18-year-old adult Chinese woman with a soft rounded diamond face, full cheeks and a narrower rounded chin. Warm golden-brown skin with a tiny group of freckles across the top of the nose, round dark-brown eyes, thick slightly curved brows, a low nose bridge and naturally rose-tinted lips. Short, airy, sharply uneven dark pixie cut with soft forehead wisps, and a small matte sky-blue snap hair clip above one temple. Muted tomato-red crewneck sweatshirt over a pale gray collar, no earrings, nearly bare makeup. Open, curious, a little restless, suited to a warm road movie.\n\nLower RIGHT, cinematic acting close-up. An off-camera friend asks if she wants to take the long way home. Her eyes light up and she gives a quick, unsuppressed grin to her friend, one corner of the mouth just ahead of the other. No other person or props appear.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA056": {
+      "name": "Xingtang Lu",
+      "description": "Fictional 20-year-old adult Chinese woman with a narrow gently tapered oval face, soft cheekbones, neutral light-medium beige skin, deep brown slightly downturned eyes, thin straight brows, a slender straight nose and a small defined Cupid's bow. Long near-black straight hair with blunt brow-length bangs parted by a tiny gap, and one narrow muted jade-green ribbon at the back holding a low ponytail. Plain dark teal corduroy collared jacket over an ivory cotton shirt, no jewelry, a trace of apricot lip balm. Quietly funny and observant, suited to an independent coming-of-age drama.\n\nLower RIGHT, cinematic acting close-up. An old friend finally remembers a private joke. The actress looks slightly off-camera. Her eyebrows rise a little and her pressed lips loosen into a small closed-mouth smile, as if trying to keep a straight face. No one else in the frame.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA057": {
+      "name": "Qingyu Gu",
+      "description": "Fictional 22-year-old adult Chinese woman with a broad soft-square jaw, medium tan complexion, dark slightly hooded eyes with broad outer corners, bold near-straight brows, a gently rounded nose and a wider natural mouth. Thick dark brown curls in a high ponytail whose tied upper loops sit close to the crown, with the length falling behind her head and a short curl in front of each ear. Simple washed indigo zip-up track top with a plain white crewneck underneath and a tiny silver ball stud in each ear. Minimal natural makeup with muted coral balm. Energetic, self-possessed and focused, suited to a grounded action drama.\n\nLower RIGHT, cinematic acting close-up. An off-camera teammate quietly says it is her turn. Her gaze snaps toward the speaker, jaw sets a fraction and the eyebrows narrow just enough to show quiet resolve. Keep the whole face visible, no equipment or gestures.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA058": {
+      "name": "Qingling Duan",
+      "description": "Fictional 24-year-old adult Chinese woman with a long diamond-shaped face, softly angular jaw, pale neutral olive skin with real natural texture and color, dark almond-shaped eyes with gently lifted outer corners, softly curved brows, a high straight nose and a well-defined lower lip. Very dark side-parted, heavy shoulder-length waves tucked behind one ear, one small silver crescent ear stud. Plain muted periwinkle blouse with a modest round neckline, subtle cool lavender-gray eye shadow and muted berry lip color. Cool, graceful, and elusive, suited to an urban fantasy drama.\n\nLower RIGHT, cinematic acting close-up. An off-camera stranger uses a name she has kept secret. She shifts her eyes toward the voice, her smile fades and her lips part slightly in recognition. Play the expression small and subtle, without magic effects or props.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA059": {
+      "name": "Wansheng Cheng",
+      "description": "Fictional 27-year-old adult Chinese woman with a gently broad heart-shaped face, full lower cheeks, honey-beige skin, large dark-brown eyes with soft lower lids, thick shallow-arched brows, a short rounded nose and wide expressive lips. Smooth chestnut-brown blunt ear-length bob, deeply side-parted and tucked behind one ear. Plain rust-red knit cardigan with a cream opaque crewneck beneath, one tiny gold hoop in each ear, sheer warm rose lip tint. Warm and self-assured, with an ease that draws people in, suited to a realist family drama.\n\nLower RIGHT, cinematic acting close-up. An off-camera sibling says they kept a small promise from years ago. The actress keeps looking at the speaker, her smile falters for a breath, then returns softly, with a touch of moisture in the eyes and no tears falling. No other person is visible.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FCA060": {
+      "name": "Yunxiu Zhong",
+      "description": "Fictional 31-year-old adult Chinese woman with a rounded-square face, broad cheekbones and a softly defined jaw, deep warm-brown skin, expressive wide-set dark brown eyes, a clear crease in the upper lids, strong straight dark brows, a medium-wide straight nose bridge, and full natural lips. Dark tightly wavy hair swept back into a loose low bun with short waves around the temples. Plain muted moss-green canvas work jacket over a light ochre cotton crewneck, no jewelry, light cheek and lip makeup with true-to-life skin texture. Calm, grounded and quietly authoritative, suited to a post-disaster community drama.\n\nLower RIGHT, cinematic acting close-up. An off-camera neighbor confirms that everyone made it home safely. Her brow releases, she takes a small breath and gives a brief relieved half-smile while looking toward the speaker. No outdoor setting, props or other characters are shown.",
+      "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
     }
   },
   "source_hashes": {
@@ -85167,6 +85741,486 @@
       "name": "d17e63252e1362db4bc01d4679452cf513effd454329523f89eb5caee40c461c",
       "description": "4f81c44c7ca70d1dc90592cadca0a9560c21db794f0a438847c8e7e1eeb27fe1",
       "design_tip": "354dd87c27b2cbc9f15123b08d811690bc56accf2cb555b2dd1c5618719b45cf"
+    },
+    "HPA001": {
+      "name": "189ca55402d17b99a3d68316d7bd6d02c51d6eb180b61add13736fe752d8603e",
+      "description": "f4845f5e440023db7f79218f31c3e2da554be3074e983ec146c109ca5c59635c",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA002": {
+      "name": "8e50bd73e47fca2430463dacb5928b887b952b89b484cea6413a1f4ea0569d39",
+      "description": "f3766c3c49c6da8bd2f5c66669c955249e944de96d68f16ba81e6b680f581e76",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA003": {
+      "name": "bad3d2dcf304d5c19c5dbaa6b047acb0452f5f17395726ad0a1e51da12209613",
+      "description": "6c91a10582135e40f202e75eaf3d14bfd864476a8360b97cd915beea78de05cc",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA004": {
+      "name": "325208217d8e9c3a273cf49caa3a0e1e046456250b1215be1f594011f1077e6e",
+      "description": "00d92137d6c142b0ad73c84f385d9632504d35deb82e7e69fb6179aefc0b0e7f",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA005": {
+      "name": "7198eebb60ce419b91e904eeb20be3892ce2387f70ef76ddb5c12aa32f17ec38",
+      "description": "5f893a2e809f2bc82f49409d1282d8d7a7ef01eb029c71b9b65f1a166eba77cb",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA006": {
+      "name": "eb0544975bb407b2ab7f08ecfdaec1e4ab654479f84eb661fbcfb6542e0d0b1d",
+      "description": "bf76c520a9f3f455114b98b76a8ec21ba376604efd40ce724f4ccc14d5b887bc",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA007": {
+      "name": "2e3bef1633ba0fb1a6786d365f4af94b574f7cabefb152e6bef11d436e656cd1",
+      "description": "e36d935aff63f74be0ac27973ad79f85dc9e085987d013e987c88242d3648bbe",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA008": {
+      "name": "ff5252e38ead7f23adf990c81bd08221ed11c59ad1b848db5c19de89ea3e6f57",
+      "description": "3021812cfdf7c3f705af7f1899bdf15c739c1fd6f50a67df91a1911c8f673c7b",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA009": {
+      "name": "4949885db503ea671eae23dcb74b0dec5980aee4211226d73e191d1e26a6e1d8",
+      "description": "e3997bdf76a55c267772ae1e18c732aed075d80efb557b22bcd20015b3d0e554",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA010": {
+      "name": "f3f4e8a58563efa4ad97eabcca19f19fc89e72d0da0a1f3c7b3cb4c53dce81ed",
+      "description": "b15e251b78d03142c5646df575b1439a103e2a4f7a6eb8ac3d3340c1521e5b2e",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA011": {
+      "name": "ea6ffd2f39947980b8d3923604dc1cb6cf93774ad995212469c4836da26aa3b6",
+      "description": "badeab317f030aabee598f90e8eda2c0623303058456152059e6dd0f10ae3983",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA012": {
+      "name": "84ffdea4f707be6b3587da08a1c4f92e83494034c7151bfd00bac81f721958bc",
+      "description": "15188aa8a35212a2e45238c945b9da832496969f1614e8c889e2e37150a166a6",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA013": {
+      "name": "dc52affbfebc43a593424bbeb377fb98818204830acc1f03a96531037fd46e5c",
+      "description": "5446886087f465a30c528d0faef26a6cd593306854cfca353c014c30413a6d9b",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA014": {
+      "name": "c747cb7761bd52e99407b7d932e52c7c73332c74717358e0aa8e2108cd0da136",
+      "description": "353c6d60e87455a4bca99bf5cdfecbd2247d7ead270c30da124452f365f99fa2",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA015": {
+      "name": "fbe1fc0f533c4c8df3f2c60288ec7095b09f192c73be399d71f0a300aaa5e519",
+      "description": "cae56d981a34dd4a2cc159a530d029f70551700ac7045ea5b805f63289e3515c",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA016": {
+      "name": "80e57f4eb9f79786e6a09d60c016453ef68145b1ee084f2844dca1eb06e10aeb",
+      "description": "265bd9cbd82e3c82e821e7fa2215c6067a3fe8915feafe51dc54527804b63720",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA017": {
+      "name": "4833eb23311fdaa3dc170cd292752323e3fbe400fc890dee93d60fa3588fe8ad",
+      "description": "dd70203db7f0c0a317fa2e2ae345bc1b7ce5aa8eb2087202fdeeeeeef11a5178",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA018": {
+      "name": "e219975d0a382c0584c70a4464d218f20816bbabfc78e7a58e0c0269d0ee4e13",
+      "description": "9a6af201c70e8935f62cd299f24ad5a907b2d6e07ac72b16b6bdc3c696a18be0",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA019": {
+      "name": "adc456e4ea4f07b005dde3088b951d436544fbcb1e640d9790a0baac35f64299",
+      "description": "9bd03c87b1b9aa67e1b6bd7c32645fd2b58fd650f4e69d507a7ddbbd76af6d07",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA020": {
+      "name": "a130e5048908b4158a3bd1c8b455d9b0f046962546fb178b183fd092a4a00713",
+      "description": "059e3430d8afa0d3bceb53f9e08d9e19018f9d5cfeea126cf8bc807ecc902885",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA021": {
+      "name": "a8f93d8c59bce4c6ae317694fe0fecbabc0cffa01f5def14ec383dc85e16fc9f",
+      "description": "b6065955384354087f66e5c80c2a1c04ac20205c6f60cee4ce50c755b4ec3245",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA022": {
+      "name": "48c09f290eb8b80a3823ae14d1c70a1c78b98ef2df1f998813466267b72e8fca",
+      "description": "df21cd0cf6adde8ccfb391b86d41847ebf5d9fa7a9af8bf353f5ba13b5266933",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA023": {
+      "name": "a326d3b583759a55bc4562626b72e2e45a46e4091d56748930b6b7dac5bc4d05",
+      "description": "197f6ee3878113bf038e23b6ecfc4e25106c54cf71f02e39e3c16be99eaf9406",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA024": {
+      "name": "64a4a666fa04d246c931af50b03d3a7f32f08fc13ab10161f8e10cdf9e728ebb",
+      "description": "9b1f1a6073eb100142fc438bbea3f177a0ee5d648f2c07fd907a18e6b1e81248",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA025": {
+      "name": "af700fb51aafdf801412e8fb99e98c68d4feacb3e724070c5709aa107d3423cc",
+      "description": "87c53c03892e685253d3e97001a5dcb9e5f7978c277c08174f5c60c3c68f62d9",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA026": {
+      "name": "147b4807673d375b603e3d7fcdc113f91703c07ede8f3f703847fd31ff59ecb3",
+      "description": "3949739c21825e92bd755d7dcfc0ff581804d1a16b7890df82bbc3472361003b",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA027": {
+      "name": "50606cacd7c6e48c92a7dd5ccfa9a401778500c1c8e4f2b6c21230a4312df16b",
+      "description": "e70e93192d1d7b63a6063cdb88d419ad1034145f11cdbaa9e776630193b78a06",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA028": {
+      "name": "4f37123a53880318d2d2369f7bffef1cd00b0dac7026b5c163338e4a5c369aa5",
+      "description": "49867159d8d41f47e89caed76d858df74562e9b7d614aa8f7ebe393b73dff39d",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA029": {
+      "name": "3053997891c9d4bda8c18f8f8f53aa699816ad976ceb63363b3eeed4765c51be",
+      "description": "059779fa62ea800b7125b843b082722e2b23b3c7d81cd99c776a6a3abd32b055",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA030": {
+      "name": "34e9cf7cf0f18ea1433f0c3820a4b4bce02379703834a20d3c62f180d8826e00",
+      "description": "ce7f50cb982ad3027c52795c1c603fef7bda34d1355cc4a6f70b4fed71612fdf",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA031": {
+      "name": "9e80701b4b3c7b8d92274d0932b681b2adcfee51762e972a2dd331969fe00df8",
+      "description": "f44f2c0ed9df0d970083be6acb97a14de447acc9987704ae7fd3cef16800c823",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA032": {
+      "name": "e1162403b5eca7ba7a4f6a62d271a4dc091987a61276574d6226060917280f98",
+      "description": "163737b325f9e3ce50fb5ed8b2f77f588ec3bd6c607df2732f5545ef38ffd72f",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA033": {
+      "name": "a7cc9c4ae4f0d6da56dc9d50b8837781907d9e26765586b7ed294aa7e91ec3ec",
+      "description": "a546ed6a8c95f91c7636366638cd62c0cb7e5fed0a8a1b2a8830a82de14a0831",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA034": {
+      "name": "df30349f2c80a498c0c3cf39e6fdb028004759160bdeacebca929ba30687c708",
+      "description": "aa0772f20998dd000a67c925fb5ed493875aea9d7609f4db66fc744f39712657",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA035": {
+      "name": "217bccbe645f59b4b9fa8da20a7a433d89dccbcb71e9808e2a03aac9f6f3156a",
+      "description": "8358c63c3bfe67e49ccbb59a3b6f959a03007c2721dd46de34573c1d86b2d371",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "HPA036": {
+      "name": "576a67a1b8236014705861c6696a92caeb74c096430dbdd3db2a51b354a27bdb",
+      "description": "d8912d61468f04d294710cd63fc5cecc82ddbbf7e859e307cff6471a8f7628a0",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA001": {
+      "name": "79474cc0dbbbcf06e5d260de63efcbae1ba617d5578fd3a24cfe41d8d7905d9e",
+      "description": "12ccd5447317c272d2e68200c487ed0e0d3edeb61c93a6dac01fe9fd61e4e59c",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA002": {
+      "name": "fc48f450e109f3f7e61cffff839ba552c4c572beb082445200aa60cff217cdd7",
+      "description": "f0454a35113691017aad0ce8196086182c04f644064867eb1bf5f326804bbbf4",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA003": {
+      "name": "570f631e13c1e2eb9799956ac702754fdb8e4b5ecdde6e3bb7f95b297ad30303",
+      "description": "af2e54bc462836822226b6ce3300b785c8cf7bc5734d5058b10a4444054237b5",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA004": {
+      "name": "55f76485747b7423b659e4a20c562276c6046e894eb8443cc3e49e99ea286358",
+      "description": "d3cf1e1487b576c10e6c70096efd01b339f399dab2c0d572d212da575962b889",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA005": {
+      "name": "6a5d001127e19bce0bd8f7c04a09fe58dda2fd1d05aaafdb0dc44a7e91448488",
+      "description": "0a5d18fc9c164a108b01661d6012ed1fc82ea837560cb31e6dd96bc03a675870",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA006": {
+      "name": "88bdeb857001cbdb20b0fe202bc101dba9ccd369d926f5c4f138ca30e3cc0faf",
+      "description": "47800d0027eef62ca426a5c403664f834452737f15350c99016582b98e832fed",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA007": {
+      "name": "e943390bd8e69d92396edabb9ad3c1aa83785cf6f044a25c81d93b8347253ec4",
+      "description": "13388f50587bb6a59dad2282ad7a02fd04f195dadfd0f40b0ad0c4dc34cc46de",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA008": {
+      "name": "4e359cc631409caac2c303a07afe8e189b5ac530d455f984a5912c1ee0a6264e",
+      "description": "9fb3541d12e514206bdfad605493c9f16f2b1f2407655eea780489162a9d4786",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA009": {
+      "name": "a29da0ef0172e06c4e5abf3b71bf374a8334375315f4bfe86c17d115d673fa45",
+      "description": "596c483c0fc6bd2f537b7158a45dc24ca4ca7f1fced77ca33feb8b8a0031f591",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA010": {
+      "name": "d9ffbb982410ccd26303fdce262545726dab20aa07ce0614f7e45234fcc6a38c",
+      "description": "75218ea607a69ebaa5070d7f63e7b112baafcb184c7ea26ec87ca094d5626562",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA011": {
+      "name": "34bf6eec37cec98885e7b9639a1a97ec4511e36e427cf9c1a22028f0b511fb70",
+      "description": "c9e536fbc293688815582b10b6219b52048cad0e312ca38f8f1c1e9fdb7f8f76",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA012": {
+      "name": "983937abd91a79ea6e6af4e83b2bd0701d42124c5de92d9ca9855883381a91a1",
+      "description": "6105f27025d1b4b0f41fc25b040a894f0bb84386aed8b2dc082caf050ec097fb",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA013": {
+      "name": "0f9468215418efb8f9440bfec92366ff9ef04ff2850c2e433dcff27b25615252",
+      "description": "64d64ba47030990b11089a8f25348c274e9b09753a719820799dcf0a2f4b97a2",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA014": {
+      "name": "e348f40105817ba49712ad3704558da4af4e1cbd0e64bfa384a854fa2f519d7b",
+      "description": "79cad46229c6bff85a60c7342fe68b8cd6af608993105495d958c9f204457c59",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA015": {
+      "name": "52e988b3125d42714721d6e44746bd0f9a06d091dd63f388ae831840a0bc226c",
+      "description": "3be15c0941b98b56ab62ee4fced213440dea82054da854f6f9e99a43ad1c0dfa",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA016": {
+      "name": "ecb87dd390b1bc01d21ff69239c903e399ff45e3a4a8f5baa72fc5b58b4f7f73",
+      "description": "c6728a8b0e72bea40f80e63af1ca3da0e9beba20fb6f0016d746495be2c66bb7",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA017": {
+      "name": "ff16ee2625b4baff0e557bcc4e47b13bc837ada206d39534131c741cae50e9ba",
+      "description": "c771b219e11371a08da6b24dcd3d5f1544d5ee125e0501af70aec0bfd994f899",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA018": {
+      "name": "d695a25bfb05627b854e974c2be5167bf3f7213fd30a19166baf208e372a87dc",
+      "description": "62391ff7135cb002c18940db95005310ea1711974d5c76981608ade178664c4a",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA019": {
+      "name": "4e41c3cb88c81667445ad8783ee71bdf0bb0e7488c58ec56a180bdcce56c4321",
+      "description": "1af0fe1f5a07e1b09ede26057ebdb759bc3fa8b575a14a1b9a4c9f9b3b31d844",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA020": {
+      "name": "ffe82609f5a8b5c182c4cf2fc59c540decc7b551996339eb303bd2c1ee5f7e12",
+      "description": "ca64236c4136d0eb264f5ff940b7667820705d02957ee42d02eda4d0a981160a",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA021": {
+      "name": "0ae66251e10cf611f31183b11bf84323fe31274ef966ddff7c5307059b491b04",
+      "description": "b676f95fb347c70467f49b5cd67129242466325922ead4641d4dcef51598d2f6",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA022": {
+      "name": "0315c1108345fc9fb9d8afe32cd52bd0a9833c522a783db257395beae725e59f",
+      "description": "2328c51b6b6aac451de60d416584598c8d6a69b372b8a1454890877de3c4f5d3",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA023": {
+      "name": "75f460886a8c5367fe00c19c89cb1bb1f4d9d2a26703fe5e562336cdae4f2e41",
+      "description": "d9d96aa140e5e74d59a0f3de70ea3f94c43353cd2e7f842184c79df7ade7a5cf",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA024": {
+      "name": "dfcc7c2bdd4e87881ffc56ccf8044b2cba698ce0f9d585cfa30ab48d07e7bed3",
+      "description": "52c7596397f2708a90260bee249cc765a25c14b3a58964e0c5c7a73a28d5b3d3",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA025": {
+      "name": "702367d7e4ee8db8affc1603d30e4441a4a255df7bc187106d0d96df7a8d0951",
+      "description": "5893ed8bcce33cff30b2c379604cb1bff110ee09737740223c80c578f7cd2dff",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA026": {
+      "name": "2645a55a0411ff7c2fa44717a24b57a6cce0ba84707e6292aab4c393a81aee7a",
+      "description": "eaa08c264e6f9674c613cb3ad66dcd923d6ae94f4e1a9c3bd05a94e15b8c7121",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA027": {
+      "name": "f232a6a957bed683cfaceb42630e741b8082f24c5019b90fe7efb84a8a97d9e9",
+      "description": "4f570f5401b343e8a9ac6feec8c078291b5b6908dce77e25a7b47f92fabf3a19",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA028": {
+      "name": "152185278187083e02de365e025a19e98ab7b06594b163bb391e1e75d02a5e09",
+      "description": "4229f7d23b3236b1fe09a385ec69d9d045aad50d411a373dc260af95723ab0c2",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA029": {
+      "name": "5f8ae37343e7a7a6a0d4b66aaed9529d36dd452b45e22ef4740dcf81c8829c26",
+      "description": "efdedca284f9fc08bb83b12a98cfc43cafbddaf5c8148e612ff6454aafd0e67a",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA030": {
+      "name": "e8ac4d9d643bfbcd1fbfc7d15cffe0ada0ab67871c1a798ac57840a8648b4c0d",
+      "description": "e6c6170b08bcbe562a04b5df96053d0cf02f8c3dca8c74a9dc304d885d2bf1a8",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA031": {
+      "name": "dd5567f6a1e2407ed6273ce85ddfb96ad4264fd71a1a7c3bf1e63f5cd5e1fb9c",
+      "description": "776b36f7cef4733a1516e413f3efbd9216967b5cdd58adc98eb5d2bfede14dce",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA032": {
+      "name": "90fd23eb04638f99314148825ba22586011b0de4e7c0947647a29c7ea95f5ece",
+      "description": "11ab36e16b6f279d0f1a73d84e19aa86b4c89f2063d3c20d224a4c3085d583fb",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA033": {
+      "name": "47ca81cf7219545c83c21a5ccec24032efaac9d4adedeac56c46d7677c1a14fd",
+      "description": "90a0e43c0615756e279ec4caef7aa5068526f8c911ade861829977786466255f",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA034": {
+      "name": "df79e67f276132b3640fdc3db5724871aae3a366503070b8466072714d648b7e",
+      "description": "8034ef4675bc2fdbedf47347f3b690e31eef7a8a0dcd543eab68b6d2bbcdec10",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA035": {
+      "name": "5c441de071b4368975c19ad2e6b322e7fff49c5b490dd52f9938d5766d2eab23",
+      "description": "d29bf54d1f5699139c6af3229723a3da74b381b81424ce6caacc28470d7743a9",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA036": {
+      "name": "eb62f09d4b99294d1cc4adb8b2dff09f29a4821f0d0cfbfa26492dd11ab58a34",
+      "description": "22fd91419152cf9262fe86bb67645877fcf8c43e5b385708169149640b10c455",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA037": {
+      "name": "04fd803efea0511ce70d42d69e9a34d449dec061cfe7cd9549002315266641ac",
+      "description": "e05ee5219a07639189fc81e9414d5b543e3344dbfa595bb955e17471c91a1fe6",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA038": {
+      "name": "c76361b713dc0ab5ec9c728af33b10e7295b0e4a9a886614945840793c5bce7c",
+      "description": "ae5ace233914d4110e8fb508f9304449621364bd40efdc9a81305e4340d1c50c",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA039": {
+      "name": "f25d677b95a01088a6e17dbd9fcd695218a9564b131923edd29ecf97278280ef",
+      "description": "a0068ce7684d7ac2e4f748226415e3984f1bf668352be5ac8b665f46fb77c778",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA040": {
+      "name": "99354c24e4ff0294e95c95bdd954464eb71cad482ade55bf714ded2974b96108",
+      "description": "5297c7749d3f5d2f080ed0df417b92b774ed7a095d2ba1be00a1600445815e31",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA041": {
+      "name": "2ae73e81ae1685505a83fb29b8ba94d98bcc211121c034d07d8a22b4512d343d",
+      "description": "cd2ce0858ec6f3d8e5dc174c8c0584e556dcee845b3646849293831bc030a0d3",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA042": {
+      "name": "a9c522f2bd2851eed6feca288549abab9291b42a98b4530aa5a06e4e2bc1ab10",
+      "description": "0950438f2ac7fcbe7579eef335c44aa56c77cff90cf1b81baeac80ff82c2bcb1",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA043": {
+      "name": "02f7e4f998b08b2d947d1cc12cd9ffbd1d78d0ab243df9bf0ec4ab470e46a9ba",
+      "description": "667ca8231eaae1d1f34c924d080bddc442905175b709fce86c3743cf1b836420",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA044": {
+      "name": "4d872b3ead0c028cdc9fbbfb480261e27b1191ced40160a385119e2d5386968f",
+      "description": "d0ecda47f8ee18566278b2b4a0b00641d9708423a5a16b9877df68375f18f8bb",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA045": {
+      "name": "4fc492bf114029d1d21de38a6e949a302988592cf9bb38fafa9e08d952e896b1",
+      "description": "4d13101128d418c62fb1d0ae7fca8790a216231667b22a7e77eed76a118625da",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA046": {
+      "name": "099e9d64ce5b5bdb14b51cc92cc3e27d759dcb3524675329bdfe6c21cf567510",
+      "description": "3065276aa214e7a4c9f36edd72466167513537a70072df96470c2830f9dccbb0",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA047": {
+      "name": "010057f34321cf4f76206050bec8033e396dce0e986e25b2ea99cedbbc6e700e",
+      "description": "a5ab2af269bf89ecdf1ca0c2f1929d40255ec427e5ac2a36acdf824c5f9813c7",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA048": {
+      "name": "dd0585718363f550e08aaca3c4e25e46f26fdc0bbf5029687a92fd05a96f6a08",
+      "description": "7b93537da5ec6408e2ac1bbc82be242d75956208498db02cc7c7d859f91c6a70",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA049": {
+      "name": "17c44ddad4be0b8b15cc68af07a7d55b2d3151a055b3a9f780074d66f179bfd9",
+      "description": "3b37b05e625d8188a1e1e8f52fd7e8e1c103d44505fd6b0e62fbedb8618d1653",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA050": {
+      "name": "1fa658506c794e68c02363fdec46fec8282276985291f317d95a16560e29c817",
+      "description": "580d3c490dbc88f4911bd23daf1c87c0548fd0ceef385181e22c23f3dded7ec7",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA051": {
+      "name": "6f6a09a95db275835d5b6412f2307b5a6a3a873369ff0d6b5b2f0e78c5be23d1",
+      "description": "64d1cd7ebf3efc540138a1adffa186181d2ede6fb3d37c8900a8fde65017712a",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA052": {
+      "name": "aa6caf451c286fb11efa6358825ec466430e9046d6a674ae7bb7b37e9e22407d",
+      "description": "3b5ef8ae4d31d1ebf9df6e4e970a1fa5c1e0e8848b4daafa7177109833e50b46",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA053": {
+      "name": "80164bd109c4c7c3ec018f2bb90f52cdd3f8467e0116d9dc035622acadeb76ea",
+      "description": "a9db03a10fa127264b951e5adb34a694074477c2b9571216ae08603df5ce0f90",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA054": {
+      "name": "2db54eb0e0a8f9df7d0d1c1572b7d03b73ecdd5fbfb9c04bf1eca1e851c20bd6",
+      "description": "699c70b1aa65ee125715e3c3c780c7d6e1ddabb87528a64c5b172ac24af9595d",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA055": {
+      "name": "b5337e4c5503681d56e599210ae0283a5d8b44a2c443ab2c8bdea91390db729c",
+      "description": "c76d65ae83b2169f98641a1200492201a5c917271a7c641b8d25c155ce98fd7f",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA056": {
+      "name": "a7d808a1f2c8f672297a2d1b44360736a2fbf182f0f33ec8be90dddf3f1e6a7d",
+      "description": "39be3e6513b26459655c1266e7f2591521f7a2c33bdd72ab3c2013a8779493aa",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA057": {
+      "name": "223a5d3a55bd06b06c9ec0aeda2ac2b79ead99701e3743a5a7aea6298608bbf0",
+      "description": "260b087fa87f54f889b6f56e89682d26b28b8dfd62e841e7fbff6ec1badf93b5",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA058": {
+      "name": "35800939a331c7c0036960eab12f09f8b5368fc1c6afbf34f8a5f3ab84b07b93",
+      "description": "e60e2061676a4ae52282ff59f6199c9b34e1606786513795d5129f9a21adbfc5",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA059": {
+      "name": "d3db13dc8613d4b50d4588d26c3aa3e359cd5c54ddd1a5d8b9d35f72de11490a",
+      "description": "fa186f461325174e2c08c657301c5883609ca333bc50f4465000a6a2ba2316a0",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FCA060": {
+      "name": "d3f2958e74a22f6febea40d8837c0f78b4d59ded23bb792af1c18968af2f3f57",
+      "description": "5d40b7b9dbd6f5fec41df8c8ab9031cfbaa1e3d7132abf8d3e9cdc47b11f2670",
+      "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
     }
   },
   "review": {
@@ -122864,6 +123918,486 @@
       "name": "reviewed",
       "description": "reviewed",
       "design_tip": "reviewed"
+    },
+    "HPA001": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA002": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA003": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA004": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA005": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA006": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA007": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA008": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA009": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA010": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA011": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA012": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA013": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA014": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA015": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA016": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA017": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA018": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA019": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA020": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA021": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA022": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA023": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA024": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA025": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA026": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA027": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA028": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA029": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA030": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA031": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA032": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA033": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA034": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA035": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "HPA036": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA001": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA002": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA003": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA004": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA005": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA006": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA007": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA008": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA009": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA010": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA011": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA012": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA013": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA014": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA015": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA016": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA017": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA018": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA019": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA020": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA021": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA022": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA023": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA024": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA025": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA026": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA027": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA028": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA029": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA030": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA031": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA032": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA033": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA034": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA035": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA036": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA037": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA038": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA039": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA040": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA041": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA042": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA043": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA044": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA045": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA046": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA047": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA048": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA049": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA050": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA051": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA052": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA053": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA054": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA055": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA056": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA057": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA058": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA059": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FCA060": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
     }
   },
   "translation_provenance": {
@@ -123714,6 +125248,101 @@
     "局部结构、色彩与风格化": "reviewed",
     "女性人物绘画过程 · 局部结构、色彩与风格化": "reviewed",
     "同一人物四步练习": "reviewed",
-    "女性人物绘画过程 · 同一人物四步练习": "reviewed"
+    "女性人物绘画过程 · 同一人物四步练习": "reviewed",
+    "女性头部肖像册": "draft",
+    "正面肖像": "draft",
+    "女性头部肖像册 · HPA001–HPA006": "draft",
+    "女性头部肖像册 · HPA007–HPA012": "draft",
+    "女性头部肖像册 · HPA013–HPA018": "draft",
+    "女性头部肖像册 · HPA019–HPA024": "draft",
+    "虚拟肖像": "draft",
+    "查看详情 ↗": "draft",
+    "原始提示词用于整张图页。当前头像对应第 {row} 行第 {column} 列。": "draft",
+    "虚拟肖像册。头像由 AI 生成，姓名、年龄及人物资料均为虚构设定。点击姓名或照片，可查看该头像的原始生成设定。": "draft",
+    "原始生成设定": "draft",
+    "中国地区女性肖像 · HPA025–HPA030": "draft",
+    "中国地区女性肖像 · HPA031–HPA036": "draft",
+    "虚拟影视演员选角": "draft",
+    "用于 AI 影视创作的虚构演员肖像。打开主照，可并排查看同一人的正面、四分之三侧面和表演近景，并单张下载作为角色参考。": "draft",
+    "选角主照": "draft",
+    "正面参考": "draft",
+    "四分之三侧面": "draft",
+    "表演近景": "draft",
+    "都市轻喜剧": "draft",
+    "唐星予 · 影视选角照": "draft",
+    "悬疑调查": "draft",
+    "许疏影 · 影视选角照": "draft",
+    "现实家庭剧情": "draft",
+    "林景宜 · 影视选角照": "draft",
+    "独立青春剧情": "draft",
+    "江明微 · 影视选角照": "draft",
+    "职场剧情": "draft",
+    "乔岚宁 · 影视选角照": "draft",
+    "年代剧情": "draft",
+    "温静仪 · 影视选角照": "draft",
+    "写实动作剧情": "draft",
+    "沈澄 · 影视选角照": "draft",
+    "黑色幽默": "draft",
+    "顾声声 · 影视选角照": "draft",
+    "独立爱情剧情": "draft",
+    "苏阿芮 · 影视选角照": "draft",
+    "社会写实剧情": "draft",
+    "蒋秋容 · 影视选角照": "draft",
+    "黑色悬疑电影": "draft",
+    "夏妍书 · 影视选角照": "draft",
+    "年代冒险剧情": "draft",
+    "罗景舟 · 影视选角照": "draft",
+    "法庭剧情": "draft",
+    "吕知棠 · 影视选角照": "draft",
+    "温情公路片": "draft",
+    "任晴野 · 影视选角照": "draft",
+    "都市奇幻剧情": "draft",
+    "白见苒 · 影视选角照": "draft",
+    "灾后群像剧情": "draft",
+    "周叙宁 · 影视选角照": "draft",
+    "李榆真 · 影视选角照": "draft",
+    "郑鹤蓝 · 影视选角照": "draft",
+    "程冬汀 · 影视选角照": "draft",
+    "章遥夕 · 影视选角照": "draft",
+    "舒越 · 影视选角照": "draft",
+    "杜春岚 · 影视选角照": "draft",
+    "叶行枝 · 影视选角照": "draft",
+    "卢温澜 · 影视选角照": "draft",
+    "孟清潭 · 影视选角照": "draft",
+    "何知露 · 影视选角照": "draft",
+    "闻乔月 · 影视选角照": "draft",
+    "秦声仪 · 影视选角照": "draft",
+    "顾云鹭 · 影视选角照": "draft",
+    "尤清野 · 影视选角照": "draft",
+    "江初晴 · 影视选角照": "draft",
+    "殷见夏 · 影视选角照": "draft",
+    "方初橙 · 影视选角照": "draft",
+    "许明漪 · 影视选角照": "draft",
+    "梁栖光 · 影视选角照": "draft",
+    "季蓁然 · 影视选角照": "draft",
+    "唐溪月 · 影视选角照": "draft",
+    "姚晴禾 · 影视选角照": "draft",
+    "程念露 · 影视选角照": "draft",
+    "叶澄歌 · 影视选角照": "draft",
+    "秦听雪 · 影视选角照": "draft",
+    "苏照晚 · 影视选角照": "draft",
+    "纪映川 · 影视选角照": "draft",
+    "夏鹿鸣 · 影视选角照": "draft",
+    "林禾真 · 影视选角照": "draft",
+    "沈晚宁 · 影视选角照": "draft",
+    "祝云舒 · 影视选角照": "draft",
+    "温知玥 · 影视选角照": "draft",
+    "陈闻乔 · 影视选角照": "draft",
+    "贺晴初 · 影视选角照": "draft",
+    "许苒之 · 影视选角照": "draft",
+    "江曼宜 · 影视选角照": "draft",
+    "林疏南 · 影视选角照": "draft",
+    "傅映溪 · 影视选角照": "draft",
+    "罗知遥 · 影视选角照": "draft",
+    "陆星棠 · 影视选角照": "draft",
+    "顾青予 · 影视选角照": "draft",
+    "段清翎 · 影视选角照": "draft",
+    "程晚笙 · 影视选角照": "draft",
+    "钟云岫 · 影视选角照": "draft"
   }
 }

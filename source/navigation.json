@@ -50,6 +50,8 @@
       "name": "脸部与表情",
       "note": "脸型五官与自然唇形、眼睛肤色、眼妆唇妆，以及情绪、口部动作和面部覆盖。",
       "categories": [
+        "female_head_appearance",
+        "screen_casting",
         "face",
         "anime_face_types",
         "features",
@@ -76,6 +78,8 @@
           "id": "facial_structure",
           "name": "脸型、五官与视角",
           "categories": [
+            "female_head_appearance",
+            "screen_casting",
             "face",
             "anime_face_types",
             "features",

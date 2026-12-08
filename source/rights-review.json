@@ -25549,6 +25549,1590 @@
         "declared_inputs": [],
         "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
       }
+    },
+    {
+      "path": "images/sheet-hpa001-hpa006.png",
+      "sha256": "3b86b3f6de1da003c25c559a5613bb0ad48833066741e377b1d865641d9a228b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "head-portraits-short",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-03",
+      "reviewed_at": "2026-12-03",
+      "evidence_ids": [],
+      "notes": "Local preview of text-generated fictional portraits.",
+      "provenance": {
+        "observed_sha256": "3b86b3f6de1da003c25c559a5613bb0ad48833066741e377b1d865641d9a228b",
+        "status": "generated-file-match",
+        "board_id": "head-portraits-short",
+        "prompt_sources": [
+          "source/contributions/female-head-appearance.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-hpa007-hpa012.png",
+      "sha256": "2203680f3b9ab25a442aeb3a2906f159426e36444aa3a61e8d3b8662e6360157",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "head-portraits-loose",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-03",
+      "reviewed_at": "2026-12-03",
+      "evidence_ids": [],
+      "notes": "Local preview of text-generated fictional portraits.",
+      "provenance": {
+        "observed_sha256": "2203680f3b9ab25a442aeb3a2906f159426e36444aa3a61e8d3b8662e6360157",
+        "status": "generated-file-match",
+        "board_id": "head-portraits-loose",
+        "prompt_sources": [
+          "source/contributions/female-head-appearance.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-hpa013-hpa018.png",
+      "sha256": "3b723ebc171be7358e80c277413890693df665620c4a6b6a9d9c551a3fdca3bd",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "head-portraits-tied",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-03",
+      "reviewed_at": "2026-12-03",
+      "evidence_ids": [],
+      "notes": "Local preview of text-generated fictional portraits.",
+      "provenance": {
+        "observed_sha256": "3b723ebc171be7358e80c277413890693df665620c4a6b6a9d9c551a3fdca3bd",
+        "status": "generated-file-match",
+        "board_id": "head-portraits-tied",
+        "prompt_sources": [
+          "source/contributions/female-head-appearance.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-hpa019-hpa024.png",
+      "sha256": "721c70b9857d62b90f97b80570aa571ef8a9db281683adcf4006af5226913ef3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "head-portraits-volume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-03",
+      "reviewed_at": "2026-12-03",
+      "evidence_ids": [],
+      "notes": "Local preview of text-generated fictional portraits.",
+      "provenance": {
+        "observed_sha256": "721c70b9857d62b90f97b80570aa571ef8a9db281683adcf4006af5226913ef3",
+        "status": "generated-file-match",
+        "board_id": "head-portraits-volume",
+        "prompt_sources": [
+          "source/contributions/female-head-appearance.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-hpa025-hpa030.png",
+      "sha256": "6d199051eed69abb7d623023ddd6ad721014fc5d4945cff13438043921b31fce",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "head-portraits-china-025",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-04",
+      "reviewed_at": "2026-12-04",
+      "evidence_ids": [],
+      "notes": "Local preview of text-generated fictional portraits.",
+      "provenance": {
+        "observed_sha256": "6d199051eed69abb7d623023ddd6ad721014fc5d4945cff13438043921b31fce",
+        "status": "generated-file-match",
+        "board_id": "head-portraits-china-025",
+        "prompt_sources": [
+          "source/contributions/female-head-appearance.json#/boards/4/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-hpa031-hpa036.png",
+      "sha256": "6d82d0fa602fe2820d6c373e3d7663f3e29841273b8b57bbe722b0d75848fbb9",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "head-portraits-china-031",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-04",
+      "reviewed_at": "2026-12-04",
+      "evidence_ids": [],
+      "notes": "Local preview of text-generated fictional portraits.",
+      "provenance": {
+        "observed_sha256": "6d82d0fa602fe2820d6c373e3d7663f3e29841273b8b57bbe722b0d75848fbb9",
+        "status": "generated-file-match",
+        "board_id": "head-portraits-china-031",
+        "prompt_sources": [
+          "source/contributions/female-head-appearance.json#/boards/5/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca001-casting.png",
+      "sha256": "fbb40db42acb32f6d1eeede48d6574110957b8dcca40c1267a6e91d521e66831",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca001-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Local pilot of text-generated fictional casting portraits.",
+      "provenance": {
+        "observed_sha256": "fbb40db42acb32f6d1eeede48d6574110957b8dcca40c1267a6e91d521e66831",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca001-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca002-casting.png",
+      "sha256": "2f4ca0a206cbec9fa00dafb8aa7a024ccdfc924ddc2212ad524b56df5dd1ea40",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca002-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Local pilot of text-generated fictional casting portraits.",
+      "provenance": {
+        "observed_sha256": "2f4ca0a206cbec9fa00dafb8aa7a024ccdfc924ddc2212ad524b56df5dd1ea40",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca002-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca003-casting.png",
+      "sha256": "29e812620aa714661acc6fcbc517caa51697c14206e1bbffcc7bf3d937d57feb",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca003-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Local pilot of text-generated fictional casting portraits.",
+      "provenance": {
+        "observed_sha256": "29e812620aa714661acc6fcbc517caa51697c14206e1bbffcc7bf3d937d57feb",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca003-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca004-casting.png",
+      "sha256": "02681af04662cbe4822143d724e804c75f1e5cdd0ee2042065dca35375a5fc5f",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca004-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Local pilot of text-generated fictional casting portraits.",
+      "provenance": {
+        "observed_sha256": "02681af04662cbe4822143d724e804c75f1e5cdd0ee2042065dca35375a5fc5f",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca004-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca005-casting.png",
+      "sha256": "c4a026177e077911d58b2d065b9db5b7f932ca74840d6786ec8a8ff129ea2a0c",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca005-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "c4a026177e077911d58b2d065b9db5b7f932ca74840d6786ec8a8ff129ea2a0c",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca005-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/4/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca006-casting.png",
+      "sha256": "7b1d046a6e5945700949f34d803c3db5fdd7b1abd9ddf20003a07c1be227ab81",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca006-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "7b1d046a6e5945700949f34d803c3db5fdd7b1abd9ddf20003a07c1be227ab81",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca006-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/5/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca007-casting.png",
+      "sha256": "13349100d032e55a93993965168994829174b3e2a697cae318509657130c8567",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca007-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "13349100d032e55a93993965168994829174b3e2a697cae318509657130c8567",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca007-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/6/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca008-casting.png",
+      "sha256": "1b969bd1eb59cac0c7670e04a8b868c9a5b920c3dd8448fca1a2b24d666517e3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca008-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "1b969bd1eb59cac0c7670e04a8b868c9a5b920c3dd8448fca1a2b24d666517e3",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca008-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/7/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca009-casting.png",
+      "sha256": "750e94a5257d168b9b6ae0630d36bddb343f0b7ed3d115b3bf7616f790485a12",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca009-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "750e94a5257d168b9b6ae0630d36bddb343f0b7ed3d115b3bf7616f790485a12",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca009-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/8/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca010-casting.png",
+      "sha256": "50b7e76d073766ea82e81edc5e31ffc57a1b015cffd04a0509a8626c0116e453",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca010-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "50b7e76d073766ea82e81edc5e31ffc57a1b015cffd04a0509a8626c0116e453",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca010-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/9/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca011-casting.png",
+      "sha256": "d7adde5430633c5651846a586210cb0305d9459dcd3f55cb1d996f712eb16d56",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca011-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "d7adde5430633c5651846a586210cb0305d9459dcd3f55cb1d996f712eb16d56",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca011-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/10/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca012-casting.png",
+      "sha256": "c40f8619f38fc971a2ae32175ffeee081ebc6d0a5d0979cedb0f52ac109c3864",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca012-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "c40f8619f38fc971a2ae32175ffeee081ebc6d0a5d0979cedb0f52ac109c3864",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca012-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/11/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca013-casting.png",
+      "sha256": "16cfc2690419985fd513cfcf09322f89460d0f55106824c778e5e0f0db61bee6",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca013-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "16cfc2690419985fd513cfcf09322f89460d0f55106824c778e5e0f0db61bee6",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca013-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/12/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca014-casting.png",
+      "sha256": "ac31a0eb4e4e3162821ba3cca225e515bf3b558de47a2195b566018ad7fd17c3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca014-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "ac31a0eb4e4e3162821ba3cca225e515bf3b558de47a2195b566018ad7fd17c3",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca014-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/13/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca015-casting.png",
+      "sha256": "43a821f0745b53e1551e75a5efabee65292ef084348718a2e371d93695b3e94b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca015-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "43a821f0745b53e1551e75a5efabee65292ef084348718a2e371d93695b3e94b",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca015-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/14/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca016-casting.png",
+      "sha256": "b2bc3d3f78962e82a9c29eeb00bd4b4dd5273346ae1fb5588bae1d41f262181a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca016-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "b2bc3d3f78962e82a9c29eeb00bd4b4dd5273346ae1fb5588bae1d41f262181a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca016-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/15/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca017-casting.png",
+      "sha256": "81756b01f8406bf5e2da0365d2889594d1758aa20bf86e97c036738be1d909eb",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca017-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "81756b01f8406bf5e2da0365d2889594d1758aa20bf86e97c036738be1d909eb",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca017-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/16/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca018-casting.png",
+      "sha256": "9dbdc2c492f9d8fb50d1edd16f66db88371d9a3049e63acbc5d9bd0108ee0546",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca018-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "9dbdc2c492f9d8fb50d1edd16f66db88371d9a3049e63acbc5d9bd0108ee0546",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca018-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/17/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca019-casting.png",
+      "sha256": "d10d523b097daba37bbb08a5f329cfa42624635da2bb796d04b73fbbc6a42fa4",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca019-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "d10d523b097daba37bbb08a5f329cfa42624635da2bb796d04b73fbbc6a42fa4",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca019-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/18/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca020-casting.png",
+      "sha256": "88a0f34ad90421394b3a9437c1b10d589b0d4471bd738cd1540147b351605efc",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca020-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "88a0f34ad90421394b3a9437c1b10d589b0d4471bd738cd1540147b351605efc",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca020-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/19/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca021-casting.png",
+      "sha256": "2af29c88e030cdf3bae0fe00fd89f1314a23dc1a7ba40ce99665ae1516bee980",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca021-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "2af29c88e030cdf3bae0fe00fd89f1314a23dc1a7ba40ce99665ae1516bee980",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca021-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/20/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca022-casting.png",
+      "sha256": "4187e71f9718cb8807b0cdfbca89a198e18475bb472a006cfc4d80b28a2cff02",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca022-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "4187e71f9718cb8807b0cdfbca89a198e18475bb472a006cfc4d80b28a2cff02",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca022-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/21/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca023-casting.png",
+      "sha256": "c203c20e604621a92d95836966f55306b55243577ed1609b462c015a9ac299eb",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca023-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "c203c20e604621a92d95836966f55306b55243577ed1609b462c015a9ac299eb",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca023-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/22/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca024-casting.png",
+      "sha256": "32d7e0153f836b7418bdf1bc7a7e03fd5b49954c39f2b8b2065ee1f372cbac6d",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca024-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "32d7e0153f836b7418bdf1bc7a7e03fd5b49954c39f2b8b2065ee1f372cbac6d",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca024-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/23/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca025-casting.png",
+      "sha256": "30f84bda73be79fff90bf54003a6eb36d0d578ce6504eeec57ad26aa9bb5b8ef",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca025-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "30f84bda73be79fff90bf54003a6eb36d0d578ce6504eeec57ad26aa9bb5b8ef",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca025-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/24/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca026-casting.png",
+      "sha256": "3bf8e475fab7dd04c5800e1a0e2d0276f9c54f12b75d6bb7081837077cfeb165",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca026-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "3bf8e475fab7dd04c5800e1a0e2d0276f9c54f12b75d6bb7081837077cfeb165",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca026-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/25/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca027-casting.png",
+      "sha256": "5e8d792f1eb3331e80aab1978467766b89958a849c1cac8664dc25accc261d4b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca027-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "5e8d792f1eb3331e80aab1978467766b89958a849c1cac8664dc25accc261d4b",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca027-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/26/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca028-casting.png",
+      "sha256": "4fd85d418690bcafc8463c97ecf956fbd0f474727de7fb890318149875420f09",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca028-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "4fd85d418690bcafc8463c97ecf956fbd0f474727de7fb890318149875420f09",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca028-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/27/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca029-casting.png",
+      "sha256": "fda0148d69a9ae1fe131bd293c760f3372283eb5c35bccb9ef7244fc77aec647",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca029-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "fda0148d69a9ae1fe131bd293c760f3372283eb5c35bccb9ef7244fc77aec647",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca029-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/28/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca030-casting.png",
+      "sha256": "62b0980d366f705b72f62272c62400471946d6ee66aad3c7226a9097b6027e8a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca030-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "62b0980d366f705b72f62272c62400471946d6ee66aad3c7226a9097b6027e8a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca030-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/29/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca031-casting.png",
+      "sha256": "78d71df4c88630a527d2198227ea60f091be57decfeac3551549bbbbb4f5030f",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca031-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "78d71df4c88630a527d2198227ea60f091be57decfeac3551549bbbbb4f5030f",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca031-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/30/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca032-casting.png",
+      "sha256": "d3478741bbd4458c79a8de083fb2d35c9e483f198461e0284bf1771bdf44c8e7",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca032-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "d3478741bbd4458c79a8de083fb2d35c9e483f198461e0284bf1771bdf44c8e7",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca032-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/31/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca033-casting.png",
+      "sha256": "6ec1bff74a3723f761ed881236f627450fdb603a10fa50e55bae9e73175592d1",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca033-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "6ec1bff74a3723f761ed881236f627450fdb603a10fa50e55bae9e73175592d1",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca033-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/32/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca034-casting.png",
+      "sha256": "f28050eea495e7c50d287cfca57b38c16c299ed691bfe93ff20252c4b4a4e803",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca034-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "f28050eea495e7c50d287cfca57b38c16c299ed691bfe93ff20252c4b4a4e803",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca034-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/33/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca035-casting.png",
+      "sha256": "784d2de77543a00f3b4c2dbebdca20db8e4c795b364e5c65be4ffee376dafd99",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca035-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "784d2de77543a00f3b4c2dbebdca20db8e4c795b364e5c65be4ffee376dafd99",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca035-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/34/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca036-casting.png",
+      "sha256": "9e36860bb3d28596d71196ddec4dcadcdc09f7dfa50958913c7fa6ba09593d5f",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca036-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "9e36860bb3d28596d71196ddec4dcadcdc09f7dfa50958913c7fa6ba09593d5f",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca036-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/35/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca037-casting.png",
+      "sha256": "a6380933d41e20749ef78ebace24194a089311c4223dd04c7b01caa7f1610341",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca037-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "a6380933d41e20749ef78ebace24194a089311c4223dd04c7b01caa7f1610341",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca037-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/36/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca038-casting.png",
+      "sha256": "10f88c02786d1b38cfce762770c370563ec81b9f683ce8377e13d31dd881d8f9",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca038-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "10f88c02786d1b38cfce762770c370563ec81b9f683ce8377e13d31dd881d8f9",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca038-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/37/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca039-casting.png",
+      "sha256": "8bbb4daa608667150e3eef360d32fa875c24abb6c0156014c0dd308d191bb694",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca039-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "8bbb4daa608667150e3eef360d32fa875c24abb6c0156014c0dd308d191bb694",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca039-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/38/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca040-casting.png",
+      "sha256": "4bb57e86d6cc54714dcea6d8315af5d32160650894967145fbaf908327d83b8e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca040-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "4bb57e86d6cc54714dcea6d8315af5d32160650894967145fbaf908327d83b8e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca040-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/39/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca041-casting.png",
+      "sha256": "8e5b4b2c3975d33cb1afb959a3807d009c06c68ac1ef53327d53a7e8a3579a9c",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca041-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "8e5b4b2c3975d33cb1afb959a3807d009c06c68ac1ef53327d53a7e8a3579a9c",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca041-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/40/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca042-casting.png",
+      "sha256": "069b97e476bb9211f0a26b910862fa3d599cd27cbe25531e9c770eb17aef01be",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca042-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "069b97e476bb9211f0a26b910862fa3d599cd27cbe25531e9c770eb17aef01be",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca042-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/41/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca043-casting.png",
+      "sha256": "338ccdef7587003990b49494ebc533567f8be66dc2206a01862456edf10e2362",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca043-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "338ccdef7587003990b49494ebc533567f8be66dc2206a01862456edf10e2362",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca043-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/42/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca044-casting.png",
+      "sha256": "bd205fec57238792e4fa3a18e659845c50790c0f16dd0ae829dc618ea73407c7",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca044-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "bd205fec57238792e4fa3a18e659845c50790c0f16dd0ae829dc618ea73407c7",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca044-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/43/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca045-casting.png",
+      "sha256": "13978f887affa775e72a648b5d222d182101e7ca49151ce2f0d5cca33027f87a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca045-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "13978f887affa775e72a648b5d222d182101e7ca49151ce2f0d5cca33027f87a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca045-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/44/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca046-casting.png",
+      "sha256": "adafbfb526816150122c84a9c47946c0793fbffc5e21a6187971554789f7fd42",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca046-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "adafbfb526816150122c84a9c47946c0793fbffc5e21a6187971554789f7fd42",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca046-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/45/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca047-casting.png",
+      "sha256": "abf98115e534c73325337267ba38dc49f0a041315fbe0376e3d97998be931946",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca047-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "abf98115e534c73325337267ba38dc49f0a041315fbe0376e3d97998be931946",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca047-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/46/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca048-casting.png",
+      "sha256": "5f3ea361e010854119710a8bbb5f3dfd28b30b43e0f4442a95ef5faf130c350c",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca048-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "5f3ea361e010854119710a8bbb5f3dfd28b30b43e0f4442a95ef5faf130c350c",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca048-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/47/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca049-casting.png",
+      "sha256": "da99c327fb6e7a8ec5a38a86fa4e795aba87f23251ad5bee69cc181218308000",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca049-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "da99c327fb6e7a8ec5a38a86fa4e795aba87f23251ad5bee69cc181218308000",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca049-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/48/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca050-casting.png",
+      "sha256": "2b6b0581b5f44a92fbc194a7dc4069540f842940b4e0ddada0504695726d0148",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca050-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "2b6b0581b5f44a92fbc194a7dc4069540f842940b4e0ddada0504695726d0148",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca050-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/49/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca051-casting.png",
+      "sha256": "a2838a10af82a2e2149bb345b13d11527f467df0784046b4a9ef56608d146f69",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca051-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "a2838a10af82a2e2149bb345b13d11527f467df0784046b4a9ef56608d146f69",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca051-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/50/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca052-casting.png",
+      "sha256": "4b6a1df41044879413bf8aca8cc86cbbcf8e39c08cc725703ae55fdc5855a77e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca052-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "4b6a1df41044879413bf8aca8cc86cbbcf8e39c08cc725703ae55fdc5855a77e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca052-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/51/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca053-casting.png",
+      "sha256": "e5897c6383ce31b6b64ade10f349b2edb596f086918b3acbb15ba60bffd554d0",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca053-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "e5897c6383ce31b6b64ade10f349b2edb596f086918b3acbb15ba60bffd554d0",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca053-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/52/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca054-casting.png",
+      "sha256": "002155a281b742b5f3c89951aac69bfe2f81bce5956cc81257331986b5a91823",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca054-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "002155a281b742b5f3c89951aac69bfe2f81bce5956cc81257331986b5a91823",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca054-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/53/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca055-casting.png",
+      "sha256": "8826c2fe860a0c81cb90109d0263a54df5a79ea988ebedbd81061b48be53539f",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca055-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "8826c2fe860a0c81cb90109d0263a54df5a79ea988ebedbd81061b48be53539f",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca055-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/54/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca056-casting.png",
+      "sha256": "a7aa4eb69b2ab47e0226761f6c816f4d03aab9ca9338b1cbc977270f6914334a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca056-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "a7aa4eb69b2ab47e0226761f6c816f4d03aab9ca9338b1cbc977270f6914334a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca056-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/55/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca057-casting.png",
+      "sha256": "3e38350d6b791b4eee336a4b31234476a487dd213cb78a5d9368ec28f723e3ad",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca057-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "3e38350d6b791b4eee336a4b31234476a487dd213cb78a5d9368ec28f723e3ad",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca057-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/56/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca058-casting.png",
+      "sha256": "0c6fec3fd8a10594b8fb6549cb2e2b4119616b774ee7dab45da1a9c378c3911e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca058-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "0c6fec3fd8a10594b8fb6549cb2e2b4119616b774ee7dab45da1a9c378c3911e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca058-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/57/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca059-casting.png",
+      "sha256": "af36600f102a2c1ffe8c23cb51a24945233b167f49f1069447681c626823e59b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca059-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "af36600f102a2c1ffe8c23cb51a24945233b167f49f1069447681c626823e59b",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca059-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/58/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-fca060-casting.png",
+      "sha256": "285bb722ab3f580484c52a41381be07a21fe671ee21365294553e76835170f8a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fca060-casting",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Text-generated fictional casting portraits for local preview.",
+      "provenance": {
+        "observed_sha256": "285bb722ab3f580484c52a41381be07a21fe671ee21365294553e76835170f8a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fca060-casting",
+        "prompt_sources": [
+          "source/contributions/screen-casting.json#/boards/59/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
     }
   ],
   "audit": {

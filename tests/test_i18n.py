@@ -12,8 +12,29 @@ from i18n_tools import (empty_locale, import_tasks, load_locales, load_message_s
                         localize_entry, source_hash, translated_field,
                         translation_tasks, validate_locale, validate_locales)
 from query_atlas import search
+from portrait_prompt_cells import LEGACY_POSITIONS, portrait_prompt_cells
 from localization_delivery import (compact, localization_bootstrap, localization_files,
                                    prepare_web_locales, write_localization)
+
+
+class PortraitPromptTests(unittest.TestCase):
+    def test_legacy_positions_preserve_original_per_cell_text(self):
+        ids = [f'HPA{i:03}' for i in range(1, 7)]
+        board = {'id': 'portraits', 'category': 'female_head_appearance', 'columns': 3, 'rows': 2,
+                 'items': [{'entry_id': identifier} for identifier in ids],
+                 'prompt': 'Shared light. Positions: ' + ' '.join(
+                     f'{position}: Woman in cell {i}.' for i, position in enumerate(LEGACY_POSITIONS, 1))}
+        self.assertEqual(portrait_prompt_cells([board]),
+                         {identifier: f'Woman in cell {i}.' for i, identifier in enumerate(ids, 1)})
+
+    def test_numbered_sections_follow_board_order(self):
+        board = {'id': 'portraits', 'category': 'female_head_appearance', 'columns': 2, 'rows': 1,
+                 'items': [{'entry_id': 'HPA025'}, {'entry_id': 'HPA026'}],
+                 'prompt': 'Shared background.\nHPA025: Short hair.\nHPA026: Dark ponytail.'}
+        self.assertEqual(portrait_prompt_cells([board]), {'HPA025': 'Short hair.', 'HPA026': 'Dark ponytail.'})
+        board['items'].reverse()
+        with self.assertRaisesRegex(ValueError, 'match the sheet items in order'):
+            portrait_prompt_cells([board])
 
 
 class LocalizationTests(unittest.TestCase):

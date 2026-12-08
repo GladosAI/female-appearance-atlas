@@ -1,6 +1,6 @@
 # 图鉴总目录
 
-9个领域 → 57个分组 → 219个类别 → 类别内细分，共7539项配图。每个类别只有一个主要归属。
+9个领域 → 57个分组 → 221个类别 → 类别内细分，共7635项配图。每个类别只有一个主要归属。
 
 [打开图鉴目录](../index.html?view=directory) · [查找与筛选说明](find-and-browse.md)
 
@@ -39,14 +39,16 @@
 
 ## 脸部与表情
 
-脸型五官与自然唇形、眼睛肤色、眼妆唇妆，以及情绪、口部动作和面部覆盖。 共846项。 [领域全部](../index.html?section=topic_face_design)
+脸型五官与自然唇形、眼睛肤色、眼妆唇妆，以及情绪、口部动作和面部覆盖。 共942项。 [领域全部](../index.html?section=topic_face_design)
 
 ### 脸型、五官与视角
 
-[分组全部 · 129项](../index.html?section=branch_facial_structure)
+[分组全部 · 225项](../index.html?section=branch_facial_structure)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
+| 女性头部肖像册 | 36 | [词条](../index.html?section=female_head_appearance) · [详表](atlas.md#female_head_appearance) |
+| 虚拟影视演员选角 | 60 | [词条](../index.html?section=screen_casting) · [详表](atlas.md#screen_casting) |
 | 脸型与轮廓 | 18 | [词条](../index.html?section=face) · [详表](atlas.md#face) |
 | 常见动漫脸型 | 12 | [词条](../index.html?section=anime_face_types) · [详表](atlas.md#anime_face_types) |
 | 五官与耳部 | 43 | [词条](../index.html?section=features) · [详表](atlas.md#features) |
