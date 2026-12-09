@@ -1,0 +1,835 @@
+{
+  "fields": [
+    "领型",
+    "袖型",
+    "腰线",
+    "开合",
+    "衣装层次"
+  ],
+  "tracks": [
+    {
+      "id": "china_costume_structure",
+      "name": "中国古代衣冠结构",
+      "scope": "以平铺、侧面、后侧与局部对照观察衣物的穿戴、开合和裁片",
+      "kind": "regional_selection"
+    },
+    {
+      "id": "china_costume_headwear",
+      "name": "中国古代发髻冠妆",
+      "scope": "从发髻、冠饰、妆面与耳饰近景观察不同时代和地区的头部装束",
+      "kind": "regional_selection"
+    },
+    {
+      "id": "china_costume_footwear",
+      "name": "中国古代鞋履",
+      "scope": "分时段并看鞋头、承台、鞋底与鞋帮构造",
+      "kind": "regional_selection"
+    },
+    {
+      "id": "china_costume_textiles",
+      "name": "中国古代织物纹样",
+      "scope": "用相近取景比较织法、透感、绣线与礼服纹样",
+      "kind": "regional_selection"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "daywear",
+      "title": "历代女子常服对照",
+      "items": [
+        {
+          "id": "FH105",
+          "traits": [
+            {
+              "zh": "交领短襦",
+              "en": "Crossed short jacket",
+              "ja": "交領の短襦"
+            },
+            {
+              "zh": "窄袖",
+              "en": "Narrow",
+              "ja": "細袖"
+            },
+            {
+              "zh": "腰部系围腰",
+              "en": "Apron tied at the waist",
+              "ja": "腰で前掛けを結ぶ"
+            },
+            {
+              "zh": "衣襟斜合",
+              "en": "Diagonal overlap",
+              "ja": "斜めに重ねる"
+            },
+            {
+              "zh": "短襦、长裙、围腰",
+              "en": "Short jacket, long skirt, apron",
+              "ja": "短襦・長裙・前掛け"
+            }
+          ]
+        },
+        {
+          "id": "FH160",
+          "traits": [
+            {
+              "zh": "交领曲裾袍",
+              "en": "Crossed collar on a curved-hem robe",
+              "ja": "曲裾袍の交領"
+            },
+            {
+              "zh": "宽袖收腕",
+              "en": "Broad, tapered at wrists",
+              "ja": "袖口を絞った広袖"
+            },
+            {
+              "zh": "衣襟绕过腰胯",
+              "en": "Wrap extends across the hips",
+              "ja": "腰と臀部を回り込む"
+            },
+            {
+              "zh": "下部斜向包绕",
+              "en": "Diagonal lower wrap",
+              "ja": "斜めの下前を巻く"
+            },
+            {
+              "zh": "夹绵长袍与内层",
+              "en": "Padded robe and underlayer",
+              "ja": "綿入りの袍と内衣"
+            }
+          ]
+        },
+        {
+          "id": "FH111",
+          "traits": [
+            {
+              "zh": "短襦领缘",
+              "en": "Short jacket neckline",
+              "ja": "短襦の襟元"
+            },
+            {
+              "zh": "便于动作的短窄袖轮廓",
+              "en": "Fitted work sleeves",
+              "ja": "動きやすい細袖"
+            },
+            {
+              "zh": "围腰在自然腰位",
+              "en": "Apron at the natural waist",
+              "ja": "自然な腰位置に前掛け"
+            },
+            {
+              "zh": "外系工作围腰",
+              "en": "Work apron ties outside",
+              "ja": "作業用前掛けを外側で結ぶ"
+            },
+            {
+              "zh": "短襦、裤、系腿布",
+              "en": "Jacket, trousers, leg wraps",
+              "ja": "短襦・袴・脚絆"
+            }
+          ]
+        },
+        {
+          "id": "FH112",
+          "traits": [
+            {
+              "zh": "圆弧领短衫",
+              "en": "Curved neckline",
+              "ja": "丸く開く短衫の襟"
+            },
+            {
+              "zh": "短衫袖配披帛",
+              "en": "Short jacket sleeves and scarf",
+              "ja": "短衫の袖と披帛"
+            },
+            {
+              "zh": "高系裙腰",
+              "en": "High skirt tie",
+              "ja": "高い位置の裙腰"
+            },
+            {
+              "zh": "裙腰上系",
+              "en": "Skirt ties high",
+              "ja": "高い位置で裙を結ぶ"
+            },
+            {
+              "zh": "短衫、高腰裙、披帛",
+              "en": "Jacket, high skirt, shoulder scarf",
+              "ja": "短衫・高腰裙・披帛"
+            }
+          ]
+        },
+        {
+          "id": "FH007",
+          "traits": [
+            {
+              "zh": "直领长褙子",
+              "en": "Straight-collar long beizi",
+              "ja": "直領の長褙子"
+            },
+            {
+              "zh": "窄长袖",
+              "en": "Long and narrow",
+              "ja": "長い細袖"
+            },
+            {
+              "zh": "内裙腰线随外衫遮覆",
+              "en": "Outer layer covers skirt waist",
+              "ja": "裙腰を外衣で覆う"
+            },
+            {
+              "zh": "直领对襟",
+              "en": "Straight open fronts",
+              "ja": "直領対襟"
+            },
+            {
+              "zh": "褙子、内衫、长裙",
+              "en": "Beizi, inner jacket, long skirt",
+              "ja": "褙子・内衫・長裙"
+            }
+          ]
+        },
+        {
+          "id": "FH119",
+          "traits": [
+            {
+              "zh": "短衫与直襟坎肩",
+              "en": "Jacket with straight-front waistcoat",
+              "ja": "短衫と直襟の坎肩"
+            },
+            {
+              "zh": "内衫有袖、外搭无袖",
+              "en": "Sleeved jacket, sleeveless vest",
+              "ja": "有袖の内衫と無袖の外衣"
+            },
+            {
+              "zh": "短衫叠在裙腰外",
+              "en": "Short jacket above skirt waist",
+              "ja": "短衫を裙腰に重ねる"
+            },
+            {
+              "zh": "前开坎肩",
+              "en": "Open-front waistcoat",
+              "ja": "前開きの坎肩"
+            },
+            {
+              "zh": "短衫、坎肩、裙",
+              "en": "Jacket, vest, skirt",
+              "ja": "短衫・坎肩・裙"
+            }
+          ]
+        },
+        {
+          "id": "FH122",
+          "traits": [
+            {
+              "zh": "立领袄",
+              "en": "Standing-collar jacket",
+              "ja": "立領の襖"
+            },
+            {
+              "zh": "琵琶袖、袖口收窄",
+              "en": "Pipa sleeve, narrowed wrist",
+              "ja": "袖口が細い琵琶袖"
+            },
+            {
+              "zh": "袄摆盖住裙腰",
+              "en": "Jacket covers skirt waist",
+              "ja": "襖の裾が裙腰を覆う"
+            },
+            {
+              "zh": "立领扣合",
+              "en": "Standing collar fastening",
+              "ja": "立領で留める"
+            },
+            {
+              "zh": "袄与平裙门马面裙",
+              "en": "Jacket and flat-panel mamian skirt",
+              "ja": "襖と平らな裙門の馬面裙"
+            }
+          ]
+        },
+        {
+          "id": "FH123",
+          "traits": [
+            {
+              "zh": "大襟长袍配坎肩",
+              "en": "Side-fastening robe and vest",
+              "ja": "大襟の長袍と坎肩"
+            },
+            {
+              "zh": "箭袖",
+              "en": "Arrow cuffs",
+              "ja": "箭袖"
+            },
+            {
+              "zh": "袍身直落",
+              "en": "Straight-falling robe",
+              "ja": "長袍がまっすぐ落ちる"
+            },
+            {
+              "zh": "大襟侧扣",
+              "en": "Side fastening",
+              "ja": "脇で留める大襟"
+            },
+            {
+              "zh": "长袍、无袖坎肩",
+              "en": "Long robe and sleeveless vest",
+              "ja": "長袍・無袖の坎肩"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weddings",
+      "title": "历代女子婚服对照",
+      "items": [
+        {
+          "id": "FH104",
+          "traits": [
+            {
+              "zh": "交领深色衣",
+              "en": "Dark crossed collar",
+              "ja": "濃色の交領"
+            },
+            {
+              "zh": "袖缘施纁红",
+              "en": "Rust-red sleeve edging",
+              "ja": "袖縁に纁色"
+            },
+            {
+              "zh": "窄带束腰",
+              "en": "Slim waist tie",
+              "ja": "細帯で締める"
+            },
+            {
+              "zh": "交领斜合",
+              "en": "Diagonal overlap",
+              "ja": "斜めの交領"
+            },
+            {
+              "zh": "玄衣、纁缘、内层",
+              "en": "Dark outer garment, rust-red edging, underlayer",
+              "ja": "濃色の衣・纁色の縁・内衣"
+            }
+          ]
+        },
+        {
+          "id": "FH178",
+          "traits": [
+            {
+              "zh": "青色大袖连裳领缘",
+              "en": "Collar of a blue-green dress",
+              "ja": "青系の大袖連裳の襟元"
+            },
+            {
+              "zh": "阔袖",
+              "en": "Wide sleeves",
+              "ja": "広袖"
+            },
+            {
+              "zh": "大带界分衣裙",
+              "en": "Broad belt defines waist",
+              "ja": "大帯で腰を区切る"
+            },
+            {
+              "zh": "前领交合",
+              "en": "Closing front neckline",
+              "ja": "前襟を重ねる"
+            },
+            {
+              "zh": "中单、连裳、花钗",
+              "en": "Inner garment, joined gown, flower pins",
+              "ja": "中単・連裳・花釵"
+            }
+          ]
+        },
+        {
+          "id": "FH179",
+          "traits": [
+            {
+              "zh": "大袖衫直领",
+              "en": "Straight collar on wide-sleeved robe",
+              "ja": "大袖衫の直領"
+            },
+            {
+              "zh": "宽长袖",
+              "en": "Long broad sleeves",
+              "ja": "長く広い袖"
+            },
+            {
+              "zh": "长裙腰藏在外衫内",
+              "en": "Outer coat covers skirt waist",
+              "ja": "外衣の内に裙腰"
+            },
+            {
+              "zh": "对襟前开",
+              "en": "Open straight front",
+              "ja": "前開きの対襟"
+            },
+            {
+              "zh": "青绿外衫、长裙、垂饰",
+              "en": "Blue-green coat, skirt, hanging trim",
+              "ja": "青緑の外衣・長裙・垂飾"
+            }
+          ]
+        },
+        {
+          "id": "FH126",
+          "traits": [
+            {
+              "zh": "上衣襟缘外覆乌霞衣",
+              "en": "Dark shoulder garment over jacket neckline",
+              "ja": "上衣の襟に烏霞衣を重ねる"
+            },
+            {
+              "zh": "上衣有袖",
+              "en": "Sleeved jacket",
+              "ja": "袖付き上衣"
+            },
+            {
+              "zh": "上下衣分界在披肩内",
+              "en": "Shoulder layer covers the clothing junction",
+              "ja": "肩衣内で上下が分かれる"
+            },
+            {
+              "zh": "上衣与肩衣分别穿戴",
+              "en": "Jacket and shoulder garment worn separately",
+              "ja": "上衣と肩衣を別に着る"
+            },
+            {
+              "zh": "上衣、长裙、乌霞衣",
+              "en": "Jacket, skirt, dark shoulder garment",
+              "ja": "上衣・長裙・烏霞衣"
+            }
+          ]
+        },
+        {
+          "id": "FH180",
+          "traits": [
+            {
+              "zh": "宽缘交领红衣",
+              "en": "Red crossed collar with broad edging",
+              "ja": "縁の広い赤い交領衣"
+            },
+            {
+              "zh": "大袖",
+              "en": "Wide sleeves",
+              "ja": "大袖"
+            },
+            {
+              "zh": "上衣覆住裙腰",
+              "en": "Jacket overlies skirt waist",
+              "ja": "上衣が裙腰を覆う"
+            },
+            {
+              "zh": "交襟束合",
+              "en": "Crossed opening",
+              "ja": "交襟を閉じる"
+            },
+            {
+              "zh": "红衣、红裙、花钗",
+              "en": "Red jacket, red skirt, flower pins",
+              "ja": "赤衣・赤い裙・花釵"
+            }
+          ]
+        },
+        {
+          "id": "FH125",
+          "traits": [
+            {
+              "zh": "立领黑褂",
+              "en": "Black standing-collar jacket",
+              "ja": "黒褂の立領"
+            },
+            {
+              "zh": "褂袖略宽",
+              "en": "Moderately broad",
+              "ja": "やや広い袖"
+            },
+            {
+              "zh": "红裙平裙门",
+              "en": "Flat-front red skirt",
+              "ja": "赤い裙に平らな裙門"
+            },
+            {
+              "zh": "黑褂正中对襟",
+              "en": "Center opening on black jacket",
+              "ja": "黒褂は前中央で開く"
+            },
+            {
+              "zh": "黑褂、红裙、帽饰",
+              "en": "Black jacket, red skirt, headdress",
+              "ja": "黒褂・赤い裙・頭飾り"
+            }
+          ]
+        },
+        {
+          "id": "FH181",
+          "traits": [
+            {
+              "zh": "红袍叠石青褂",
+              "en": "Red robe under a dark blue surcoat",
+              "ja": "赤袍に石青の褂を重ねる"
+            },
+            {
+              "zh": "马蹄袖",
+              "en": "Horseshoe cuffs",
+              "ja": "馬蹄袖"
+            },
+            {
+              "zh": "长袍直落",
+              "en": "Straight long robe",
+              "ja": "長袍がまっすぐ落ちる"
+            },
+            {
+              "zh": "外褂前开",
+              "en": "Open-front surcoat",
+              "ja": "外褂は前開き"
+            },
+            {
+              "zh": "同合袍、龙凤褂、婚礼冠饰",
+              "en": "Tonghe wedding robe, embroidered surcoat, headdress",
+              "ja": "同合袍・龍鳳褂・婚礼の頭飾り"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "court",
+      "title": "后妃与命妇礼服对照",
+      "items": [
+        {
+          "id": "FH097",
+          "traits": [
+            {
+              "zh": "交领深衣式",
+              "en": "Crossed shenyi-style collar",
+              "ja": "深衣式の交領"
+            },
+            {
+              "zh": "宽袖窄饰边",
+              "en": "Wide with narrow trim",
+              "ja": "縁の細い広袖"
+            },
+            {
+              "zh": "绀皂上下分色",
+              "en": "Indigo and black sections",
+              "ja": "紺と皂色の上下"
+            },
+            {
+              "zh": "交领叠襟",
+              "en": "Overlapping crossed fronts",
+              "ja": "交領を重ねる"
+            },
+            {
+              "zh": "连属礼衣、假髻、步摇",
+              "en": "Joined robe, hairpiece, buyao hairpin",
+              "ja": "連属礼衣・仮髻・歩揺"
+            }
+          ]
+        },
+        {
+          "id": "FH176",
+          "traits": [
+            {
+              "zh": "内领露白，外衣有衣缘",
+              "en": "Pale inner collar with outer edging",
+              "ja": "白い内襟と外衣の縁"
+            },
+            {
+              "zh": "宽广衣袖",
+              "en": "Broad sleeves",
+              "ja": "広い袖"
+            },
+            {
+              "zh": "裙腰在外衣内",
+              "en": "Skirt waist beneath outer robe",
+              "ja": "外衣内に裙腰"
+            },
+            {
+              "zh": "前襟分层",
+              "en": "Layered front neckline",
+              "ja": "前襟が重なる"
+            },
+            {
+              "zh": "礼衣、长裙、钿钗",
+              "en": "Ceremonial robe, skirt, dianchai ornaments",
+              "ja": "礼衣・長裙・鈿釵"
+            }
+          ]
+        },
+        {
+          "id": "FH116",
+          "traits": [
+            {
+              "zh": "袆衣以深红衬边",
+              "en": "Deep-red trim on a hui robe",
+              "ja": "深紅で縁取る褘衣"
+            },
+            {
+              "zh": "大袖",
+              "en": "Wide sleeves",
+              "ja": "大袖"
+            },
+            {
+              "zh": "袍身重直落",
+              "en": "Long vertical silhouette",
+              "ja": "袍身が垂直に落ちる"
+            },
+            {
+              "zh": "衣襟藏在纹带间",
+              "en": "Fastening among patterned borders",
+              "ja": "文様帯の間の襟合わせ"
+            },
+            {
+              "zh": "花钗冠、珠钿、袆衣",
+              "en": "Floral crown, face pearls, hui robe",
+              "ja": "花釵冠・珠鈿・褘衣"
+            }
+          ]
+        },
+        {
+          "id": "FH120",
+          "traits": [
+            {
+              "zh": "内层交领长袍",
+              "en": "Crossed collar on long robe",
+              "ja": "長袍の交領"
+            },
+            {
+              "zh": "宽袖",
+              "en": "Broad sleeves",
+              "ja": "広袖"
+            },
+            {
+              "zh": "袍身宽松直落",
+              "en": "Loose vertical robe",
+              "ja": "ゆったり垂れる袍身"
+            },
+            {
+              "zh": "袍襟前合",
+              "en": "Front overlap",
+              "ja": "前襟の重なり"
+            },
+            {
+              "zh": "长袍、冠底兜帽、罟罟冠",
+              "en": "Long robe, cloth cap, gugu crown",
+              "ja": "長袍・下帽・罟罟冠"
+            }
+          ]
+        },
+        {
+          "id": "FH177",
+          "traits": [
+            {
+              "zh": "深青翟衣配明净内缘",
+              "en": "Dark pheasant robe with a pale inner edge",
+              "ja": "深青の翟衣と明るい内縁"
+            },
+            {
+              "zh": "礼服广袖",
+              "en": "Wide formal sleeves",
+              "ja": "礼装の広袖"
+            },
+            {
+              "zh": "蔽膝居中下垂",
+              "en": "Ceremonial front panel descends at center",
+              "ja": "蔽膝が中央に下がる"
+            },
+            {
+              "zh": "衣片包合",
+              "en": "Overlapping robe panels",
+              "ja": "衣片を重ねる"
+            },
+            {
+              "zh": "礼冠、翟衣、蔽膝",
+              "en": "Formal crown, diyi robe, front panel",
+              "ja": "礼冠・翟衣・蔽膝"
+            }
+          ]
+        },
+        {
+          "id": "FH142",
+          "traits": [
+            {
+              "zh": "冬朝褂下露朝袍襟缘",
+              "en": "Inner robe edging beneath a winter surcoat",
+              "ja": "冬朝褂の下に朝袍の縁"
+            },
+            {
+              "zh": "马蹄袖与毛缘",
+              "en": "Horseshoe cuffs and fur trim",
+              "ja": "馬蹄袖と毛皮の縁"
+            },
+            {
+              "zh": "内袍外褂层叠",
+              "en": "Robe layered under surcoat",
+              "ja": "内袍と外褂を重ねる"
+            },
+            {
+              "zh": "外褂垂展",
+              "en": "Surcoat falls open",
+              "ja": "外褂が前に垂れる"
+            },
+            {
+              "zh": "冬朝冠、朝褂、皮朝袍",
+              "en": "Winter crown, surcoat, fur-lined robe",
+              "ja": "冬朝冠・朝褂・皮朝袍"
+            }
+          ]
+        },
+        {
+          "id": "FH157",
+          "traits": [
+            {
+              "zh": "长霞帔领口低开",
+              "en": "Low opening on long xiapei",
+              "ja": "長い霞帔の低い襟元"
+            },
+            {
+              "zh": "外帔无袖露袍袖",
+              "en": "Sleeveless outside, broad sleeves underneath",
+              "ja": "外は無袖、中に広袖"
+            },
+            {
+              "zh": "袍裙在长帔下分层",
+              "en": "Robe and skirt beneath xiapei",
+              "ja": "長帔の下に袍と裙を重ねる"
+            },
+            {
+              "zh": "方补随前襟分合",
+              "en": "Rank badge aligns across front opening",
+              "ja": "前開きで補子を合わせる"
+            },
+            {
+              "zh": "长霞帔、补子、宽袖袍裙",
+              "en": "Xiapei, badge, broad-sleeved robe and skirt",
+              "ja": "霞帔・補子・広袖の袍と裙"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": {
+    "FH185": [
+      "FH160",
+      "FH128",
+      "FH001",
+      "FH050",
+      "TR063",
+      "TR064"
+    ],
+    "FH186": [
+      "FH053",
+      "FH114",
+      "FH004",
+      "CN003",
+      "TR051"
+    ],
+    "FH187": [
+      "FH112",
+      "FH053",
+      "FH178",
+      "TR052"
+    ],
+    "FH188": [
+      "FH007",
+      "FH138",
+      "FH167",
+      "CN006",
+      "TR056"
+    ],
+    "FH189": [
+      "FH122",
+      "FH125",
+      "FH153",
+      "FH180",
+      "TR060",
+      "CN010"
+    ],
+    "FH190": [
+      "FH120",
+      "FH057",
+      "FH197"
+    ],
+    "FH191": [
+      "FH103",
+      "FH159"
+    ],
+    "FH192": [
+      "FH097",
+      "FH107",
+      "FH160"
+    ],
+    "FH193": [
+      "FH109",
+      "FH175"
+    ],
+    "FH194": [
+      "FH112",
+      "FH115",
+      "FH176",
+      "FH178"
+    ],
+    "FH195": [
+      "FH116",
+      "FH179"
+    ],
+    "FH196": [
+      "FH134",
+      "FH135",
+      "FH100"
+    ],
+    "FH197": [
+      "FH120",
+      "FH057"
+    ],
+    "FH198": [
+      "FH140",
+      "FH121",
+      "FH177"
+    ],
+    "FH199": [
+      "FH123",
+      "FH124",
+      "FH142",
+      "FH181"
+    ],
+    "FH200": [
+      "FH103",
+      "FH160",
+      "FH110"
+    ],
+    "FH201": [
+      "FH112",
+      "FH138",
+      "FH119"
+    ],
+    "FH202": [
+      "FH122",
+      "FH124",
+      "FH184"
+    ],
+    "FH203": [
+      "FH128",
+      "FH167",
+      "FH153",
+      "FH177"
+    ],
+    "FH204": [
+      "FH147",
+      "FH120",
+      "FH153",
+      "FH142"
+    ],
+    "FH205": [
+      "FH116",
+      "FH121",
+      "FH177",
+      "FH157",
+      "FH181"
+    ]
+  }
+}

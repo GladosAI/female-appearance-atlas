@@ -62,6 +62,8 @@
       "name": "脸部与表情",
       "note": "脸型五官与自然唇形、眼睛肤色、眼妆唇妆，以及情绪、口部动作和面部覆盖。",
       "categories": [
+        "female_head_appearance",
+        "screen_casting",
         "face",
         "anime_face_types",
         "features",
@@ -88,6 +90,8 @@
           "id": "facial_structure",
           "name": "脸型、五官与视角",
           "categories": [
+            "female_head_appearance",
+            "screen_casting",
             "face",
             "anime_face_types",
             "features",
@@ -96,8 +100,8 @@
             "face_views"
           ],
           "scope": "branch_facial_structure",
-          "count": 129,
-          "category_count": 6
+          "count": 225,
+          "category_count": 8
         },
         {
           "id": "portrait_light",
@@ -117,7 +121,7 @@
             "skin"
           ],
           "scope": "branch_eyes_skin",
-          "count": 57,
+          "count": 60,
           "category_count": 2
         },
         {
@@ -178,8 +182,8 @@
         }
       ],
       "scope": "topic_face_design",
-      "count": 846,
-      "category_count": 20
+      "count": 945,
+      "category_count": 22
     },
     {
       "id": "body_design",
@@ -212,7 +216,7 @@
             "age"
           ],
           "scope": "branch_body_age",
-          "count": 214,
+          "count": 223,
           "category_count": 4
         },
         {
@@ -249,12 +253,12 @@
             "body_art"
           ],
           "scope": "branch_body_details",
-          "count": 136,
+          "count": 137,
           "category_count": 5
         }
       ],
       "scope": "topic_body_design",
-      "count": 802,
+      "count": 812,
       "category_count": 14
     },
     {
@@ -481,7 +485,7 @@
             "nordic_looks"
           ],
           "scope": "branch_history_culture",
-          "count": 340,
+          "count": 449,
           "category_count": 11
         },
         {
@@ -605,7 +609,7 @@
         }
       ],
       "scope": "topic_role_costumes",
-      "count": 1508,
+      "count": 1617,
       "category_count": 58
     },
     {
@@ -936,7 +940,7 @@
             "art_comics"
           ],
           "scope": "branch_art_animation_game",
-          "count": 38,
+          "count": 44,
           "category_count": 3
         },
         {
@@ -1058,7 +1062,7 @@
         }
       ],
       "scope": "topic_art_styles",
-      "count": 406,
+      "count": 412,
       "category_count": 40
     }
   ],
@@ -1620,8 +1624,8 @@
       "scene"
     ]
   },
-  "entry_count": 7539,
-  "category_count": 219,
+  "entry_count": 7763,
+  "category_count": 221,
   "section_count": 57,
   "category_paths": {
     "hair_cut": {
@@ -1655,6 +1659,14 @@
     "hair_with_accessories": {
       "domain": "topic_hair_design",
       "section": "branch_hair_styling"
+    },
+    "female_head_appearance": {
+      "domain": "topic_face_design",
+      "section": "branch_facial_structure"
+    },
+    "screen_casting": {
+      "domain": "topic_face_design",
+      "section": "branch_facial_structure"
     },
     "face": {
       "domain": "topic_face_design",

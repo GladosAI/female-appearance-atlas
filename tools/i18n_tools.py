@@ -21,7 +21,7 @@ TASK_SCHEMA = 'female-appearance-translation-tasks/v1'
 HASH = re.compile(r'^[0-9a-f]{64}$')
 PLACEHOLDER = re.compile(r'\{([A-Za-z_][A-Za-z0-9_]*)\}')
 PROTECTED_FIELDS = {'id', 'stable_id', 'category', 'dimension', 'en', 'visual', 'wearing_visual',
-                    'fullbody_visual', 'related_reading', 'styles', 'source_key'}
+                    'fullbody_visual', 'casting_views', 'related_reading', 'styles', 'source_key'}
 
 
 def source_hash(value):
@@ -161,6 +161,23 @@ def validate_locale(pack, data, expected_locale=None):
 def validate_locales(root=ROOT, data=None):
     data = load_catalog(root) if data is None else data
     errors = []
+    from portrait_prompt_cells import (
+        CASTING_CATEGORY, PORTRAIT_CATEGORY, casting_prompt_descriptions, portrait_prompt_cells,
+    )
+
+    portrait_prompts = {}
+    try:
+        portrait_prompts = portrait_prompt_cells(data.get('boards', []))
+        portrait_ids = {entry['id'] for entry in data['entries'] if entry.get('category') == PORTRAIT_CATEGORY}
+        if portrait_prompts.keys() != portrait_ids:
+            errors.append('Portrait prompts must cover the portrait catalog entries')
+        casting_prompts = casting_prompt_descriptions(data.get('boards', []))
+        casting_ids = {entry['id'] for entry in data['entries'] if entry.get('category') == CASTING_CATEGORY}
+        if casting_prompts.keys() != casting_ids:
+            errors.append('Casting prompts must cover the casting catalog entries')
+        portrait_prompts.update(casting_prompts)
+    except (KeyError, TypeError, ValueError) as error:
+        errors.append(str(error))
     try:
         load_message_sources(root, {})
     except (OSError, ValueError) as error:
@@ -175,7 +192,15 @@ def validate_locales(root=ROOT, data=None):
         except (OSError, ValueError) as error:
             errors.append(f'{locale}: cannot read locale pack: {error}')
             continue
-        errors.extend(validate_locale(pack, data, locale))
+        locale_errors = validate_locale(pack, data, locale)
+        errors.extend(locale_errors)
+        if not locale_errors:
+            for identifier, prompt in portrait_prompts.items():
+                description = pack['entries'].get(identifier, {}).get('description')
+                if locale == 'en' and description != prompt:
+                    errors.append(f'en: portrait description must match the original prompt {identifier}')
+                if locale == 'ja' and not description:
+                    errors.append(f'ja: missing portrait prompt translation {identifier}')
     return errors
 
 

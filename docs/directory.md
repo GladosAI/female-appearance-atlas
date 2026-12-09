@@ -1,6 +1,6 @@
 # 图鉴总目录
 
-9个领域 → 57个分组 → 219个类别 → 类别内细分，共7539项配图。每个类别只有一个主要归属。
+9个领域 → 57个分组 → 221个类别 → 类别内细分，共7763项配图。每个类别只有一个主要归属。
 
 [打开图鉴目录](../index.html?view=directory) · [查找与筛选说明](find-and-browse.md)
 
@@ -39,14 +39,16 @@
 
 ## 脸部与表情
 
-脸型五官与自然唇形、眼睛肤色、眼妆唇妆，以及情绪、口部动作和面部覆盖。 共846项。 [领域全部](../index.html?section=topic_face_design)
+脸型五官与自然唇形、眼睛肤色、眼妆唇妆，以及情绪、口部动作和面部覆盖。 共945项。 [领域全部](../index.html?section=topic_face_design)
 
 ### 脸型、五官与视角
 
-[分组全部 · 129项](../index.html?section=branch_facial_structure)
+[分组全部 · 225项](../index.html?section=branch_facial_structure)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
+| 女性头部肖像册 | 36 | [词条](../index.html?section=female_head_appearance) · [详表](atlas.md#female_head_appearance) |
+| 虚拟影视演员选角 | 60 | [词条](../index.html?section=screen_casting) · [详表](atlas.md#screen_casting) |
 | 脸型与轮廓 | 18 | [词条](../index.html?section=face) · [详表](atlas.md#face) |
 | 常见动漫脸型 | 12 | [词条](../index.html?section=anime_face_types) · [详表](atlas.md#anime_face_types) |
 | 五官与耳部 | 43 | [词条](../index.html?section=features) · [详表](atlas.md#features) |
@@ -64,12 +66,12 @@
 
 ### 眼睛与肤色
 
-[分组全部 · 57项](../index.html?section=branch_eyes_skin)
+[分组全部 · 60项](../index.html?section=branch_eyes_skin)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
 | 虹膜与瞳孔 | 32 | [词条](../index.html?section=eyes) · [详表](atlas.md#eyes) |
-| 肤色与外观细节 | 25 | [词条](../index.html?section=skin) · [详表](atlas.md#skin) |
+| 肤色与外观细节 | 28 | [词条](../index.html?section=skin) · [详表](atlas.md#skin) |
 
 ### 眼妆与唇妆
 
@@ -119,15 +121,15 @@
 
 ## 身体与动作
 
-体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。 共802项。 [领域全部](../index.html?section=topic_body_design)
+体型、腿型与年龄对照、地区人物、动作与持物，以及手足、甲面和皮肤细节。 共812项。 [领域全部](../index.html?section=topic_body_design)
 
 ### 体型、比例与年龄
 
-[分组全部 · 214项](../index.html?section=branch_body_age)
+[分组全部 · 223项](../index.html?section=branch_body_age)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
-| 体型与比例 | 86 | [词条](../index.html?section=body) · [详表](atlas.md#body) |
+| 体型与比例 | 95 | [词条](../index.html?section=body) · [详表](atlas.md#body) |
 | 腿型与下肢比例 | 20 | [词条](../index.html?section=leg_shapes) · [详表](atlas.md#leg_shapes) |
 | 年龄阶段与正侧面对照 | 96 | [词条](../index.html?section=female_life_stages) · [详表](atlas.md#female_life_stages) |
 | 成年年龄外观 | 12 | [词条](../index.html?section=age) · [详表](atlas.md#age) |
@@ -153,14 +155,14 @@
 
 ### 手足、甲面与皮肤细节
 
-[分组全部 · 136项](../index.html?section=branch_body_details)
+[分组全部 · 137项](../index.html?section=branch_body_details)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
 | 手部形态与握持 | 16 | [词条](../index.html?section=hands) · [详表](atlas.md#hands) |
 | 足部形态与绘画 | 52 | [词条](../index.html?section=feet) · [详表](atlas.md#feet) |
 | 指甲形状与甲面造型 | 20 | [词条](../index.html?section=nails) · [详表](atlas.md#nails) |
-| 皮肤局部纹理与痕迹 | 16 | [词条](../index.html?section=skin_details) · [详表](atlas.md#skin_details) |
+| 皮肤局部纹理与痕迹 | 17 | [词条](../index.html?section=skin_details) · [详表](atlas.md#skin_details) |
 | 皮肤装饰与妆面图案 | 32 | [词条](../index.html?section=body_art) · [详表](atlas.md#body_art) |
 
 ## 服装单件与日常穿搭
@@ -254,11 +256,11 @@
 
 ## 职业、主题与历史服装
 
-职业工作、历史文化、幻想身份、舞台礼服、经典人设与衣物特殊状态。 共1508项。 [领域全部](../index.html?section=topic_role_costumes)
+职业工作、历史文化、幻想身份、舞台礼服、经典人设与衣物特殊状态。 共1617项。 [领域全部](../index.html?section=topic_role_costumes)
 
 ### 传统、国风与年代
 
-[分组全部 · 340项](../index.html?section=branch_history_culture)
+[分组全部 · 449项](../index.html?section=branch_history_culture)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
@@ -267,7 +269,7 @@
 | 传统服饰与历史灵感 | 68 | [词条](../index.html?section=traditional) · [详表](atlas.md#traditional) |
 | 复古剪影与历史改编 | 32 | [词条](../index.html?section=historical_outfits) · [详表](atlas.md#historical_outfits) |
 | 20世纪初女装（1900–1929） | 64 | [词条](../index.html?section=early20c_outfits) · [详表](atlas.md#early20c_outfits) |
-| 女装历史与演变 | 96 | [词条](../index.html?section=fashion_history) · [详表](atlas.md#fashion_history) |
+| 女装历史与演变 | 205 | [词条](../index.html?section=fashion_history) · [详表](atlas.md#fashion_history) |
 | 日本近现代复古穿搭 | 12 | [词条](../index.html?section=japanese_retro_outfits) · [详表](atlas.md#japanese_retro_outfits) |
 | 史前与原始幻想装束 | 4 | [词条](../index.html?section=prehistoric_fantasy) · [详表](atlas.md#prehistoric_fantasy) |
 | 西部牛仔与牧场造型 | 4 | [词条](../index.html?section=western_cowgirls) · [详表](atlas.md#western_cowgirls) |
@@ -539,7 +541,7 @@
 
 ## 画风与视觉表现
 
-按画风、媒介与视觉语言浏览；包括场景与人物活动、游戏角色原稿、漫画单格、影视分镜与关键帧，以及视角和镜头语言。 共406项。 [领域全部](../index.html?section=topic_art_styles)
+按画风、媒介与视觉语言浏览；包括场景与人物活动、游戏角色原稿、漫画单格、影视分镜与关键帧，以及视角和镜头语言。 共412项。 [领域全部](../index.html?section=topic_art_styles)
 
 ### 人物作画基础
 
@@ -551,11 +553,11 @@
 
 ### 动漫与游戏
 
-[分组全部 · 38项](../index.html?section=branch_art_animation_game)
+[分组全部 · 44项](../index.html?section=branch_art_animation_game)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
-| 动漫与动画画风 | 15 | [词条](../index.html?section=art_animation) · [详表](atlas.md#art_animation) |
+| 动漫与动画画风 | 21 | [词条](../index.html?section=art_animation) · [详表](atlas.md#art_animation) |
 | 游戏与数字角色画风 | 16 | [词条](../index.html?section=art_game) · [详表](atlas.md#art_game) |
 | 各地漫画与动画表现 | 7 | [词条](../index.html?section=art_comics) · [详表](atlas.md#art_comics) |
 

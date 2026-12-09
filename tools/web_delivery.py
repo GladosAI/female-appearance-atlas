@@ -9,7 +9,7 @@ INDEX_FIELDS = set('''id category category_name name en dimension description st
 origin added_in accessory_anchor accessory_expansion_reference adult_measurement_reference
 age_range age_stage anime_hairtie_reference anthro_reference art_style_reference
 body_cord_reference body_dimension_reference body_shape_key body_shape_reference body_shape_view
-bra_size bust_cm camera_reference changed_condition comparison_baseline comparison_figure
+bra_size bust_cm camera_reference casting_views changed_condition comparison_baseline comparison_figure
 comparison_kind comparison_order comparison_reference comparison_set comparison_stature_cm
 comparison_view cord_knot_anchor cord_view cosplay_reference cup_difference_cm cup_letter denier
 dimension_case dimension_figure dimension_label dimension_order dimension_view eye_makeup_reference
@@ -104,9 +104,13 @@ def image_prompt_groups(output, boards, data, domains):
         record = {'prompt': text}
         if board.get('edit_prompt'):
             record['edit_prompt'] = board['edit_prompt']
-        scoped_edits = [edit for edit in board.get('edit_history', [])
-                        if edit.get('image') == board['image'] and edit.get('affected_entries')
-                        and edit.get('prompt') and edit['prompt'] != record.get('edit_prompt')]
+        scoped_edits = []
+        for edit in board.get('edit_history', []):
+            prompt = edit.get('prompt') or edit.get('edit_prompt')
+            if edit.get('image') == board['image'] and prompt and prompt != record.get('edit_prompt'):
+                entries = edit.get('affected_entries') or edit.get('entry_ids')
+                scoped_edits.append({'image': edit['image'], 'prompt': prompt,
+                                     **({'affected_entries': entries} if entries is not None else {})})
         if scoped_edits:
             record['edit_history'] = scoped_edits
         groups.setdefault(domains.get(category, 'other'), {})[board['id']] = record

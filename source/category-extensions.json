@@ -251,6 +251,51 @@
     "source_ids": []
   },
   {
+    "id": "screen_casting",
+    "prefix": "FCA",
+    "name": "虚拟影视演员选角",
+    "guide": "用于 AI 影视创作的虚构演员肖像。打开主照，可并排查看同一人的正面、四分之三侧面和表演近景，并单张下载作为角色参考。",
+    "source_ids": [],
+    "directory_order": [
+      "FCA055", "FCA056", "FCA057", "FCA058",
+      "FCA059", "FCA060",
+      "FCA049", "FCA050", "FCA051", "FCA052",
+      "FCA053", "FCA054",
+      "FCA043", "FCA044", "FCA045", "FCA046",
+      "FCA047", "FCA048",
+      "FCA037", "FCA038", "FCA039", "FCA040",
+      "FCA041", "FCA042",
+      "FCA031", "FCA032", "FCA033", "FCA034",
+      "FCA035", "FCA036",
+      "FCA017", "FCA018", "FCA019", "FCA020",
+      "FCA021", "FCA022", "FCA023", "FCA024",
+      "FCA025", "FCA026", "FCA027", "FCA028",
+      "FCA029", "FCA030",
+      "FCA013", "FCA014", "FCA015", "FCA016",
+      "FCA009", "FCA010", "FCA011", "FCA012",
+      "FCA005", "FCA006", "FCA007", "FCA008",
+      "FCA001", "FCA002", "FCA003", "FCA004"
+    ]
+  },
+  {
+    "id": "female_head_appearance",
+    "prefix": "HPA",
+    "name": "女性头部肖像册",
+    "guide": "虚拟肖像册。头像由 AI 生成，姓名、年龄及人物资料均为虚构设定。点击姓名或照片，可查看该头像的原始生成设定。",
+    "source_ids": [],
+    "directory_order": [
+      "HPA025", "HPA031", "HPA026", "HPA032",
+      "HPA027", "HPA033", "HPA028", "HPA034",
+      "HPA029", "HPA035", "HPA030", "HPA036",
+      "HPA001", "HPA007", "HPA013", "HPA019",
+      "HPA002", "HPA008", "HPA014", "HPA020",
+      "HPA003", "HPA009", "HPA015", "HPA021",
+      "HPA004", "HPA010", "HPA016", "HPA022",
+      "HPA005", "HPA011", "HPA017", "HPA023",
+      "HPA006", "HPA012", "HPA018", "HPA024"
+    ]
+  },
+  {
     "id": "leg_shapes",
     "prefix": "LGT",
     "name": "腿型与下肢比例",

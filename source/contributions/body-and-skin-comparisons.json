@@ -1,0 +1,876 @@
+{
+  "schema": "female-appearance-contribution/v1",
+  "entries": [
+    {
+      "stable_id": "BO091",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "name": "臀部后凸轮廓·背面与斜后侧",
+      "en": "Projected hip silhouette · rear and rear three-quarter",
+      "description": "左为正背面，右为斜后侧。参照 BO051 的侧身形状与衣着，观察臀部向后的圆弧怎样过渡到大腿后侧。",
+      "note": "先从侧视图找出最向后的位置，再对比背面能读到的宽度。",
+      "aliases": [
+        "臀型",
+        "翘臀",
+        "臀部后凸",
+        "背面",
+        "后四分之三",
+        "BO035",
+        "BO051"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "body_shape_key": "projected_glutes",
+      "body_shape_view": "rear"
+    },
+    {
+      "stable_id": "BO092",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "name": "臀部平缓轮廓·背面与斜后侧",
+      "en": "Flatter hip silhouette · rear and rear three-quarter",
+      "description": "左为正背面，右为斜后侧。参照 BO052 的侧身形状与衣着，观察后侧投影较小的臀线和上段大腿的缓和过渡。",
+      "note": "在相近站姿下，分别画出背面宽度和侧面深度。",
+      "aliases": [
+        "臀型",
+        "平臀",
+        "臀线平缓",
+        "背面",
+        "后四分之三",
+        "BO036",
+        "BO052"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true,
+      "body_shape_key": "flat_glutes",
+      "body_shape_view": "rear"
+    },
+    {
+      "stable_id": "BO093",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "name": "臀髋上部饱满",
+      "en": "Upper-full hip silhouette",
+      "description": "按正面、侧面、背面、斜后侧排列。较明显的外侧体积靠近胯部上缘，下方逐渐接入大腿。",
+      "note": "先画侧轮廓最宽处，再检查它与腰线及大腿根的距离。",
+      "aliases": [
+        "臀型",
+        "上臀饱满",
+        "上髋饱满",
+        "臀髋轮廓",
+        "臀部四视图"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "BO094",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "name": "臀髋下部饱满",
+      "en": "Lower-full hip silhouette",
+      "description": "按正面、侧面、背面、斜后侧排列。外侧轮廓在靠近上段大腿的位置更饱满，胯部上缘相对收窄。",
+      "note": "观察轮廓最宽处的高度，以及臀线和大腿外侧的连接。",
+      "aliases": [
+        "臀型",
+        "下臀饱满",
+        "低位臀髋体积",
+        "臀髋轮廓",
+        "臀部四视图"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "BO095",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "name": "侧髋自然凹陷",
+      "en": "Natural lateral hip indent",
+      "description": "按正面、侧面、背面、斜后侧排列。侧髋上缘与大腿外侧之间略向内收，正背面更方便看清它在轮廓中的位置。",
+      "note": "把凹陷画成连续缓曲线，保留上下两段的过渡。",
+      "aliases": [
+        "臀型",
+        "侧髋凹陷",
+        "髋凹",
+        "胯侧凹",
+        "hip dips",
+        "臀部四视图"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "SK026",
+      "category": "skin",
+      "dimension": "光线下的肤色对照",
+      "name": "浅肤色·中性光、暖光与侧光",
+      "en": "Light skin · neutral, warm and side light",
+      "description": "同一浅肤色虚构成年人物，从左到右依次为中性柔光、暖室内光、带柔和补光的侧光。",
+      "note": "比对面颊与额头的色温变化，以及侧光下鼻梁和面颊的明暗关系。",
+      "aliases": [
+        "浅肤色",
+        "光照肤色",
+        "同一肤色",
+        "皮肤上色",
+        "室内暖光",
+        "侧光"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "SK027",
+      "category": "skin",
+      "dimension": "光线下的肤色对照",
+      "name": "中等肤色·中性光、暖光与侧光",
+      "en": "Medium skin · neutral, warm and side light",
+      "description": "同一中等肤色虚构成年人物，从左到右依次为中性柔光、暖室内光、带柔和补光的侧光。",
+      "note": "先在中性光下观察肤色底调，再比较暖光和侧光下哪些区域偏暖、哪些区域保留中间色。",
+      "aliases": [
+        "中等肤色",
+        "橄榄底色",
+        "光照肤色",
+        "同一肤色",
+        "皮肤上色",
+        "侧光"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "SK028",
+      "category": "skin",
+      "dimension": "光线下的肤色对照",
+      "name": "深肤色·中性光、暖光与侧光",
+      "en": "Deep skin · neutral, warm and side light",
+      "description": "同一深肤色虚构成年人物，从左到右依次为中性柔光、暖室内光、带柔和补光的侧光。",
+      "note": "观察额头和颧骨的反光范围，保留侧光暗部仍然可见的颜色层次。",
+      "aliases": [
+        "深肤色",
+        "棕色皮肤",
+        "光照肤色",
+        "同一肤色",
+        "皮肤上色",
+        "侧光"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "SD017",
+      "category": "skin_details",
+      "dimension": "身体各部位肤色",
+      "name": "同人肤色·面颊、颈部、前臂与膝部",
+      "en": "Skin across the same figure · cheek, neck, forearm and knee",
+      "description": "四格依次是面颊与下颌、颈侧、前臂和微弯的膝部。用同一虚构成年人物与中性柔光并排观察局部色差和自然纹理。",
+      "note": "先给四处保留相近的综合色，再微调局部冷暖、明暗、纹理与反光。",
+      "aliases": [
+        "身体肤色",
+        "皮肤局部色差",
+        "面颊肤色",
+        "颈部肤色",
+        "前臂肤色",
+        "膝部肤色",
+        "皮肤上色"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "BO096",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "name": "秀场人物比例·高挑窄肩",
+      "en": "Runway proportions · tall and narrow-shouldered",
+      "description": "左为同一成年人物的平视正面，右为秀场步态。左图肩线收窄，右图无袖上衣让肩部边缘显露。",
+      "note": "以平底站姿看肩胯关系，再看秀场服装如何暴露或遮住肩线。",
+      "aliases": [
+        "超模",
+        "超模身材",
+        "高挑窄肩",
+        "走秀模特",
+        "时装模特比例"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "BO097",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "name": "秀场人物比例·高挑宽肩",
+      "en": "Runway proportions · tall and broad-shouldered",
+      "description": "左为平视正面，右为同一成年人物穿结构肩西装走秀。两图都能观察肩线与胯部的宽度关系。",
+      "note": "观察自然肩线在何处结束，再看西装将哪一段轮廓向外扩展。",
+      "aliases": [
+        "超模",
+        "超模身材",
+        "高挑宽肩",
+        "走秀模特",
+        "时装模特比例"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "BO098",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "name": "秀场人物比例·躯干偏长",
+      "en": "Runway proportions · relatively long torso",
+      "description": "左为平视正面，右为同一成年人物穿长线条西装走秀。观察自然腰线和胯部的位置，以及外套下摆改变的视觉分段。",
+      "note": "以肩、胯和膝为参照，比对人体分段和衣服分段。",
+      "aliases": [
+        "超模",
+        "超模身材",
+        "长躯干",
+        "长躯干模特",
+        "时装模特比例"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "BO099",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "name": "秀场人物比例·腿段偏长",
+      "en": "Runway proportions · relatively long legs",
+      "description": "左为平视正面，右为同一成年人物穿高腰长裤和短外套走秀。对照胯、膝、鞋底与裤腰的位置。",
+      "note": "先根据平底站姿比较腿段，再观察短外套和高腰线带来的变化。",
+      "aliases": [
+        "超模",
+        "超模身材",
+        "腿段偏长",
+        "长腿模特",
+        "时装模特比例"
+      ],
+      "origin": "editorial",
+      "photographic_reference": true
+    },
+    {
+      "stable_id": "XA016",
+      "category": "art_animation",
+      "dimension": "头身比画风",
+      "name": "约六头身成年漫画角色",
+      "en": "Adult manga character · approximately six heads",
+      "description": "三格对照的左幅。沿用同一成年角色、服装和站姿，头部在全身中的占比最大。",
+      "note": "橙红线观察肩部，赭色线观察胯部，青绿色线观察膝部。",
+      "aliases": [
+        "6头身",
+        "六头身",
+        "漫画身材",
+        "漫画头身比",
+        "成人漫画比例"
+      ],
+      "origin": "editorial",
+      "art_style_reference": true,
+      "head_proportion_reference": true
+    },
+    {
+      "stable_id": "XA017",
+      "category": "art_animation",
+      "dimension": "头身比画风",
+      "name": "约七头身成年漫画角色",
+      "en": "Adult manga character · approximately seven heads",
+      "description": "三格对照的中幅，用相同服装与平视站姿比较头部、躯干和腿的长度关系。",
+      "note": "橙红线观察肩部，赭色线观察胯部，青绿色线观察膝部。",
+      "aliases": [
+        "7头身",
+        "七头身",
+        "漫画身材",
+        "漫画头身比",
+        "成人漫画比例"
+      ],
+      "origin": "editorial",
+      "art_style_reference": true,
+      "head_proportion_reference": true
+    },
+    {
+      "stable_id": "XA018",
+      "category": "art_animation",
+      "dimension": "头身比画风",
+      "name": "约七点五头身成年漫画角色",
+      "en": "Adult manga character · approximately seven and a half heads",
+      "description": "三格对照的右幅。头部所占比例略小，保留自然的躯干长度、胯点和膝位。",
+      "note": "橙红线观察肩部，赭色线观察胯部，青绿色线观察膝部。",
+      "aliases": [
+        "7.5头身",
+        "七点五头身",
+        "七头半",
+        "漫画身材",
+        "漫画头身比",
+        "成人漫画比例"
+      ],
+      "origin": "editorial",
+      "art_style_reference": true,
+      "head_proportion_reference": true
+    },
+    {
+      "stable_id": "XA019",
+      "category": "art_animation",
+      "dimension": "同头身比的身体剪影",
+      "name": "同头身比漫画剪影·圆润",
+      "en": "Equal-ratio manga silhouette · rounded",
+      "description": "三格对照的左幅。肩线和躯干边缘柔和，胯部与大腿的体积用圆弧过渡。",
+      "note": "保留本组共同的头身比例，观察体积如何向轮廓外侧展开。",
+      "aliases": [
+        "圆润漫画身材",
+        "漫画身材",
+        "同头身比",
+        "漫画体型",
+        "圆润剪影"
+      ],
+      "origin": "editorial",
+      "art_style_reference": true
+    },
+    {
+      "stable_id": "XA020",
+      "category": "art_animation",
+      "dimension": "同头身比的身体剪影",
+      "name": "同头身比漫画剪影·利落",
+      "en": "Equal-ratio manga silhouette · streamlined",
+      "description": "三格对照的中幅。肩、腰、胯之间的连线较直，躯干两侧的宽度变化更小。",
+      "note": "用相对连续的长线表现体块，再和同组圆润轮廓比较。",
+      "aliases": [
+        "利落漫画身材",
+        "漫画身材",
+        "同头身比",
+        "漫画体型",
+        "直线剪影"
+      ],
+      "origin": "editorial",
+      "art_style_reference": true
+    },
+    {
+      "stable_id": "XA021",
+      "category": "art_animation",
+      "dimension": "同头身比的身体剪影",
+      "name": "同头身比漫画剪影·健壮",
+      "en": "Equal-ratio manga silhouette · athletic",
+      "description": "三格对照的右幅。肩线较宽，手臂和大腿的体积更明确，仍共享同组的站姿和近似头身比。",
+      "note": "比较肩部外展与大腿体积如何共同改变剪影。",
+      "aliases": [
+        "健壮漫画身材",
+        "运动型漫画",
+        "漫画身材",
+        "同头身比",
+        "漫画体型",
+        "健壮剪影"
+      ],
+      "origin": "editorial",
+      "art_style_reference": true
+    }
+  ],
+  "boards": [
+    {
+      "id": "shape-study-hip-projected",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "title": "臀部后凸轮廓·后视补图",
+      "image": "images/sheet-shape-study-hip-projected.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对每个视角的完整人物、站姿、衣着和侧髋轮廓。后视图以 BO051 的本地写实版作视觉参考。",
+      "prompt": "Use case: photorealistic-natural. Create one new horizontal two-view comparison plate with two independent, equally sized full-body studio photographs for a neutral character anatomy reference. The supplied contact sheet is a reference for ONE adult model only. Use only the specified tile as a reference for her natural body outline, hairstyle, charcoal long sleeve exercise top, fully opaque charcoal long straight fitted trousers and dark flat shoes. Retain understated warm-gray studio light, normal unposed human body and clearly defined trouser silhouette. Left shows the same model completely from the back with both feet on the floor pointed away, arms relaxed slightly to the sides and level shoulders. Right shows the same model in an authentic quarter turn from the back, at 35 to 40 degrees from direct back, gaze away, only a little side of her face may be seen. Quiet neutral stance with weight even. Same model, clothing, anatomical silhouette, camera height, scale and shoe floor baseline in both photos. Crop carefully from above crown to below the entire shoe sole. Plain neutral-gray studio wall and floor. Make clothes and outline easy to see with soft evenly distributed light. Exactly two figures only, without labels, grids, text, opaque annotation or props. The exact reference is labeled BO051 in row THREE, column ONE of the input image. She has a neatly tied small rear bun. Her profile has a moderate smooth rounded outward seat curve before blending naturally downward into the upper thigh; preserve her neutral pelvis without arching.",
+      "items": [
+        {
+          "label": "BO091",
+          "entry_id": "BO091",
+          "name": "臀部后凸轮廓·背面与斜后侧"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-hip-flat",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "title": "臀部平缓轮廓·后视补图",
+      "image": "images/sheet-shape-study-hip-flat.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对每个视角的完整人物、站姿、衣着和侧髋轮廓。后视图以 BO052 的本地写实版作视觉参考。",
+      "prompt": "Use case: photorealistic-natural. Create one new horizontal two-view comparison plate with two independent, equally sized full-body studio photographs for a neutral character anatomy reference. The supplied contact sheet is a reference for ONE adult model only. Use only the specified tile as a reference for her natural body outline, hairstyle, charcoal long sleeve exercise top, fully opaque charcoal long straight fitted trousers and dark flat shoes. Retain understated warm-gray studio light, normal unposed human body and clearly defined trouser silhouette. Left shows the same model completely from the back with both feet on the floor pointed away, arms relaxed slightly to the sides and level shoulders. Right shows the same model in an authentic quarter turn from the back, at 35 to 40 degrees from direct back, gaze away, only a little side of her face may be seen. Quiet neutral stance with weight even. Same model, clothing, anatomical silhouette, camera height, scale and shoe floor baseline in both photos. Crop carefully from above crown to below the entire shoe sole. Plain neutral-gray studio wall and floor. Make clothes and outline easy to see with soft evenly distributed light. Exactly two figures only, without labels, grids, text, opaque annotation or props. The exact reference is labeled BO052 in row THREE, column TWO of the input image. She has a simple short dark low ponytail. Her outline in reference profile has modest rear projection, a smoothly gradual transition into the thighs and a natural neutral waist; preserve these specifically.",
+      "items": [
+        {
+          "label": "BO092",
+          "entry_id": "BO092",
+          "name": "臀部平缓轮廓·背面与斜后侧"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-hip-upper",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "title": "臀髋上部饱满",
+      "image": "images/sheet-shape-study-hip-upper.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对每个视角的完整人物、站姿、衣着和侧髋轮廓。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. Single landscape image with four equally spaced full-body photographs in one horizontal row, from left to right: exact FRONT facing the lens; exact SIDE facing image right; exact BACK facing away; REAR THREE-QUARTER with back still mostly visible and gaze pointing diagonally away from camera. Exactly four full figures of the same adult, hair in one low bun, one uniform light dove-gray short-sleeved matte athletic top, continuous plain medium-charcoal opaque full-length fitted exercise pants with enough ease for authentic fabric, and flat gray lace-up shoes. Keep hands at sides just outside the hip contour, weight even, lumbar spine neutral, heels on the same straight baseline, no hip cock or deliberate posing. Same eye-level medium-long lens, floor, light and soft light-gray seamless background for all. Leave a small margin above head and below footwear. Give each figure space. Side and rear surfaces must remain well-lit and visually readable. Broad frontal descriptive light. Subject: fictional 28-year-old woman with medium tan skin, mid-size natural frame, softly rounded outer contour, visible fullness concentrated at the upper outer hip slightly below the waistband, tapering gently toward upper thighs. Show this through real silhouette and cloth drape. Display moderate rear projection distributed higher on the seat, a natural lower transition into the thigh.",
+      "items": [
+        {
+          "label": "BO093",
+          "entry_id": "BO093",
+          "name": "臀髋上部饱满"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-hip-lower",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "title": "臀髋下部饱满",
+      "image": "images/sheet-shape-study-hip-lower.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对每个视角的完整人物、站姿、衣着和侧髋轮廓。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. Single landscape image with four equally spaced full-body photographs in one horizontal row, from left to right: exact FRONT facing the lens; exact SIDE facing image right; exact BACK facing away; REAR THREE-QUARTER with back still mostly visible and gaze pointing diagonally away from camera. Exactly four full figures of the same adult, hair in one low bun, one uniform light dove-gray short-sleeved matte athletic top, continuous plain medium-charcoal opaque full-length fitted exercise pants with enough ease for authentic fabric, and flat gray lace-up shoes. Keep hands at sides just outside the hip contour, weight even, lumbar spine neutral, heels on the same straight baseline, no hip cock or deliberate posing. Same eye-level medium-long lens, floor, light and soft light-gray seamless background for all. Leave a small margin above head and below footwear. Give each figure space. Side and rear surfaces must remain well-lit and visually readable. Broad frontal descriptive light. Subject: fictional 32-year-old woman with light-medium warm skin and natural mid-size frame, gently tapered upper hip, outer contour expanding a little lower, fullness near the lower outer seat above the upper thigh. In profile move the gentle local fullness lower down than at the waistband. Realistic shape and fabric fall, natural neutral stance.",
+      "items": [
+        {
+          "label": "BO094",
+          "entry_id": "BO094",
+          "name": "臀髋下部饱满"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-hip-indent",
+      "category": "body",
+      "dimension": "臀髋多视角",
+      "title": "侧髋自然凹陷",
+      "image": "images/sheet-shape-study-hip-indent.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对每个视角的完整人物、站姿、衣着和侧髋轮廓。",
+      "prompt": "Use case: photorealistic-natural. A focused landscape anatomy reference photo series for figure drawing, neutral and sober, featuring a fictional 30-year-old sporty woman in opaque, matte medium-slate long fitted straight-leg exercise pants, a fully covering ash gray athletic T-shirt and gray flat sneakers. Show four same-size complete adult figures in one row in this order: front, exact right profile, direct back, rear three-quarter. Same body and adult face, tied-back hair, style, posture, scale, camera and feet baseline. The SOLE anatomy topic is the very visible common outward outline of pronounced lateral hip dips, naturally shaped violin hips, also called the lateral trochanteric depression. Front and back must make the double-curved edge visible on each side: a small first outward angle of the upper lateral pelvic crest, then a clearly recognizable inward curve just underneath it at the side of the hip, followed by a distinct natural outward curve of the upper outer thigh and gradual taper toward the knee. In frontal silhouette both sides each have two smooth lateral bulges with a clear scooped interval between them, with a notably well-built upper thigh. The dips must be BELOW the visible waist and waistband, not the waist itself. Keep a moderate athletic build with normal body proportions. Have arms relaxed but slightly separated from the outline, especially fingers away from the upper outer thigh. All photographs show shoes to crown. Plain warm gray studio background and even light. No annotations, panel labels, graphics or text.",
+      "items": [
+        {
+          "label": "BO095",
+          "entry_id": "BO095",
+          "name": "侧髋自然凹陷"
+        }
+      ],
+      "edit_prompt": "Image 1 is the fully clothed four-angle adult studio photo plate to edit. Image 2 is a drawing guide for ONLY the silhouette at each outer hip: copy the particular smooth inward indentation marked by the small red bars. Change the OUTER BOUNDARIES of the pants and the believable human hip silhouette to follow this lateral hip dip, directly below the upper pelvic edge and above the broader upper thigh. The left-side and right-side contours each form a gentle S-curved notch with a mild outward bulge above it, a 12–16 pixel inward dip, and a further outward curve below. This is a real natural adult hip shape. Make the change visible on BOTH sides for the directly front-facing and back-facing views. Continue that shape consistently in the side and rear three-quarter view. Match the edit's shape change with natural cloth texture and highlights on fully opaque dark gray exercise pants. Preserve the adult identity, position of all four views, her modest gray top and shoes, neutral backdrop and floor. Preserve the full complete four figures. Do not add the diagram, red markers, guide lines, labels, extra elements or typography to the photograph. Four photos only, as the original. Render the actual silhouette change, not a graphic overlay."
+    },
+    {
+      "id": "shape-study-skin-light",
+      "category": "skin",
+      "dimension": "光线下的肤色对照",
+      "title": "浅肤同人三种光线",
+      "image": "images/sheet-shape-study-skin-light.png",
+      "width": 1774,
+      "height": 887,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1774
+      ],
+      "row_boundaries": [
+        0,
+        887
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同一面孔、顺序、色温、光向和皮肤纹理。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. One wide landscape contact sheet, exactly three matching individual head-and-shoulder photos of the SAME fictional adult woman wearing the same closed-neck solid neutral gray cotton top, upright head, near-neutral relaxed expression, identical eye-level framing, exposure consistent, full crown visible. Natural skin with pores, slight texture and color variation visible. Plain neutral-gray studio backdrop. Natural skin color in all three panels. No makeup, color grading, beautification, labels, graphics or props. Distinct panel seams at exactly 33 1/3 and 66 2/3 percent. From left to right exactly: soft near-neutral frontal key with gentle natural ambient fill; visibly warm indoor lamp as broad frontal key without orange saturation; slightly cool-neutral directional side light from viewer left with natural shadow and gentle fill. Keep skin detail visible in deepest shadows and retain highlights. Do not change face, age, clothing or angle. Contact sheet for painters studying light. Person: fictional 29-year-old adult with light neutral-peach skin, dark brown hair neatly tied in a plain low bun, short natural brows and softly rounded cheeks. Keep the light skin naturally colored, with rosy cheeks and no porcelain whitening.",
+      "items": [
+        {
+          "label": "SK026",
+          "entry_id": "SK026",
+          "name": "浅肤色·中性光、暖光与侧光"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-skin-medium",
+      "category": "skin",
+      "dimension": "光线下的肤色对照",
+      "title": "中等肤色同人三种光线",
+      "image": "images/sheet-shape-study-skin-medium.png",
+      "width": 1774,
+      "height": 887,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1774
+      ],
+      "row_boundaries": [
+        0,
+        887
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同一面孔、顺序、色温、光向和皮肤纹理。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. One wide landscape contact sheet, exactly three matching individual head-and-shoulder photos of the SAME fictional adult woman wearing the same closed-neck solid neutral gray cotton top, upright head, near-neutral relaxed expression, identical eye-level framing, exposure consistent, full crown visible. Natural skin with pores, slight texture and color variation visible. Plain neutral-gray studio backdrop. Natural skin color in all three panels. No makeup, color grading, beautification, labels, graphics or props. Distinct panel seams at exactly 33 1/3 and 66 2/3 percent. From left to right exactly: soft near-neutral frontal key with gentle natural ambient fill; visibly warm indoor lamp as broad frontal key without orange saturation; slightly cool-neutral directional side light from viewer left with natural shadow and gentle fill. Keep skin detail visible in deepest shadows and retain highlights. Do not change face, age, clothing or angle. Contact sheet for painters studying light. Person: fictional 29-year-old adult with medium neutral olive-beige skin, dark brown hair neatly tied in a plain low bun, full straight brows and an oval face. Natural light gradient in cheeks, with clear midtones.",
+      "items": [
+        {
+          "label": "SK027",
+          "entry_id": "SK027",
+          "name": "中等肤色·中性光、暖光与侧光"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-skin-deep",
+      "category": "skin",
+      "dimension": "光线下的肤色对照",
+      "title": "深肤同人三种光线",
+      "image": "images/sheet-shape-study-skin-deep.png",
+      "width": 1774,
+      "height": 887,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1774
+      ],
+      "row_boundaries": [
+        0,
+        887
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同一面孔、顺序、色温、光向和皮肤纹理。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. One wide landscape contact sheet, exactly three matching individual head-and-shoulder photos of the SAME fictional adult woman wearing the same closed-neck solid neutral gray cotton top, upright head, near-neutral relaxed expression, identical eye-level framing, exposure consistent, full crown visible. Natural skin with pores, slight texture and color variation visible. Plain neutral-gray studio backdrop. Natural skin color in all three panels. No makeup, color grading, beautification, labels, graphics or props. Distinct panel seams at exactly 33 1/3 and 66 2/3 percent. From left to right exactly: soft near-neutral frontal key with gentle natural ambient fill; visibly warm indoor lamp as broad frontal key without orange saturation; slightly cool-neutral directional side light from viewer left with natural shadow and gentle fill. Keep skin detail visible in deepest shadows and retain highlights. Do not change face, age, clothing or angle. Contact sheet for painters studying light. Person: fictional 30-year-old adult with deep warm brown complexion, natural tightly curled dark hair secured back, wide-set eyes and defined cheek structure. Render clear deep-brown midtones, subtle color variation, and respectful, consistent exposure.",
+      "items": [
+        {
+          "label": "SK028",
+          "entry_id": "SK028",
+          "name": "深肤色·中性光、暖光与侧光"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-skin-region",
+      "category": "skin_details",
+      "dimension": "身体各部位肤色",
+      "title": "脸颈前臂膝部色差",
+      "image": "images/sheet-shape-study-skin-region.png",
+      "width": 1254,
+      "height": 1254,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1254
+      ],
+      "row_boundaries": [
+        0,
+        1254
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对面颊、颈部、前臂和膝部的所在格。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. Square 2-by-2 plate of FOUR same-scale skin detail reference views, close enough for recognizable anatomy, same fictional 28-year-old adult woman with neutral medium brown skin, all lit with soft neutral frontal daylight and fixed white balance. Exact two rows and two columns. Upper left: cheek and jaw area of adult woman's face, natural soft blush and pores, framing includes the side of nose and part of lips so location is recognizable. Upper right: side of neck and underside of jaw, modest gray crew-neck collar included, natural warm reflected light. Lower left: adult forearm across a neutral surface, visible fine hair and a gray sleeve pushed back, less saturated than the cheek. Lower right: fully recognizable lightly bent adult knee, knee only, shorts hem at top edge, neutral gray surroundings, with slightly deeper and warmer color over the kneecap. Models in each panel observed in documentary skin-reference photography. No text or graphic overlays. Clinical-neutral visual tone but no diagnostic content.",
+      "items": [
+        {
+          "label": "SD017",
+          "entry_id": "SD017",
+          "name": "同人肤色·面颊、颈部、前臂与膝部"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-runway-narrow",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "title": "秀场人物比例·高挑窄肩",
+      "image": "images/sheet-shape-study-runway-narrow.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同人站姿、步态、全身边界、肩胯和服装分段。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. One landscape diptych of the SAME fictional 25–34-year-old adult professional fashion model from head to shoe soles. Left: natural straight front stance in plain opaque medium-gray fitted top, tailored straight charcoal trousers with natural waist seam and flat studio shoes, arms loose outside torso, no hip tilt, flat floor and warm-gray seamless background, 85 mm eye-level clean camera. Right: the same person wearing an unbranded sophisticated runway outfit from an original collection, natural mid-stride runway pose, look forward, entire head and shoes, similar eye-level perspective and visual scale. Highlight how clothing and motion affect the silhouette. No hair clips, handbags, or background crowds. Hair pulled off shoulders. Both figures of very similar apparent height with visible floor. No text. Model: tall 26-year-old woman with a slender balanced frame, clean narrow sloping shoulder line, gentle hips, and naturally proportioned legs and torso. Long black glossy hair in a low knot, warm mid-brown skin. Right styling: ivory sleeveless tailored column vest and a dark straight midi skirt, with smooth low vamp shoes, delicate clean shoulder construction. Fashion studio runway light.",
+      "items": [
+        {
+          "label": "BO096",
+          "entry_id": "BO096",
+          "name": "秀场人物比例·高挑窄肩"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-runway-broad",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "title": "秀场人物比例·高挑宽肩",
+      "image": "images/sheet-shape-study-runway-broad.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同人站姿、步态、全身边界、肩胯和服装分段。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. One landscape diptych of the SAME fictional 25–34-year-old adult professional fashion model from head to shoe soles. Left: natural straight front stance in plain opaque medium-gray fitted top, tailored straight charcoal trousers with natural waist seam and flat studio shoes, arms loose outside torso, no hip tilt, flat floor and warm-gray seamless background, 85 mm eye-level clean camera. Right: the same person wearing an unbranded sophisticated runway outfit from an original collection, natural mid-stride runway pose, look forward, entire head and shoes, similar eye-level perspective and visual scale. Highlight how clothing and motion affect the silhouette. No hair clips, handbags, or background crowds. Hair pulled off shoulders. Both figures of very similar apparent height with visible floor. No text. Model: tall 28-year-old woman, a naturally broader straighter shoulder line, athletic torso with medium waist and relaxed hips, warm light skin and straight dark hair in a smooth low knot. Right styling: dark forest-green matte tailored wide-lapel jacket with lightly structured shoulders, off-white straight trousers and flat loafers. Visibly broad shoulders even in left view.",
+      "items": [
+        {
+          "label": "BO097",
+          "entry_id": "BO097",
+          "name": "秀场人物比例·高挑宽肩"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-runway-torso",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "title": "秀场人物比例·躯干偏长",
+      "image": "images/sheet-shape-study-runway-torso.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同人站姿、步态、全身边界、肩胯和服装分段。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. One landscape diptych of the SAME fictional 25–34-year-old adult professional fashion model from head to shoe soles. Left: natural straight front stance in plain opaque medium-gray fitted top, tailored straight charcoal trousers with natural waist seam and flat studio shoes, arms loose outside torso, no hip tilt, flat floor and warm-gray seamless background, 85 mm eye-level clean camera. Right: the same person wearing an unbranded sophisticated runway outfit from an original collection, natural mid-stride runway pose, look forward, entire head and shoes, similar eye-level perspective and visual scale. Highlight how clothing and motion affect the silhouette. No hair clips, handbags, or background crowds. Hair pulled off shoulders. Both figures of very similar apparent height with visible floor. No text. Model: tall 27-year-old woman with a visibly somewhat longer torso and a natural balancing leg length. Clearly readable distance from collarbone to natural waist and to hip; use matching shoe sole level. Olive-beige skin and short hair pinned back. Right styling: modern tailored navy straight longline jacket with a clear long sweep, pale warm neutral trousers, and flat dress shoes.",
+      "items": [
+        {
+          "label": "BO098",
+          "entry_id": "BO098",
+          "name": "秀场人物比例·躯干偏长"
+        }
+      ],
+      "edit_prompt": "Use the image as an edit target. Photorealistic two-view adult fashion atlas. Preserve the same adult face, hair, warm gray studio, the same two garments and full figure in both panels, front-facing stance on the left and unexaggerated straight runway walk at right. Change the BODY PROPORTIONS of this woman consistently in both panels so she now has a visibly but realistically longer torso with normal moderately shorter legs. Keep the full height and head location approximately the same and avoid thinning anything. Compared to current image, lower the pelvic region, waist and trouser crotch visibly by about 5 percent of the full standing figure height in the left reference and the same structural amount at right. Keep shoulders, feet, neck and head at their current levels. The trouser inseam should now start somewhat BELOW the exact vertical middle of the standing figure. Preserve the normal moderate knee position halfway between hip and shoe, and natural pants seams and garment fit. Full head and shoes, natural human proportions, clean photo studio, no typography. Match identity between both panels."
+    },
+    {
+      "id": "shape-study-runway-leg",
+      "category": "body",
+      "dimension": "秀场人物比例",
+      "title": "秀场人物比例·腿段偏长",
+      "image": "images/sheet-shape-study-runway-leg.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 1,
+      "column_boundaries": [
+        0,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物写实参照",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同人站姿、步态、全身边界、肩胯和服装分段。",
+      "prompt": "A high-resolution photorealistic reference photograph plate for a public artist's figure atlas. Fictional fully clothed adult women, actual human proportions, natural face and skin with no glamor retouching. Clean art-school reference presentation and carefully consistent scale, studio-quality clarity. No text, numbers, logos or watermarks. One landscape diptych of the SAME fictional 25–34-year-old adult professional fashion model from head to shoe soles. Left: natural straight front stance in plain opaque medium-gray fitted top, tailored straight charcoal trousers with natural waist seam and flat studio shoes, arms loose outside torso, no hip tilt, flat floor and warm-gray seamless background, 85 mm eye-level clean camera. Right: the same person wearing an unbranded sophisticated runway outfit from an original collection, natural mid-stride runway pose, look forward, entire head and shoes, similar eye-level perspective and visual scale. Highlight how clothing and motion affect the silhouette. No hair clips, handbags, or background crowds. Hair pulled off shoulders. Both figures of very similar apparent height with visible floor. No text. Model: tall 28-year-old woman with a slightly shorter torso and naturally somewhat longer thighs and shins, realistic segment proportions, no extreme thinness. Show the raised hip joint area and knee height naturally. Medium warm brown skin, dark curls neatly bound. Right styling: light stone tailored trousers with a visible high waist over a deep rust top and navy cropped jacket, flat runway shoes, simple stage. Keep toes visible.",
+      "items": [
+        {
+          "label": "BO099",
+          "entry_id": "BO099",
+          "name": "秀场人物比例·腿段偏长"
+        }
+      ]
+    },
+    {
+      "id": "shape-study-manga-ratios",
+      "category": "art_animation",
+      "dimension": "头身比画风",
+      "title": "成年漫画角色六、七与七点五头身对照",
+      "image": "images/sheet-shape-study-manga-ratios.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 3,
+      "column_boundaries": [
+        0,
+        512,
+        1024,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物绘画示意",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对同一角色、三格边界、头身比例和肩胯膝标记。以头顶、下巴、鞋底粗量，三格从左到右约为 5.9、7.2、7.7 头身。",
+      "prompt": "Use case: illustration-story. A single wide high-resolution Japanese manga character construction reference printed on warm off-white seamless paper. Exactly THREE equal vertical panels spanning the complete width, separated only by thin soft gray vertical separators at one-third and two-thirds. Render exactly ONE standing adult female character per panel, same adult character in all three, neutral perfectly upright front view, sleepy-brown shoulder-length straight hair with flat center part, subdued slightly smiling expression, plain deep muted blue crewneck fitted long sleeve top, straight mid-gray mid-rise pants, flat ecru sneakers. The same height from top of crown to soles across all three panels, aligned at a common shoe baseline, with a small amount of paper above and below. Confident warm ink contours and gentle two-dimensional cel color, technical but beautifully drawn. Adult proportions. The visual variable is the relative HEAD SIZE against overall body height. LEFT: six heads tall, actual crown-to-chin head occupies about one sixth (16.7 percent) of body height. CENTER: seven heads tall, actual head is one seventh (14.3 percent). RIGHT: seven and one-half heads tall, actual head is one seventh and a half (13.3 percent). Make this a clear gradual decrease in head height with the character's core body structure held stable. Give the rightmost figure normal moderate-width legs, a full normal-length torso with the crotch near mid-height and relaxed straight knees. Use natural joint shapes and normal hip, thigh, calf, arm, shoulder ratios. All three wear identical adult clothes. Add exactly three short thin dashed horizontal annotation marks extending from just OUTSIDE the figure to the right at shoulder level, at the hip joint level and at middle of the kneecap, pale rust at shoulder, muted ochre at hip, muted teal at knee. Keep marks short and distinct, with no marks over the figure. No words, numerals, headers, legends, text, page border, labels or other figures. Make heads and shoes fully visible and do not stretch the lower legs.",
+      "items": [
+        {
+          "label": "XA016",
+          "entry_id": "XA016",
+          "name": "约六头身成年漫画角色"
+        },
+        {
+          "label": "XA017",
+          "entry_id": "XA017",
+          "name": "约七头身成年漫画角色"
+        },
+        {
+          "label": "XA018",
+          "entry_id": "XA018",
+          "name": "约七点五头身成年漫画角色"
+        }
+      ],
+      "edit_prompt": "Use this attached manga proportions plate as the edit target. Keep the same illustration technique, background, three panels, same woman's likeness and clothing, frontal stance, real body distribution, shoulder / hip / knee guide lines, and common shoe baseline. Improve the measured ratios without elongating the legs. The floor should stay at its current bottom baseline. Keep the middle woman as the unchanged 7-head-tall reference. ONLY adjust the heads and adjacent neck transition of the left and right woman as follows. Left woman's entire anatomically drawn head from the actual top of hair at the central crown to the lowest point of the chin should be about 16.7% of her full height from crown to shoe sole, visibly larger (including the vertical distance from crown to chin). The left head may need to be around 8% taller than the attached left head, leaving paper above. The right woman's head from the actual crown to chin should be about 13.33% of her full height from crown to shoe sole, a little larger than the attached right head. The right head may need to be around 5% taller than the current right head. All shoes and legs stay as drawn. Match the face and hairstyle. Keep crown, chin and shoes fully visible, enough paper above and below. Keep the same landscape canvas, exact thirds, short colored anatomical guide dashes and nearly identical total height. No text or numbers. Ensure the resulting sequence is visually distinct and accurately close to six, seven and seven-and-a-half head units."
+    },
+    {
+      "id": "shape-study-manga-silhouettes",
+      "category": "art_animation",
+      "dimension": "同头身比的身体剪影",
+      "title": "相同头身比的三种漫画剪影",
+      "image": "images/sheet-shape-study-manga-silhouettes.png",
+      "width": 1536,
+      "height": 1024,
+      "rows": 1,
+      "columns": 3,
+      "column_boundaries": [
+        0,
+        512,
+        1024,
+        1536
+      ],
+      "row_boundaries": [
+        0,
+        1024
+      ],
+      "origin": "AI 生成的成年虚构人物绘画示意",
+      "generation_tool": "built-in image_gen",
+      "generated_on": "2026-12-08",
+      "qa_status": "visually_reviewed",
+      "qa_notes": "核对相近头身比、三格范围和三种外轮廓。",
+      "prompt": "Use case: illustration-story. A single wide high-resolution Japanese manga design study in exactly THREE equal vertical panels, one adult female full-body figure per panel, with divisions at one third and two thirds. Three original women the same standing height, same approximate seven-head proportion, an adult age around 28, head-to-floor identical, shoe soles align on one shared baseline, same straight-on neutral stance with unlocked knees and relaxed arms slightly away from sides, same dark desaturated teal crewneck long sleeve and neutral charcoal full-length plain straight pants fitted enough for silhouettes, same flats. Unadorned warm off-white paper, elegant confident manga pen line and restrained natural muted cel tones. Fairly natural manga geometry and no exaggerated leg length. One simple low bun per character, same approximate head size and shoulder/hip/knee height. LEFT figure: rounded silhouette with soft shoulder angle, softly rounded torso outline and more volume through hips/thighs, cheeks round. MIDDLE figure: streamlined straight silhouette, narrower shoulder and hip outline, relatively straight waist transition, oval face. RIGHT figure: athletic sturdy silhouette, stronger wider shoulder line, defined upper arms, meaty thighs, firm outline, softly angular face. The silhouette distinction must read in a thumbnail. Show complete head and shoes. No text, labels, numbers, legend, logo, border, extra accessories or figures. Three comparison figures only.",
+      "items": [
+        {
+          "label": "XA019",
+          "entry_id": "XA019",
+          "name": "同头身比漫画剪影·圆润"
+        },
+        {
+          "label": "XA020",
+          "entry_id": "XA020",
+          "name": "同头身比漫画剪影·利落"
+        },
+        {
+          "label": "XA021",
+          "entry_id": "XA021",
+          "name": "同头身比漫画剪影·健壮"
+        }
+      ]
+    }
+  ],
+  "references": []
+}

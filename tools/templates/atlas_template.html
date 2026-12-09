@@ -32,13 +32,25 @@ __BODY_DIMENSION_STYLES__
 .pose-group-index{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 20px}.pose-group-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}.pose-group-heading strong{font-size:13px}.pose-group-heading a{font-size:12px}.pose-group-buttons{display:flex;gap:7px;flex-wrap:wrap}.pose-group-buttons button{font-size:12px;border:1px solid var(--line);border-radius:7px;background:var(--surface);padding:8px 11px}.pose-group-buttons button[aria-pressed="true"]{background:var(--accent);color:white;border-color:var(--accent)}.pose-group-buttons small{opacity:.75;margin-left:5px;font-size:10px}.pose-entry-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pose-metrics{line-height:1.7}.pose-metrics .pose-support{flex-basis:100%;color:var(--muted);background:transparent;padding-left:0}.pose-group-index p{font-size:11px;color:var(--muted);line-height:1.8;margin:10px 0 0}@media(max-width:1000px){.pose-entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.pose-entry-grid{grid-template-columns:1fr}.pose-group-buttons button{padding:8px 9px;font-size:11px}.pose-group-index{padding:12px}}
 .accessory-quicklinks{display:flex;align-items:center;flex-wrap:wrap;gap:8px;background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:13px;margin:0 0 18px}.accessory-quicklinks strong{font-size:12px;flex-basis:100%;margin-bottom:3px}.accessory-quicklinks button{border:1px solid var(--line);border-radius:7px;background:var(--surface);padding:8px 11px;font-size:12px}.accessory-quicklinks button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}.accessory-quicklinks small{font-size:10px;opacity:.75;margin-left:5px}.accessory-quicklinks .part-link{background:transparent;border-color:transparent;color:var(--accent)}@media(max-width:560px){.accessory-quicklinks{padding:12px;gap:7px}.accessory-quicklinks button{padding:8px 9px;font-size:11px}}
 .detail-image-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}.detail-image-pair figure{margin:0;min-width:0}.detail-image-pair figcaption{font-size:12px;padding:9px;color:var(--muted);background:var(--soft);text-align:center}.visual-pair-note{font-size:11px;color:var(--accent);margin:8px 0 0}.wearing-help{font-size:11px;color:var(--muted)}@media(max-width:650px){.detail-image-pair{grid-template-columns:1fr}}
-.hair-motif-links{display:flex;flex-wrap:wrap;align-items:center;gap:7px;width:100%;border-top:1px solid var(--line);margin-top:7px;padding-top:10px}.hair-motif-links>span{font-size:11px;color:var(--muted);margin-right:5px}__BROWSE_STYLES__
+.hair-motif-links{display:flex;flex-wrap:wrap;align-items:center;gap:7px;width:100%;border-top:1px solid var(--line);margin-top:7px;padding-top:10px}.hair-motif-links>span{font-size:11px;color:var(--muted);margin-right:5px}
+.portrait-card .entry-body{padding:10px 14px 12px}
+.portrait-card .title-button{margin-top:0}
+.portrait-card .en{margin:4px 0 0}
+.casting-card .en{color:var(--accent)}
+.casting-detail .casting-image-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.casting-image-grid .detail-image-item{border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.casting-image-grid .detail-image-actions{justify-content:center}
+.casting-image-grid .detail-image-actions .small-btn{padding:4px 6px}
+.casting-detail .portrait-description{white-space:pre-line}
+.detail-copy .portrait-disclosure{padding:8px 11px;background:var(--soft);border-inline-start:3px solid var(--accent);border-radius:4px;color:var(--ink)}
+__BROWSE_STYLES__
 __THEME_STYLES__
 __BRAND_STYLES__
 __CARD_LIBRARY_STYLES__
 __CARD_SYNTHESIS_STYLES__
 __IMAGE_EXPORT_STYLES__
 __SUBDIVISION_STYLES__
+__CHINESE_COSTUME_STYLES__
 __I18N_STYLES__
 .category-tag{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;letter-spacing:normal;line-height:1.5}.category-tag:hover{background:var(--accent);color:var(--surface);text-decoration-style:solid}
 
@@ -74,7 +86,9 @@ __I18N_STYLES__
 __BROWSE_HTML__
 <section id="terms-view" hidden>
 <div class="status-line"><h1 id="category-title" tabindex="-1">完整外观图鉴</h1><div class="results-meta"><span id="result-status" aria-live="polite"></span></div></div><p class="category-guide" id="category-guide">示意图由 AI 生成，用于比较创作轮廓；每个图例都对应词条编号，可以单独查看。</p>
+<nav id="costume-atlas-nav" class="costume-atlas-nav" aria-label="古代服饰图鉴" hidden></nav>
 <button type="button" id="jump-reference-entries" class="btn comparison-jump" hidden>跳到词条列表 <span aria-hidden="true">↓</span></button>
+<div id="costume-comparisons" hidden></div>
 __BODY_DIMENSION_HTML__
 <section id="age-stage-comparison" class="age-stage-comparison" aria-labelledby="age-comparison-title" hidden>
 <div class="life-comparison-top"><div><h2 id="age-comparison-title" tabindex="-1">年龄阶段并排对照</h2><p>相近衣着、统一站姿标尺与脚底基线，比较完整轮廓的连续变化。点击人物可看阶段说明。</p></div><div class="segmented" role="group" aria-label="对照图大小"><button data-age-zoom="compact" aria-pressed="true">紧凑全览</button><button data-age-zoom="large" aria-pressed="false">放大细看</button></div></div>
@@ -137,6 +151,7 @@ const categoryName=id=>localizedText(N.category_labels?.[id]||C.get(id)?.name||s
 __CARD_LIBRARY_SCRIPT__
 __CARD_SYNTHESIS_SCRIPT__
 __CARD_BACKUP_SCRIPT__
+__IMAGE_PROMPT_SCOPE_SCRIPT__
 __IMAGE_EXPORT_SCRIPT__
 __LOADING_SCRIPT__
 function toast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,2600)}
@@ -144,6 +159,7 @@ function isClothingWearingReference(e){
  return Boolean(e.wearing_visual)&&(clothingCategories.has(e.category)||e.category==='construction');
 }
 function entryVisual(e,kind='auto'){
+ if(e.casting_views?.[kind])return e.casting_views[kind];
  if(kind==='object')return e.visual;
  if(kind==='fullbody')return e.fullbody_visual||e.visual;
  if(kind==='wearing')return e.wearing_visual||e.visual;
@@ -152,8 +168,13 @@ function entryVisual(e,kind='auto'){
  return e.visual;
 }
 function thumb(e,kind='auto',v=displayedEntryVisual(e,kind),versionLabel=''){if(!v)return '';const r=v.crop;const x=r?(r.sheet_width===r.width?0:r.x/(r.sheet_width-r.width)*100):(v.columns===1?0:v.column/(v.columns-1)*100),y=r?(r.sheet_height===r.height?0:r.y/(r.sheet_height-r.height)*100):(v.rows===1?0:v.row/(v.rows-1)*100),sx=r?r.sheet_width/r.width*100:v.columns*100,sy=r?r.sheet_height/r.height*100:v.rows*100;const original=entryVisual(e,kind),isFullbody=original===e.fullbody_visual||(e.art_style_reference&&!e.fullbody_visual);const referenceKind=versionLabel||t(isFullbody?'全身参考':original===e.wearing_visual?(isClothingWearingReference(e)?'上身效果':'佩戴参考'):e.scene_reference?'场景与人物参考':e.art_style_reference?'人像近景':e.visual_language_reference?'单幅画面参考':'物件或造型参考');return `<span class="thumb" role="img" aria-label="${esc(uiFormat('{label} {name}，{kind}，AI 创作示意',{label:v.label,name:entryName(e),kind:referenceKind}))}" data-i18n-skip-attributes data-thumb-image="${esc(v.image)}" style="--cols:${sx}%;--rows:${sy}%;--ratio:${v.aspect};--x:${x}%;--y:${y}%"></span>`}
+const castingImageLabels={object:'选角主照',front:'正面参考','three-quarter':'四分之三侧面',performance:'表演近景'};
 function detailImages(e){
  if(!e.visual)return '';
+ if(e.casting_views){
+  const figures=Object.entries(castingImageLabels).map(([kind,label])=>detailImageFigure(e,kind,t(label)));
+  return `<div class="detail-image"><div class="detail-image-pair casting-image-grid">${figures.join('')}</div></div>`;
+ }
  if(e.fullbody_visual)return `<div class="detail-image"><div class="detail-image-pair">${detailImageFigure(e,'fullbody','全身参考')}${detailImageFigure(e,'object','人像近景')}</div></div>`;
  if(!e.wearing_visual)return `<div class="detail-image">${detailImageFigure(e,'auto')}</div>`;
  const clothing=isClothingWearingReference(e);
@@ -169,24 +190,47 @@ function stageStrip(stages,infant){if(!stages.length)return '<p class="life-empt
 function renderAgeComparison(){$('age-stage-comparison').dataset.zoom=ageZoom;document.querySelectorAll('[data-age-zoom]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ageZoom===ageZoom));const all=D.entries.filter(e=>e.comparison_reference&&matchesCategory(e)),stages=[...new Set(all.map(e=>e.age_stage))].map(id=>({front:all.find(e=>e.age_stage===id&&e.comparison_view==='front'),side:all.find(e=>e.age_stage===id&&e.comparison_view==='side')})).filter(pair=>pair.front&&pair.side).sort((a,b)=>a.front.comparison_order-b.front.comparison_order);$('standing-comparison').innerHTML=stageStrip(stages.filter(pair=>pair.front.comparison_kind==='standing'),false);$('recumbent-comparison').innerHTML=stageStrip(stages.filter(pair=>pair.front.comparison_kind==='recumbent'),true);comparisonEntryIds=stages.flatMap(pair=>[pair.front.id,pair.side.id]);}
 
 __BODY_DIMENSION_SCRIPT__
-function shapePairButton(e){return e.body_shape_reference?`<button class="small-btn" data-shape-pair="${e.body_shape_key}">正面＋侧身对照 ↗</button>`:''}
-function showShapePair(key){detailRequestSerial++;const pair=D.entries.filter(e=>e.body_shape_key===key).sort((a,b)=>Number(a.body_shape_view==='side')-Number(b.body_shape_view==='side'));if(pair.length!==2)return;currentEntryId=pair[0].id;$('detail-heading').textContent='成年体型与体态 · 正侧面对照';$('detail-content').innerHTML=`<div class="shape-pair"><h2>${esc(pair[0].paired_shape_label)}</h2><p>同一轮廓标签的两种视角。人物穿完整不透明运动上衣与长裤；观察躯干、胸臀体积、肩线与站姿关系。</p><div class="shape-pair-grid">${pair.map(e=>`<figure><button class="image-button" data-detail="${e.id}" aria-label="${esc(uiFormat('查看{name}详情',{name:entryName(e)}))}" data-i18n-skip-attributes>${thumb(e)}</button><figcaption>${e.body_shape_view==='front'?'正面':'侧身'} <small>${e.id}</small></figcaption>${saveEntryButton(e.id)}</figure>`).join('')}</div>${entryField(pair[0],'description')}${entryField(pair[0],'design_tip')}</div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
+const rearBodyShapeByKey=new Map(D.entries.filter(e=>e.body_shape_view==='rear').map(e=>[e.body_shape_key,e.id]));
+function rearBodyShapeButton(key){
+ const rear=rearBodyShapeByKey.get(key);
+ return rear?`<button class="small-btn" data-detail="${esc(rear)}">${esc(t('背面与斜后侧对照'))} ↗</button>`:'';
+}
+function shapePairButton(e){
+ if(!e.body_shape_reference&&e.body_shape_view!=='rear')return '';
+ const frontAndSide=`<button class="small-btn" data-shape-pair="${esc(e.body_shape_key)}">${esc(t('正面＋侧身对照'))} ↗</button>`;
+ return e.body_shape_view==='rear'?frontAndSide:frontAndSide+rearBodyShapeButton(e.body_shape_key);
+}
+function showShapePair(key){detailRequestSerial++;const pair=D.entries.filter(e=>e.body_shape_reference&&e.body_shape_key===key).sort((a,b)=>Number(a.body_shape_view==='side')-Number(b.body_shape_view==='side'));if(pair.length!==2)return;currentEntryId=pair[0].id;$('detail-heading').textContent='成年体型与体态 · 正侧面对照';$('detail-content').innerHTML=`<div class="shape-pair"><h2>${esc(pair[0].paired_shape_label)}</h2><p>同一轮廓标签的两种视角。人物穿完整不透明运动上衣与长裤；观察躯干、胸臀体积、肩线与站姿关系。</p><div class="shape-pair-grid">${pair.map(e=>`<figure><button class="image-button" data-detail="${e.id}" aria-label="${esc(uiFormat('查看{name}详情',{name:entryName(e)}))}" data-i18n-skip-attributes>${thumb(e)}</button><figcaption>${e.body_shape_view==='front'?'正面':'侧身'} <small>${e.id}</small></figcaption>${saveEntryButton(e.id)}</figure>`).join('')}</div>${entryField(pair[0],'description')}${entryField(pair[0],'design_tip')}${rearBodyShapeButton(key)}</div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
 function sequenceNote(e){return e.sequence_reference&&Array.isArray(e.sequence_labels)?`<p class="visual-pair-note sequence-note" aria-label="三格分镜从左到右">三格分镜 · ${e.sequence_labels.map(esc).join(' → ')}</p>`:''}
 function entryCategoryTag(e){const name=categoryName(e.category);return `<button type="button" class="tag category-tag" data-entry-category="${esc(e.category)}" aria-label="${esc(uiFormat('浏览{name}全部词条',{name}))}" title="${esc(uiFormat('打开{name}类别',{name}))}" data-i18n-skip-attributes>${esc(name)}</button>`}
 function entrySecondaryName(e){const english=AtlasI18n.locale!=='en';return `<p class="en" lang="${english?'en':'zh-CN'}" data-i18n-skip>${esc(english?e.en:e.name)}</p>`}
 function entryField(e,field,tag='p',className=''){const missing=!hasTranslation(e,field);return `<${tag}${className?` class="${className}"`:''} lang="${entryLanguage(e,field)}" data-i18n-skip>${esc(entryText(e,field))}${missing?` <small class="translation-fallback">${esc(t('原文'))}</small>`:''}</${tag}>`}
-function entryCard(e){return `<article class="entry ${e.visual?'':'text-card'}">${e.visual?`<button class="image-button" data-detail="${e.id}" aria-label="${esc(uiFormat('查看{name}',{name:entryName(e)}))}" data-i18n-skip-attributes>${thumb(e)}</button>`:''}<div class="entry-body"><div class="meta"><span>${e.id}${e.visual?' / '+e.visual.label:''}</span>${entryCategoryTag(e)}</div><button class="title-button" data-detail="${e.id}">${esc(entryName(e))}</button>${entrySecondaryName(e)}${historyStamp(e)}${sequenceNote(e)}${facetLabels(e)}${e.fullbody_visual?'<p class="visual-pair-note">全身图＋人像近景</p>':e.wearing_visual?`<p class="visual-pair-note">${isClothingWearingReference(e)?'上身效果＋服装结构':'物件结构＋佩戴参考'}</p>`:''}${metricSummary(e)}${entryField(e,'description','p','desc')}${shapePairButton(e)}</div><div class="entry-foot"><button class="small-btn" data-detail="${e.id}">查看要点 ↗</button>${saveEntryButton(e.id)}</div></article>`}
+function entryCard(e){
+ const casting=e.category==='screen_casting';
+ if(e.category==='female_head_appearance'||casting){
+  const name=esc(entryName(e));
+  const subtitle=casting?localizedText(e.dimension):t('虚拟肖像');
+  return `<article class="entry portrait-card${casting?' casting-card':''}"><button class="image-button" data-detail="${e.id}" aria-label="${esc(uiFormat('查看{name}',{name:entryName(e)}))}" data-i18n-skip-attributes>${thumb(e,'auto',undefined,casting?t('选角主照'):'')}</button><div class="entry-body"><button class="title-button" data-detail="${e.id}">${name}</button><p class="en">${esc(subtitle)}</p></div><div class="entry-foot"><button class="small-btn" data-detail="${e.id}">${esc(t('查看详情 ↗'))}</button>${saveEntryButton(e.id)}</div></article>`;
+ }
+ return `<article class="entry ${e.visual?'':'text-card'}">${e.visual?`<button class="image-button" data-detail="${e.id}" aria-label="${esc(uiFormat('查看{name}',{name:entryName(e)}))}" data-i18n-skip-attributes>${thumb(e)}</button>`:''}<div class="entry-body"><div class="meta"><span>${e.id}${e.visual?' / '+e.visual.label:''}</span>${entryCategoryTag(e)}</div><button class="title-button" data-detail="${e.id}">${esc(entryName(e))}</button>${entrySecondaryName(e)}${historyStamp(e)}${sequenceNote(e)}${facetLabels(e)}${e.fullbody_visual?'<p class="visual-pair-note">全身图＋人像近景</p>':e.wearing_visual?`<p class="visual-pair-note">${isClothingWearingReference(e)?'上身效果＋服装结构':'物件结构＋佩戴参考'}</p>`:''}${metricSummary(e)}${entryField(e,'description','p','desc')}${shapePairButton(e)}</div><div class="entry-foot"><button class="small-btn" data-detail="${e.id}">查看要点 ↗</button>${saveEntryButton(e.id)}</div></article>`}
 function historyStamp(e){return e.fashion_history_reference?`<p class="history-stamp"><strong>${esc(e.history_period)}</strong><span>${esc(e.history_region)}</span></p>`:''}
 function historyNeighbors(e){
- if(!e.fashion_history_reference)return '';
+ if(!e.fashion_history_reference||isCostumePlate(e))return '';
  const parallel=e.history_comparison_kind==='parallel',line=D.entries.filter(x=>x.history_track===e.history_track&&(!e.history_line||x.history_line===e.history_line)).sort((a,b)=>a.history_order-b.history_order),i=line.findIndex(x=>x.id===e.id),links=[[line[i-1],parallel?'同区域参照':'同线前一款'],[line[i+1],parallel?'同区域参照':'同线后一款']].filter(x=>x[0]);
  const title=parallel?'同区域并列参照':'同线相邻款式',scope=e.history_line_name||e.dimension,note=parallel?'地域选编不表示先后承袭。':'比较形制，也留意同期并行样式。';
  return `<section class="history-neighbors" aria-label="${title}"><h3>${title}</h3><p class="en">${esc(scope)} · ${note}</p><div>${links.map(([x,label])=>`<button type="button" data-detail="${x.id}" aria-label="${esc(t(label)+'：'+entryName(x))}" data-i18n-skip-attributes>${thumb(x)}<span><small>${label} · ${esc(x.history_period)}</small><strong>${esc(entryName(x))}</strong></span></button>`).join('')}</div></section>`
 }
 function facetLabels(e){return e.styles.length?'<div class="entry-facets">'+e.styles.map(id=>'<button data-style="'+id+'">'+esc(F.get(id).name)+'</button>').join('')+'</div>':''}
 function studyComparisonNote(e){if(!e.study_reference||!e.comparison_set)return '';const base=E.get(e.comparison_baseline),same=base?.id===e.id;return `<section class="notice study-comparison-note" aria-label="固定条件与同组对照"><strong>${same?'当前为对照基准':'同组对照'}</strong><p>固定条件：${esc(e.fixed_conditions)}</p><p>本项观察：${esc(e.changed_condition)}</p><div class="card-actions">${base&&!same?`<button class="btn" data-detail="${base.id}">查看基准 · ${base.id}</button>`:''}${e.visual?`<button class="btn" data-board="${e.visual.board}">整组 8 项对照</button>`:''}</div></section>`}
-function showDetailContent(id){const e=E.get(id);if(!e)return;currentEntryId=id;$('detail-heading').textContent=e.id+' · '+categoryName(e.category);const reading=e.related_reading.map(id=>R.get(id));$('detail-content').innerHTML=`<div class="detail ${e.visual?'':'no-image'}">${detailImages(e)}<div class="detail-copy"><span class="eyebrow">${esc(localizedText(e.dimension))}</span><h2>${esc(entryName(e))}</h2>${entrySecondaryName(e)}${entryField(e,'description')}${sequenceNote(e)}${facetLabels(e)}${metricSummary(e)}${shapePairButton(e)}${studyComparisonNote(e)}<h3>${e.scene_reference?'场景与人物要点':e.visual_language_reference?'画面设计要点':'角色设计要点'}</h3>${entryField(e,'design_tip')}${historyNeighbors(e)}${e.visual?`<p class="en">图像：${e.visual.label} · AI 创作示意${e.visual.board==='clothing'?' · 画面是整套穿搭，词条说明针对其中主部件。':''}</p>`:''}<h3>英文检索词</h3><p lang="en">${esc(e.search_query)}</p>${reading.length?`<h3>相关阅读</h3><ul>${reading.map(r=>`<li><a href="${r.url}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></li>`).join('')}</ul>`:'<p class="en">独立创作参考分类；可根据设定调整形态。</p>'}<div class="card-actions">${saveEntryButton(e.id,'btn primary')}<a class="btn" data-entry-feedback="${esc(e.id)}" href="${esc(entryIssueURL(e))}" target="_blank" rel="noopener noreferrer">纠错与反馈 ↗</a><a class="btn" href="https://www.google.com/search?tbm=isch&amp;q=${encodeURIComponent(e.search_query)}" target="_blank" rel="noopener noreferrer">检索图像 ↗</a>${e.fullbody_visual?`<button class="btn" data-board="${e.fullbody_visual.board}">查看全身对照图</button><button class="btn" data-board="${e.visual.board}">查看近景对照图</button>`:e.wearing_visual?`<button class="btn" data-board="${e.wearing_visual.board}">${isClothingWearingReference(e)?'查看上身总图':'查看佩戴总图'}</button><button class="btn" data-board="${e.visual.board}">${isClothingWearingReference(e)?'查看结构总图':'查看物件总图'}</button>`:e.visual?`<button class="btn" data-board="${e.visual.board}">查看所属总图</button>`:''}</div></div></div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
-function showBoard(id,version){detailRequestSerial++;const b=D.boards.find(x=>x.id===id);if(!b)return;const display=displayedBoard(b,b.items,version==='original'?'drawing':version);currentEntryId=null;$('detail-heading').textContent=b.title+' · AI 创作示意';$('detail-content').innerHTML=`<div class="big-board"><img src="${esc(display.image)}" alt="${esc(b.title)}"><div class="caption-list">${display.items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div></div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
+function showDetailContent(id){const e=E.get(id);if(!e)return;currentEntryId=id;$('detail-heading').textContent=e.id+' · '+categoryName(e.category);
+ const casting=e.category==='screen_casting';
+ if(e.category==='female_head_appearance'||casting){
+  $('detail-content').innerHTML=`<div class="detail${casting?' casting-detail':''}">${detailImages(e)}<div class="detail-copy"><span class="eyebrow">${esc(localizedText(e.dimension))}</span><h2>${esc(entryName(e))}</h2>${entrySecondaryName(e)}${entryField(e,'design_tip','p','portrait-disclosure')}<h3>${esc(t('原始生成设定'))}</h3>${entryField(e,'description','p','portrait-description')}<div class="card-actions">${saveEntryButton(e.id,'btn primary')}<a class="btn" data-entry-feedback="${esc(e.id)}" href="${esc(entryIssueURL(e))}" target="_blank" rel="noopener noreferrer">纠错与反馈 ↗</a>${e.visual?`<button class="btn" data-board="${e.visual.board}">查看所属总图</button>`:''}</div></div></div>`;
+  if(!$('detail-dialog').open)$('detail-dialog').showModal();
+  return;
+ }
+ const reading=e.related_reading.map(id=>R.get(id));$('detail-content').innerHTML=`<div class="detail ${e.visual?'':'no-image'}${isCostumePlate(e)?' costume-plate-detail':''}">${detailImages(e)}<div class="detail-copy"><span class="eyebrow">${esc(localizedText(e.dimension))}</span><h2>${esc(entryName(e))}</h2>${entrySecondaryName(e)}${entryField(e,'description')}${sequenceNote(e)}${facetLabels(e)}${metricSummary(e)}${shapePairButton(e)}${studyComparisonNote(e)}<h3>${e.scene_reference?'场景与人物要点':e.visual_language_reference?'画面设计要点':e.fashion_history_reference?'形制与出处':'角色设计要点'}</h3>${entryField(e,'design_tip')}${historyNeighbors(e)}${costumeRelatedEntries(e)}${e.visual?`<p class="en">图像：${e.visual.label} · AI 创作示意${e.visual.board==='clothing'?' · 画面是整套穿搭，词条说明针对其中主部件。':''}</p>`:''}<h3>英文检索词</h3><p lang="en">${esc(e.search_query)}</p>${reading.length?`<h3>相关阅读</h3><ul>${reading.map(r=>`<li><a href="${r.url}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></li>`).join('')}</ul>`:'<p class="en">独立创作参考分类；可根据设定调整形态。</p>'}<div class="card-actions">${saveEntryButton(e.id,'btn primary')}<a class="btn" data-entry-feedback="${esc(e.id)}" href="${esc(entryIssueURL(e))}" target="_blank" rel="noopener noreferrer">纠错与反馈 ↗</a><a class="btn" href="https://www.google.com/search?tbm=isch&amp;q=${encodeURIComponent(e.search_query)}" target="_blank" rel="noopener noreferrer">检索图像 ↗</a>${e.fullbody_visual?`<button class="btn" data-board="${e.fullbody_visual.board}">查看全身对照图</button><button class="btn" data-board="${e.visual.board}">查看近景对照图</button>`:e.wearing_visual?`<button class="btn" data-board="${e.wearing_visual.board}">${isClothingWearingReference(e)?'查看上身总图':'查看佩戴总图'}</button><button class="btn" data-board="${e.visual.board}">${isClothingWearingReference(e)?'查看结构总图':'查看物件总图'}</button>`:e.visual?`<button class="btn" data-board="${e.visual.board}">查看所属总图</button>`:''}</div></div></div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
+function showBoard(id,version){detailRequestSerial++;const b=D.boards.find(x=>x.id===id);if(!b)return;const display=displayedBoard(b,b.items,version==='original'?'drawing':version);currentEntryId=null;$('detail-heading').textContent=b.title+' · AI 创作示意';$('detail-content').innerHTML=`<div class="big-board"><img src="${esc(display.image)}" alt="${esc(b.title)}"><div class="caption-list">${display.items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div>${imagePromptDisclosure(b,display.image)}</div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
 const poseGroupLabels={standing_balance:'站姿与重心',arms_gestures:'上肢与手势',sit_crouch_rise:'坐蹲跪与起身',lying_ground:'卧姿与地面',locomotion_phases:'走跑跳阶段',daily_objects:'日常持物',emotion_body:'情绪肢体',paired_interaction:'双人互动',sport_adventure:'运动与冒险'};
 const hairAccessoryLabels={clip:'发卡发型',tie:'发绳发型',headband:'发箍发型',pin:'发簪发型'};
 document.addEventListener('click',ev=>{const b=ev.target.closest('button[data-styled-hair]');if(!b)return;const dim=b.dataset.styledHair;changeCategory('hair_with_accessories');$('dimension-filter').value=dim;renderTerms();[...document.querySelectorAll('[data-styled-hair]')].find(x=>x.dataset.styledHair===dim)?.focus({preventScroll:true})});
@@ -215,6 +259,7 @@ window.addEventListener('scroll',updateBackToTop,{passive:true});
 backToTop.addEventListener('click',()=>{window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});document.querySelector('main').focus({preventScroll:true})});
 $('close-dialog').addEventListener('click',()=>$('detail-dialog').close());$('detail-dialog').addEventListener('click',ev=>{if(ev.target===$('detail-dialog')){const r=ev.target.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)ev.target.close()}});
 __DELIVERY_SCRIPT__
+__CHINESE_COSTUME_SCRIPT__
 __BROWSE_SCRIPT__
 __SUBDIVISION_SCRIPT__
 __BRAND_SCRIPT__

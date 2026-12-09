@@ -91,6 +91,7 @@ def export_collaboration_data(root, data, navigation):
             'dimension': entry['dimension'], 'aliases': entry.get('aliases', []),
             'styles': entry.get('styles', []), 'visual': entry.get('visual'),
             'fullbody_visual': entry.get('fullbody_visual'), 'wearing_visual': entry.get('wearing_visual'),
+            'casting_views': entry.get('casting_views'),
             'detail_url': f"index.html?section={entry['category']}&entry={entry['id']}",
         }.items() if value is not None})
     path = root / 'data/agent-index.jsonl'

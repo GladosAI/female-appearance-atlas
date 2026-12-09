@@ -11,6 +11,8 @@ from theme_palettes import apply_theme_palettes
 from brand_assets import apply_brand_assets
 from image_exports import prepare_image_exports
 from project_data import contribution_data, assign_ids, write_json, export_collaboration_data
+from chinese_costume_atlas import load_costume_atlas
+from portrait_prompt_cells import CASTING_CATEGORY
 from catalog_content import CATALOG,CATEGORIES
 import expansion_content
 import clothing_expansion
@@ -165,7 +167,17 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
     cats['body']['guide']='并排比较虚构成年角色的身高、肩宽、胸围、腰围和臀围。罩杯采用日系华歌尔参考表。下方可浏览体型、比例和体态词条。'
     # Historical entry design tips remain unchanged.
     cats['pose']['guide']='共300项基础体态与动作参考，含镜头摆姿、俏皮与礼服、椅面沙发与地面构图、行走避让、舞台唱歌、手机与穿戴操作、家务、门窗、运动、施法与双人互动。卡片标明视角、动作阶段和主要支撑；原有坐蹲跪起身48项保留。另有24项柔韧姿态与48项摄影摆姿单列。'
-    cats['fashion_history']['guide']='96项女装历史与地域对照，分为原有中国、欧洲、近现代三组，以及中国时段补充、日本与朝鲜半岛、南亚西亚及其他地域三组。卡片标明参考年代、地域和衣物结构；日韩各自查看同线相邻款式，地域选编只作并列参照，不构成文化之间的演化链。'
+    cats['fashion_history']['guide']='按参考年代、地域和衣物结构浏览女装。中国古代衣冠设有常服、婚服与礼服对照，另可查看服装结构、冠妆、鞋履和织物。日本与朝鲜半岛各有一条时间线。'
+    costume_atlas = load_costume_atlas(ROOT, entries)
+    study_tracks = ['china_costume_study', *(track['id'] for track in costume_atlas['tracks'])]
+    study_position = {track: position for position, track in enumerate(study_tracks)}
+    costume_studies = sorted(
+        (e for e in entries if e.get('history_track') in study_position),
+        key=lambda e: (study_position[e['history_track']], e['history_order']),
+    )
+    cats['fashion_history']['directory_order'] = [
+        e['id'] for e in entries if e['category'] == 'fashion_history' and e.get('history_track') not in study_position
+    ] + [e['id'] for e in costume_studies]
     cats['face_overlays']['guide']='妆痕泪汗、污迹、眼罩绷带，以及口罩、防毒面具与一般面具的成年佩戴图例；比较覆盖区域、眼窗、滤盒和固定带。装饰面具与呼吸防护器分开标记。'
     cats['face_states']['guide']='以眼睑、眉线、嘴角、肤色和汗滴表现疲劳、病中与环境状态；另有睡眠、昏迷、长眠剧情表演各16项。后者是非血腥角色设定，不能凭面部外观判断真实意识或生命状态。'
     cats['hair_with_accessories']['guide']='96种佩戴发饰的完整发型，发绳48项，发卡、发箍与发簪各16项。新增32项比较组绳长带结、两侧蝶结、侧鬓缠绳与额前冲天揪，展示扎根和完整发尾。'
@@ -299,7 +311,8 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
         e['cosplay_reference']=e['category'].startswith('cosplay_') or e['category'] in ['special_costumes','masks']
         if e['cosplay_reference']:e['keywords']=list(dict.fromkeys(e['keywords']+['Cosplay','cos','coser','角色扮演']))
     for e in entries:
-        e['facial_reference']=e['category'] in lips_expansion_v35.NEW_CATEGORIES or e['category'] in eye_makeup_expansion.NEW_CATEGORIES or e['category'] in facial_expansion.NEW_FACE_CATEGORIES or e['category'] in ['face','anime_face_types','features','expression','face_views','eyes','anthro_heads'] or e['id'] in ['SK009','SK010','SK013'] or (e['category']=='body_art' and (int(e['id'][2:])<=16 or 25<=int(e['id'][2:])<=28)) or (e['category']=='cosplay_looks' and int(e['id'][2:])<=28)
+        e['facial_reference']=e['category'] in lips_expansion_v35.NEW_CATEGORIES or e['category'] in eye_makeup_expansion.NEW_CATEGORIES or e['category'] in facial_expansion.NEW_FACE_CATEGORIES or e['category'] in ['face','female_head_appearance','anime_face_types','features','expression','face_views','eyes','anthro_heads'] or e['id'] in ['SK009','SK010','SK013'] or (e['category']=='body_art' and (int(e['id'][2:])<=16 or 25<=int(e['id'][2:])<=28)) or (e['category']=='cosplay_looks' and int(e['id'][2:])<=28)
+        e['facial_reference'] |= e['category'] == CASTING_CATEGORY
     for e in entries:e['hosiery_reference']=e['category']=='hosiery' or e['id'] in hosiery_expansion.LEGACY_HOSIERY_IDS
     for e in entries:
         e['anthro_reference']=e['category'] in anthro_expansion.ANTHRO_CATEGORIES or e['id'] in anthro_expansion.LEGACY_ANTHRO_IDS or bool(e.get('hybrid_reference')) or bool(e.get('quadruped_reference'))
@@ -311,11 +324,16 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
         for i,item in enumerate(b['items']):
             e=by_id[item['entry_id']];assert item['name']==e['name'],item
             field='wearing_visual' if b.get('role')=='wearing_reference' else 'fullbody_visual' if b.get('role')=='fullbody_reference' else 'visual'
-            e[field]={'board':b['id'],'image':b['image'],'column':i%b['columns'],'row':i//b['columns'],'columns':b['columns'],'rows':b['rows'],'label':item['label'],'aspect':(b['width']/b['columns'])/(b['height']/b['rows'])}
+            visual={'board':b['id'],'image':b['image'],'column':i%b['columns'],'row':i//b['columns'],'columns':b['columns'],'rows':b['rows'],'label':item['label'],'aspect':(b['width']/b['columns'])/(b['height']/b['rows'])}
             if b.get('column_boundaries') and b.get('row_boundaries'):
                 col=i%b['columns'];row=i//b['columns'];xs=b['column_boundaries'];ys=b['row_boundaries']
                 rect={'x':xs[col],'y':ys[row],'width':xs[col+1]-xs[col],'height':ys[row+1]-ys[row],'sheet_width':b['width'],'sheet_height':b['height']}
-                e[field]['crop']=rect;e[field]['aspect']=rect['width']/rect['height']
+                visual['crop']=rect;visual['aspect']=rect['width']/rect['height']
+            view = item.get('casting_view') if b.get('category') == CASTING_CATEGORY else None
+            if view and view != 'main':
+                e.setdefault('casting_views', {})[view] = visual
+            else:
+                e[field] = visual
     dimension_path=ROOT/'source/body-dimension-figures.json'
     dimension_bounds={r['id']:r for r in json.loads(dimension_path.read_text(encoding='utf-8'))} if dimension_path.exists() else {}
     for e in entries:
@@ -415,7 +433,12 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
     meta['superhero_count']=sum(bool(e.get('superhero_reference')) for e in entries)
     meta['superhero_silhouette_count']=sum(e.get('superhero_kind')=='silhouette' for e in entries)
     meta['superhero_original_count']=sum(bool(e.get('superhero_reference')) for e in entries)
-    meta['fashion_history_tracks']=fashion_history_v38.TRACKS+fashion_history_v39.TRACKS
+    meta['fashion_history_tracks'] = fashion_history_v38.TRACKS + fashion_history_v39.TRACKS + [{
+        'id': 'china_costume_study',
+        'name': '中国古代衣冠与定妆',
+        'scope': '商代晚期至清末的女性衣冠，涵盖常服、婚服、礼服、女童服饰与舞台造型',
+        'kind': 'regional_selection',
+    }] + costume_atlas['tracks']
     meta['fashion_history_extension_count']=sum(bool(e.get('fashion_history_extension')) for e in entries)
     meta['seated_pose_count']=sum(bool(e.get('seated_pose_reference')) for e in entries)
     meta['intimate_theme_count']=sum(bool(e.get('intimate_theme_reference')) for e in entries)
@@ -480,6 +503,7 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
     meta['seasons']=[{'id':key,'name':cn+'季','category':cat,'count':counts[cat]} for key,cn,cat,prefix in seasonal_expansion.SEASONS]
     data={'meta':meta,'categories':categories,'entries':entries,'boards':boards,'references':refs,'combinations':combos,'style_families':style_families,'shoulder_types':[{'id':k,'name':v[0]} for k,v in SHOULDERS.items()]}
     data['example_chapters']=example_source['chapters']
+    data['costume_atlas'] = costume_atlas
     data['image_exports']=prepare_image_exports(ROOT,data) if image_exports else {}
     navigation=build_navigation(ROOT,data)
     data['example_coverage']=example_coverage(data,navigation)
@@ -488,12 +512,18 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
         errors=validate(data,navigation,ROOT,assets=check_assets,registry=registry)
         if errors:raise ValueError('Catalog validation failed: '+'; '.join(errors[:20]))
     template=(ROOT/'tools/templates/atlas_template.html').read_text(encoding='utf-8')
+    for suffix, part in [('css', 'STYLES'), ('js', 'SCRIPT')]:
+        template = template.replace(
+            f'__CHINESE_COSTUME_{part}__',
+            (ROOT / f'tools/templates/chinese_costume_atlas.{suffix}').read_text(encoding='utf-8'),
+        )
     for filename,placeholder in [('browse_v32.css','__BROWSE_STYLES__'),('browse_v32.html','__BROWSE_HTML__'),('browse_v32.js','__BROWSE_SCRIPT__'),('body_dimensions.css','__BODY_DIMENSION_STYLES__'),('body_dimensions.html','__BODY_DIMENSION_HTML__'),('body_dimensions.js','__BODY_DIMENSION_SCRIPT__'),('theme_palette.css','__THEME_STYLES__'),('theme_palette.js','__THEME_SCRIPT__'),('brand.css','__BRAND_STYLES__'),('brand.js','__BRAND_SCRIPT__'),('card_library.css','__CARD_LIBRARY_STYLES__'),('card_library.html','__CARD_LIBRARY_HTML__'),('card_library.js','__CARD_LIBRARY_SCRIPT__'),('subdivision_navigation.css','__SUBDIVISION_STYLES__'),('subdivision_navigation.js','__SUBDIVISION_SCRIPT__')]:
         template=template.replace(placeholder,(ROOT/'tools/templates'/filename).read_text(encoding='utf-8'))
     for suffix,placeholder in [('css','__CARD_SYNTHESIS_STYLES__'),('html','__CARD_SYNTHESIS_HTML__'),('js','__CARD_SYNTHESIS_SCRIPT__')]:
         template=template.replace(placeholder,(ROOT/f'tools/templates/card_synthesis.{suffix}').read_text(encoding='utf-8'))
     for suffix,placeholder in [('css','__IMAGE_EXPORT_STYLES__'),('js','__IMAGE_EXPORT_SCRIPT__')]:
         template=template.replace(placeholder,(ROOT/f'tools/templates/image_export.{suffix}').read_text(encoding='utf-8'))
+    template=template.replace('__IMAGE_PROMPT_SCOPE_SCRIPT__',(ROOT/'tools/templates/image_prompt_scope.js').read_text(encoding='utf-8'))
     template=apply_theme_palettes(ROOT,template)
     from build_provenance import application_info
     app_release=application_info(ROOT)
