@@ -13,6 +13,7 @@
 | 主目录 | `source/navigation.json` | `data/navigation.json` |
 | 阅读来源 | `source/references.json`（唯一主记录） | `data/references.json` |
 | 图页和裁剪 | `source/legacy-illustrations.json`、`source/extra-illustrations.json` | boards、visual、wearing_visual、fullbody_visual |
+| 中国古代服饰对照与互链 | `source/chinese-costume-atlas.json` | `data/catalog.json` 中的 `costume_atlas` |
 | 页面 | `tools/templates/` | `index.html` |
 | Agent 查询 | 构建后从完整数据提取 | `data/agent-index.jsonl` |
 | 中英日显示翻译 | `source/i18n/en.json`、`ja.json` 与原文文案清单 | `data/locales/`；在线版按内容哈希缓存的语言包 |
@@ -24,6 +25,8 @@
 详情页按当前图例的图页或已复核的本地版本读取生成记录。合成图页沿用生成时的整页提示词，局部修图按涉及的编号显示。在线版在展开「生成提示词」时读取对应的提示词文件。
 
 女性头部肖像册的详情显示当前头像的原始生成设定。英文使用图页提示词中对应的一段，中文和日文使用该段译文。新增图页可在共用要求之后按格子顺序另起行写 `HPA 编号:` 和各自的文字，例如 `HPA025:`。用 `python tools/portrait_prompt_cells.py source/contributions/female-head-appearance.json` 提取各段，登记到词条和语言包。构建时会核对英文原文和图页编号。
+
+中国古代衣冠专题在常服、婚服和后妃命妇礼服对照中引用已有词条编号。每组按同一顺序列出领型、袖型、腰线、开合和衣装层次。结构、冠妆、鞋履和织物图例各自拥有可检索的词条与原图。维护源中的图例引用在构建时核对，再生成详情页的双向链接。
 
 ## 公共核心
 

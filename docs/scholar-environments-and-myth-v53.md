@@ -37,6 +37,115 @@
 - [The old religion](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-religion/) — National Museum of Denmark。北欧神祇与雷神之锤等标志物的阅读入口。图鉴奥丁、雷神是女性化原创改编，不代表传统图像或现成影视人设。
 - [《轻音少女！》作品与人物设计资料](https://www.kyotoanimation.co.jp/works/k-on/) — 京都动画。京都动画的《轻音少女！》作品页，列有角色设计与总作画监督堀口悠纪子。用于了解条目的日常动画参考语境。
 - [《Shining Tears》角色设计 Tony 访谈](https://www.sega.jp/fb/segavoice/041103/01.html) — SEGA VOICE。世嘉对角色设计师 Tony 的访谈，介绍其参与《Shining Tears》角色设计的经过与构思。用于了解条目的游戏插画参考语境。
+- [隋初皇后礼服“改制”考论](https://img.dpm.org.cn/Uploads/File/2021/07/23/u60fa916c79794.pdf#page=2) — 故宫博物院。第二页引《续汉书·舆服志》讨论东汉皇后谒庙服的上下色与连属形制。
+- [试论东魏北齐时期官方样式——邺城与晋阳随葬俑的特征研究](https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4766#page=11) — 国立故宫博物院学术季刊。比较邺城、晋阳墓出土随葬俑，记录部分女侍的窄袖、高腰长裙及小冠。
+- [彩绘戴帷帽骑马女俑](https://www.chnmus.net/ch/collection/appraise/details.html?id=512157604994293381) — 河南博物院。馆藏解析记录唐代骑马女俑的帷帽、紧袖短衣、围巾和宽裤。
+- [金代齐国王墓丝织品服饰](https://bwgzl.hljmus.org.cn/b/cp/info/YjYtLTk3MzUyNTJmLTYyNDEtNDIyNy05ZWM0LTlhMDA3OTVkY2I0Mw%3D%3D) — 黑龙江省博物馆。出土衣物涵盖袍、裙、鞋、带和多种丝织品，馆藏说明提供盘领与开裾袍衫的观察依据。
+- [黄绮折枝花卉女单衣与曲水如意云罗裙](https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=27787) — 中国丝绸博物馆。馆藏资料介绍九江万黄氏墓出土衣裙，结合织款判断织物年代，并说明斜襟和暗花组织。
+- [鬓云欲度绣罗襦——清代汉式女装馆藏展](https://museum.jift.edu.cn/info/1075/1048.htm) — 江西服装学院服饰博物馆。馆藏展列出清代汉式女袄、袍裙及配饰，可对照大襟、镶边、衣袖和裙式。
+- [罟罟冠（内蒙古博物院藏）](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00160870) — 上海博物馆。展品页介绍桦皮胎高冠从侧面看的叉状轮廓，区分现存冠体与织物兜帽、羽饰等整套构件。
+- [繁华致饰——洛阳西朱村曹魏大墓出土“三䥖蔽结”石楬初探](https://www.fdgwz.org.cn/Web/Show/4294) — 复旦大学出土文献与古文字研究中心。研究引用皇后庙服步摇的枝珠记载，并与花枝状金属饰件互证。
+- [清代汉族女子服饰衍变](https://museum.jift.edu.cn/info/1085/1354.htm) — 江西服装学院服饰博物馆。馆方说明并列袄裙、马面裙和清末江南云肩的穿用语境。
+- [商邑翼翼 四方之极——殷墟文物里的晚商盛世](https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32319.shtml) — 中国国家博物馆。殷墟贵族墓中的玉笄、玉梳等日用器物，为发饰定妆提供实物参照。
+- [宴乐渔猎攻战纹图壶](https://www.dpm.org.cn/collection/bronze/234670.html) — 故宫博物院。图壶纹饰中有采桑与运桑场景。馆方也提出采桑图可能具有礼仪语境。
+- [仪礼注疏·士昏礼](https://ctext.org/wiki.pl?chapter=242647&if=en&remap=gb) — 中国哲学书电子化计划。传世礼书记录新妇的衣色、纁色缘饰与发式语境。
+- [古墓中出土纺织物的清理与保护研究](https://www.cactch.org.cn/webfile/upload/2021/02-11/08-01-050735-703374021.pdf#page=1) — 中国文化遗产研究院。讨论马山楚墓服装织物，以及交领、长袖、锦绣缘边等结构。
+- [陶女舞俑](https://www.dpm.org.cn/collection/sculpture/233369.html) — 故宫博物院。东汉陶女舞俑的宽袖舞衣提供表演服轮廓和动作参照。
+- [洛神赋图卷（宋摹）](https://www.dpm.org.cn/collection/paint/234597.html) — 故宫博物院。传为顾恺之原作的宋摹本，保留了观察六朝人物服饰和衣带表现的图像线索。
+- [侍从陶俑](https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211111_252106.shtml) — 中国国家博物馆。馆藏北魏侍从俑与服饰说明，可作为北朝袴褶、窄袖与裤装结构的一项参照。
+- [唐代“女神”出门不简单](https://www.lymuseum.cn/lbmoment/1193.html) — 洛阳博物馆。馆方介绍唐墓彩绘仕女俑与相关妆容、发式、出行服饰。
+- [世有解语花，凭谁解花语](https://www.artmuseum.tsinghua.edu.cn/xsyj/gk/202107/W020210720595293052625.pdf#page=19) — 清华大学艺术博物馆。馆刊收录辽宁省博物馆藏《簪花仕女图》图例，可观察花饰发髻与宽衣轮廓。
+- [权力的形状——南薰殿帝后像](https://theme.npm.edu.tw/exh110/FacetsofAuthority/ch/page-3.html) — 国立故宫博物院。馆方说明宋后像中的龙凤花钗冠、珠钿、深蓝色袆衣及对雉纹饰。
+- [李嵩货郎图卷](https://www.dpm.org.cn/collection/paint/228205.html) — 故宫博物院。提供南宋市井交易和生活场景的图像材料。
+- [山西博物院藏古代壁画艺术展·广胜寺](https://www.shanghaimuseum.net/mu/asset2/20180316100826831/xzsx.html) — 上海博物馆。介绍洪洞广胜寺水神庙元代散乐班演出壁画的历史和舞台语境。
+- [湘湖有远意——湖南省博物馆藏宋元服饰展](https://www.chinasilkmuseum.com/info_182.aspx?itemid=30946) — 中国丝绸博物馆。华容元墓的女服、衫裙、鞋履和首饰实物可用于参照南方宋元衣着延续。
+- [图说明代宫廷服饰（八）——皇后常服](https://img.dpm.org.cn/Uploads/File/2020/04/23/u5ea1462ea9baa.pdf#page=1) — 故宫博物院。列出历代明宫皇后常服中的冠、大衫与霞帔组合，并讨论样式的时期变化。
+- [故都旗装——沈阳故宫珍藏清宫旗袍展](https://www.sypm.org.cn/zhanlan_3/111.html) — 沈阳故宫博物院。馆方说明清代女袍中的马蹄袖、侧开裾和氅衣、坎肩等叠穿关系。
+- [清代宫廷服饰展·便服与花盆底](https://hk.history.museum/documents/Collections-and-Services/Resources/Teaching-Kits/Qing-Cour-Attire_Exh.pdf#page=6) — 香港历史博物馆。展示花盆底裕鞋实物，并说明清晚期便装中高底鞋与大拉翅的搭配。
+- [清末刺绣女子婚服套装](https://www.metmuseum.org/art/collection/search/65367?pg=1) — 大都会艺术博物馆。清末婚服实物由直身褂与分区褶裙组成，供观察对襟和马面形制。
+- [罟罟冠兜帽](https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00160871) — 上海博物馆。出土兜帽为观察帽体包覆方式与织金缘饰提供补充实物材料。
+- [从出土服饰看北京地区明代女性社会生活](https://wwj.beijing.gov.cn/bjww/resource/cms/article/bjww_362762/744041239/2026061517055186218.pdf#page=44) — 北京考古遗址博物馆。整理定陵等明墓女装的不同领型、开襟方式与上下分身结构。
+- [彩绘长袖舞女陶俑](https://www.chnmuseum.cn/zp/zpml/kgfjp/202209/t20220901_257158.shtml) — 中国国家博物馆。馆方从舞俑讨论长袖舞衣的形象，以及汉代对早期乐舞传统的延续。
+- [黑色缎地对襟女褂](https://www.jift.edu.cn/fsbwgn/info/1301/9385.htm) — 江西服装学院服饰博物馆。馆藏黑缎对襟褂为面料、颜色和开合的参照。婚礼中的上下配搭为图鉴推演。
+- [明代平民服饰的流行风尚与士大夫的反应](https://www.mh.sinica.edu.tw/FileUpload/62/%E6%98%8E%E4%BB%A3%E5%B9%B3%E6%B0%91%E6%9C%8D%E9%A3%BE%E7%9A%84%E6%B5%81%E8%A1%8C%E9%A2%A8%E5%B0%9A%E8%88%87%E5%A3%AB%E5%A4%A7%E5%A4%AB%E7%9A%84%E5%8F%8D%E6%87%89.pdf#page=10) — 中央研究院近代史研究所。引徐咸《西园杂记》记述江阴明初婚嫁饮宴所见带圆纹的乌霞衣，衣片自领垂下。
+- [“假用”与“盛服”：明代庶人婚礼服饰考辨](https://www.chnmuseum.cn/yj/yjxshjl/hy/fsyjlt/fslt2023/zy2023/202311/t20231117_265479.shtml) — 中国国家博物馆。中国古代服饰研究论坛论文摘要。研究回到“盛服”记述理解明代庶人婚礼所着衣冠。
+- [马山楚墓出土龙凤虎纹绣罗单衣的科学认知与工艺复原](https://www.chinasilkmuseum.com/uploadfiles/2023/05/20230530102956153.pdf#page=43) — 中国丝绸博物馆。馆方科研项目以马山一号楚墓龙凤虎纹绣罗单衣为对象，研究织造、刺绣与成衣结构。
+- [素纱襌衣（直裾）](https://web.archive.org/web/20190608173906/http://61.187.53.122/collection.aspx?id=1311&lang=zh-CN) — 湖南省博物馆馆藏说明（存档）。马王堆一号汉墓出土的直裾襌衣，以素纱作衣身，以几何纹绒圈锦作缘。
+- [长信宫灯](https://ggzl.dpm.org.cn/pages/exhibit_works/details?id=10933) — 故宫博物院展览平台 · 河北博物院藏。西汉长信宫灯以跪坐执灯的宫女为造型，可观察执灯动作和长衣落地的体积。
+- [张盛墓出土彩绘乐伎俑](https://www.chnmus.net/ch/collection/appraise/details.html?id=512157282454020857) — 河南博物院。安阳隋代女乐俑呈跽坐奏乐姿态，穿窄袖襦和间色高系裙，发髻后可见插梳。
+- [唐寅《王蜀宫妓图》轴](https://www.dpm.org.cn/collection/paint/228271.html) — 故宫博物院。明代画家唐寅描绘前蜀故事中的金莲花冠与云霞道衣，馆方并列出相关史书记载。
+- [顾闳中《韩熙载夜宴图》卷](https://www.dpm.org.cn/collection/paint/228200.html) — 故宫博物院。画卷第二段绘南唐夜宴中的六幺舞，馆方介绍舞者、乐器和宴席的视觉语境。
+- [莫高窟第61窟](https://www.dha.ac.cn/info/1425/3588.htm) — 敦煌研究院。东壁北侧的北宋时期女供养人像以高冠、步摇与贴花钿见长，榜题记载与于阗王室有关的身份。
+- [辽朝服饰的考古学观察](https://www.nopss.gov.cn/n1/2024/0125/c458484-40166604.html) — 王春燕 · 全国哲学社会科学工作办公室。研究辨析辽代服饰的不同系统，记录晚期契丹女装的白色额带、交领长袍，以及宣化壁画中襦裙叠穿阔裤的形象。
+- [《东京梦华录》卷五·娶妇](https://www.shidianguji.com/book/HY0001/chapter/HY0001_48) — 孟元老 · 识典古籍。记述汴京婚仪，并描述媒人的冠髻、背子、裙与青凉伞。
+- [敦煌石窟中西夏供养人服饰研究](https://www.fjdh.cn/wumin/2009/04/00565870044.html) — 谢静 ·《敦煌研究》。考察榆林窟第29窟女供养人的四瓣莲蕾冠、开衩窄袖长袍、百褶裙和尖钩鞋。
+- [南宋黄昇墓与紫褐色罗印金彩绘花边单衣](https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=31584) — 郑嘉励 · 中国丝绸博物馆。考察福州出土紫褐罗单衣的合领、对襟、侧衩及印金填彩花边。
+- [明代内府金银器的制作机构与作品风貌](https://www.dpm.org.cn/Uploads/File/2018/06/01/u5b111ee2edbc7.pdf#page=6) — 张燕芬 · 故宫博物院院刊。文中列举梁庄王妃金宝箍等明代王府女用金饰，供观察箍、簪等头面器物。
+- [《御制耕织图》](https://www.dpm.org.cn/ancient/hall/161234.html) — 故宫博物院。康熙刊行的图册以江南农桑为题，织图记录从养蚕到成衣的生产场景。
+- [明黄缎绣金龙皮朝袍](https://www.dpm.org.cn/collection/embroider/234486.html) — 故宫博物院。馆方说明乾隆时期皮朝袍的尺寸、结构及与石青金龙朝褂配套的用途。
+- [清代皇后冠服](https://www.dpm.org.cn/court/culture/156240.html) — 故宫博物院。介绍朝冠、朝裙、朝袍和朝褂的用途及穿着关系，区分朝服与日常便服。
+- [纺织场面青铜贮贝器](https://www.chnmuseum.cn/zp/zpml/kgfjp/202010/t20201013_247862.shtml) — 中国国家博物馆。器盖上的女性坐在地面使用腰机织布，提供古滇纺织及姿势的图像资料。
+- [云南滇池区域出土青铜器中所见女性形象初探](https://www.cqkaogu.cn/web/article/1420160500270596096/web/content_1420160500270596096.html) — 重庆市文物考古研究院。整理滇池周围青铜器中的女性形象、年代与衣着，包括银锭式髻、对襟衣和长裙。
+- [陶提水女俑](https://www.dpm.org.cn/collection/sculpture/233371.html) — 故宫博物院。四川彭山出土东汉女俑头系巾，穿束带的右衽衣，袖子挽起，双手分别提桶。
+- [壁画砖里的魏晋风尚生活](https://www.gswbj.gov.cn/a/2023/06/02/17386.html) — 甘肃省文物局。介绍河西魏晋壁画砖中的庖厨和宴饮画面，包含侍女和面、备餐的动作。
+- [莫高窟第285窟](https://www.dha.ac.cn/info/1425/3698.htm) — 敦煌研究院。记录西魏洞窟的年代和不同位置的画面，并展示说法图下的女性供养人。
+- [一位粟特首领的丝路生涯——史君石椁图像素描](https://zggds.pku.edu.cn/xrlwyzj/28zggdsyjzx57702.htm) — 荣新江 · 北京大学中国古代史研究中心。研究北周长安石椁上的粟特家庭生活图像，包括夫妇供养与宴聚场面。
+- [让文物“活”起来：从联珠纹看中华文明的悠久博大](https://www.tlf.gov.cn/tlfs/c106301/202304/c402ca70f4ee438ca40e3fb78d3b6d2d.shtml) — 吐鲁番市人民政府。介绍吐鲁番出土联珠纹丝织物，供观察珠环套纹样的组织方式。
+- [唐 三彩马球仕女俑](https://plaza.openmuseum.tw/muse/digi_object/4c63d7213d2d4f153676d0b4892dcf22) — 开放博物馆。记录女骑手打马球的形象，并介绍翻领窄袖、软靴等适合骑乘的服装。
+- [这位女棋手不一般——吐鲁番出土《弈棋仕女图》小记](https://www.56-china.com.cn/show-case-7112.html) — 张蕾 ·《中国民族》。新疆维吾尔自治区博物馆作者介绍阿斯塔那出土绢画的弈棋贵妇与观棋人物。
+- [宋代的蹴鞠运动](https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33211.shtml) — 中国国家博物馆。馆方介绍蹴鞠纹铜镜上高髻女子以脚尖颠球的画面及宋代蹴鞠活动。
+- [《朝元图》人物解读（七）丨玉女](https://www.sxrcylg.cn/a/zuixindongtai/819.html) — 山西省永乐宫壁画保护研究院。列举元代三清殿壁画中的双髻、执盒等侍者图像与装束。
+- [山东曲阜孔府文物档案馆藏明代服装保护修复](https://www.chinasilkmuseum.com/jsfw/info_212.aspx?itemid=28024) — 中国丝绸博物馆。修复记录涉及明代妆花纱圆领衫与妆花纱蟒裙，说明圆领衫轻透的材料特点。
+- [百苗图](https://www.neac.gov.cn/seac/c103108/202105/1145494.shtml) — 国家民族事务委员会。介绍清代黔地风俗图册的衣着、生产与织染图像。
+- [苗族服饰](https://www.ihchina.cn/project_details/15054.html) — 中国非物质文化遗产数字博物馆。分地区介绍服饰传承，记录贵州桐梓部分地区的对襟上衣、蜡染裙、挑花袖筒与绑腿。
+- [博古纹团窠绣纱女便衣](https://www.metmuseum.org/art/collection/search/42113) — 大都会艺术博物馆。记录19世纪绣纱女便衣上不同的博古器物团纹和下部的景物纹样。
+- [1869年广州两位船家女性](https://wellcomecollection.org/works/jjyd82ey) — 惠康收藏 · John Thomson 摄影。19世纪广州水上人家的摄影资料，提供发式与生活场合参照。
+- [疍家女和自梳女](https://lingnancostume.gdut.edu.cn/jczs/jdtp/djnhzsn.htm) — 广东工业大学岭南衣裳博物馆。馆方整理岭南水上女性的大襟或短上衣、下裤、帽巾，以及劳动衣着。
+- [五品文官夫人白鹇补子](https://www.slam.org/collection/objects/7843/) — 圣路易斯艺术博物馆。馆藏女用白鹇补子，提供补纹图案及方幅结构的参照。
+- [女式长霞帔（清）](https://spencerart.ku.edu/art/collections-online/object/1097) — 斯宾塞艺术博物馆。馆方介绍汉式长霞帔与宽袖袍、长裙、头饰及串珠的礼服叠穿。
+- [客家蓝布衫](https://women.nmth.gov.tw/?p=1909) — 国立台湾历史博物馆。比较不同地区的客家衫裤，介绍以靛蓝棉布制作的女性大襟衣及其劳动用途。
+- [南部妇女大襟衫](https://www.hakka-portal.ntpc.gov.tw/article/%E5%8D%97%E9%83%A8%E5%A9%A6%E5%A5%B3%E5%A4%A7%E8%A5%9F%E8%A1%AB270218411171456624) — 新北市客家文化典藏资料库。以典藏棉布女衫介绍右大襟与及膝衣长，并展示衫的正反与局部。
+- [第三批禁止出境展览文物目录·西周晋侯夫人组玉佩](https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556644/bwgjcjzl/557087/index.html) — 北京市文物局。记录晋侯夫人组玉佩的时代、曲沃M63墓出土地点和山西博物院藏所。
+- [七璜联珠组玉佩·周代组佩比较](https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/mzyp/qhlzzyp/list1.html) — 河南博物院。列举曲村北晋侯墓地长组玉佩，用于比较玉璜排列、串珠及悬垂位置。
+- [汉服美学文化解析·马王堆朱红菱纹罗丝绵袍](https://www.cnacs.net.cn/19/202605/8193.html) — 中国工艺美术学会。文章附马王堆一号墓衣物图，说明朱红菱纹罗袍的交领、右衽、曲裾和上下分裁。
+- [礼乐文化视角下北魏王朝的华夏化——以墓葬中具有音乐内容的文物为中心](https://www.dpm.org.cn/journal/258114.html?_list=1) — 故宫博物院院刊。从考古所见乐俑、乐器与演奏情景讨论北魏礼乐图像。
+- [山西大同出土北魏陶俑群](https://movement.gzstv.com/news/detail/mXQBA/) — 动静新闻转载大同市考古研究所发布材料。报道大同北魏墓群考古发现，转述坐姿女乐俑的黑风帽与系带细节。
+- [唐代女子着胡服女扮男装成时尚](https://www.sxhm.com/info/industry/detail/14764.html) — 陕西历史博物馆·程旭访谈。用陕西唐墓壁画和陶俑说明唐代女子借用男装、胡服的穿法。
+- [捣练图（北宋摹本）](https://scrolls.uchicago.edu/view-scroll/42) — 芝加哥大学东亚手卷项目·波士顿美术博物馆藏。该馆典藏卷编号12.886，描绘捣练、理线与熨练等工序，是唐代题材的北宋传本。
+- [敦煌五代时期僧尼供养像服饰研究](https://dlbs.liberal.ntu.edu.tw/en/search/search_detail.jsp?seq=599338) — 敦煌研究·台湾大学佛学数位图书馆书目。研究五代敦煌壁画僧尼供养像，分述比丘尼袈裟、上衣、裙、鞋的组合。
+- [宋代妇女的生活场景](https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33209.shtml) — 中国国家博物馆。以北宋雕砖讨论妇女着装、烹茶和备餐，并说明点茶中的茶盏与茶筅。
+- [侯马董氏墓戏台砖雕与装旦形象](https://img.dpm.org.cn/Uploads/File/2023/11/06/u65489359ca6fa.pdf#page=8) — 故宫博物院院刊。引侯马董氏墓戏台砖雕图及戏曲文献讨论五俑轮廓和杂剧演出形象。
+- [侯马董氏墓戏俑，一场永不落幕的戏曲](https://sx.cri.cn/2022-05-20/ac10a526-6771-733e-5586-92a4bdb1738c.html) — 山西博物院·张慧国文物解读。博物院讲解单列装旦俑的团花红袄、黄色腰巾、扇与交步。
+- [江西德安博物馆藏南宋丝织品的保护修复](https://www.chinasilkmuseum.com/kyjd/info_30.aspx?itemid=5506) — 中国丝绸博物馆。记录德安周氏墓出土两件罗衣与一条罗裙的保护修复。
+- [褐黄色缠枝花纹暗花罗衫](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00160570) — 上海博物馆。展品档案载录德安周氏墓罗衫的质地、尺寸、出处及相应复制件。
+- [从历史图像看宋元时期的织物纹样](https://ygx.sxu.edu.cn/db/%E6%9C%9F%E5%88%8A/s/s2020/2002pdf/200205.pdf#page=3) — 《艺术设计研究》·袁宣萍。对洪洞水神庙《尚食图》服装中的淡色花卉纹样和宫女持食器场景作讨论。
+- [水神庙元代壁画中的饮食用器](https://www.chnmus.net/ch/information/media/details.html?id=510163327526838752) — 河南博物院。介绍山西洪洞广胜寺《尚食图》宴飨场景及其中食器。
+- [论唐寅的视觉典故](https://ccj.pku.edu.cn/Article/DownLoad?id=271011276&type=ArticleFile#page=5) — 北京大学期刊网。讨论上海博物馆所藏唐寅《秋风纨扇图》的仕女、团扇与画面含义。
+- [明清直领披风复原研究](https://www.designresearchj.com/CN/10.19798/j.cnki.2096-6946.2025.06.011) — 《工业工程设计》。结合明代妇人像、明清画作与实物，研究直领对襟披风的领型、袖型、衣缘和面料。
+- [明·桃红纱织暗花彩绣花鸟袷帔](https://www.kzbwg.cn/diancang/zhenpin/szp/107.html) — 孔子博物馆。馆藏明代衣物用于参考桃红纱地与花鸟纹，具体穿法另据画像研究。
+- [如花美眷，似水流年——雍正皇帝与美人图](https://www.dpm.org.cn/explode/others/252868.html) — 故宫博物院。介绍胤禛围屏美人图及其书斋生活情景，为虚构室内冬装试妆提供图像背景。
+- [鄂尔多斯蒙古族妇女传统装束·长坎肩乌吉](https://www.cnmuseum.com/cn/category/2509/0258-1.htm) — 中国民族博物馆。记录长坎肩与长袍的礼服搭配、前后对襟和四开裾等特征。
+- [畲族服饰](https://www.ihchina.cn/project_details/15254.html) — 中国非物质文化遗产网·中国非物质文化遗产数字博物馆。罗源一带畲族女性凤凰装的国家级非遗记录，列出凤冠、上衣、围身裙和脚绑等。
+- [清末山西公立女学堂合影](https://www.chnmuseum.cn/zp/zpml/201812/t20181218_24041.shtml) — 中国国家博物馆。太原山西公立女学堂建校初期的师生照片，为宣统时期女教员的衣着与场景提供参照。
+- [北朝笼冠女官陶俑与冠饰](https://www.dili360.com/ch/article/p58db7b35a8dec72.htm) — 中国国家地理·《中华遗产》。刊载河北景县封氏墓出土戴笼冠女官陶俑照片，用于比照漆纱冠的轮廓。
+- [新唐书·车服志](https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315422.pdf#page=125) — 古籍影印·超星古籍。记钿钗礼衣及大袖连裳等礼服制度，并区分婚服的品级与使用情境。
+- [以敦煌壁画为主要材料的唐代服饰史研究](https://ygx.sxu.edu.cn/db/%E5%AD%A6%E4%BD%8D/Y1864951.pdf#page=171) — 山西大学学术资源。综合唐代典章中的皇后钿钗礼衣、婚嫁冠服及壁画形象。
+- [馆藏精品：孝端皇后九龙九凤冠](https://www.chnmuseum.cn/zx/gbxw/202603/t20260306_278223.shtml) — 中国国家博物馆。说明定陵出土皇后礼冠的形制、材料和文物背景。
+- [明代帝后与宗室服饰述论](https://img.dpm.org.cn/Uploads/File/2019/12/15/u5df5edcb36fd7.pdf#page=5) — 故宫博物院。考述明代皇后冠服的礼服与常服，列出深青翟衣、黼领和裙缘等要点。
+- [光绪大婚用红绸绣龙凤同合袍](https://www.dpm.org.cn/collection/embroider/233711.html) — 故宫博物院。清宫大婚用女吉服袍的藏品说明，记录红绸、团纹与档案名称。
+- [清代皇后大婚吉服](https://img.dpm.org.cn/Uploads/pdf/2231/T00037_00.pdf#page=1) — 故宫博物院。并列光绪大婚红绸同合袍和石青龙凤褂，供观察婚礼叠穿。
+- [宋苏汉臣秋庭戏婴图](https://digitalarchive.npm.gov.tw/Collection/Detail/34?dep=P) — 国立故宫博物院。画中儿童衣着为宋代童装比例和整体层次的图像参考。
+- [温博里的明代陶制手办都穿啥](https://www.wzmuseum.cn/Art/Art_18/Art_18_12292.aspx) — 温州博物馆。介绍明代俑、儿童衣着及出土短袖百褶连裙，也解释马面裙的裙门和侧褶。
+- [杏黄缎虎头式棉风帽](https://www.dpm.org.cn/collection/embroider/232028.html?hl=%E8%99%8E%E5%A4%B4%E5%B8%BD) — 故宫博物院。以宫藏风帽说明虎头童帽造型及用料。
+- [背后的精彩——刺绣童帽帽尾展](https://www.chinasilkmuseum.com/yz/info_18.aspx?itemid=30994) — 中国丝绸博物馆。介绍童帽帽尾的护颈、保暖与刺绣装饰功能，示例包括清代虎纹童帽。
+- [秋水伊人·古代女性的发式与首饰](https://www.shanghaimuseum.net/resource/museum_files/show_files/special/2013web_20130336/1.html) — 上海博物馆。馆藏专题说明步摇、狄髻、分心、挑心与掩鬓等形制和佩戴关系。
+- [中国古代玉器](https://www.chnmuseum.cn/portals/0/web/zt/202308zggdyq/) — 中国国家博物馆。按年代陈列玉质饰物，相关说明包括古代发饰与明代狄髻分心。
+- [馆藏首饰](https://www.dpm.org.cn/collection/jewelrys.html) — 故宫博物院。藏有扁方、耳饰与清代头面，可对照器形和佩用方向。
+- [器物、技术、权力——中国古代珍珠文化的演进历程](https://jogg.cug.edu.cn/cn/article/doi/10.15964/j.cnki.027jgg.2026.05.008) — 宝石和宝石学杂志。结合宋后像讨论珠钿的位置和珍珠材质，并比较唐代花钿。
+- [脚底下的几千年——中国古代鞋履](https://www.jiningmuseum.com/list/article_details.do?articleId=5888) — 济宁博物馆。介绍楚地与西汉的翘头履及木屐等鞋履样式，提供跨时代结构线索。
+- [明黄缂丝五彩云蝠金龙团喜十二章吉服袍考析](https://www.dpm.org.cn/embroiders/talk/252596.html) — 故宫博物院。以袍服与细部研究说明缂丝、织物纹样、服装结构与年代。
+- [不啻青绿——宋代女服褙子文化与审美研考](https://fzkj.cbpt.cnki.net/portal/journal/portal/client/paper/34e4bffc67427dd1a3749440d7a0fc71) — 服装设计师。以出土实物和文献比读宋代女衣色彩，为青绿衣色和褙子结构另提供样本。
+- [唐代服饰与婚礼用衣形制研究](https://pdf.hanspub.org/design202494_571181292.pdf#page=3) — 设计。区分花钗礼衣与大袖连裳的礼仪身份，参照文献讨论色彩、裙长、冠饰等。
 - [Camera Terms, Prompts, & Examples](https://help.runwayml.com/hc/en-us/articles/46749315925395-Camera-Terms-Prompts-Examples) — Runway。区分固定支点的摇镜、机位移动、变焦及其他常见镜头术语。
 - [What is a dolly zoom: How to film the Vertigo effect](https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles/dolly-zoom-shot.html) — Adobe。介绍机位移动与反向变焦配合所产生的空间观感。
 - [Cameras — Camera behaviors](https://help.apple.com/motion/mac/5.0/help/English/en/motion/usermanual/chapter_21_section_5.html) — Apple Motion User Manual。区分 Dolly、Focus、Zoom 等相机行为，可对照转焦与变焦。

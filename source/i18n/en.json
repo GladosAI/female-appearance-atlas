@@ -9780,6 +9780,7 @@
     "女性头部肖像册 · HPA007–HPA012": "Women's face portrait album · HPA007–HPA012",
     "女性头部肖像册 · HPA013–HPA018": "Women's face portrait album · HPA013–HPA018",
     "女性头部肖像册 · HPA019–HPA024": "Women's face portrait album · HPA019–HPA024",
+    "虚拟内容。姓名、年龄及人物资料均为虚构设定，肖像由 AI 生成。": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated.",
     "虚拟肖像": "Fictional portrait",
     "查看详情 ↗": "View profile ↗",
     "原始提示词用于整张图页。当前头像对应第 {row} 行第 {column} 列。": "The original prompt covers the whole sheet. This portrait is in row {row}, column {column}.",
@@ -9816,6 +9817,26 @@
     "夏妍书 · 影视选角照": "Yanshu Xia · Casting portraits",
     "年代冒险剧情": "Historical adventure drama",
     "罗景舟 · 影视选角照": "Jingzhou Luo · Casting portraits",
+    "中国古代衣冠与定妆": "Historical Chinese costume and screen fittings",
+    "东汉至清末的女性衣冠，涵盖礼仪、出行与节庆造型": "Women’s attire from the Eastern Han to the late Qing, for ceremony, travel and festivals.",
+    "按参考年代、地域和衣物结构浏览女装。中国古代衣冠与定妆补充礼服、骑行与节庆造型。日本与朝鲜半岛各有一条时间线，其他地域可并列参照。": "Browse women’s dress by period, region and construction. Historical Chinese costume studies cover ceremony, riding and festivals. Japan and Korea have separate timelines. Other regions are presented as selections.",
+    "东汉皇后谒庙步摇礼服 · 写实定妆": "Eastern Han empress’s temple dress with buyao · costume fitting",
+    "东汉永平年间以降至220年": "Eastern Han, from the Yongping era to 220 CE",
+    "中国·东汉宫廷": "China · Eastern Han court",
+    "北齐小冠女侍裙装 · 写实定妆": "Northern Qi attendant’s high-waisted skirt and small cap · costume fitting",
+    "约6世纪中后期": "Mid to late 6th century",
+    "中国·北齐": "China · Northern Qi",
+    "唐代帷帽骑马女装 · 写实定妆": "Tang woman’s riding dress with a weimao · costume fitting",
+    "唐代（618—907年）": "Tang dynasty (618–907)",
+    "中国·唐代北方": "China · northern Tang",
+    "金代贵妇盘领丝袍 · 写实定妆": "Jin noblewoman’s round-neck silk robe · costume fitting",
+    "约12世纪中后期": "Mid to late 12th century",
+    "明末折枝花卉单衣与罗裙 · 写实定妆": "Late Ming floral silk blouse and gauze skirt · costume fitting",
+    "约明末（16世纪末—17世纪前半）": "Late Ming (late 16th to early 17th century)",
+    "中国·江西九江": "China · Jiujiang, Jiangxi",
+    "清晚期江南云肩袄裙 · 写实定妆": "Late Qing Jiangnan jacket, mamian skirt and cloud collar · costume fitting",
+    "约19世纪后半—清末": "Late 19th century to the end of the Qing",
+    "中国·清晚期江南": "China · late Qing Jiangnan",
     "法庭剧情": "Courtroom drama",
     "吕知棠 · 影视选角照": "Zhitang Lü · Casting portraits",
     "温情公路片": "Warm road movie",
@@ -9824,6 +9845,63 @@
     "白见苒 · 影视选角照": "Jianran Bai · Casting portraits",
     "灾后群像剧情": "Post-disaster community drama",
     "周叙宁 · 影视选角照": "Xuning Zhou · Casting portraits",
+    "商代晚期至清末的女性衣冠，涵盖日常、礼仪与舞台造型": "Women’s attire from the Late Shang to the end of the Qing, including everyday, ceremonial and stage looks.",
+    "按参考年代、地域和衣物结构浏览女装。中国古代衣冠与定妆收录日常、礼仪与舞台造型。日本与朝鲜半岛各有一条时间线，其他地域可并列参照。": "Browse women’s dress by period, region and construction. Historical Chinese costume studies show everyday, ceremonial and stage looks. Japan and Korea have separate timelines. Other regions are presented as selections.",
+    "晚商贵族女子玉笄裙装 · 写实定妆": "Late Shang noblewoman’s outfit with a jade hairpin · costume fitting",
+    "商代晚期": "Late Shang",
+    "中国·安阳殷墟": "Anyang, China",
+    "周礼玄纁婚服定妆 · 写实定妆": "Zhou ritual-inspired dark bridal robe with red edging · costume fitting",
+    "先秦周礼语境": "Pre-imperial Zhou ritual context",
+    "中国·先秦": "Early China",
+    "战国采桑女劳作装 · 写实定妆": "Warring States mulberry-picker workwear · costume fitting",
+    "战国": "Warring States",
+    "中国·战国": "Warring States China",
+    "战国楚风修袖舞衣 · 写实定妆": "Chu-inspired long narrow-sleeved dance robe · costume fitting",
+    "东汉间色襦裙日装 · 写实定妆": "Eastern Han everyday jacket and striped-panel skirt · costume fitting",
+    "东汉": "Eastern Han",
+    "中国·东汉": "China · Eastern Han",
+    "东汉宽袖乐舞衣 · 写实定妆": "Eastern Han broad-sleeved dance robe · costume fitting",
+    "魏晋杂裾垂髾造型 · 写实定妆": "Wei–Jin gown with pointed hanging panels · costume fitting",
+    "约3—6世纪": "3rd–6th century",
+    "中国·魏晋六朝": "China · Six Dynasties",
+    "北朝裲裆叠穿裤褶女装 · 写实定妆": "Northern Dynasties sleeveless liangdang over jacket and trousers · costume fitting",
+    "约4世纪末—6世纪后半": "Late 4th to late 6th century",
+    "六朝女侍短襦围腰装 · 写实定妆": "Six Dynasties attendant’s short jacket and apron · costume fitting",
+    "盛唐花钿与高腰襦裙 · 写实定妆": "High Tang high-waisted ensemble with huadian makeup · costume fitting",
+    "约7世纪末—8世纪中叶": "Late 7th to mid-8th century",
+    "中国·盛唐前后": "China · High Tang era",
+    "唐代西域乐舞裤装 · 写实定妆": "Tang Silk Road-inspired dancer’s trouser costume · costume fitting",
+    "唐代": "Tang dynasty",
+    "唐代市井女工半臂布裙 · 写实定妆": "Tang craftworker’s plain banbi and skirt · costume fitting",
+    "晚唐五代簪花大袖礼装 · 写实定妆": "Late Tang–Five Dynasties floral coiffure and broad-sleeved robes · costume fitting",
+    "约9世纪中叶—10世纪": "Mid-9th to 10th century",
+    "中国·晚唐至五代": "China · late Tang to Five Dynasties",
+    "北宋皇后花钗冠袆衣 · 写实定妆": "Northern Song empress’s floral crown and huiyi · costume fitting",
+    "北宋": "Northern Song",
+    "中国·北宋宫廷": "China · Northern Song court",
+    "南宋市井女贩围腰衫裙 · 写实定妆": "Southern Song vendor’s jacket, skirt and apron · costume fitting",
+    "南宋": "Southern Song",
+    "中国·南宋市井": "China · Southern Song streets",
+    "元杂剧女伶云肩戏装 · 写实定妆": "Yuan zaju actress’s cloud-collar stage costume · costume fitting",
+    "元代": "Yuan dynasty",
+    "中国·元代": "China · Yuan",
+    "元代江南短衫坎肩日装 · 写实定妆": "Yuan Jiangnan short blouse and vest everyday outfit · costume fitting",
+    "元代罟罟冠侧面礼装 · 写实定妆": "Yuan ceremonial dress with a gugu crown in three-quarter profile · costume fitting",
+    "明代皇后凤冠霞帔大衫 · 写实定妆": "Ming empress’s phoenix-style crown, xiapei and dashan · costume fitting",
+    "明代": "Ming dynasty",
+    "中国·明代宫廷": "China · Ming court",
+    "明中晚期立领琵琶袖马面裙 · 写实定妆": "Late Ming standing-collar pipa sleeves and mamian skirt · costume fitting",
+    "约16世纪中叶—17世纪前半": "Mid-16th to early 17th century",
+    "中国·明代中晚期": "China · mid to late Ming",
+    "清中期满族箭袖袍与坎肩 · 写实定妆": "Mid-Qing Manchu robe with horseshoe cuffs and vest · costume fitting",
+    "约18世纪—19世纪初": "18th to early 19th century",
+    "中国·清代中期": "China · mid-Qing",
+    "晚清大拉翅氅衣与花盆底 · 写实定妆": "Late Qing dalachi, changyi and pedestal shoes · costume fitting",
+    "中国·清晚期": "China · late Qing",
+    "晚清汉式黑褂红裙婚装 · 写实定妆": "Late Qing Han bridal black jacket and red skirt · costume fitting",
+    "明初江阴乌霞衣婚礼定妆 · 写实定妆": "Early Ming Jiangyin bridal styling with a dark shoulder garment · costume fitting",
+    "明初": "Early Ming",
+    "中国·江阴": "Jiangyin, China",
     "李榆真 · 影视选角照": "Yuzhen Li · Casting portraits",
     "郑鹤蓝 · 影视选角照": "Helan Zheng · Casting portraits",
     "程冬汀 · 影视选角照": "Dongting Cheng · Casting portraits",
@@ -9844,12 +9922,106 @@
     "许明漪 · 影视选角照": "Mingyi Xu · Casting portraits",
     "梁栖光 · 影视选角照": "Qiguang Liang · Casting portraits",
     "季蓁然 · 影视选角照": "Zhenran Ji · Casting portraits",
+    "战国楚地龙凤虎纹绣罗衣 · 写实定妆": "Chu embroidered gauze robe with dragons, phoenixes and tigers · costume fitting",
+    "战国中晚期": "Mid to late Warring States",
+    "中国·楚地江陵": "Jiangling, Chu",
+    "西汉直裾素纱襌衣叠穿 · 写实定妆": "Western Han straight-hem gauze robe layered over silk · costume fitting",
+    "西汉前期": "Early Western Han",
+    "中国·长沙国": "Changsha Kingdom, Han China",
+    "西汉中山巾帼广袖侍灯装 · 写实定妆": "Western Han Zhongshan lamp attendant with headcloth and broad sleeves · costume fitting",
+    "约前2世纪后半": "Late 2nd century BCE",
+    "中国·西汉中山国": "Zhongshan Kingdom, Han China",
+    "隋代跽坐女乐间色裙装 · 写实定妆": "Sui kneeling musician in a paneled skirt · costume fitting",
+    "隋代开皇年间": "Sui dynasty, Kaihuang era",
+    "中国·安阳": "Anyang, China",
+    "前蜀宫中金莲冠云霞衣 · 写实定妆": "Former Shu palace costume with a gold lotus crown and cloud robe · costume fitting",
+    "五代·前蜀末期": "Late Former Shu, Five Dynasties",
+    "中国·成都": "Chengdu, China",
+    "南唐夜宴乐舞披巾裙装 · 写实定妆": "Southern Tang banquet dancer with draped scarf and red skirt · costume fitting",
+    "五代十国·南唐": "Southern Tang, Five Dynasties and Ten Kingdoms",
+    "中国·江南": "Jiangnan, China",
+    "敦煌壁画于阗女供养人高冠礼衣 · 写实定妆": "Khotanese donor high crown and dress from Dunhuang murals · costume fitting",
+    "约10世纪末至北宋初": "Late 10th to early 11th century",
+    "中国·敦煌与于阗": "Dunhuang and Khotan",
+    "辽代契丹白额带左衽长袍 · 写实定妆": "Liao Khitan left-fastened robe with a white headband · costume fitting",
+    "约11世纪中叶—12世纪初": "Mid-11th to early 12th century",
+    "中国·辽境契丹": "Khitan territories of Liao China",
+    "辽代宣化襦裙阔裤叠穿 · 写实定妆": "Liao Xuanhua short top and skirt over wide trousers · costume fitting",
+    "辽晚期": "Late Liao",
+    "中国·河北宣化": "Xuanhua, Hebei",
+    "北宋汴京媒人黄包髻背子 · 写实定妆": "Northern Song Bianjing matchmaker with a yellow hair wrap and beizi · costume fitting",
+    "北宋晚期": "Late Northern Song",
+    "中国·汴京": "Bianjing, China",
+    "西夏莲蕾冠开衩窄袖女袍 · 写实定妆": "Western Xia lotus-bud crown and narrow-sleeved slit robe · costume fitting",
+    "西夏中晚期": "Mid to late Western Xia",
+    "中国·瓜州榆林窟": "Yulin Grottoes, Guazhou",
+    "南宋福州印金花边罗单衣 · 写实定妆": "Southern Song Fuzhou gauze jacket with gilt printed borders · costume fitting",
+    "约13世纪前半": "First half of the 13th century",
+    "中国·南宋福州": "Fuzhou, Southern Song",
+    "元初华容水草双鱼纹罗夹袍 · 写实定妆": "Early Yuan Huarong lined gauze robe with double-fish motif · costume fitting",
+    "元初": "Early Yuan",
+    "中国·湖南华容": "Huarong, Hunan",
+    "明代湖北藩府金饰髻架袄裙 · 写实定妆": "Ming Hubei princely household coiffure and jacket-and-skirt outfit · costume fitting",
+    "约15世纪中叶": "Mid-15th century",
+    "中国·明代湖北藩府": "Ming princely households in Hubei",
+    "清初江南整经女工围腰装 · 写实定妆": "Early Qing Jiangnan warp worker’s apron and trousers · costume fitting",
+    "清代康熙至雍正": "Qing, Kangxi to Yongzheng eras",
+    "中国·江南农桑": "Rural Jiangnan, China",
+    "清乾隆皇后冬朝褂与皮朝袍 · 写实定妆": "Qianlong empress’s winter court vest and fur-lined robe · costume fitting",
+    "清代乾隆年间": "Qing dynasty, Qianlong era",
+    "中国·清代宫廷": "Qing court, China",
     "唐溪月 · 影视选角照": "Xiyue Tang · Casting portraits",
     "姚晴禾 · 影视选角照": "Qinghe Yao · Casting portraits",
     "程念露 · 影视选角照": "Nianlu Cheng · Casting portraits",
     "叶澄歌 · 影视选角照": "Chengge Ye · Casting portraits",
     "秦听雪 · 影视选角照": "Tingxue Qin · Casting portraits",
     "苏照晚 · 影视选角照": "Zhaowan Su · Casting portraits",
+    "古滇女织工短衣裹裙 · 写实定妆": "Ancient Dian weaver in a short jacket and wrap skirt · costume fitting",
+    "约前2世纪": "2nd century BCE",
+    "中国·滇池地区": "Lake Dian basin, China",
+    "东汉巴蜀挽袖提水女装 · 写实定妆": "Eastern Han Bashu water carrier with rolled sleeves · costume fitting",
+    "东汉后期": "Late Eastern Han",
+    "中国·巴蜀彭山": "Pengshan, Bashu",
+    "魏晋河西庖厨和面围腰装 · 写实定妆": "Wei–Jin Hexi kitchen workwear with a tied apron · costume fitting",
+    "约3—4世纪": "3rd–4th century",
+    "中国·河西嘉峪关": "Jiayuguan, Hexi Corridor",
+    "西魏敦煌女供养人层袖裙装 · 写实定妆": "Western Wei Dunhuang patron with layered sleeves and skirt · costume fitting",
+    "西魏": "Western Wei",
+    "中国·敦煌莫高窟": "Mogao Grottoes, Dunhuang",
+    "北周粟特联珠鸟纹翻领袍 · 写实定妆": "Northern Zhou Sogdian lapelled coat with pearl-roundel birds · costume fitting",
+    "北周": "Northern Zhou",
+    "中国·长安粟特家庭": "Sogdian household in Chang’an",
+    "唐代女马球手翻领窄袖装 · 写实定妆": "Tang woman polo player in a narrow-sleeved lapelled tunic · costume fitting",
+    "中国·唐代骑乘题材": "Tang China, equestrian dress",
+    "唐代阿斯塔那弈棋裙装 · 写实定妆": "Tang Astana seated weiqi costume · costume fitting",
+    "唐代约8世纪": "Tang dynasty, around the 8th century",
+    "中国·吐鲁番阿斯塔那": "Astana, Turfan",
+    "宋代女子蹴鞠束裙装 · 写实定妆": "Song woman’s cuju outfit with secured skirt · costume fitting",
+    "宋代": "Song dynasty",
+    "中国·宋代蹴鞠题材": "Song China, cuju",
+    "西夏敦煌侍女桃髻开衩短衫 · 写实定妆": "Western Xia attendant’s peach-shaped knot and slit short top · costume fitting",
+    "中国·河西敦煌": "Dunhuang, Hexi Corridor",
+    "元代永乐宫玉女执盒定妆 · 写实定妆": "Yuan Yongle Palace attendant with a ritual box · costume fitting",
+    "约14世纪前半": "First half of the 14th century",
+    "中国·山西永乐宫": "Yongle Palace, Shanxi",
+    "明代曲阜妆花纱圆领叠裙 · 写实定妆": "Ming Qufu round-neck patterned gauze and skirt · costume fitting",
+    "明中后期题材": "Mid to late Ming setting",
+    "中国·山东曲阜": "Qufu, Shandong",
+    "黔北桐梓苗族挑花袖筒与蜡染褶裙 · 写实定妆": "Tongzi Miao outfit with embroidered sleeve guards and batik pleats · costume fitting",
+    "近世传统服饰定妆": "Late-imperial traditional dress interpretation",
+    "中国·贵州桐梓": "Tongzi, Guizhou",
+    "清代博古团纹绣纱便衣 · 写实定妆": "Qing informal gauze jacket with antique-object roundels · costume fitting",
+    "清代19世纪": "19th-century Qing",
+    "中国·清代家居服": "Qing China, informal dress",
+    "晚清珠江船家女头巾衫裤 · 写实定妆": "Late Qing Pearl River boatwoman’s headscarf and trousers · costume fitting",
+    "约19世纪中后期": "Mid to late 19th century",
+    "中国·广州珠江": "Pearl River, Guangzhou",
+    "晚清汉式白鹇补子长霞帔 · 写实定妆": "Late Qing Han-style long xiapei with a silver pheasant badge · costume fitting",
+    "清晚期": "Late Qing",
+    "中国·清代汉式命妇礼装": "Qing Han-style women’s formal attire",
+    "清末六堆客家靛蓝大襟长衫 · 写实定妆": "Late Qing Liudui Hakka indigo side-fastened tunic · costume fitting",
+    "清末题材": "Late Qing setting",
+    "台湾南部·六堆": "Liudui, southern Taiwan",
     "纪映川 · 影视选角照": "Yingchuan Ji · Casting portraits",
     "夏鹿鸣 · 影视选角照": "Luming Xia · Casting portraits",
     "林禾真 · 影视选角照": "Hezhen Lin · Casting portraits",
@@ -9868,6 +10040,153 @@
     "段清翎 · 影视选角照": "Qingling Duan · Casting portraits",
     "程晚笙 · 影视选角照": "Wansheng Cheng · Casting portraits",
     "钟云岫 · 影视选角照": "Yunxiu Zhong · Casting portraits",
+    "西周晋国多璜组玉佩礼装 · 写实定妆": "Western Zhou Jin ceremonial ensemble with tiered jade pendants · costume fitting",
+    "西周晚期题材": "Late Western Zhou setting",
+    "中国·晋地曲沃": "China · Jin, Quwo",
+    "西汉马王堆朱红菱纹曲裾绵袍 · 写实定妆": "Western Han vermilion diamond-gauze padded wrap robe · costume fitting",
+    "中国·长沙马王堆": "China · Changsha, Mawangdui",
+    "北魏平城风帽女乐琵琶装 · 写实定妆": "Northern Wei Pingcheng wind hood and lute-player dress · costume fitting",
+    "北魏平城时期题材": "Northern Wei Pingcheng setting",
+    "中国·平城大同": "China · Pingcheng, Datong",
+    "唐代女侍幞头圆领袍 · 写实定妆": "Tang female attendant in futou and round-neck robe · costume fitting",
+    "唐代约7世纪末至8世纪前半": "Tang, late 7th to early 8th century",
+    "中国·关中唐墓图像题材": "China · Tang tomb imagery from Guanzhong",
+    "唐代宫中捣练窄袖工作装 · 写实定妆": "Tang court silk-pounding ensemble with fitted cuffs · costume fitting",
+    "唐代题材·北宋画卷传本": "Tang setting through a Northern Song copy",
+    "中国·唐代宫中织作题材": "China · Tang court textile work",
+    "五代敦煌比丘尼袈裟与裙装 · 写实定妆": "Five Dynasties Dunhuang nun's kasaya and skirt · costume fitting",
+    "五代时期": "Five Dynasties period",
+    "中国·敦煌": "China · Dunhuang",
+    "北宋执筅点茶衫裙 · 写实定妆": "Northern Song tea-whisking jacket and skirt · costume fitting",
+    "北宋题材": "Northern Song setting",
+    "中国·北宋城市家居": "China · Northern Song household",
+    "金代侯马团花袄装旦定妆 · 写实定妆": "Jin Houma zhuangdan stage fitting with floral red jacket · costume fitting",
+    "金代晚期题材": "Late Jin setting",
+    "中国·山西侯马": "China · Houma, Shanxi",
+    "南宋德安暗花罗衣与罗裙 · 写实定妆": "Southern Song De'an patterned gauze jacket and skirt · costume fitting",
+    "南宋晚期": "Late Southern Song",
+    "中国·江西德安": "China · De'an, Jiangxi",
+    "元代洪洞尚食女侍奉盘衣裙 · 写实定妆": "Yuan Hongdong food-service attendant carrying a tray · costume fitting",
+    "元代约1320年代": "Yuan, around the 1320s",
+    "中国·山西洪洞广胜寺": "China · Guangsheng Temple, Hongdong, Shanxi",
+    "明代吴门纨扇仕女襟边衫裙 · 写实定妆": "Ming Wumen lady in a bound-edge jacket with a silk fan · costume fitting",
+    "明代中前期题材": "Early-to-mid Ming setting",
+    "中国·吴门": "China · Wumen, Suzhou",
+    "明代直领对襟长披风 · 写实定妆": "Late Ming sleeved straight-collar long outercoat · costume fitting",
+    "明代晚期题材": "Late Ming setting",
+    "中国·明代汉式女装": "China · Ming Han women's dress",
+    "清初绒边冬衣对镜定妆 · 写实定妆": "Early Qing mirror pose in a fur-edged winter gown · costume fitting",
+    "清代康雍题材": "Qing, Kangxi–Yongzheng setting",
+    "中国·清初室内女装题材": "China · early Qing indoor dress",
+    "清代鄂尔多斯四开裾长坎肩 · 写实定妆": "Qing Ordos four-slit uji waistcoat over a long robe · costume fitting",
+    "清代题材": "Qing setting",
+    "中国·内蒙古鄂尔多斯": "China · Ordos, Inner Mongolia",
+    "闽东罗源畲族凤凰冠绣缘礼装 · 写实定妆": "Luoyuan She festive ensemble with phoenix headdress · costume fitting",
+    "清末题材·依据传承服饰设计": "Late Qing setting inspired by the living dress tradition",
+    "中国·闽东罗源": "China · Luoyuan, eastern Fujian",
+    "清末太原女学堂教员衫裙 · 写实定妆": "Late Qing Taiyuan girls' school teacher's jacket and skirt · costume fitting",
+    "清末宣统时期": "Late Qing, Xuantong reign",
+    "中国·山西太原": "China · Taiyuan, Shanxi",
+    "北朝漆纱笼冠女官襦裙 · 历史服饰": "Northern Dynasties woman official in a gauze cage cap · historical dress",
+    "北朝中晚期题材": "Middle to late Northern Dynasties",
+    "中国·河北景县与晋阳女俑题材": "China · female figurines from Jingxian and Jinyang",
+    "唐代皇后钿钗礼衣 · 历史服饰": "Tang empress's dianchai ceremonial dress · historical dress",
+    "唐代宫廷题材": "Tang court setting",
+    "中国·唐代宫廷": "China · Tang court",
+    "明代皇后大典翟衣 · 历史服饰": "Ming empress's diyi for grand ceremonies · historical dress",
+    "明代大典礼服题材": "Ming court grand ceremony",
+    "唐代花钗大袖连裳婚服 · 历史服饰": "Tang bridal gown with wide sleeves and flower hairpins · historical dress",
+    "唐代婚服制度题材": "Tang wedding dress setting",
+    "中国·唐代官宦家婚礼题材": "China · Tang official household wedding",
+    "宋代青绿大袖新妇衣裙 · 历史服饰": "Song blue-green wide-sleeved bridal ensemble · historical dress",
+    "两宋婚服题材": "Song wedding attire setting",
+    "中国·宋代城居礼俗": "China · Song urban wedding customs",
+    "明代民间花钗大袖嫁衣 · 历史服饰": "Ming civilian wedding ensemble with flower pins and broad sleeves · historical dress",
+    "明代婚俗题材": "Ming wedding custom setting",
+    "中国·明代民间": "China · Ming civilian setting",
+    "清代满族宫廷大婚同合袍与龙凤褂 · 历史服饰": "Qing Manchu court wedding robe and dragon-phoenix surcoat · historical dress",
+    "清代光绪十五年大婚题材": "Qing court wedding setting, 1889",
+    "宋代女童补缀小衣与长裙 · 历史服饰": "Song girl's patched jacket and long skirt · historical dress",
+    "两宋童装题材": "Song children's clothing setting",
+    "中国·宋代家居": "China · Song household",
+    "明代女童交领夹袄与褶裙 · 历史服饰": "Ming girl's crossed-collar lined jacket and pleated skirt · historical dress",
+    "明代童装题材": "Ming children's clothing setting",
+    "中国·明代家居": "China · Ming household",
+    "清代女童虎头帽与夹坎肩 · 历史服饰": "Qing girl's tiger-head cap and lined vest · historical dress",
+    "晚清童装题材": "Late Qing children's clothing",
+    "中国·清代冬季童装": "China · Qing children's winter clothing",
+    "汉代曲裾展开与绕襟 · 局部对照": "Han curved-hem robe laid flat and wrapped · detail comparison",
+    "唐代半臂与长袖内衫分层 · 局部对照": "Tang half-arm jacket layered over a long-sleeved shirt · detail comparison",
+    "中国·唐代衫裙": "China · Tang jacket and skirt",
+    "唐代坦领、高裙腰与披帛 · 局部对照": "Tang open neckline, high skirt tie and shoulder scarf · detail comparison",
+    "中国·唐代襦裙": "China · Tang jacket and skirt forms",
+    "宋代褙子直襟与侧开衩 · 局部对照": "Song beizi straight fronts and side slit · detail comparison",
+    "两宋": "Song",
+    "中国·宋代罗衣与褙子": "China · Song gauze coats and beizi",
+    "明代马面裙裙门、侧褶与围裹 · 局部对照": "Ming mamian skirt flat panels, pleats and wrap · detail comparison",
+    "明代马面裙题材": "Ming mamian skirt forms",
+    "中国·明代裙装": "China · Ming skirts",
+    "元代罟罟冠冠架与兜帽 · 局部对照": "Yuan gugu crown frame and cloth cap · detail comparison",
+    "中国·元代蒙古冠饰": "China · Yuan Mongol crown forms",
+    "商周高髻、玉笄与玉玦 · 局部对照": "Shang and Zhou high bun, jade pin and split ring · detail comparison",
+    "晚商至西周题材": "Late Shang to Western Zhou setting",
+    "中国·商周礼俗": "China · Shang and Zhou dress",
+    "东汉偏髻、步摇与耳珰 · 局部对照": "Eastern Han side bun, buyao and glass ear plug · detail comparison",
+    "东汉题材": "Eastern Han setting",
+    "中国·东汉首饰": "China · Eastern Han jewelry",
+    "六朝高环髻与额黄 · 局部对照": "Six Dynasties looped high bun and forehead tint · detail comparison",
+    "南北朝题材": "Northern and Southern Dynasties setting",
+    "中国·六朝妆发": "China · Six Dynasties coiffure",
+    "唐妆花钿、面靥、斜红与插梳 · 局部对照": "Tang huadian, cheek dots, temple crescents and combs · detail comparison",
+    "盛唐至中唐题材": "High to middle Tang setting",
+    "中国·唐代首饰与妆面": "China · Tang hair ornaments and cosmetics",
+    "宋代珠钿妆与高髻冠梳 · 局部对照": "Song pearl facelets, high bun and crown comb · detail comparison",
+    "两宋宫廷妆饰题材": "Song court adornment setting",
+    "中国·宋代宫廷": "China · Song court",
+    "辽代契丹额带、发辫与鱼形耳饰 · 局部对照": "Liao Khitan forehead band, braids and fish-shaped earring · detail comparison",
+    "辽代题材": "Liao setting",
+    "元代罟罟冠正侧近景与冠底 · 局部对照": "Yuan gugu crown front, profile and cap base · detail comparison",
+    "中国·元代蒙古装束": "China · Yuan Mongol dress",
+    "明代䯼髻与分心、挑心、掩鬓 · 局部对照": "Ming di bun and front, raised and temple ornaments · detail comparison",
+    "中国·明代女用头面": "China · Ming women's head ornaments",
+    "清代小两把头、大拉翅与一耳三钳 · 局部对照": "Qing paired buns, large winged headdress and three ear rings · detail comparison",
+    "清代": "Qing",
+    "中国·清代满族冠妆": "China · Qing Manchu head adornment",
+    "楚式方头履、汉代岐头履与齿屐 · 局部对照": "Chu square-toed shoes, Han forked shoes and wooden clogs · detail comparison",
+    "战国至南北朝题材": "Warring States to Northern and Southern Dynasties",
+    "中国·早期鞋履比较": "China · early footwear",
+    "唐代翘头鞋、宋式布履与元式长靴 · 局部对照": "Tang upturned shoes, Song cloth shoes and Yuan boots · detail comparison",
+    "唐宋元题材": "Tang, Song and Yuan settings",
+    "中国·中世鞋靴比较": "China · medieval shoes and boots",
+    "明清平底绣履、花盆底与虎头鞋 · 局部对照": "Ming and Qing embroidered flats, flowerpot shoes and tiger shoes · detail comparison",
+    "明清题材": "Ming and Qing settings",
+    "中国·明清日常与童用鞋": "China · Ming and Qing everyday and children's shoes",
+    "素纱、暗花罗、妆花与缂丝近景 · 局部对照": "Plain silk gauze, figured leno, zhuanghua and kesi close-ups · detail comparison",
+    "汉宋明清样片": "Han, Song, Ming and Qing samples",
+    "中国·丝织物": "China · silk textiles",
+    "联珠纹、纳石失织金、妆花纱与盘金绣 · 局部对照": "Pearl roundels, nasij gold brocade, zhuanghua gauze and couched gold · detail comparison",
+    "北朝至清代样片": "Northern Dynasties to Qing samples",
+    "中国·织锦、织金与盘金绣": "China · brocade and gold-thread work",
+    "凤纹、翟鸟纹、白鹇补子与海水江崖 · 局部对照": "Phoenix, pheasants, silver pheasant badge and ceremonial waves · detail comparison",
+    "宋明清礼服纹样样片": "Song, Ming and Qing formal dress samples",
+    "中国·冠服纹样比较": "China · ceremonial dress patterns",
+    "古代服饰图鉴": "Historical Chinese dress",
+    "选择对照专题": "Choose a comparison",
+    "历代女子常服对照": "Women's everyday dress across periods",
+    "历代女子婚服对照": "Women's wedding dress across periods",
+    "后妃与命妇礼服对照": "Ceremonial dress of empresses and titled women",
+    "观察项": "Feature",
+    "领型": "Neckline",
+    "腰线": "Waistline",
+    "开合": "Fastening",
+    "衣装层次": "Layers",
+    "相关服饰与细节": "Related garments and details",
+    "形制与出处": "Construction and sources",
+    "中国古代衣冠结构": "Historical Chinese garment construction",
+    "中国古代发髻冠妆": "Historical Chinese hair, headwear and makeup",
+    "中国古代鞋履": "Historical Chinese footwear",
+    "中国古代织物纹样": "Historical Chinese textiles and motifs",
+    "按参考年代、地域和衣物结构浏览女装。中国古代衣冠设有常服、婚服与礼服对照，另可查看服装结构、冠妆、鞋履和织物。日本与朝鲜半岛各有一条时间线。": "Browse women's dress by period, region and construction. The Chinese collection compares everyday dress, wedding attire and court robes, with separate references for construction, hair and makeup, footwear and textiles. Japan and the Korean Peninsula each have a timeline.",
     "背面与斜后侧对照": "Rear and rear three-quarter comparison",
     "臀部后凸轮廓·后视补图": "Projected hip contour · two rear views",
     "臀髋多视角": "Hip contours from several angles",
@@ -47826,6 +48145,36 @@
       "description": "Fictional 33-year-old adult Chinese woman with warm bronze skin, a broad oval face, strong cheekbones, a lightly aquiline nose, medium-full lips and slightly downturned dark eyes. Thick black hair in one loose side braid laid over the shoulder. Plain faded indigo mandarin-collar work shirt and no jewelry. Screen presence: resourceful and upbeat under pressure, suited to historical adventure drama.\n\nLower RIGHT, cinematic head-and-shoulders reaction close-up, full crown visible. She sees her travelling companion arrive just in time. Eyes track offscreen, brows lift in recognition and a small lopsided grin begins, with restrained relief and excitement.",
       "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
     },
+    "FH097": {
+      "name": "Eastern Han empress’s temple dress with buyao",
+      "description": "Eastern Han, from the Yongping era to 220 CE · China · Eastern Han court. A deep-indigo upper and near-black lower section join in a shenyi-style robe, with narrow edging and a gold branch-and-pearl buyao on a dressed coiffure. Compare the color division, the continuous silhouette and how the small branching ornament sits on the coiffure.",
+      "design_tip": "The colors and buyao draw on the empress’s ancestral-temple dress described in the Treatise on Carriages and Dress. The ornament’s form, colors and small details are interpreted for this costume study."
+    },
+    "FH098": {
+      "name": "Northern Qi attendant’s high-waisted skirt and small cap",
+      "description": "Mid to late 6th century · China · Northern Qi. A small cap holds the coiffure, with close-fitting long sleeves and a high-waisted long skirt beneath the crossed-collar top. Compare the figurines for cap size, narrower cuffs and the skirt’s raised waist.",
+      "design_tip": "This costume study draws on Northern Qi attendant figurines from the Jinyang area showing small caps and narrow-sleeved skirt ensembles. Related figures show other headwear and sleeve shapes as well."
+    },
+    "FH099": {
+      "name": "Tang woman’s riding dress with a weimao",
+      "description": "Tang dynasty (618–907) · China · northern Tang. A weimao hat is worn with a close-sleeved short jacket, neck scarf and wide trousers that read clearly from the front. Look at the break between the short jacket and trousers and how the brim veil leaves the forward view open.",
+      "design_tip": "The form draws on the Henan Museum’s painted female equestrian figurine wearing a weimao. The figure has dismounted to keep the clothes and hat readable. Scarf, fabric and colors are interpreted for the costume study."
+    },
+    "FH100": {
+      "name": "Jin noblewoman’s round-neck silk robe",
+      "description": "Mid to late 12th century · China · northern Jin. A round-neck silk robe with narrow sleeves and a side vent reveals a darker layer, with a belt and soft boots. Follow the round neckline, side vent and layers of silk.",
+      "design_tip": "The robe draws on textiles and accessories excavated from the Jin Prince of Qi’s tomb. It imagines living dress, with original colors, jewelry and layering."
+    },
+    "FH101": {
+      "name": "Late Ming floral silk blouse and gauze skirt",
+      "description": "Late Ming (late 16th to early 17th century) · China · Jiujiang, Jiangxi. The patterned floral blouse has a crossed collar and long loose sleeves over a gauze skirt with an opaque lining. Look for the tonal woven flowers, the broad hanging sleeves and the separation between blouse and skirt.",
+      "design_tip": "The Jiujiang pieces from the tomb of Wan Huangshi at the China National Silk Museum inform the date and structure. The model, hair, makeup and colors are original design choices."
+    },
+    "FH102": {
+      "name": "Late Qing Jiangnan jacket, mamian skirt and cloud collar",
+      "description": "Late 19th century to the end of the Qing · China · late Qing Jiangnan. A separate four-lobed cloud collar sits over a side-closing wide-sleeved jacket with bound edges, paired with a mamian skirt. Compare the cloud collar’s shoulder coverage, the cuff borders and the skirt’s flat central panel.",
+      "design_tip": "This fictional outfit is set in a late Qing Jiangnan Han festival context. Collection pieces inform the jacket and skirt. The cloud collar, jacket, colors and embroidery are combined for this study."
+    },
     "FCA013": {
       "name": "Zhitang Lü",
       "description": "A fictional 37-year-old adult Chinese woman with a wide diamond-shaped face, a prominent straight nose, low gently arched brows, deep brown slightly hooded eyes, and softly defined thin lips. Dark straight hair in a tidy low side-parted chignon, a single subtle silver strand at one temple. Simple off-white collared blouse and matte graphite jacket. Screen presence: lucid and composed under scrutiny, suited to courtroom drama.\n\nLower RIGHT, cinematic head-and-shoulders acting close-up with the full hair crown visible. In court she hears a witness correct their own statement. She stops before speaking, looks steadily toward the off-camera witness, raises her chin a fraction and takes a quiet preparatory breath, outwardly composed.",
@@ -47845,6 +48194,126 @@
       "name": "Xuning Zhou",
       "description": "A fictional 48-year-old adult Chinese woman with warm medium-olive skin, a broad oval face, gently squared jaw, softly downturned dark brown eyes, natural outer-eye lines and a wider nose. Short naturally wavy dark brown hair, graying along both temples. Plain dark teal work shirt worn open at the neck over an oatmeal crewneck. Screen presence: dependable and solicitous, suited to a community ensemble drama about rebuilding after a disaster.\n\nLower RIGHT, cinematic head-and-shoulders acting close-up with the full hair crown visible. During community rebuilding she sees an exhausted neighbour finally sit down to rest. Her forehead relaxes, her head turns slightly toward the person and a brief empathetic half-smile appears, as if silently reassuring them.",
       "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FH103": {
+      "name": "Late Shang noblewoman’s outfit with a jade hairpin",
+      "description": "Late Shang · Anyang, China. A jade pin anchors the high knot above a short dark tunic, ankle-length pleated skirt and a short front panel.",
+      "design_tip": "Jade pins found at Anyang inform the hair accessory. Garment lengths, front panel and colors are original design choices for a late Shang setting."
+    },
+    "FH104": {
+      "name": "Zhou ritual-inspired dark bridal robe with red edging",
+      "description": "Pre-imperial Zhou ritual context · Early China. A near-black wrap robe edged in muted red, with a narrow sash and a single jade hairpin.",
+      "design_tip": "The color relationship comes from the Yi Li account of a bride’s dress. Pattern construction, belt and shoes are interpreted."
+    },
+    "FH105": {
+      "name": "Warring States mulberry-picker workwear",
+      "description": "Warring States · Warring States China. A narrow-sleeved short top and long skirt with a tied apron, a plain pin securing a low knot.",
+      "design_tip": "A Warring States vessel supplies the mulberry-picking motif. Coarse cloth, apron and basket shape an original everyday character."
+    },
+    "FH106": {
+      "name": "Chu-inspired long narrow-sleeved dance robe",
+      "description": "Warring States · Warring States China. A slim wrapped robe with unusually long narrow sleeves and geometric trim on the lapel and cuffs.",
+      "design_tip": "Chu textiles and early long-sleeve dance imagery inform the stage design. Sleeve length and trim make cloth movement legible."
+    },
+    "FH107": {
+      "name": "Eastern Han everyday jacket and striped-panel skirt",
+      "description": "Eastern Han · China · Eastern Han. A narrow-sleeved short upper garment over a separate high skirt with alternating panels, paired with a low off-center hair knot.",
+      "design_tip": "The costume uses a short top and separate long skirt. The panel colors, hair and waist fastening are design choices."
+    },
+    "FH108": {
+      "name": "Eastern Han broad-sleeved dance robe",
+      "description": "Eastern Han · China · Eastern Han. Broad sleeves form part of a continuous robe. Raising one sleeve reveals its depth and weight.",
+      "design_tip": "The pottery dancer informs the broad sleeves and relationship to gesture. Pose, textiles and trim are interpreted."
+    },
+    "FH109": {
+      "name": "Wei–Jin gown with pointed hanging panels",
+      "description": "3rd–6th century · China · Six Dynasties. A wide-sleeved crossed upper garment over a long skirt, with pointed cloth panels and slender bands at the waist.",
+      "design_tip": "The Song copy of the Luoshen scroll provides visual context for Six Dynasties dress. Panel count, colors and attachment are interpreted."
+    },
+    "FH110": {
+      "name": "Northern Dynasties sleeveless liangdang over jacket and trousers",
+      "description": "Late 4th to late 6th century · China · Northern Dynasties. A separate sleeveless liangdang is worn over a narrow-sleeved tunic, with wide trousers tied near the calves and soft boots.",
+      "design_tip": "The vest panels and inner sleeves read separately. Northern figures and research on jacket-and-trouser dress inform this fictional women’s look."
+    },
+    "FH111": {
+      "name": "Six Dynasties attendant’s short jacket and apron",
+      "description": "3rd–6th century · China · Six Dynasties. A short upper garment with working trousers and a narrow apron, secured lower legs kept clear for movement.",
+      "design_tip": "This working outfit imagines the everyday duties of a Six Dynasties attendant. Apron, cuffs and pose are designed for screen."
+    },
+    "FH112": {
+      "name": "High Tang high-waisted ensemble with huadian makeup",
+      "description": "Late 7th to mid-8th century · China · High Tang era. A high-tied skirt and rounded short top with pibo scarf, small combs and a forehead huadian.",
+      "design_tip": "Tang figurines and makeup studies inform the combined hair, makeup and wardrobe styling. An opaque inner layer is used."
+    },
+    "FH113": {
+      "name": "Tang Silk Road-inspired dancer’s trouser costume",
+      "description": "Tang dynasty · China · Tang. Narrow sleeves, a wide waist band, separate panels and trousers form a mobile silhouette with a slender sash beside the arms.",
+      "design_tip": "Tang Dunhuang dance imagery supplies the context. Panels, woven trim and bells are designed for performance."
+    },
+    "FH114": {
+      "name": "Tang craftworker’s plain banbi and skirt",
+      "description": "Tang dynasty · China · Tang. A plain narrow-sleeved shirt under a short-sleeved banbi, with a coarse long skirt and a practical low hair knot.",
+      "design_tip": "The shot imagines a textile worker. Plain cloth and restrained colors make the short outer sleeves and long under-sleeves easy to see."
+    },
+    "FH115": {
+      "name": "Late Tang–Five Dynasties floral coiffure and broad-sleeved robes",
+      "description": "Mid-9th to 10th century · China · late Tang to Five Dynasties. Flowers sit high in the coiffure above an open-front wide-sleeved coat; the high-waisted skirt is visible between its fronts.",
+      "design_tip": "Surviving court-lady painting informs the coiffure and sleeves. The inner and outer costume layers are interpreted for screen."
+    },
+    "FH116": {
+      "name": "Northern Song empress’s floral crown and huiyi",
+      "description": "Northern Song · China · Northern Song court. Pearl makeup echoes the floral ceremonial crown above deep-blue huiyi with paired bird motifs and dark red edges.",
+      "design_tip": "Song imperial portraits guide the crown, huiyi and pearl makeup. Ornament counts and paired patterns are simplified for a screen wardrobe study."
+    },
+    "FH117": {
+      "name": "Southern Song vendor’s jacket, skirt and apron",
+      "description": "Southern Song · China · Southern Song streets. A straight-front short jacket and wrapped skirt with a working apron, a low knot and a shallow basket at one side.",
+      "design_tip": "Song market imagery provides the setting, with garment studies informing jacket and skirt. The apron and basket are designed for this character."
+    },
+    "FH118": {
+      "name": "Yuan zaju actress’s cloud-collar stage costume",
+      "description": "Yuan dynasty · China · Yuan. A short tunic, separate cloud collar, long skirt and compact cap create a restrained stage costume.",
+      "design_tip": "The Guangsheng Temple theatre mural informs the setting. The actress’s wardrobe and styling are original."
+    },
+    "FH119": {
+      "name": "Yuan Jiangnan short blouse and vest everyday outfit",
+      "description": "Yuan dynasty · China · Yuan. A plain short blouse below a sleeveless vest, with a long skirt, cloth shoes and a simple low hair knot.",
+      "design_tip": "Southern wardrobe collections such as the Huarong Yuan finds inform the general blouse-and-skirt silhouette. The plain vest and colors are interpreted."
+    },
+    "FH120": {
+      "name": "Yuan ceremonial dress with a gugu crown in three-quarter profile",
+      "description": "Yuan dynasty · China · Yuan. A close hood supports the tall crown; its top flares toward front and back, visible from a three-quarter angle above the robe.",
+      "design_tip": "Surviving gugu components inform the crown’s shape. Robe, finial and colors are interpreted. Compare the frontal robe in FH057."
+    },
+    "FH121": {
+      "name": "Ming empress’s phoenix-style crown, xiapei and dashan",
+      "description": "Ming dynasty · China · Ming court. A phoenix-style crown above a vermilion wide-sleeved dashan, with two long dark xiapei strips and a small hanging ornament.",
+      "design_tip": "Ming court records guide the combination of crown, dashan and xiapei. Crown ornaments and motifs are original styling choices."
+    },
+    "FH122": {
+      "name": "Late Ming standing-collar pipa sleeves and mamian skirt",
+      "description": "Mid-16th to early 17th century · China · mid to late Ming. A standing-collar jacket covers the skirt waist; broad hanging sleeves taper to the cuffs above a flat-front mamian skirt.",
+      "design_tip": "Ming jacket-and-skirt collections inform the neckline and layering. Shaped pipa sleeves and the flat skirt front define this study."
+    },
+    "FH123": {
+      "name": "Mid-Qing Manchu robe with horseshoe cuffs and vest",
+      "description": "18th to early 19th century · China · mid-Qing. A compact low two-wing coiffure above a side-fastened robe and separate vest; rounded cuffs project over the backs of the hands.",
+      "design_tip": "Qing robe collections inform the cuffs and vest. The low coiffure and colors are screen styling."
+    },
+    "FH124": {
+      "name": "Late Qing dalachi, changyi and pedestal shoes",
+      "description": "Late 19th century to the end of the Qing · China · late Qing. A wide black dalachi crowns a blue broad-sleeved changyi. The side vent reveals the inner robe, and the leading foot shows its central platform.",
+      "design_tip": "Qing changyi robes and late Qing pedestal shoes inform the outfit. Headpiece ornaments and edging are interpreted."
+    },
+    "FH125": {
+      "name": "Late Qing Han bridal black jacket and red skirt",
+      "description": "Late 19th century to the end of the Qing · China · late Qing. A center-opening black satin jacket over a red pleated skirt, with a flat front panel and the folded head covering kept clear of the face.",
+      "design_tip": "Late Qing wedding garments and a black satin jacket provide construction references. This red-and-black combination and its motifs are original."
+    },
+    "FH126": {
+      "name": "Early Ming Jiangyin bridal styling with a dark shoulder garment",
+      "description": "Early Ming · Jiangyin, China. A dark roundel-patterned shoulder garment falls in two lengths from the neckline over a rose top and separate wine-red skirt.",
+      "design_tip": "An account in Xiyuan zaji describes a dark shoulder garment at weddings and banquets in early Ming Jiangyin. Its pattern pieces, layers, hair and colors are interpreted."
     },
     "FCA017": {
       "name": "Yuzhen Li",
@@ -47946,6 +48415,86 @@
       "description": "Fictional 31-year-old adult Chinese woman. A long oval face, softly lifted cheekbones, deep-set light brown eyes, dark arched brows, a straight nose with a soft tip and warm rose-brown lips. Long dark mahogany hair with quiet soft waves half-tied at the back, no high updo, with small matching pearl stud earrings. Plain matte plum crewneck and diffused bronze eye shadow. Screen presence: elegant, quietly magnetic and full of curiosity, suited to restrained urban fantasy.\n\nLower RIGHT, film-like head-and-shoulders reaction close-up. She recognizes a melody she hasn't heard in years. The sound is implied and nobody else is in frame. She shifts her eyes just off camera, takes an almost imperceptible breath, then gives a soft knowing smile with slightly illuminated eyes.",
       "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
     },
+    "FH127": {
+      "name": "Chu embroidered gauze robe with dragons, phoenixes and tigers",
+      "description": "Mid to late Warring States · Jiangling, Chu. A straight-hemmed crossed gauze robe over an inner robe carries dragon, phoenix and tiger motifs along its body and sleeves.",
+      "design_tip": "The Mashan Tomb I garment informs this outfit. Compare the light gauze with the sleeve trim. The layered fabrics and colors are interpreted for the fitting."
+    },
+    "FH128": {
+      "name": "Western Han straight-hem gauze robe layered over silk",
+      "description": "Early Western Han · Changsha Kingdom, Han China. An unlined pale gauze robe with thicker dark brocade edging hangs straight over a fully covering inner robe.",
+      "design_tip": "The Mawangdui straight-hem robe informs the gauze and loop-pile brocade. The inner robe and layering are original styling choices."
+    },
+    "FH129": {
+      "name": "Western Han Zhongshan lamp attendant with headcloth and broad sleeves",
+      "description": "Late 2nd century BCE · Zhongshan Kingdom, Han China. A headcloth covers the knot; the broad sleeves and long robe settle beside the kneeling figure.",
+      "design_tip": "The attendant on the Changxin Palace Lamp provided the visual starting point. Textiles, colors and the handheld prop were interpreted for the screen."
+    },
+    "FH130": {
+      "name": "Sui kneeling musician in a paneled skirt",
+      "description": "Sui dynasty, Kaihuang era · Anyang, China. A flat bun with a rear comb, narrow-sleeved top and high-tied multicolor skirt with panels draped across the knees.",
+      "design_tip": "Painted musician figurines from Zhang Sheng’s tomb inform the hair ornament, paneled skirt and playing posture. The figure and colors are original."
+    },
+    "FH131": {
+      "name": "Former Shu palace costume with a gold lotus crown and cloud robe",
+      "description": "Late Former Shu, Five Dynasties · Chengdu, China. An open gold lotus crown sits low above a pale green long gown with scattered cloud motifs and a visible underlayer.",
+      "design_tip": "Tang Yin’s Ming painting depicts a Former Shu story. The crown and cloud gown draw on the museum’s historical commentary. Length, fabric and motifs are interpreted."
+    },
+    "FH132": {
+      "name": "Southern Tang banquet dancer with draped scarf and red skirt",
+      "description": "Southern Tang, Five Dynasties and Ten Kingdoms · Jiangnan, China. A plain short top, muted red long skirt and dark draped scarf move with a small sideways step.",
+      "design_tip": "The dance scene in Night Revels of Han Xizai provides the setting. The costume, scarf and step are original choices for the character."
+    },
+    "FH133": {
+      "name": "Khotanese donor high crown and dress from Dunhuang murals",
+      "description": "Late 10th to early 11th century · Dunhuang and Khotan. A tall ornamented crown with pendants, a small forehead flower and a carmine long gown with light inner sleeves.",
+      "design_tip": "The donor portrait on the north side of Mogao Cave 61’s east wall inspires the crown and facial ornament. The woman and outfit details are original."
+    },
+    "FH134": {
+      "name": "Liao Khitan left-fastened robe with a white headband",
+      "description": "Mid-11th to early 12th century · Khitan territories of Liao China. A white band wraps the forehead above a roomy near-floor-length left-fastened robe with narrow edging.",
+      "design_tip": "Late Liao mural research informs the forehead band and crossed robe. This styling uses a left fastening with interpreted cloth, sash and hair."
+    },
+    "FH135": {
+      "name": "Liao Xuanhua short top and skirt over wide trousers",
+      "description": "Late Liao · Xuanhua, Hebei. A short top, outer skirt and wide trousers form three layers; a small step shows the separate legs below the skirt.",
+      "design_tip": "Xuanhua Liao tomb murals show the layered skirt and trousers. Hem length and colors are interpreted for the fitting."
+    },
+    "FH136": {
+      "name": "Northern Song Bianjing matchmaker with a yellow hair wrap and beizi",
+      "description": "Late Northern Song · Bianjing, China. A yellow wrapped knot, open-front beizi and long skirt, with a folded blue-green parasol.",
+      "design_tip": "The Dream of Splendor in the Eastern Capital describes the broker’s headdress, beizi and parasol. This outfit interprets those cues for one character."
+    },
+    "FH137": {
+      "name": "Western Xia lotus-bud crown and narrow-sleeved slit robe",
+      "description": "Mid to late Western Xia · Yulin Grottoes, Guazhou. A closed lotus-bud crown covers the knot; the narrow-sleeved slit robe reveals a pleated skirt and hanging bands.",
+      "design_tip": "Female donors in Yulin Cave 29 inform the crown, robe and skirt. Beads, floral motifs and colors are interpreted."
+    },
+    "FH138": {
+      "name": "Southern Song Fuzhou gauze jacket with gilt printed borders",
+      "description": "First half of the 13th century · Fuzhou, Southern Song. A plum-brown narrow-sleeved gauze top hangs open with floral front borders over a pale finely pleated skirt.",
+      "design_tip": "The excavated single-layer jacket supplies the neckline, side slits and gilt painted borders. The inner layer, skirt and hair ornament are original styling."
+    },
+    "FH139": {
+      "name": "Early Yuan Huarong lined gauze robe with double-fish motif",
+      "description": "Early Yuan · Huarong, Hunan. A lined gauze robe with paired fish among aquatic plants falls over a separate long skirt with clearly layered edges.",
+      "design_tip": "The Huarong lined gauze robe provides the fish-and-water-plant motif. Hem, motif spacing and colors are interpreted for the screen."
+    },
+    "FH140": {
+      "name": "Ming Hubei princely household coiffure and jacket-and-skirt outfit",
+      "description": "Mid-15th century · Ming princely households in Hubei. A dark coiffure frame supports a floral ornament, gold band and side pins above a teal jacket and warm red skirt.",
+      "design_tip": "Ming princely household gold bands and pins provide the accessory references. The assembled pieces, hair frame and outfit are original character styling."
+    },
+    "FH141": {
+      "name": "Early Qing Jiangnan warp worker’s apron and trousers",
+      "description": "Qing, Kangxi to Yongzheng eras · Rural Jiangnan, China. A diagonal-front narrow-sleeved jacket over a dark apron and trousers, with working yarn held beside the body.",
+      "design_tip": "The Kangxi farming and weaving illustrations provide the work setting. The jacket, apron, trousers and yarn are composed as an original working outfit."
+    },
+    "FH142": {
+      "name": "Qianlong empress’s winter court vest and fur-lined robe",
+      "description": "Qing dynasty, Qianlong era · Qing court, China. A winter court hat, deep blue overvest and yellow robe form separate layers, with horseshoe cuffs and fur edging at the sides.",
+      "design_tip": "The Qianlong period fur-lined robe and documented court layers are the references. Textile motifs, cap ornaments and beads are interpreted."
+    },
     "FCA037": {
       "name": "Xiyue Tang",
       "description": "Fictional 19-year-old adult Chinese woman. Soft heart-shaped face with apple cheeks and a small oval chin, dark almond eyes, thick naturally straight brows, small round nose and a deep smile crease on one cheek. Dark near-black hair in two loose low braids, with a light off-center fringe. Plain muted blueberry-blue knit crewneck. Very light peach blush. Bright, attentive and a little self-deprecating, suited to an independent coming-of-age story about young adults.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. She hears a rehearsal partner tell her that the line she improvised actually worked. First comes a slightly disbelieving blink, then she looks sideways at the partner and gives an unguarded small laugh.",
@@ -47975,6 +48524,86 @@
       "name": "Zhaowan Su",
       "description": "Fictional 30-year-old adult Chinese woman. An elongated heart-shaped face with a smooth jawline, softly lifted cheekbones, clear brown eyes, arching dark brows, and a full rounded upper lip. Dark walnut-brown hair side-parted and swept into a loose low roll, with matched small brushed-gold stud earrings. Plain muted plum stand-collar blouse with one small covered button. Warm berry lip stain and delicate brown eye makeup. Refined, composed and quietly magnetic, suited to period drama.\n\nLower RIGHT, natural cinematic head-and-shoulders acting close-up. After many years she learns that a misunderstood friend kept a dance card that meant something to them both. She looks toward the person off camera, eyes warm first and lips opening before a restrained smile appears. No visible prop.",
       "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FH143": {
+      "name": "Ancient Dian weaver in a short jacket and wrap skirt",
+      "description": "2nd century BCE · Lake Dian basin, China. An edged short open-front jacket layers over a wrap skirt, with a wide flattened knot and room for the seated loom.",
+      "design_tip": "The vessel from Shizhaishan informs the seated loom pose. The jacket, skirt, hair and woven band are designed from visual references to Dian women."
+    },
+    "FH144": {
+      "name": "Eastern Han Bashu water carrier with rolled sleeves",
+      "description": "Late Eastern Han · Pengshan, Bashu. A headcloth, belted crossed-front work robe and rolled sleeves, with a pail in each hand.",
+      "design_tip": "The Pengshan figure provides the headcloth, sash, cuff rolls and pail-carrying pose. The lower garment, cloth and pails are original."
+    },
+    "FH145": {
+      "name": "Wei–Jin Hexi kitchen workwear with a tied apron",
+      "description": "3rd–4th century · Jiayuguan, Hexi Corridor. A narrow-sleeved crossed top, tied apron and long trousers leave the forearms free while the wearer kneads.",
+      "design_tip": "Hexi kitchen scenes on painted bricks inform the activity. The apron, kerchief and trousers are designed for the kneading pose."
+    },
+    "FH146": {
+      "name": "Western Wei Dunhuang patron with layered sleeves and skirt",
+      "description": "Western Wei · Mogao Grottoes, Dunhuang. A light inner collar and warm ochre outer layer frame the long skirt, shoulder drape and hanging ties.",
+      "design_tip": "Female donor figures in Mogao Cave 285 provide the visual setting. The shoulder drape, edging and hair are original costume choices."
+    },
+    "FH147": {
+      "name": "Northern Zhou Sogdian lapelled coat with pearl-roundel birds",
+      "description": "Northern Zhou · Sogdian household in Chang’an. A lapelled coat bears paired birds within pearl roundels, with narrow sleeves and trousers for movement.",
+      "design_tip": "The Wirkak (Shi Jun) panels provide the context for a Sogdian household in Chang’an. The motif draws separately on pearl-roundel textiles. The cut and styling are original."
+    },
+    "FH148": {
+      "name": "Tang woman polo player in a narrow-sleeved lapelled tunic",
+      "description": "8th century · Tang China, equestrian dress. Red lapels, narrow sleeves and a leather belt over riding trousers and soft boots, with the mallet at the side.",
+      "design_tip": "A Tang polo figurine informs the riding silhouette. The standing fitting and prop leave the lapels, belt and boot tops visible."
+    },
+    "FH149": {
+      "name": "Tang Astana seated weiqi costume",
+      "description": "Tang dynasty, around the 8th century · Astana, Turfan. A high knot, broad-sleeved top and high-tied skirt remain visible seated, with the drape on the shoulder and lap.",
+      "design_tip": "The Astana weiqi painting inspires the activity. The side-seated pose, fabrics, drape and colors are original costume choices."
+    },
+    "FH150": {
+      "name": "Song woman’s cuju outfit with secured skirt",
+      "description": "Song dynasty · Song China, cuju. A short top and a skirt gathered on one side expose trouser cuffs and cloth shoes as the raised foot meets the ball.",
+      "design_tip": "A woman playing on a Song mirror at the National Museum of China provides the action. The gathered skirt, trousers and shoes are interpreted."
+    },
+    "FH151": {
+      "name": "Western Xia attendant’s peach-shaped knot and slit short top",
+      "description": "Mid to late Western Xia · Dunhuang, Hexi Corridor. A peach-shaped knot above a crossed narrow-sleeved top with side slits, a finely pleated skirt and upturned cloth shoes.",
+      "design_tip": "Xie Jing’s account of the attendant in Mogao Cave 395 informs the hair, short top and skirt. The color and hair styling are original."
+    },
+    "FH152": {
+      "name": "Yuan Yongle Palace attendant with a ritual box",
+      "description": "First half of the 14th century · Yongle Palace, Shanxi. Paired hair knots and a broad-sleeved gown, with shoulder bands falling beside a long box and a visible skirt underlayer.",
+      "design_tip": "The Jade Maiden figures and their boxes in the Yongle Palace mural inspire this adult screen costume. The fabrics, hair ornaments and prop are interpreted."
+    },
+    "FH153": {
+      "name": "Ming Qufu round-neck patterned gauze and skirt",
+      "description": "Mid to late Ming setting · Qufu, Shandong. A round-neck patterned gauze outer top over opaque inner clothes, its shoulder and sleeve motifs distinct from the separate skirt.",
+      "design_tip": "The Qufu collection informs the patterned gauze and neckline. The layering, motif placement and colors are original."
+    },
+    "FH154": {
+      "name": "Tongzi Miao outfit with embroidered sleeve guards and batik pleats",
+      "description": "Late-imperial traditional dress interpretation · Tongzi, Guizhou. An open-front cotton top with separate embroidered sleeve guards, batik pleats, apron and wrapped lower legs.",
+      "design_tip": "Qing albums provide regional visual context. The individual layers draw on documented living dress traditions from Tongzi. Colors, motifs and assembly are original."
+    },
+    "FH155": {
+      "name": "Qing informal gauze jacket with antique-object roundels",
+      "description": "19th-century Qing · Qing China, informal dress. The broad-sleeved jacket has varied antique-object roundels and darker edging over a plain long skirt.",
+      "design_tip": "The Metropolitan Museum’s informal jacket informs the layout of antique-object motifs. The vessels, colors and layered skirt are interpreted."
+    },
+    "FH156": {
+      "name": "Late Qing Pearl River boatwoman’s headscarf and trousers",
+      "description": "Mid to late 19th century · Pearl River, Guangzhou. A checked headscarf, short diagonally fastened top and loose trousers, with sleeves gathered for handling an oar.",
+      "design_tip": "An 1869 Guangzhou photograph and the Lingnan Costume Museum provide context for working dress. The figure, check pattern and prop are original."
+    },
+    "FH157": {
+      "name": "Late Qing Han-style long xiapei with a silver pheasant badge",
+      "description": "Late Qing · Qing Han-style women’s formal attire. A sleeveless long xiapei over a wide-sleeved robe and skirt, with a square silver-pheasant badge on the chest.",
+      "design_tip": "Museum objects inform the layered xiapei and the fifth-rank civil official’s wife’s pheasant badge. Headwear, trim and colors are interpreted."
+    },
+    "FH158": {
+      "name": "Late Qing Liudui Hakka indigo side-fastened tunic",
+      "description": "Late Qing setting · Liudui, southern Taiwan. An indigo side-fastened tunic with dark cuffs and wide straight trousers, ending just above the knee.",
+      "design_tip": "Museum and regional records of southern Hakka clothing inform the design. The fictional late Qing character’s fabric, knots, trousers and hair are interpreted."
     },
     "FCA043": {
       "name": "Yingchuan Ji",
@@ -48065,6 +48694,241 @@
       "name": "Yunxiu Zhong",
       "description": "Fictional 31-year-old adult Chinese woman with a rounded-square face, broad cheekbones and a softly defined jaw, deep warm-brown skin, expressive wide-set dark brown eyes, a clear crease in the upper lids, strong straight dark brows, a medium-wide straight nose bridge, and full natural lips. Dark tightly wavy hair swept back into a loose low bun with short waves around the temples. Plain muted moss-green canvas work jacket over a light ochre cotton crewneck, no jewelry, light cheek and lip makeup with true-to-life skin texture. Calm, grounded and quietly authoritative, suited to a post-disaster community drama.\n\nLower RIGHT, cinematic acting close-up. An off-camera neighbor confirms that everyone made it home safely. Her brow releases, she takes a small breath and gives a brief relieved half-smile while looking toward the speaker. No outdoor setting, props or other characters are shown.",
       "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "FH159": {
+      "name": "Western Zhou Jin ceremonial ensemble with tiered jade pendants",
+      "description": "Late Western Zhou setting · China · Jin, Quwo. Rows of curved jade plaques and beads hang from the neck below the knees against a dark jacket and ochre skirt.",
+      "design_tip": "The pendant takes its form from the long assemblage found in Jin tomb M63 at Quwo. The jacket, skirt and hairstyle are designed for a fictional Western Zhou fitting."
+    },
+    "FH160": {
+      "name": "Western Han vermilion diamond-gauze padded wrap robe",
+      "description": "Early Western Han · China · Changsha, Mawangdui. Fine vermilion diamond gauze crosses the chest and wraps around the hip, with a curved lower edge and broad sleeves narrowing at the wrists.",
+      "design_tip": "The vermilion padded robe from Mawangdui Tomb 1 informs the cut. The fitting shows its curved overlap and padded weight, with an original wearer, coiffure and shoes."
+    },
+    "FH161": {
+      "name": "Northern Wei Pingcheng wind hood and lute-player dress",
+      "description": "Northern Wei Pingcheng setting · China · Pingcheng, Datong. A black wind hood drops behind the ears and neck above a wrap-front jacket and claret skirt, with both hands and lute visible in the seated pose.",
+      "design_tip": "Excavated Northern Wei female musicians from Datong inform the hood and seated pose. The lute shape, clothing palette and playing gesture are fitting choices."
+    },
+    "FH162": {
+      "name": "Tang female attendant in futou and round-neck robe",
+      "description": "Tang, late 7th to early 8th century · China · Tang tomb imagery from Guanzhong. A black futou caps a closed round-neck robe with narrow sleeves, a slim belt, loose trousers and soft boots.",
+      "design_tip": "Tang murals and figurines from Guanzhong show women adopting men's fashions. The closed collar, folded cloth and colors are chosen for this attendant."
+    },
+    "FH163": {
+      "name": "Tang court silk-pounding ensemble with fitted cuffs",
+      "description": "Tang setting through a Northern Song copy · China · Tang court textile work. Short outer sleeves reveal fitted inner sleeves above a high-tied skirt and cloth shoes, keeping forearms and hem clear as she holds a wooden pestle.",
+      "design_tip": "The Northern Song copy of Court Ladies Preparing Newly Woven Silk in Boston informs the action. This is a Tang-set fitting with original colors, props and a solo pose."
+    },
+    "FH164": {
+      "name": "Five Dynasties Dunhuang nun's kasaya and skirt",
+      "description": "Five Dynasties period · China · Dunhuang. A russet kasaya with visible rectangular seams lies diagonally over a narrow-sleeved top and long skirt, with cloth shoes.",
+      "design_tip": "Research on Five Dynasties Dunhuang monastic donor portraits informs the layers. The fabric colors, small bowl and gesture are original choices."
+    },
+    "FH165": {
+      "name": "Northern Song tea-whisking jacket and skirt",
+      "description": "Northern Song setting · China · Northern Song household. A slate-teal straight-front jacket and long skirt frame a bamboo whisk held vertically in a dark glazed tea bowl, with the cuffs close to the wrists.",
+      "design_tip": "Northern Song domestic brick reliefs and research on tea implements inform the action. A fictional household wearer demonstrates it in an original jacket, skirt and palette."
+    },
+    "FH166": {
+      "name": "Jin Houma zhuangdan stage fitting with floral red jacket",
+      "description": "Late Jin setting · China · Houma, Shanxi. A narrow-sleeved floral red jacket is tied with a yellow sash, with a flower-like bun, a fan and cloth shoes visible in a crossed step.",
+      "design_tip": "The zhuangdan figure from the Dong tomb theater bricks informs the red jacket, sash, fan and crossed step. The skirt ensemble and expression are designed for a fictional performer."
+    },
+    "FH167": {
+      "name": "Southern Song De'an patterned gauze jacket and skirt",
+      "description": "Late Southern Song · China · De'an, Jiangxi. Yellow-brown gauze bears a quiet plant pattern, narrow sleeves and straight front bands, with the pale pleated skirt showing at the side opening.",
+      "design_tip": "Restoration records from the De’an Zhou tomb inform the gauze garments and woven pattern. The fitting lengthens the outer garment and shows the layers from the side."
+    },
+    "FH168": {
+      "name": "Yuan Hongdong food-service attendant carrying a tray",
+      "description": "Yuan, around the 1320s · China · Guangsheng Temple, Hongdong, Shanxi. A crossed-collar top meets the long skirt at the waist, with small floral sprays and a lacquer tray held level beneath a lidded bowl.",
+      "design_tip": "The Food Service mural at Guangsheng's Water God Temple informs the serving gesture and floral dress. The celadon, tray, wearer and colors are original fitting decisions."
+    },
+    "FH169": {
+      "name": "Ming Wumen lady in a bound-edge jacket with a silk fan",
+      "description": "Early-to-mid Ming setting · China · Wumen, Suzhou. Dark narrow binding follows the crossed edges of a pale wide-sleeved jacket above a plain long skirt, with a round silk fan held low at one side.",
+      "design_tip": "Tang Yin's Lady with a Silk Fan informs the shape of the fan, stance and mood. The source shows drapery in ink, and the fabrics, colors and shoes are original fitting choices."
+    },
+    "FH170": {
+      "name": "Late Ming sleeved straight-collar long outercoat",
+      "description": "Late Ming setting · China · Ming Han women's dress. The long rose coat has a straight collar, parallel open fronts and broad sleeves, with a pale inner garment and dark pleated skirt visible.",
+      "design_tip": "Ming portraits and reconstruction research inform the coat. A Kong family garment suggested the figured textile and floral-bird motifs. The colors, fastening and layering are design choices."
+    },
+    "FH171": {
+      "name": "Early Qing mirror pose in a fur-edged winter gown",
+      "description": "Qing, Kangxi–Yongzheng setting · China · early Qing indoor dress. Short fur shows at the collar and cuffs of a brown winter coat above a long skirt, with a round hand mirror held up near the neckline.",
+      "design_tip": "The palace album's fur clothing and mirror scene provides the premise. The color, fur treatment and standing pose are designed to show the layer structure."
+    },
+    "FH172": {
+      "name": "Qing Ordos four-slit uji waistcoat over a long robe",
+      "description": "Qing setting · China · Ordos, Inner Mongolia. A sleeveless long waistcoat lies over a narrow-sleeved robe, with its side opening revealing the underlayer and separate panels.",
+      "design_tip": "The Chinese Museum of Ethnology documents the Ordos uji. A three-quarter view shows how the slits and layers work, with an original headpiece, fabrics and colors."
+    },
+    "FH173": {
+      "name": "Luoyuan She festive ensemble with phoenix headdress",
+      "description": "Late Qing setting inspired by the living dress tradition · China · Luoyuan, eastern Fujian. A phoenix headdress sits over the updo, with embroidered collar, shoulders and cuffs above separate skirt, apron and gaiters.",
+      "design_tip": "Luoyuan She phoenix dress records inform the ensemble. The late Qing is the fictional setting, with headpiece size, embroidery and palette chosen for this fitting."
+    },
+    "FH174": {
+      "name": "Late Qing Taiyuan girls' school teacher's jacket and skirt",
+      "description": "Late Qing, Xuantong reign · China · Taiyuan, Shanxi. A low-standing-collar side-fastening jacket layers over a dark long skirt, with a plain bun and thread-bound book suggesting the school setting.",
+      "design_tip": "A Xuantong-era photograph of the Shanxi Public Girls' School provides context. The adult teacher is fictional, and the garment colors, book and pose are fitting choices."
+    },
+    "FH175": {
+      "name": "Northern Dynasties woman official in a gauze cage cap",
+      "description": "Middle to late Northern Dynasties · China · female figurines from Jingxian and Jinyang. A black gauze cage cap encloses the bun above a crossed-collar jacket and dark pleated skirt.",
+      "design_tip": "The Jingxian woman-official figurine informs the cap, with other Northern Dynasties figurines informing the clothing. The frame and colors are illustrative."
+    },
+    "FH176": {
+      "name": "Tang empress's dianchai ceremonial dress",
+      "description": "Tang court setting · China · Tang court. Gold dianchai ornaments crown the bun above broad sleeves, a full-length skirt and hanging textiles.",
+      "design_tip": "Tang dress records establish the garment type and rank. Colors, ornament placement and amounts are illustrative."
+    },
+    "FH177": {
+      "name": "Ming empress's diyi for grand ceremonies",
+      "description": "Ming court grand ceremony · China · Ming court. Dark indigo diyi carries rows of pheasants under a dragon-and-phoenix pearl crown, with a front panel below.",
+      "design_tip": "Ming court dress research informs robe color and decoration, and the Dingling finds inform the crown. Motif and ornament counts are illustrative."
+    },
+    "FH178": {
+      "name": "Tang bridal gown with wide sleeves and flower hairpins",
+      "description": "Tang wedding dress setting · China · Tang official household wedding. Flower pins sit on the high bun over a blue-green joined gown with wide sleeves and restrained red edging.",
+      "design_tip": "The New Book of Tang describes the joined gown for certain ranks. The pins, fan and colors illustrate one possible arrangement."
+    },
+    "FH179": {
+      "name": "Song blue-green wide-sleeved bridal ensemble",
+      "description": "Song wedding attire setting · China · Song urban wedding customs. A blue-green wide-sleeved outer jacket hangs with straight fronts over a skirt, with small ornaments at the head and shoulders.",
+      "design_tip": "Dongjing Menghua Lu informs the wedding setting. Song clothing studies inform the silhouette and color. The ensemble shows one interpretation."
+    },
+    "FH180": {
+      "name": "Ming civilian wedding ensemble with flower pins and broad sleeves",
+      "description": "Ming wedding custom setting · China · Ming civilian setting. Flower pins accompany a wide-sleeved red jacket and a long skirt with a flat front.",
+      "design_tip": "Research on Ming civilian dress informs the flower pins and broad sleeves. This example uses a restrained red palette and simple accessories."
+    },
+    "FH181": {
+      "name": "Qing Manchu court wedding robe and dragon-phoenix surcoat",
+      "description": "Qing court wedding setting, 1889 · China · Qing Manchu court. A red tonghe wedding robe sits beneath a dark open-front surcoat, with roundels and cuffs revealing the layers.",
+      "design_tip": "Two extant Guangxu wedding garments inform the robe and dark surcoat. The image illustrates a court ensemble."
+    },
+    "FH182": {
+      "name": "Song girl's patched jacket and long skirt",
+      "description": "Song children's clothing setting · China · Song household. A short jacket pieces together subdued fabrics above a dark long skirt and cloth shoes, with two small hair buns.",
+      "design_tip": "Song paintings of children inform the proportions. The pieced coat and skirt form an illustrative outfit."
+    },
+    "FH183": {
+      "name": "Ming girl's crossed-collar lined jacket and pleated skirt",
+      "description": "Ming children's clothing setting · China · Ming household. A narrow tie closes the lined jacket above the pleated skirt waist, paired with two small buns.",
+      "design_tip": "Ming figurines and excavated children's garments inform the proportions. The jacket, skirt and hair ties form one everyday example."
+    },
+    "FH184": {
+      "name": "Qing girl's tiger-head cap and lined vest",
+      "description": "Late Qing children's clothing · China · Qing children's winter clothing. A padded tiger-head cap and lined vest layer over a sleeved jacket and long trousers.",
+      "design_tip": "Extant Qing children's caps inform the tiger-head shape. The outfit illustrates winter layering."
+    },
+    "FH185": {
+      "name": "Han curved-hem robe laid flat and wrapped",
+      "description": "Early Western Han · China · Changsha, Mawangdui. Left: robe opened flat. Center: overlap in profile. Right: wrap seen from behind.",
+      "design_tip": "Extant Mawangdui curved and straight robes inform the comparison. Follow the extended edge as it wraps around the side and back."
+    },
+    "FH186": {
+      "name": "Tang half-arm jacket layered over a long-sleeved shirt",
+      "description": "Tang · China · Tang jacket and skirt. Left: flat half-arm jacket, undershirt and skirt. Center: side. Right: back.",
+      "design_tip": "Period images inform the short-over-long sleeve arrangement. Consistent colors highlight the elbow sleeve, inner cuff and skirt waist across views."
+    },
+    "FH187": {
+      "name": "Tang open neckline, high skirt tie and shoulder scarf",
+      "description": "Tang · China · Tang jacket and skirt forms. Flat garment shows the curved neckline, the front shows the skirt tie, and the rear quarter shows the scarf over the shoulder.",
+      "design_tip": "Tang figure images inform the neckline, high skirt and scarf. The light inner garment is shown fully covering the area beneath the neckline."
+    },
+    "FH188": {
+      "name": "Song beizi straight fronts and side slit",
+      "description": "Song · China · Song gauze coats and beizi. Flat view shows two straight fronts, side view shows slit and skirt, rear quarter shows drape.",
+      "design_tip": "Song gauze garments and beizi studies inform this long-coat example. The color, length and slit height are illustrative."
+    },
+    "FH189": {
+      "name": "Ming mamian skirt flat panels, pleats and wrap",
+      "description": "Ming mamian skirt forms · China · Ming skirts. Flat view shows belt and pleats, front shows a flat gate, rear quarter shows overlap and side folds.",
+      "design_tip": "The Wenzhou Museum description informs the panels, overlap and side pleats shown in this example."
+    },
+    "FH190": {
+      "name": "Yuan gugu crown frame and cloth cap",
+      "description": "Yuan · China · Yuan Mongol crown forms. Frame, covering and cap are separate at left, with the crown in two fitted views at right.",
+      "design_tip": "Museum caps and Yuan images inform the display. The frame and assembly illustrate one arrangement."
+    },
+    "FH191": {
+      "name": "Shang and Zhou high bun, jade pin and split ring",
+      "description": "Late Shang to Western Zhou setting · China · Shang and Zhou dress. Front and profile show the coiled bun and pin, with a close view of the pin tip and gap in the ring.",
+      "design_tip": "Shang and Zhou jade studies inform the artifacts. The hair shows where a pin can sit."
+    },
+    "FH192": {
+      "name": "Eastern Han side bun, buyao and glass ear plug",
+      "description": "Eastern Han setting · China · Eastern Han jewelry. Front and profile show a low side bun and pendant hairpin, with the pin and ear plug isolated.",
+      "design_tip": "Museum jewelry records inform the artifact shapes. Hair and insertion are shown as an example."
+    },
+    "FH193": {
+      "name": "Six Dynasties looped high bun and forehead tint",
+      "description": "Northern and Southern Dynasties setting · China · Six Dynasties coiffure. Two views show high hair loops and the colored forehead area, with flower pin and pigment box isolated.",
+      "design_tip": "Period imagery informs the looped silhouette. The color area, number of loops and ornaments are illustrative."
+    },
+    "FH194": {
+      "name": "Tang huadian, cheek dots, temple crescents and combs",
+      "description": "High to middle Tang setting · China · Tang hair ornaments and cosmetics. Forehead ornament, cheek dots and temple crescents occupy distinct areas, beside half-moon hair combs.",
+      "design_tip": "Tang images and hair ornaments inform the placement shown in front and profile. Color intensity and jewelry patterns are illustrative."
+    },
+    "FH195": {
+      "name": "Song pearl facelets, high bun and crown comb",
+      "description": "Song court adornment setting · China · Song court. Front and profile show pearl facelets and a comb high on the bun, with loose pearls and the comb isolated.",
+      "design_tip": "The Nanxun Hall empress portraits inform pearl placement. The comb and pearl count are selected for this figure."
+    },
+    "FH196": {
+      "name": "Liao Khitan forehead band, braids and fish-shaped earring",
+      "description": "Liao setting · China · Liao Khitan setting. Profile shows the linen knot and exposed ear, with the fish-shaped pendant separately photographed.",
+      "design_tip": "Liao figure imagery informs the headband. The fish shape illustrates the pendant and hoop attachment."
+    },
+    "FH197": {
+      "name": "Yuan gugu crown front, profile and cap base",
+      "description": "Yuan · China · Yuan Mongol dress. Front and profile show the vertical crown, cap rim and braids, with the support and cap isolated.",
+      "design_tip": "Yuan portraits and extant caps inform the crown. Construction details and accessories are illustrative."
+    },
+    "FH198": {
+      "name": "Ming di bun and front, raised and temple ornaments",
+      "description": "Ming · China · Ming women's head ornaments. Front and rear quarter show the mesh frame and ornaments seated at the front, top and temples.",
+      "design_tip": "Museum records describe the ornaments and where they are worn. This is one example arrangement."
+    },
+    "FH199": {
+      "name": "Qing paired buns, large winged headdress and three ear rings",
+      "description": "Qing · China · Qing Manchu head adornment. Left to right: low paired buns with horizontal pin, a late Qing fan-shaped headdress, and three rings on one earlobe.",
+      "design_tip": "Court imagery, costume exhibitions and museum jewelry inform the proportions and materials of the three details."
+    },
+    "FH200": {
+      "name": "Chu square-toed shoes, Han forked shoes and wooden clogs",
+      "description": "Warring States to Northern and Southern Dynasties · China · early footwear. Square and forked upturned toes sit beside clogs showing two wooden sole teeth.",
+      "design_tip": "Footwear studies inform toe, upper and sole construction. Fabrics and size support comparison."
+    },
+    "FH201": {
+      "name": "Tang upturned shoes, Song cloth shoes and Yuan boots",
+      "description": "Tang, Song and Yuan settings · China · medieval shoes and boots. Left: upturned embroidered toes. Middle: low cloth shoes. Right: tall leather boots.",
+      "design_tip": "Period imagery and footwear resources inform these representative shapes, linked to related clothing entries."
+    },
+    "FH202": {
+      "name": "Ming and Qing embroidered flats, flowerpot shoes and tiger shoes",
+      "description": "Ming and Qing settings · China · Ming and Qing everyday and children's shoes. Embroidered flats, flowerpot shoes with a central platform, and small tiger-head shoes are shown together.",
+      "design_tip": "Qing footwear records inform the central platform and tiger decoration. The flat shoe represents an everyday form."
+    },
+    "FH203": {
+      "name": "Plain silk gauze, figured leno, zhuanghua and kesi close-ups",
+      "description": "Han, Song, Ming and Qing samples · China · silk textiles. Top left plain gauze, top right figured leno, bottom left zhuanghua, bottom right kesi, shown in the same framing.",
+      "design_tip": "Museum records inform the four textures, presented in a consistent field for comparing openness and motif edges."
+    },
+    "FH204": {
+      "name": "Pearl roundels, nasij gold brocade, zhuanghua gauze and couched gold",
+      "description": "Northern Dynasties to Qing samples · China · brocade and gold-thread work. Four swatches show pearl roundels, gold woven into cloth, color on gauze, and gold thread laid on top.",
+      "design_tip": "Textile studies inform the close views of woven metal thread, sheer grounds and gold couching."
+    },
+    "FH205": {
+      "name": "Phoenix, pheasants, silver pheasant badge and ceremonial waves",
+      "description": "Song, Ming and Qing formal dress samples · China · ceremonial dress patterns. Compare long-tailed phoenix, rows of pheasants, a single bird on a square badge and wave-and-cliff hem motifs.",
+      "design_tip": "Dress studies and extant badges inform motif types and placement. The samples show their contours, borders and arrangement."
     },
     "BO091": {
       "name": "Projected hip silhouette · rear and rear three-quarter",
@@ -86098,6 +86962,36 @@
       "description": "6105f27025d1b4b0f41fc25b040a894f0bb84386aed8b2dc082caf050ec097fb",
       "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
     },
+    "FH097": {
+      "name": "bd2db93bfa4654a336ff020196bbbd943d534ad94523d0d806bf7d55eee3681c",
+      "description": "30a8f94dbda62ebe242ce26ba2975899ac0758827d1efa36f0f2c133ca10e531",
+      "design_tip": "eb93c521045f02c92046d164f342bec085590b9cdece8f1b83a4e47f3cc829aa"
+    },
+    "FH098": {
+      "name": "63ef611fbfe5d7279c3cc2e70b968122b515726aa1e4b44ddbf94a91e6356215",
+      "description": "1c1143aa74edba43bd90d242bc913832c93b9039e66bfc6d75f4648bca548fe8",
+      "design_tip": "a422be1c82f2f2873d0d3d53761bd7f35798b65b4a901473c17b9d4a6022e802"
+    },
+    "FH099": {
+      "name": "2e11e86f73aea16d82ef3da488d9fe09f7b4e76c282455b961916b2ff966fb00",
+      "description": "86a5f754e24dede9c7ad783c4fcbdc9ce527211b9eac2177f63d095a00b95967",
+      "design_tip": "2d6997ccf3ab45a467d6307e8c2a18d54e56ec11c5e11f9079219ba07bda19ef"
+    },
+    "FH100": {
+      "name": "0098ce3cbdc6467a73a15f63d22bcdec39c47a2259cba05beeb4274e6d84971a",
+      "description": "a5d816e6a590f66d3b02d7cbc389b1005bbaad4334cebd9374d8cbd5ffde6b79",
+      "design_tip": "3df04e7f242bf2a86a96e7693f6602ad797d0ba27882ef9fac90e5d95b5cf6a9"
+    },
+    "FH101": {
+      "name": "f7ca159eeda8bba7557ff117dc92a7e280b544f2198ce5d565b91e535a7ed6eb",
+      "description": "ce6de3b223150b439a98b723353c8e3ef83c65612fb60e07d7935c7c6accd28a",
+      "design_tip": "825713159e42164c142db4f3cb40dbd8100f619e6dc3464698829839355d07fe"
+    },
+    "FH102": {
+      "name": "691eb8ccc64fe23943ca9a0cb6040281845502adc513dabcf912cbbcea2f5ee3",
+      "description": "5c9b1a6037930510133d261c425c87c363a62366f2e317876faf5bf256288630",
+      "design_tip": "e403eef1c7965d28b566a9b9caa2941d19da1ce58072505bd7b4028596d7af0e"
+    },
     "FCA013": {
       "name": "0f9468215418efb8f9440bfec92366ff9ef04ff2850c2e433dcff27b25615252",
       "description": "64d64ba47030990b11089a8f25348c274e9b09753a719820799dcf0a2f4b97a2",
@@ -86117,6 +87011,126 @@
       "name": "ecb87dd390b1bc01d21ff69239c903e399ff45e3a4a8f5baa72fc5b58b4f7f73",
       "description": "c6728a8b0e72bea40f80e63af1ca3da0e9beba20fb6f0016d746495be2c66bb7",
       "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FH103": {
+      "name": "e6f44cf5b7198a0456ce7751be7c64489ddc074c350874737a9220e183ec408e",
+      "description": "259824f9b937b21f336801fa3983e6ba82ade8d79cbbf742e2179c28b13b9e37",
+      "design_tip": "c796ce433a014726706ac658deccdc2d2d67f7df5bcff273d59c5d7dbe8a770c"
+    },
+    "FH104": {
+      "name": "50b5bb654de48710cf1eb345736e62c2d2c651def1e628cfa29c6ba5c76297a4",
+      "description": "beb56ba3c1e02af2906a36425db8c8242068ec84d29107a4c3b14824fff1ac2a",
+      "design_tip": "b940912e729a1bae98197ad3f130ef539907d70c694c0fcec07f1ce00ff538a6"
+    },
+    "FH105": {
+      "name": "0ea497ab57f5025a98302cff1cc8cc9913a87e1a1f7d087f8196cb9570c6ee9a",
+      "description": "bea569ea3be13e1c8833f1256462344b410f8df0d3c3e9880fab372beb4feacc",
+      "design_tip": "1896484cfde140fa353f3ff1ca0007563f96558b9e21b6d14d50e4e2dde70d4f"
+    },
+    "FH106": {
+      "name": "8ae342acf8df0a44a999f0589d9b34ac8de9cbebe37a16e955ff11f70391c055",
+      "description": "954ab6d68b9bbf5c2cb829aef8ce5da52b2f1765939e2789533f9fe02de5ae82",
+      "design_tip": "dec6f574faa27d7e6b34727bd8c8a6e4bd283ccf78a56b793118cec29a6f8a3f"
+    },
+    "FH107": {
+      "name": "c84e591dadb43700347c919d958d54a867f8aeed32fe610d00fabdfbab284d0e",
+      "description": "05ac03f7110695d277cc6fa96cb3bca45e29257cad16fb28f7c31f5e04a5e5d5",
+      "design_tip": "98801afb1862b48bf01a5ae5758b6b3b95e0591b95f4df207d3d6c840169a4b0"
+    },
+    "FH108": {
+      "name": "b62a98a1f4439e0cda41f4e57980480aff277030b98b80a31be44e6fe2022f45",
+      "description": "16094c4bf0dd25cb38e8510243a4977f8df157b3beee31a0588da2673eab87fb",
+      "design_tip": "10d87807489aa27760d91c9af5fe11531f99fbcc1ce979a62bb1260b1e77f21f"
+    },
+    "FH109": {
+      "name": "048f5051ec9615fbbc12e238931c8d55861c6484445c31bd36315fb2c5c3cdff",
+      "description": "8c47a7899827338ec188b12bcca282507893f21582d25587362fab90a6f24498",
+      "design_tip": "0b01e442aa1dcbaf4fcb88e61cc2650b88be0d81342210d408f2a3f6c9dcfeb7"
+    },
+    "FH110": {
+      "name": "6d0653b6b86c84ed761ca1ffd76a8cfec169216c416544b5e0513330a66e5441",
+      "description": "26fa51824ce62dec98cae6ee020158687c2d8b5f879b36d72d3512f3ed8fb488",
+      "design_tip": "fd291b19a1510843f33949a5089d9ca132c6f88b5bc6899e6960932bbdd1ecd1"
+    },
+    "FH111": {
+      "name": "30290dc7058898a4bd08c8c15c8f91a8025e8750517f62570f3cc0a60273f058",
+      "description": "137b83853f89bf2ab016ee19ff0a8611da8f05b2d1b5c15cfdda84ae8cadb8ad",
+      "design_tip": "046747234aea126662ba28eac3f6aaca598e2cb56df06ca1444e27c71a81c14b"
+    },
+    "FH112": {
+      "name": "54498f15c60d11f25c88e9ac0552053ca05374f52b4df809657efb185c7a549a",
+      "description": "1d808a1b79bd087b140b1121309a7bc7053617657260b867c19c4915dd8f8937",
+      "design_tip": "6a0324747a91284972eabd9e1a952f52e94381134058f4fc293496b43352c2ae"
+    },
+    "FH113": {
+      "name": "b8b868543ac908c9aa518048d906bad9df357cbb38f8b1b4f264695c39c6c282",
+      "description": "11df104f4a0ab6568bc6e067a8950b48a5c303b756d44ce47f4940edac26006a",
+      "design_tip": "e5a6031dc26d11f55947a216fe90afb03452326b90c6a545c9b8d9f5b86eede2"
+    },
+    "FH114": {
+      "name": "f85534f498643690b23af1f2906e8da3708cfecb7e9db3d85b353854a6e625f0",
+      "description": "bb16b333611b9a9293387453ebe5ba40e7fff728dd0d71b6a537d5e4ab7a462f",
+      "design_tip": "cce91c6c4d86b805bbde1f4447ccda7fc2a9c091476db502b70a23dcef859d41"
+    },
+    "FH115": {
+      "name": "541efaad6ae47723a887d97ae0369f790f416604e44c34ddc719a0d3f50f24e9",
+      "description": "40e356fe64d23fa2ae0e9f8c7442198af76034de2fd04ab21ef6d0bb948e4207",
+      "design_tip": "94ad3afd8f910a00e5f2be1452f8562e5754cd74a7430ae74056fc24599b972e"
+    },
+    "FH116": {
+      "name": "22f3f9a673a3d853ff06504a30410225f439ecd74706d507fd489feb07d23acb",
+      "description": "5eb4269f8b3afa47d86e239a221b6390c1197f823b07e9d2c617e91630a005b0",
+      "design_tip": "208bfd0ac98ae605fe283ba33e3cc9380e80cf17d9008ccbc247348d29a4d35f"
+    },
+    "FH117": {
+      "name": "f040fc9da624958f45f7fba5f763e7e563de10df2d09dcd70f5678dacf805238",
+      "description": "d527b546eab8ed82b09af774ecb0e35dc3e263448974e5f8ebfa6c68e9b29548",
+      "design_tip": "d8da657a9ca408d07fb43c572e0d7fe7f919dcdaab1607eda988d8e8f80808ae"
+    },
+    "FH118": {
+      "name": "07dcbdbfd58911d3f02667c45cbe3a6ec6f977c579f20a7b1d503f66d86ad94b",
+      "description": "2c0e8550e100a222b0cf0fc15a352157bfe829d5f4b3f6c638d340442571100e",
+      "design_tip": "0dc373424180c2a449e39722d6fc6ba5a9e3de22e30268d229b1dfda3faac801"
+    },
+    "FH119": {
+      "name": "5be0094733f297a63d1126362fa88e463940e334bc6741a39be23b7ef2536ac6",
+      "description": "6a858404b7cc4f5fab6d8c28daff97167383d3abe6d81597145a19b8e069589e",
+      "design_tip": "c7ad2fcaeac6c236f76b7968da8c96f4ebaf5022bb82115e94decd5effc2b32b"
+    },
+    "FH120": {
+      "name": "f822882d920b3556ffb06333c7ac8d7e27681cf4a7c3d4183600bebd99945f40",
+      "description": "fb6e9c2c85d45a36c6ea98cd9a0f333c0730be657b154aeb4c02e1fe1f5a7893",
+      "design_tip": "21cbad4be8fbc6bde80aed2a9f759f914ce82680478c8919ef559c45c9a8e36d"
+    },
+    "FH121": {
+      "name": "6aa17f8ef37f0c595618e57d0e54259593edaa2e70e77d26076bc1e2fc20d185",
+      "description": "3ae22d0568cf050c6764154140e4d962f4a067ac13b10de6cc0e620565d50377",
+      "design_tip": "490e2b985ff42ccc9959cb3e4d1021d1b9dcf38da5fc06c3e3e9c339efa3c7ff"
+    },
+    "FH122": {
+      "name": "1677d96ec1d833db7c825483bda5a91b6b299c469b1073bb53c546b308a44d44",
+      "description": "63687000b9ac7071c7ff84bc252c3bbe60cb786dc6589ceb487d4c54e14a473a",
+      "design_tip": "45eaf86ffb4b6e6a7d1121f65357395c2635ed9cd30eb6cfd85745434174d036"
+    },
+    "FH123": {
+      "name": "e378d203bcda43fb0ad2c87c8c8d40293416b7c93a2b4cf9aa8d1062e5c4903b",
+      "description": "211a40827682302d77532a70f3932702f823e6772e1cb5ca1fcd989642cb2bc4",
+      "design_tip": "eb60b673d256897d39225c0637cd3d346996fa7e603c4d9ab7235f75dca93b71"
+    },
+    "FH124": {
+      "name": "ce042e856b449beef2798df0b9289f4805fa333139f197856e3d957879cb29f7",
+      "description": "23abb80e80d2f680ef9051ac930cbcceafd207df5f15064db2156ca590d97573",
+      "design_tip": "d6567f646f0a0782b380d43c2cb25657eb2ac037a91aba1e476d20a74256e8dd"
+    },
+    "FH125": {
+      "name": "3ba6f8444f0d626c2e4b3ba9388b2e3a916db615f1982d114f0eee7453370366",
+      "description": "3fb9bb74c2450942f2a00a1dfaa2f05140cbff3dde47672d9355c45a7f397c07",
+      "design_tip": "594b4e5deddf08ed3e1205543dffe1e21b40fb48fa83ee43fafeaaadf2ae4ccc"
+    },
+    "FH126": {
+      "name": "3853f54bae92d3da306cdd0e240f7ab92561ff3ba0dd15be8b3aa477430e4f3a",
+      "description": "f2fdc0140c799e051b17e39707c6c4e1dd1971c00283436d3e3523f66c22637c",
+      "design_tip": "56ccea0a930bd085a66eee90e01de5414ef50d174b3681f677e1ea7f7620ab1e"
     },
     "FCA017": {
       "name": "ff16ee2625b4baff0e557bcc4e47b13bc837ada206d39534131c741cae50e9ba",
@@ -86218,6 +87232,86 @@
       "description": "22fd91419152cf9262fe86bb67645877fcf8c43e5b385708169149640b10c455",
       "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
     },
+    "FH127": {
+      "name": "607146268436c168257f4b5a3fee0d99fba156e16a7750376f39ece480ac88a7",
+      "description": "1b80c6c9bbf7f3993960a477f6fbbeb9d361058acc5dc4a56cc539a9b28db27c",
+      "design_tip": "8e55cb5d5d9e97d33e18a19975982350de0971505f6216dbbfb467d74db83e71"
+    },
+    "FH128": {
+      "name": "c7d83a4a9eb09626f8d524531341f2242deab3e04d12e6c8f5b5f185d7055873",
+      "description": "f76b9bac3d065630d627b23f6307c35d7129bf88e49f4a2c1a6e2b89f6d8f72f",
+      "design_tip": "cbf68a760f52238cf0a5cf73767e676477827473e79e5041aea6ce8e7b0cd228"
+    },
+    "FH129": {
+      "name": "82fbfa0c13d412af45d3189cee5f5ec6c1d01e3fbb4ae569888b6938f1bbf42a",
+      "description": "13c4b4e530f5d3db1b5d129772ed4d31ceb3b30b03a212f87620482912b27791",
+      "design_tip": "bfa3e6b0870884254cc860f0fe7319d4097b71834babaa5bba3951cd51cb93f0"
+    },
+    "FH130": {
+      "name": "a5ebd3a3ecde9e196e138372056fbe63242d7ff1fd410583bf8196b97759cc44",
+      "description": "f857fc9c35a7574bfdcca17f9ad28a4b20fd06dc28aa39fe829a12c62f2910ed",
+      "design_tip": "b08bb5c47948c669bd4fd6cdb7e73d0e641651716cbd897a63b91c35ec74e8dc"
+    },
+    "FH131": {
+      "name": "ba2d6b71cb1585e6e0920cb64a70900012d735acdfd82bdd201436de3733720e",
+      "description": "8c9b7796ac5f2d3f3def632c66f963f23fd54518af037a86518968c3fa2f60d5",
+      "design_tip": "ac4a71811e3079e82693aaf29d2881cd925ce2fdfeae1599daf6a0c6c4658cee"
+    },
+    "FH132": {
+      "name": "da5b6345f9755b82d52ed7309d2cec7bd2ed9ef810f2e5544750c56f155a30db",
+      "description": "7c4eb51a505149dabceb3382f1dcec2520a37ed7f7a653cbfa2397b98ea157ca",
+      "design_tip": "73987f93e2c92df9342fe0c1aaf5bbc1cc7903405157e97f74918ab7e6b03287"
+    },
+    "FH133": {
+      "name": "0b0cf3fa3035695318895670dfe253529800cc44760e08d03444d4690036ebd7",
+      "description": "7de221a284b208dd91f38faef9f1824f406e44a89597d610e3d4c77609bd01eb",
+      "design_tip": "c701787bd0b88dadebf6afa8e0a4f2f66b8af775bc957fab5828fc79a5df4301"
+    },
+    "FH134": {
+      "name": "7ab229516fc1c17e66d6571068cba31a0e50a72cd6a88e1ff38234fb91493d49",
+      "description": "4be282f17df03ccef67273d7b62f9405856f08e3be29e1bd6f3a463bd88f7659",
+      "design_tip": "a60436ba2229ba1823614ff11c1d74b3fe18c1f688cbff5664a3d9ff9c85d207"
+    },
+    "FH135": {
+      "name": "5e9050dfe3665be1d8ae69ef85a6a927694b368e5195a66cbb17a0e6a2060fb2",
+      "description": "6e43dbbc5e1e368accaa9588a26ca459b1b295190550ff1cc189c83fc6c0573a",
+      "design_tip": "0a3e720eebea60886ebd008eb656faa44cc18803b9d516f23e8386be1f598769"
+    },
+    "FH136": {
+      "name": "85ac88fddbf6ceac77dcc785d110e4aa1241c41f52acb02114ad9e3ff8583562",
+      "description": "2c0145e97a7e6d11039cb43dcaaaebdda42d5b26886927fc46638b0982d1d4f0",
+      "design_tip": "822bf9120d7197b4718e405ef006d544eea9d64198bb9df781783640abe5271b"
+    },
+    "FH137": {
+      "name": "e73776f5b615cf6d3b7956d466a993c02c1bb07c29dbc1e4504add94966dc995",
+      "description": "463f08f7ec7ee2c5e10539ec3b62938ac6c0acc019e2dedacc831df2b1200874",
+      "design_tip": "7088b2cbf7275920da33d706eb88f593c88c196f77ba35e0498ccd5627359483"
+    },
+    "FH138": {
+      "name": "c7b1495cd84a0ef067615eda4f224ef4daedeabe95dee5775f399abb4a142a11",
+      "description": "34130665970fa6a38e2b4fa416a5990ea53bd60269e546780067298e082afe7b",
+      "design_tip": "55b16dd7e1f56fd941ba175854ac6125fdd8bad00f890d767d43da11c586cf7b"
+    },
+    "FH139": {
+      "name": "cf827a6ba8ad16132a96244c709c7feaef3b4b25fb12586fe7f9e2092c7e6b95",
+      "description": "a36c723203ccaf8d4f49da00860540a83d45420697526e4bb418d66a23318a0c",
+      "design_tip": "4ff971a775ecc18b3c5b5d7fc1ee269b8260e1ca2121a52cf50685654392bae0"
+    },
+    "FH140": {
+      "name": "3ed5071638bb8d782ea27d0281fd14f9f4b3c5ca312e31795ad04a88c20e02f7",
+      "description": "c579fc362721519481b057ddda484d3c1265253b04dc220b72cbabe06992ad54",
+      "design_tip": "cba266d2ecd700c4ec4c2917c54c9aedda900cbb7dfdaadc0cceafa8f06f6058"
+    },
+    "FH141": {
+      "name": "5bb0f55e3e8c499e05a18b0a23d65693d3e1e827514860b4032a743588e13c64",
+      "description": "c3d9c67f366656b7e3166396f6a834c3cfdcc970adada99b9272046cbae62e8c",
+      "design_tip": "f7c2aec0b065001261c21cd3e6389b06ddd9d7814e1db0a7e80c111a811aa0bd"
+    },
+    "FH142": {
+      "name": "dc3c3974e2b921ac6546aa330422d01560549bab1a50db752beb0c0d3b65301e",
+      "description": "57c96f193ed91fa7a242203e814621f90f9c932067128162255882aa8edb4b60",
+      "design_tip": "80c373402778a57a3e8def326c3f5ed47fd331933f48d9ea8967f8da48ac3648"
+    },
     "FCA037": {
       "name": "04fd803efea0511ce70d42d69e9a34d449dec061cfe7cd9549002315266641ac",
       "description": "e05ee5219a07639189fc81e9414d5b543e3344dbfa595bb955e17471c91a1fe6",
@@ -86247,6 +87341,86 @@
       "name": "a9c522f2bd2851eed6feca288549abab9291b42a98b4530aa5a06e4e2bc1ab10",
       "description": "0950438f2ac7fcbe7579eef335c44aa56c77cff90cf1b81baeac80ff82c2bcb1",
       "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FH143": {
+      "name": "84aa4af790640c26b32589262b3206504b96f365c56639503d6fbfb542827c3d",
+      "description": "d47d9e7a30ed856d351c353ef458f1abf814219dc6f23c8823773d98391e3842",
+      "design_tip": "45bf91ac8b72cf2ce3795b0ee1910a2b227278581841675d83112d2d73d0cc28"
+    },
+    "FH144": {
+      "name": "5f8a5fc983373688b0cd5a7c5e5676a4efacf14a4b54e71e65376d4d3c1f5338",
+      "description": "e99785e6ff2d8fa25ec27c86427ef45905c7ea26b7e418f0de6697fde24cf0f0",
+      "design_tip": "1e702308a7a5a844db2df1a97b995149cd6a1741b83cc0e03eebd85d223fe20e"
+    },
+    "FH145": {
+      "name": "f5263bebc5dd5f0d37ff345aedd22175bf39a195748ec7638e85e1ae729f7dd9",
+      "description": "0668958148ffeaee386523bb844153594b59005c1c08ce072d95bc208b1f0618",
+      "design_tip": "76f5d8716da66ccc1040508c564181d09ae7ae2d4997653474257eaa32db5b3e"
+    },
+    "FH146": {
+      "name": "d38ab98fc26f2e479c4f942e2edca929b09adebec6ee8b14e94cfdbdf839a512",
+      "description": "59d8ed0120203966a69842b507cfd3523473d14a2fcfea7e9dbec4a580ff2e8c",
+      "design_tip": "89de8f7f324a2ec9d8e4fa1a0729e75cdbe23b4d58ebe2e36939a398a69e1a2b"
+    },
+    "FH147": {
+      "name": "9e8931d9975236377d0c1ab6435ce74f04be54709d55986636118524484ac520",
+      "description": "0034fa4fb3c8e27f065a5e962922249ae75f46dc022d525dcb4d6e0a81e8227c",
+      "design_tip": "d7e7861ceb345ad7bbe890860d0bbc527f4e02ddd778bd4a519512b715cc4dfb"
+    },
+    "FH148": {
+      "name": "c7dfac500752098a3335a2ed43de87f2fd621520100bb1eebfcb994178dbe524",
+      "description": "592f3657650e328407c7173e6c1a134a924372ccee09141b1bc94173c3806170",
+      "design_tip": "28859ba16fd85f497bea2ad0a503897dc55841ce3eedded1957e8a6f5c6fc93a"
+    },
+    "FH149": {
+      "name": "02fc3ee277bec450529d6aa5bffe9deabdf3d3910b04323bd0cd240311349b44",
+      "description": "4aebaa56e7d412f6ae153c3044e092fad6665e68ef14c5c1a31cec4f45d600bf",
+      "design_tip": "395fd25a3aa32de0ee205d6f0cb3cce52b51fa2529b8c00e88f96e76157cd9dd"
+    },
+    "FH150": {
+      "name": "a867294a3ac488c252c4dcfb52eb9e470b821c8bd7c37e96ae50d77009049fc1",
+      "description": "5d3c222f9d47e1b2f04fc306b6b6b231cbe7640ddd1d95b4180902d0c3eb9420",
+      "design_tip": "612bb7c10060df3adc329ab864629225d2acfb1ad5f9784f2f0f7708948d51e7"
+    },
+    "FH151": {
+      "name": "a70b0cb175435915db197b704dd0e6f6e6821a259af511b4d451ca3b36df558e",
+      "description": "96e1fb8b1b708cd7900348709c99bae29d0603927531b76738ca2fa55c65bdf6",
+      "design_tip": "ea326acabdc4d88be10313720148579d825caf6cbefbdcc3012b5283b5408d64"
+    },
+    "FH152": {
+      "name": "a11e13dd8c1a03f6507ca616ea8d1bc12c70ca9e5b4f8a953c7fcdf71ace686c",
+      "description": "ccb1379ca16b6571dd78ead89b05139c3871514e0667f1d3aa5e4dbb70d70443",
+      "design_tip": "bd3a025ba14ffcfe81ecaf8271675becdf7e7553d511b12874877d1bf42cab7a"
+    },
+    "FH153": {
+      "name": "80ded8ebb2cb64bda8db9d88dd25597248df2236fdc3a2bf4530a88588340946",
+      "description": "2e397177f9140fd942561135a53570ee60fe8be5d1942a378710329eb61e2306",
+      "design_tip": "22357416c06cfb4a4f6c2b25c258b79123c20f7def469f0475d035bf25b79524"
+    },
+    "FH154": {
+      "name": "86fde4c2faf499e355c4c88128733d34ecbe6162fde855197b8628ba92ea5165",
+      "description": "6c1cee7dc32b58cc846cbb579cb2ac9d22c6828cb4b3478bae41827fdda256a0",
+      "design_tip": "65dd61fee4ae1f86949c86f715b6280aa0807145a2a664f4b779b49ffbdea53d"
+    },
+    "FH155": {
+      "name": "801aee8b698629ecbe9e2b98b71d1977cf6b98640a03940a4201e3a6178318ac",
+      "description": "986f1686afb7a7e5dda14156540b72c2e776a998b62e61c1c2e748c89e271de2",
+      "design_tip": "ddc926be0e9b97f37883258bc880d4d84f2cf7ceff63be325863110cb8448256"
+    },
+    "FH156": {
+      "name": "a8756400dcbcb07bc79554b633108e3d84da1906e888fc41378462d60c80a0e4",
+      "description": "2bfc486d952b0c1d7e39f47ebe35d8175acdb1cb6db9da9b6884b4be3eb75c24",
+      "design_tip": "fb5d8372a1eaa744317d682cea8d09968adb234c98f0b9f2ade59803b8bcc0ee"
+    },
+    "FH157": {
+      "name": "63b465c6693f9467bfac2e3a01c6113a4342da730fee4a6f49842df608cea7df",
+      "description": "95efdab583ce69ed93e37b4bfabb64e656d1408c76a4241b5293ca43047570a3",
+      "design_tip": "2ddd427612a4c558c92e6359d4f7bb764ba0545e50ea3f9188387b6328250dcb"
+    },
+    "FH158": {
+      "name": "33fd8d062e3a6bd4630546fa79564c5368bcc85ff15437ef2f660f008cd3a571",
+      "description": "cbf967f7eb278e9a7220ef17ea08095ecdb313a2692cefcf11f8ef13524fda48",
+      "design_tip": "687109379b34579d935ababb8129006c7fd0ecf2f404b242f100ab739cc12483"
     },
     "FCA043": {
       "name": "02f7e4f998b08b2d947d1cc12cd9ffbd1d78d0ab243df9bf0ec4ab470e46a9ba",
@@ -86337,6 +87511,241 @@
       "name": "d3f2958e74a22f6febea40d8837c0f78b4d59ded23bb792af1c18968af2f3f57",
       "description": "5d40b7b9dbd6f5fec41df8c8ab9031cfbaa1e3d7132abf8d3e9cdc47b11f2670",
       "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "FH159": {
+      "name": "33222832959f452a89ad48fc3f5d4cc0bab61bef8363b58f9b2147ead7fb7004",
+      "description": "cebb6dea41088180e1e4f10b90c0ef81d4349e2cbae76d057ee62fd6c6efedb2",
+      "design_tip": "8d31e7b9e40e0b9a9c75be67e878e87dbc09993273ec66f7bc7990b2b63aed35"
+    },
+    "FH160": {
+      "name": "bef2d11a7603aef673c795f5bf49fe95e59c65f3d06116632c699e0898483c82",
+      "description": "b4405baad9f80f79449d14cac6e23278cfe27bb383fe4dde2004829f2561c113",
+      "design_tip": "8c44abe4b4e7e96dd9bcccb531bc45c7c3b52543974d6a3b3646e01baae18e1e"
+    },
+    "FH161": {
+      "name": "edde086d7ef9a086a46408e99b1a38693c93ea4dd6cb5ea233e96b0f0e0ffb6f",
+      "description": "f323e5d27b3cc59c8323657f0175b2be770f3e0d69419791a50d9eee90e25bb4",
+      "design_tip": "36a0c7b8ccc1740733943776f177ace6a947717164a3ebf9d9182f9fb323a46d"
+    },
+    "FH162": {
+      "name": "21c576cc37b2fa407f7f9f1ed0627d6fae70f317c2f64a109bdc610ca19dc7b2",
+      "description": "5bf46b84a9116a366fa0b92e784230c2686e7cefe20deac3b1c80072a94b504b",
+      "design_tip": "e9148f8a2b4237b86041f6e5e465fd5dc13b6056f61c475da06d7d8e4adb8c59"
+    },
+    "FH163": {
+      "name": "b7a8c871d4706be06351615c833ad6cdf4ed05bc6fe14c3db3a98f44681dd109",
+      "description": "6f6ccb1c01b9a79634ffbc085cf44acf87161e1fed04f96b33c590fb7f681fe2",
+      "design_tip": "14462effa2404dbbff9d18fe5220eba7bf44f52b9751b338ab77e7d28be2256f"
+    },
+    "FH164": {
+      "name": "0a9d12f7337a50275aab9fe8a1b9c4926b7b1d1680aef597675b5b6b3caf6e7e",
+      "description": "eaa569b4505a8ab768bdc753027b89055b37068be97962f2d93f326fb73165b0",
+      "design_tip": "d61d3abe49ac9eca3163cf7451296a4b03023fe05fc94d95b15ff1bc9db4b47f"
+    },
+    "FH165": {
+      "name": "14a661ba9cb84f15357bb32676196bc5d85e1649d526d8ad383e492a4b607170",
+      "description": "e1b59fcf2b2dbb0248537405f1fc12b1464a92e26fbebe791b14f4cc22a5c65e",
+      "design_tip": "89abdec83e50fcdd6791cc3757f10b8d28d6b2a7ba81bc388d975e4884590b00"
+    },
+    "FH166": {
+      "name": "c3ec3ea0787a6a5517ebaa3b1bf596007ca6765a79690c1e51e778bc3a11ba7f",
+      "description": "ee16a425d0b79603b9d5434dfa7f3e0d2d3f811b49797d3f63069e14c491ac3c",
+      "design_tip": "32116cc358c70c7ce3a6be22bd1f83c3dceddf5c84e11622252060d762d7492e"
+    },
+    "FH167": {
+      "name": "f09469a6ecf355e60852a7e9855ab1367aceefc1012ffc713637ef1e8e113164",
+      "description": "9b4558fcf7c04733746a19dff9207211cdd68a13a8a5819cc8968aa0194bcb69",
+      "design_tip": "608b0871b68d304d12500a9cbe84c96ca71d47d234f051554dcfd217844a2d70"
+    },
+    "FH168": {
+      "name": "c440ceca7e6e03a40df520f245d6d5ab16786c69734b55aebd79858697ac100e",
+      "description": "302437d6b9518301601ffa319bd29f8f28cec00ce6c17af996b65e63cf223f60",
+      "design_tip": "332c2892cb60d67ccc7a7d7d41a465f92cab4b582a3ad41b0a845689a93c4b3f"
+    },
+    "FH169": {
+      "name": "31f0b39f0bb1844d912062824a0d27f1f24ab03db56b12840e554b064bdcafcf",
+      "description": "3970564497b2b14a255ba58a11b18b8a57312eafc7f0b8b2c4b5a415f35032ee",
+      "design_tip": "5c6df195a71c832160b8ff0ac78b514a0eb61503af62dc27626dfb6bb6468cd6"
+    },
+    "FH170": {
+      "name": "70a323a6482130357b281a62fe30019d1fe281866a2e9a96511171d3e5e7b9b8",
+      "description": "e18d5a03ef0f06aedb8f22adc0b3e4fe6096115a544b681088b4913533cdad1e",
+      "design_tip": "07e0264739cff6272a844da96fbbef82c03bc0c7ba222acc6fb1e00074dbc805"
+    },
+    "FH171": {
+      "name": "90124f42661a68fc44ca26175ddbdb2e90b6229f47994cd116fde1737bf5d299",
+      "description": "f84382fb91a582ad9e1f8f236a342388f2161dc30bb0eebdf47f99e68d631152",
+      "design_tip": "0bfb2ddb39ee0f20ee1c0086dced1493bd5c4acfdabd414d876d162063767e1e"
+    },
+    "FH172": {
+      "name": "9fdaffcdc05508d7b8c5847ea5784bf94c337e95a78127a4d3d93e0ddb1ff866",
+      "description": "403bc32349ab2c2520b9ce766ae5c41d5a6ecde648444278cd89fb7fa05cd435",
+      "design_tip": "83467b1b73c612e6874369e9008f45e1947615c1f402b1c3f8e4621fb4ad4c04"
+    },
+    "FH173": {
+      "name": "3f84f5e9e558b5611c87b84413e0c7fe6e068fb045851ab3fc93bc9a3cac00ea",
+      "description": "61a546ee457c2dac198649622107074d18eaa077d9afef4d0d7566a7b50cc49f",
+      "design_tip": "5168dcdb66b9e6e6edd4736f15036c366fb462d36976bbcb5b1914013e4cbcde"
+    },
+    "FH174": {
+      "name": "663c476897e08dc67cac2cf20b4b28f6874dd04537314dfccee5d64b4157f27b",
+      "description": "85ef77bd8481ba4a9ad34a298e5d152a9ac1e3ae2d7f89ec99f28088cece9cb2",
+      "design_tip": "e3e812ac6ef8359e43a7aca51b041b49d5c68fc8c6fbcac6cfafd7982a071153"
+    },
+    "FH175": {
+      "name": "65bae6c82cb9b19284bfc7e8285f40f8a78abbc8bab5822f2d2bba5341afab66",
+      "description": "5f6368ba7e2f56ff4cf5fb1d758f7b198356b2fc41ef02fd99b5908d2b164d32",
+      "design_tip": "507a7ef0010fedf69b4257dd72684cb6ad1fd1455089f445748c2d6736c4a40e"
+    },
+    "FH176": {
+      "name": "02a6ad1867c1166c537680264a115d85ca037ed85c78648772a7a95a46ffb7e1",
+      "description": "7d685eb7752c4f30f32f25db3e927d8c87b38ffebc8713d1e22ffb619148ed3c",
+      "design_tip": "01948791609e3dde37b743d4cedfdcdaa248e6970c33dc1de394a32a4caf1380"
+    },
+    "FH177": {
+      "name": "2bdbbc1dcb38117007d3353412bb99f2ea86526c246096374a566baad2c873af",
+      "description": "fe90fe32f54f47e69d5f6de6452cb71416fb1e1f2b7393a4bf2dfabae97210d5",
+      "design_tip": "1e67ec77790f7db5f787e690221777cb32cf259ffda2792bc362ebe7796c2467"
+    },
+    "FH178": {
+      "name": "df87dbb5bdcfd8204120a332a5a5b4381fc6fd0e62d343b11b62586ad48f2118",
+      "description": "4899ec6e77ac9de3f503af7803ed3d1e89b0c83ebb71e75448d0421f80699dae",
+      "design_tip": "9421219fb5fa259808d865e8f9d553e3ccbfbf9f683954225b7b143618cb0324"
+    },
+    "FH179": {
+      "name": "4897f3552cd9388bc09c0c14d44e35d239d5f21a1e4cd777e994cd36c5e76153",
+      "description": "78be20d2ebc733dbf090ec5f50a6cf406e01954fdc0d1fad79c50f9038cda5f4",
+      "design_tip": "224df9133b10f403245937816ecdb08a3eca22ed268e0c2889f1d362c98e4261"
+    },
+    "FH180": {
+      "name": "2610fee15884b985ebbc1f58255a2d33959d71c01b2523caa03cc93ec0cbc42a",
+      "description": "bd208902b3e7a1ad433ebb896ac301660beb5fc743ae6c88b42cde5f40e2cde0",
+      "design_tip": "2a4d08d995ec8b201cd8a64f10e8aa5c7876af136dfcdbf4c93d49cd2c0a413e"
+    },
+    "FH181": {
+      "name": "119e697f913efadd593bbd71ed4256dcf28aa3f70727bcb48d5add5accb2f264",
+      "description": "85ee0bb4409eb87281d5cf8d5c78e35f514cb44f458fbddd7364a781cc9b4164",
+      "design_tip": "cccaf250ce4712972cb257dafecdb7bfa66c3ba489433fa2158a80c647ec7c7d"
+    },
+    "FH182": {
+      "name": "b3c63f81a949c0605476ad070a614c3941a71eb432ea641cf3637e83ab9e3130",
+      "description": "1a1a5a7f423bf035a7d12ab9d51ba1ef376f855f313c685a2cbebbd0035ae2c3",
+      "design_tip": "aa5fa0791addf08883a3990ac127f2bf0d003f8ab281fda3ce2b8f1ff0a58b31"
+    },
+    "FH183": {
+      "name": "e85a8b8e54ee3e39db866eb8bfbf05ad34632d68d7c9a7f8684210bff0afaaea",
+      "description": "e8512316e168f63384c4fbe91bad0494653aefb494e241d11ab3830f68f75adf",
+      "design_tip": "ab1a197e22656ca21c1d5e51d27dcdab36817aee4e94853a431cca71e2806eaa"
+    },
+    "FH184": {
+      "name": "c30cdbcccd9915315a854887ce09790acdc610ab2c7c78988093e3c8208a706e",
+      "description": "d4c1ed85c1277492f6878fc3dee16eaec6fde2e8c1985ef546890c3668ce11e4",
+      "design_tip": "1c5f0bae5babea019cebcbcd4ba1ea6b78c3a267568efcf297ecc25a0f1b5942"
+    },
+    "FH185": {
+      "name": "7e3705854701b424a3779e7c71549046c13ab42d02c9e3d311a1e19a84ec6e8c",
+      "description": "fc7aef459e985aeeb9f931b74a7e9f9727263628daedcd8d54488b97f7fdd0f9",
+      "design_tip": "14ff944924571d2d0ed9ec419daa4a3d2b463dd75e39995ccb32fd74ea725030"
+    },
+    "FH186": {
+      "name": "12e0d240e7e111463c402b580ee035f011ea1775652405cdc57629351ccb7309",
+      "description": "f56ca24514295dc23381a0c919637ace9060f313e40cce34754e291753949985",
+      "design_tip": "713e4cc01989f109c4b43ddae05a6e2a879b4879b6114570e03ab8f99e73459c"
+    },
+    "FH187": {
+      "name": "7c59125e0c549b34b8f2028dfdd8f8dd441b7381b88bf380e60099aaa467e5ad",
+      "description": "ba4b02c0d9b93ca66b6556fd31963c49c35b53bd624802aa900e9f6503fab2d3",
+      "design_tip": "777733dd0206a86a0f823f022e8d311b2711050f5bc525b4ec1ffd008f13e67a"
+    },
+    "FH188": {
+      "name": "62f90edbca3c42bb45aee0d5894b58e30665ce8e73fcbf01bc4115b0f39df59b",
+      "description": "4a1596eb26f84f804ed00b7ce6452acc5b172d2091019f09ef8882cb0928198c",
+      "design_tip": "7ed761f0f938fe9b7077b0a6f6489068ec38f76eb1e54ac5d814f96b88ba3bfe"
+    },
+    "FH189": {
+      "name": "70cf8ecb21b4cf9c9af495bf355e4c7eccc02830151dfb7f9e26cb714dc247c2",
+      "description": "2281e51bb6429da6798f0082963db05eaaa0c37e1a3fabd39bf4d1929eae3883",
+      "design_tip": "5c95eb9cffb7da206719ff06322c38e3a54571e3dad4d4c62a1a479a5be94656"
+    },
+    "FH190": {
+      "name": "3e61193014513946e1cafd5e7621f587f17576fdfe8494cd9f2607a258e96c97",
+      "description": "c7a558dc65c6e7a9006dd8c6ca8bd0d0fc5d6b2bc34896449e77052061260b44",
+      "design_tip": "a427a8d108b37d1e985d1c453e527d3f145b897c08187a6e4e20dc36fb63f25d"
+    },
+    "FH191": {
+      "name": "7f6fab86f73a12cd3edacc7132fed11ec041e518c3423a0c14ff7e61e52b93cb",
+      "description": "68291937d9a537b77186b042a06d28fbdba1fea1ff21551bfc1e40a7c099bb76",
+      "design_tip": "21d36536ef72b74a57f57f2c888d7f22209ab2201d0681a95ec505f3ae9a1366"
+    },
+    "FH192": {
+      "name": "0972c7a73393867e93a2b7eb68a798a8c0f9485f013836e7b450adc27356439a",
+      "description": "a0b7c5778c305fe3e458a228c72ad29c382145b01d620a245fca768564f6586f",
+      "design_tip": "5ed5dae84969ddb64d5c73c5ebe88b07a48c4f23463d5a4d6b379f19c0310608"
+    },
+    "FH193": {
+      "name": "8fcabb627885490e6b20398bd28969d72ca33401d54e5846614a4a216bc1aeea",
+      "description": "73523cf8648409c600dabd118783a7beb5a0db15029de13876389a299e0b59f8",
+      "design_tip": "da3418543d09272f5dada466dbcecd238f4582888dfada2cb09414021ed87063"
+    },
+    "FH194": {
+      "name": "a88107b084f6a1ba31267b7a5d727849c1c6af3b9e9b96ed96e20c23663a3d59",
+      "description": "2f82b9bfa90b5475196277db54fd4db0c3adbff5cce3f633c101ca07dc1b7737",
+      "design_tip": "b7b20af2f1ef6bb0cf823469c5594e11f525ac1e39199cff4587db701b80578c"
+    },
+    "FH195": {
+      "name": "bbbebf4baed50bc1292862629f26012dddfa439eaa96664bfc5e4fa0383a0db5",
+      "description": "22010a9ddc8bd54304684345c1f3d94b24cc98bb1bc3add4f0d312dddca6f843",
+      "design_tip": "6737ec733927470b195e99f266a8702d7033bd9e1c8d5a7453f96c3da1a5ebca"
+    },
+    "FH196": {
+      "name": "d5cc4dd718d21b9eb3a326885bf30bcfb2c258400266963508f6e6d952f75587",
+      "description": "689b718ff77d5f991dc3eabb62f07d1d370530b5ecce2fb0bf71ff1f4dd771d4",
+      "design_tip": "8c05206789a95a6759c56ffcce24bda4eceb04c62ddab748ffcdd934961d8dc7"
+    },
+    "FH197": {
+      "name": "ed21b88e20d0f3cef674c625d0e72da6bab1fecebc5fd34b44c172beca187dfe",
+      "description": "eef4527c81263b17e17d45bff91442a397728980f1ae2e394b335bb50d81414d",
+      "design_tip": "63d2fb66d32ef354e867cb95131c5b895f11b98d8b3a673969449d078fe18458"
+    },
+    "FH198": {
+      "name": "dd21e945dd53b862d0c2466418346978cc4dee3dc86a5c8e5b7558a8e82b60e9",
+      "description": "897b3ad88419bf7a91f5e575d9a61cdc4e4911d2e4c9bfbb7fb7bfa1aea93a08",
+      "design_tip": "76f439839f7bce6012ecce3c5f6bfdd83b0afdf2b8bf35c64d1cb306a52b8684"
+    },
+    "FH199": {
+      "name": "53c5f5f385991871ea30d63cf4e1048ccd1ecbebd58450a6cba75bcec3df9669",
+      "description": "1b9137fce43b74c55460f48123970694c179e0bf453ce1af4cf6dfa07fd54689",
+      "design_tip": "a51146bf61ca5c615341212742cf4b8f089d5177e3c738c01c96179881201c7c"
+    },
+    "FH200": {
+      "name": "df02b595f552d12dfb11dd2979f94aa856f2f88ee4c8f39a3afa45e11e5032b2",
+      "description": "d09ea1faf93f2720c1e961c7384847cf59c2a4689b7af2a0634a03f0d75c00ea",
+      "design_tip": "005b967060358147f5bd30b9eca7f9b883a9b1cf173ac8ed489c04b59aa1cf2f"
+    },
+    "FH201": {
+      "name": "b2ee8b0354cbeb8d1430910ca06bc0473791bff64487e60ac955ed62b13321d0",
+      "description": "576b62baddb62dca59a916f7c2383646dd03429b61fbf28965de475660ec7d07",
+      "design_tip": "be8d2032322d6bb10851049b85b41052e20856d65f8bc12c0c1fd31e06f35ae9"
+    },
+    "FH202": {
+      "name": "6a2f3b85024374fc6b07ab7fc082dffb622a10a5923dec5a41c14a9c16163ed1",
+      "description": "3a5432d012090301b65dd97510ca60aebd6506d5321a2b3bdee911c08e6150f8",
+      "design_tip": "ae90de023e1db4ab36a732e5668b15ea0192da9caac0928041713bef7e7d9bc4"
+    },
+    "FH203": {
+      "name": "546aba08de7d403c6ba2c4c2be3f8f0a5e0cb1d076aa5651c1854d1e9552ac9d",
+      "description": "0011fff414e0480b6dff4027f3085c948e7acc22dac7ffaa57a9d957e33622a3",
+      "design_tip": "5bf9bc666e809813b788ae7c6861efecc7390b6b8e1ea6ca2426c28841eed9b7"
+    },
+    "FH204": {
+      "name": "040d63d472c0a5f231bf580495689692bd6e0f7c7989ad3fd087e2c675cb9592",
+      "description": "2db3192cf1000631afb8cad85bff927fe7a8568b5a8d6d0321b9d916cb0061d2",
+      "design_tip": "067a421ff9950907ad3577060db616d1f819a0245a81bbc48124e9ea346dd24d"
+    },
+    "FH205": {
+      "name": "a55f726d732a41285b894253d72b5ea5b89df032d5969426648e4c97df44f629",
+      "description": "bb67af20c339bf348f2cc8a5a848f5809ac862c15c290ca1329114109699a136",
+      "design_tip": "4dd5b7ffd50d9d88e40e3c474cbafdf234274ff8111f5283c2c236f7c455fd0c"
     },
     "BO091": {
       "name": "5003411e37b07459220e58032edba1ba35978241bd3e8b33d68276872f8f1881",
@@ -124370,6 +125779,36 @@
       "description": "draft",
       "design_tip": "draft"
     },
+    "FH097": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH098": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH099": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH100": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH101": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH102": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
     "FCA013": {
       "name": "draft",
       "description": "draft",
@@ -124386,6 +125825,126 @@
       "design_tip": "draft"
     },
     "FCA016": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH103": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH104": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH105": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH106": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH107": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH108": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH109": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH110": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH111": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH112": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH113": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH114": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH115": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH116": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH117": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH118": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH119": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH120": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH121": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH122": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH123": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH124": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH125": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH126": {
       "name": "draft",
       "description": "draft",
       "design_tip": "draft"
@@ -124490,6 +126049,86 @@
       "description": "draft",
       "design_tip": "draft"
     },
+    "FH127": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH128": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH129": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH130": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH131": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH132": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH133": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH134": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH135": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH136": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH137": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH138": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH139": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH140": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH141": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH142": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
     "FCA037": {
       "name": "draft",
       "description": "draft",
@@ -124516,6 +126155,86 @@
       "design_tip": "draft"
     },
     "FCA042": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH143": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH144": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH145": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH146": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH147": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH148": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH149": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH150": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH151": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH152": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH153": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH154": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH155": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH156": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH157": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH158": {
       "name": "draft",
       "description": "draft",
       "design_tip": "draft"
@@ -124606,6 +126325,241 @@
       "design_tip": "draft"
     },
     "FCA060": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH159": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH160": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH161": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH162": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH163": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH164": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH165": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH166": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH167": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH168": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH169": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH170": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH171": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH172": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH173": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH174": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH175": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH176": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH177": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH178": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH179": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH180": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH181": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH182": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH183": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH184": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH185": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH186": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH187": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH188": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH189": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH190": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH191": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH192": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH193": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH194": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH195": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH196": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH197": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH198": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH199": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH200": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH201": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH202": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH203": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH204": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "FH205": {
       "name": "draft",
       "description": "draft",
       "design_tip": "draft"
@@ -125561,6 +127515,7 @@
     "女性头部肖像册 · HPA007–HPA012": "draft",
     "女性头部肖像册 · HPA013–HPA018": "draft",
     "女性头部肖像册 · HPA019–HPA024": "draft",
+    "虚拟内容。姓名、年龄及人物资料均为虚构设定，肖像由 AI 生成。": "draft",
     "虚拟肖像": "draft",
     "查看详情 ↗": "draft",
     "原始提示词用于整张图页。当前头像对应第 {row} 行第 {column} 列。": "draft",
@@ -125598,6 +127553,27 @@
     "夏妍书 · 影视选角照": "draft",
     "年代冒险剧情": "draft",
     "罗景舟 · 影视选角照": "draft",
+    "中国古代衣冠与定妆": "draft",
+    "东汉至清末的女性衣冠，涵盖礼仪、出行与节庆造型": "draft",
+    "按参考年代、地域和衣物结构浏览女装。中国古代衣冠与定妆补充礼服、骑行与节庆造型。日本与朝鲜半岛各有一条时间线，其他地域可并列参照。": "draft",
+    "东汉皇后谒庙步摇礼服 · 写实定妆": "draft",
+    "东汉永平年间以降至220年": "draft",
+    "中国·东汉宫廷": "draft",
+    "北齐小冠女侍裙装 · 写实定妆": "draft",
+    "约6世纪中后期": "draft",
+    "中国·北齐": "draft",
+    "唐代帷帽骑马女装 · 写实定妆": "draft",
+    "唐代（618—907年）": "draft",
+    "中国·唐代北方": "draft",
+    "金代贵妇盘领丝袍 · 写实定妆": "draft",
+    "约12世纪中后期": "draft",
+    "中国·金代北方": "draft",
+    "明末折枝花卉单衣与罗裙 · 写实定妆": "draft",
+    "约明末（16世纪末—17世纪前半）": "draft",
+    "中国·江西九江": "draft",
+    "清晚期江南云肩袄裙 · 写实定妆": "draft",
+    "约19世纪后半—清末": "draft",
+    "中国·清晚期江南": "draft",
     "法庭剧情": "draft",
     "吕知棠 · 影视选角照": "draft",
     "温情公路片": "draft",
@@ -125606,6 +127582,65 @@
     "白见苒 · 影视选角照": "draft",
     "灾后群像剧情": "draft",
     "周叙宁 · 影视选角照": "draft",
+    "商代晚期至清末的女性衣冠，涵盖日常、礼仪与舞台造型": "draft",
+    "按参考年代、地域和衣物结构浏览女装。中国古代衣冠与定妆收录日常、礼仪与舞台造型。日本与朝鲜半岛各有一条时间线，其他地域可并列参照。": "draft",
+    "晚商贵族女子玉笄裙装 · 写实定妆": "draft",
+    "商代晚期": "draft",
+    "中国·安阳殷墟": "draft",
+    "周礼玄纁婚服定妆 · 写实定妆": "draft",
+    "先秦周礼语境": "draft",
+    "中国·先秦": "draft",
+    "战国采桑女劳作装 · 写实定妆": "draft",
+    "战国": "draft",
+    "中国·战国": "draft",
+    "战国楚风修袖舞衣 · 写实定妆": "draft",
+    "东汉间色襦裙日装 · 写实定妆": "draft",
+    "东汉": "draft",
+    "中国·东汉": "draft",
+    "东汉宽袖乐舞衣 · 写实定妆": "draft",
+    "魏晋杂裾垂髾造型 · 写实定妆": "draft",
+    "约3—6世纪": "draft",
+    "中国·魏晋六朝": "draft",
+    "北朝裲裆叠穿裤褶女装 · 写实定妆": "draft",
+    "约4世纪末—6世纪后半": "draft",
+    "中国·北朝": "draft",
+    "六朝女侍短襦围腰装 · 写实定妆": "draft",
+    "盛唐花钿与高腰襦裙 · 写实定妆": "draft",
+    "约7世纪末—8世纪中叶": "draft",
+    "中国·盛唐前后": "draft",
+    "唐代西域乐舞裤装 · 写实定妆": "draft",
+    "唐代": "draft",
+    "中国·唐代": "draft",
+    "唐代市井女工半臂布裙 · 写实定妆": "draft",
+    "晚唐五代簪花大袖礼装 · 写实定妆": "draft",
+    "约9世纪中叶—10世纪": "draft",
+    "中国·晚唐至五代": "draft",
+    "北宋皇后花钗冠袆衣 · 写实定妆": "draft",
+    "北宋": "draft",
+    "中国·北宋宫廷": "draft",
+    "南宋市井女贩围腰衫裙 · 写实定妆": "draft",
+    "南宋": "draft",
+    "中国·南宋市井": "draft",
+    "元杂剧女伶云肩戏装 · 写实定妆": "draft",
+    "元代": "draft",
+    "中国·元代": "draft",
+    "元代江南短衫坎肩日装 · 写实定妆": "draft",
+    "元代罟罟冠侧面礼装 · 写实定妆": "draft",
+    "明代皇后凤冠霞帔大衫 · 写实定妆": "draft",
+    "明代": "draft",
+    "中国·明代宫廷": "draft",
+    "明中晚期立领琵琶袖马面裙 · 写实定妆": "draft",
+    "约16世纪中叶—17世纪前半": "draft",
+    "中国·明代中晚期": "draft",
+    "清中期满族箭袖袍与坎肩 · 写实定妆": "draft",
+    "约18世纪—19世纪初": "draft",
+    "中国·清代中期": "draft",
+    "晚清大拉翅氅衣与花盆底 · 写实定妆": "draft",
+    "中国·清晚期": "draft",
+    "晚清汉式黑褂红裙婚装 · 写实定妆": "draft",
+    "明初江阴乌霞衣婚礼定妆 · 写实定妆": "draft",
+    "明初": "draft",
+    "中国·江阴": "draft",
     "李榆真 · 影视选角照": "draft",
     "郑鹤蓝 · 影视选角照": "draft",
     "程冬汀 · 影视选角照": "draft",
@@ -125626,12 +127661,107 @@
     "许明漪 · 影视选角照": "draft",
     "梁栖光 · 影视选角照": "draft",
     "季蓁然 · 影视选角照": "draft",
+    "战国楚地龙凤虎纹绣罗衣 · 写实定妆": "draft",
+    "战国中晚期": "draft",
+    "中国·楚地江陵": "draft",
+    "西汉直裾素纱襌衣叠穿 · 写实定妆": "draft",
+    "西汉前期": "draft",
+    "中国·长沙国": "draft",
+    "西汉中山巾帼广袖侍灯装 · 写实定妆": "draft",
+    "约前2世纪后半": "draft",
+    "中国·西汉中山国": "draft",
+    "隋代跽坐女乐间色裙装 · 写实定妆": "draft",
+    "隋代开皇年间": "draft",
+    "中国·安阳": "draft",
+    "前蜀宫中金莲冠云霞衣 · 写实定妆": "draft",
+    "五代·前蜀末期": "draft",
+    "中国·成都": "draft",
+    "南唐夜宴乐舞披巾裙装 · 写实定妆": "draft",
+    "五代十国·南唐": "draft",
+    "中国·江南": "draft",
+    "敦煌壁画于阗女供养人高冠礼衣 · 写实定妆": "draft",
+    "约10世纪末至北宋初": "draft",
+    "中国·敦煌与于阗": "draft",
+    "辽代契丹白额带左衽长袍 · 写实定妆": "draft",
+    "约11世纪中叶—12世纪初": "draft",
+    "中国·辽境契丹": "draft",
+    "辽代宣化襦裙阔裤叠穿 · 写实定妆": "draft",
+    "辽晚期": "draft",
+    "中国·河北宣化": "draft",
+    "北宋汴京媒人黄包髻背子 · 写实定妆": "draft",
+    "北宋晚期": "draft",
+    "中国·汴京": "draft",
+    "西夏莲蕾冠开衩窄袖女袍 · 写实定妆": "draft",
+    "西夏中晚期": "draft",
+    "中国·瓜州榆林窟": "draft",
+    "南宋福州印金花边罗单衣 · 写实定妆": "draft",
+    "约13世纪前半": "draft",
+    "中国·南宋福州": "draft",
+    "元初华容水草双鱼纹罗夹袍 · 写实定妆": "draft",
+    "元初": "draft",
+    "中国·湖南华容": "draft",
+    "明代湖北藩府金饰髻架袄裙 · 写实定妆": "draft",
+    "约15世纪中叶": "draft",
+    "中国·明代湖北藩府": "draft",
+    "清初江南整经女工围腰装 · 写实定妆": "draft",
+    "清代康熙至雍正": "draft",
+    "中国·江南农桑": "draft",
+    "清乾隆皇后冬朝褂与皮朝袍 · 写实定妆": "draft",
+    "清代乾隆年间": "draft",
+    "中国·清代宫廷": "draft",
     "唐溪月 · 影视选角照": "draft",
     "姚晴禾 · 影视选角照": "draft",
     "程念露 · 影视选角照": "draft",
     "叶澄歌 · 影视选角照": "draft",
     "秦听雪 · 影视选角照": "draft",
     "苏照晚 · 影视选角照": "draft",
+    "古滇女织工短衣裹裙 · 写实定妆": "draft",
+    "约前2世纪": "draft",
+    "中国·滇池地区": "draft",
+    "东汉巴蜀挽袖提水女装 · 写实定妆": "draft",
+    "东汉后期": "draft",
+    "中国·巴蜀彭山": "draft",
+    "魏晋河西庖厨和面围腰装 · 写实定妆": "draft",
+    "约3—4世纪": "draft",
+    "中国·河西嘉峪关": "draft",
+    "西魏敦煌女供养人层袖裙装 · 写实定妆": "draft",
+    "西魏": "draft",
+    "中国·敦煌莫高窟": "draft",
+    "北周粟特联珠鸟纹翻领袍 · 写实定妆": "draft",
+    "北周": "draft",
+    "中国·长安粟特家庭": "draft",
+    "唐代女马球手翻领窄袖装 · 写实定妆": "draft",
+    "约8世纪": "draft",
+    "中国·唐代骑乘题材": "draft",
+    "唐代阿斯塔那弈棋裙装 · 写实定妆": "draft",
+    "唐代约8世纪": "draft",
+    "中国·吐鲁番阿斯塔那": "draft",
+    "宋代女子蹴鞠束裙装 · 写实定妆": "draft",
+    "宋代": "draft",
+    "中国·宋代蹴鞠题材": "draft",
+    "西夏敦煌侍女桃髻开衩短衫 · 写实定妆": "draft",
+    "中国·河西敦煌": "draft",
+    "元代永乐宫玉女执盒定妆 · 写实定妆": "draft",
+    "约14世纪前半": "draft",
+    "中国·山西永乐宫": "draft",
+    "明代曲阜妆花纱圆领叠裙 · 写实定妆": "draft",
+    "明中后期题材": "draft",
+    "中国·山东曲阜": "draft",
+    "黔北桐梓苗族挑花袖筒与蜡染褶裙 · 写实定妆": "draft",
+    "近世传统服饰定妆": "draft",
+    "中国·贵州桐梓": "draft",
+    "清代博古团纹绣纱便衣 · 写实定妆": "draft",
+    "清代19世纪": "draft",
+    "中国·清代家居服": "draft",
+    "晚清珠江船家女头巾衫裤 · 写实定妆": "draft",
+    "约19世纪中后期": "draft",
+    "中国·广州珠江": "draft",
+    "晚清汉式白鹇补子长霞帔 · 写实定妆": "draft",
+    "清晚期": "draft",
+    "中国·清代汉式命妇礼装": "draft",
+    "清末六堆客家靛蓝大襟长衫 · 写实定妆": "draft",
+    "清末题材": "draft",
+    "台湾南部·六堆": "draft",
     "纪映川 · 影视选角照": "draft",
     "夏鹿鸣 · 影视选角照": "draft",
     "林禾真 · 影视选角照": "draft",
@@ -125650,6 +127780,155 @@
     "段清翎 · 影视选角照": "draft",
     "程晚笙 · 影视选角照": "draft",
     "钟云岫 · 影视选角照": "draft",
+    "西周晋国多璜组玉佩礼装 · 写实定妆": "draft",
+    "西周晚期题材": "draft",
+    "中国·晋地曲沃": "draft",
+    "西汉马王堆朱红菱纹曲裾绵袍 · 写实定妆": "draft",
+    "中国·长沙马王堆": "draft",
+    "北魏平城风帽女乐琵琶装 · 写实定妆": "draft",
+    "北魏平城时期题材": "draft",
+    "中国·平城大同": "draft",
+    "唐代女侍幞头圆领袍 · 写实定妆": "draft",
+    "唐代约7世纪末至8世纪前半": "draft",
+    "中国·关中唐墓图像题材": "draft",
+    "唐代宫中捣练窄袖工作装 · 写实定妆": "draft",
+    "唐代题材·北宋画卷传本": "draft",
+    "中国·唐代宫中织作题材": "draft",
+    "五代敦煌比丘尼袈裟与裙装 · 写实定妆": "draft",
+    "五代时期": "draft",
+    "中国·敦煌": "draft",
+    "北宋执筅点茶衫裙 · 写实定妆": "draft",
+    "北宋题材": "draft",
+    "中国·北宋城市家居": "draft",
+    "金代侯马团花袄装旦定妆 · 写实定妆": "draft",
+    "金代晚期题材": "draft",
+    "中国·山西侯马": "draft",
+    "南宋德安暗花罗衣与罗裙 · 写实定妆": "draft",
+    "南宋晚期": "draft",
+    "中国·江西德安": "draft",
+    "元代洪洞尚食女侍奉盘衣裙 · 写实定妆": "draft",
+    "元代约1320年代": "draft",
+    "中国·山西洪洞广胜寺": "draft",
+    "明代吴门纨扇仕女襟边衫裙 · 写实定妆": "draft",
+    "明代中前期题材": "draft",
+    "中国·吴门": "draft",
+    "明代直领对襟长披风 · 写实定妆": "draft",
+    "明代晚期题材": "draft",
+    "中国·明代汉式女装": "draft",
+    "清初绒边冬衣对镜定妆 · 写实定妆": "draft",
+    "清代康雍题材": "draft",
+    "中国·清初室内女装题材": "draft",
+    "清代鄂尔多斯四开裾长坎肩 · 写实定妆": "draft",
+    "清代题材": "draft",
+    "中国·内蒙古鄂尔多斯": "draft",
+    "闽东罗源畲族凤凰冠绣缘礼装 · 写实定妆": "draft",
+    "清末题材·依据传承服饰设计": "draft",
+    "中国·闽东罗源": "draft",
+    "清末太原女学堂教员衫裙 · 写实定妆": "draft",
+    "清末宣统时期": "draft",
+    "中国·山西太原": "draft",
+    "北朝漆纱笼冠女官襦裙 · 历史服饰": "draft",
+    "北朝中晚期题材": "draft",
+    "中国·河北景县与晋阳女俑题材": "draft",
+    "唐代皇后钿钗礼衣 · 历史服饰": "draft",
+    "唐代宫廷题材": "draft",
+    "中国·唐代宫廷": "draft",
+    "明代皇后大典翟衣 · 历史服饰": "draft",
+    "明代大典礼服题材": "draft",
+    "唐代花钗大袖连裳婚服 · 历史服饰": "draft",
+    "唐代婚服制度题材": "draft",
+    "中国·唐代官宦家婚礼题材": "draft",
+    "宋代青绿大袖新妇衣裙 · 历史服饰": "draft",
+    "两宋婚服题材": "draft",
+    "中国·宋代城居礼俗": "draft",
+    "明代民间花钗大袖嫁衣 · 历史服饰": "draft",
+    "明代婚俗题材": "draft",
+    "中国·明代民间": "draft",
+    "清代满族宫廷大婚同合袍与龙凤褂 · 历史服饰": "draft",
+    "清代光绪十五年大婚题材": "draft",
+    "中国·清代满族宫廷": "draft",
+    "宋代女童补缀小衣与长裙 · 历史服饰": "draft",
+    "两宋童装题材": "draft",
+    "中国·宋代家居": "draft",
+    "明代女童交领夹袄与褶裙 · 历史服饰": "draft",
+    "明代童装题材": "draft",
+    "中国·明代家居": "draft",
+    "清代女童虎头帽与夹坎肩 · 历史服饰": "draft",
+    "晚清童装题材": "draft",
+    "中国·清代冬季童装": "draft",
+    "汉代曲裾展开与绕襟 · 局部对照": "draft",
+    "唐代半臂与长袖内衫分层 · 局部对照": "draft",
+    "中国·唐代衫裙": "draft",
+    "唐代坦领、高裙腰与披帛 · 局部对照": "draft",
+    "中国·唐代襦裙": "draft",
+    "宋代褙子直襟与侧开衩 · 局部对照": "draft",
+    "两宋": "draft",
+    "中国·宋代罗衣与褙子": "draft",
+    "明代马面裙裙门、侧褶与围裹 · 局部对照": "draft",
+    "明代马面裙题材": "draft",
+    "中国·明代裙装": "draft",
+    "元代罟罟冠冠架与兜帽 · 局部对照": "draft",
+    "中国·元代蒙古冠饰": "draft",
+    "商周高髻、玉笄与玉玦 · 局部对照": "draft",
+    "晚商至西周题材": "draft",
+    "中国·商周礼俗": "draft",
+    "东汉偏髻、步摇与耳珰 · 局部对照": "draft",
+    "东汉题材": "draft",
+    "中国·东汉首饰": "draft",
+    "六朝高环髻与额黄 · 局部对照": "draft",
+    "南北朝题材": "draft",
+    "中国·六朝妆发": "draft",
+    "唐妆花钿、面靥、斜红与插梳 · 局部对照": "draft",
+    "盛唐至中唐题材": "draft",
+    "中国·唐代首饰与妆面": "draft",
+    "宋代珠钿妆与高髻冠梳 · 局部对照": "draft",
+    "两宋宫廷妆饰题材": "draft",
+    "中国·宋代宫廷": "draft",
+    "辽代契丹额带、发辫与鱼形耳饰 · 局部对照": "draft",
+    "辽代题材": "draft",
+    "元代罟罟冠正侧近景与冠底 · 局部对照": "draft",
+    "中国·元代蒙古装束": "draft",
+    "明代䯼髻与分心、挑心、掩鬓 · 局部对照": "draft",
+    "中国·明代女用头面": "draft",
+    "清代小两把头、大拉翅与一耳三钳 · 局部对照": "draft",
+    "清代": "draft",
+    "中国·清代满族冠妆": "draft",
+    "楚式方头履、汉代岐头履与齿屐 · 局部对照": "draft",
+    "战国至南北朝题材": "draft",
+    "中国·早期鞋履比较": "draft",
+    "唐代翘头鞋、宋式布履与元式长靴 · 局部对照": "draft",
+    "唐宋元题材": "draft",
+    "中国·中世鞋靴比较": "draft",
+    "明清平底绣履、花盆底与虎头鞋 · 局部对照": "draft",
+    "明清题材": "draft",
+    "中国·明清日常与童用鞋": "draft",
+    "素纱、暗花罗、妆花与缂丝近景 · 局部对照": "draft",
+    "汉宋明清样片": "draft",
+    "中国·丝织物": "draft",
+    "联珠纹、纳石失织金、妆花纱与盘金绣 · 局部对照": "draft",
+    "北朝至清代样片": "draft",
+    "中国·织锦、织金与盘金绣": "draft",
+    "凤纹、翟鸟纹、白鹇补子与海水江崖 · 局部对照": "draft",
+    "宋明清礼服纹样样片": "draft",
+    "中国·冠服纹样比较": "draft",
+    "古代服饰图鉴": "draft",
+    "选择对照专题": "draft",
+    "历代女子常服对照": "draft",
+    "历代女子婚服对照": "draft",
+    "后妃与命妇礼服对照": "draft",
+    "观察项": "draft",
+    "领型": "draft",
+    "袖型": "draft",
+    "腰线": "draft",
+    "开合": "draft",
+    "衣装层次": "draft",
+    "相关服饰与细节": "draft",
+    "形制与出处": "draft",
+    "中国古代衣冠结构": "draft",
+    "中国古代发髻冠妆": "draft",
+    "中国古代鞋履": "draft",
+    "中国古代织物纹样": "draft",
+    "按参考年代、地域和衣物结构浏览女装。中国古代衣冠设有常服、婚服与礼服对照，另可查看服装结构、冠妆、鞋履和织物。日本与朝鲜半岛各有一条时间线。": "draft",
     "背面与斜后侧对照": "draft",
     "臀部后凸轮廓·后视补图": "draft",
     "臀髋多视角": "draft",

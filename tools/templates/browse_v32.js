@@ -143,6 +143,7 @@ function isAgeComparisonCategory(){return category==='female_life_stages'||categ
 function comparisonPanel(){
  if(view!=='terms')return '';
  if(category==='body')return 'body-dimensions';
+ if(costumeComparisonIsActive())return 'costume-comparisons';
  return isAgeComparisonCategory()?'age-stage-comparison':'';
 }
 function renderComparison(){
@@ -151,9 +152,11 @@ function renderComparison(){
  $('reference-entries-title').hidden=!panel;
  $('body-dimensions').hidden=panel!=='body-dimensions';
  $('age-stage-comparison').hidden=panel!=='age-stage-comparison';
+ $('costume-comparisons').hidden=panel!=='costume-comparisons';
  comparisonEntryIds=[];
  if(panel==='body-dimensions')renderBodyDimensions();
  if(panel==='age-stage-comparison')renderAgeComparison();
+ if(panel==='costume-comparisons')renderCostumeComparisons();
 }
 function renderTerms(){
  resetTermAutoLoad();
@@ -163,6 +166,7 @@ function renderTerms(){
  $('entry-grid').innerHTML=count?filteredEntries.slice(0,limit).map(entryCard).join(''):`<div class="empty" style="grid-column:1/-1"><strong>当前条件下没有结果</strong><p>可以先移除细分或风格，再扩大目录范围。</p><div class="empty-actions"><button class="btn" data-remove-filter="facets">清空筛选</button><button class="btn" data-remove-filter="scope">保留关键词，查全部图鉴</button></div></div>`;
  renderedTermCount=Math.min(limit,count);
  renderTopicContext();renderActiveFilters();renderAccessoryContext();renderWearingPreviewControls(filteredEntries);$('pose-group-index').hidden=true;$('role-kind-quicklinks').hidden=true;
+ renderCostumeNavigation();
  renderComparison();
  renderSubdivisionNavigation();
  for(const b of document.querySelectorAll('[data-result-view]'))b.setAttribute('aria-pressed',b.dataset.resultView===view);

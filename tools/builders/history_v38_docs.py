@@ -1,14 +1,15 @@
 """Publish chronological routes and clearly separated regional selections."""
+from collections import Counter
 from urllib.parse import quote
 
 def write_history_v38_docs(root,data):
     es=[e for e in data['entries'] if e.get('fashion_history_reference')]
     tracks=data['meta']['fashion_history_tracks']
-    text='''# 女装历史与演变
+    text=f'''# 女装历史与演变
 
 [打开配图词条](../index.html?section=fashion_history) · [传统、国风与年代](../index.html?section=branch_history_culture) · [第38版提示词](../prompts/image-prompts-v38.json) · [第39版提示词](../prompts/image-prompts-v39.json)
 
-第39版继续增加48项，本专题现有96项、六个分组，各16项。保留原有中国、欧洲与近现代三组，新增中国时段补充、日本与朝鲜半岛及其他地域选编。卡片标明参考年代、地域与结构观察点。
+本专题现有 {len(es)} 项、{len(tracks)} 个分组。[中国古代衣冠与定妆](../index.html?section=fashion_history&dimension={quote('中国古代衣冠与定妆')})包含常服、婚服与后妃命妇礼服的并排对照。服装结构、冠妆、鞋履和织物可分别浏览，图例详情可往返查看相关服饰和细节。
 
 中国和欧美组按各自时间线观察。日韩组包含两条并行路线，详情中的相邻参照只显示日本或朝鲜半岛各自的服装。地域选编按区域提供并列参照，年代用于定位，不表示国家、族群或文化之间存在先后替代关系。搜索和名称排序会改变展示顺序。
 
@@ -17,13 +18,31 @@ def write_history_v38_docs(root,data):
 观察顺序建议：先看整套衣物的体积与腰线，再看衣领、袖型、开合和裙裤；比较宽度时区分裙撑方向、布料垂坠与姿态差异。
 
 '''
+    boards = {board['id']: board for board in data['boards']}
+    board_ids = {e['visual']['board'] for e in es if e.get('visual')}
     for t in tracks:
         group=[e for e in es if e['history_track']==t['id']]
-        b=next(b for b in data['boards'] if group[0]['id'] in {x['entry_id'] for x in b['items']})
-        text+=f"## {t['name']}\n\n{t['scope']}。 [只看这条时间线](../index.html?section=fashion_history&dimension={quote(t['name'])})\n\n![{b['title']}](../{b['image']})\n\n| 编号 | 年代与地域 | 名称 | 形制与演变观察 |\n| --- | --- | --- | --- |\n"
-        for e in group:text+=f"| {e['id']} | {e['history_period']} · {e['history_region']} | {e['name']} | {e['history_silhouette']}；{e['history_change']}。{'参照范围：'+e['history_line_name']+'。' if e.get('history_line_name') else ''} |\n"
+        if not group:
+            continue
+        group_boards = Counter(e['visual']['board'] for e in group if e.get('visual'))
+        overview = next((bid for bid, count in group_boards.most_common() if count > 1), None)
+        if not overview:
+            group.sort(key=lambda e: e['history_order'])
+        dimension = quote(t['name'])
+        label = '只看这条时间线' if overview else '浏览本组图例'
+        text += f"## {t['name']}\n\n{t['scope']}。 [{label}](../index.html?section=fashion_history&dimension={dimension})\n\n"
+        if overview:
+            b = boards[overview]
+            text += f"![{b['title']}](../{b['image']})\n\n"
+        text += "| 编号 | 年代与地域 | 名称 | 形制与演变观察 |\n| --- | --- | --- | --- |\n"
+        for e in group:
+            eid = e['id']
+            cell = eid if overview else f"[{eid}](../index.html?section=fashion_history&dimension={dimension}&entry={eid})"
+            separator = '；' if overview else '。'
+            line = f"参照范围：{e['history_line_name']}。" if e.get('history_line_name') else ''
+            text += f"| {cell} | {e['history_period']} · {e['history_region']} | {e['name']} | {e['history_silhouette']}{separator}{e['history_change']}。{line} |\n"
         text+='\n'
-    text+=f"## 资料与图像来源\n\n{len(tracks)}张图页通过内置 image_gen 生成，保存在 images/，按FH001—FH{len(es):03}逐格对应。每项的相关阅读可进一步核对形制；下列来源作为研究入口与术语依据，部分细节和配色是结合材料所作的示意推演。\n\n"
+    text+=f"## 资料与图像来源\n\n{len(board_ids)} 张图页通过内置 ImageGen 生成。词条详情保留原始生成提示词和相关史料。部分细节和配色为根据资料创作的示意。\n\n"
     used={r for e in es for r in e['related_reading']}
     for r in data['references']:
         if r['id'] in used:text+=f"- [{r['publisher']} · {r['title']}]({r['url']})：{r['summary']}\n"
