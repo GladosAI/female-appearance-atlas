@@ -1163,6 +1163,173 @@ async function recordLibraryExport(payload,exportedAt){
  await renderLibraryBackupStatus();
 }
 
+// Build a single reusable image prompt from a recorded sheet and the current visual.
+const imagePromptScope = (() => {
+ const id='[A-Z][A-Z0-9_]*\\d{2,}[FP]?';
+ const indexed='(?:(?:cell|panel|quadrant|tile)\\s*#?\\d+[.,:：\\s-]*|row\\s*\\d+\\s*[,/ ]+\\s*col(?:umn)?\\.?\\s*\\d+[.,:：\\s-]*|R\\d+\\s*C\\d+[.,:：\\s-]*|\\d+[.)]\\s+)?';
+ const rowHeading='(?:row\\s*\\d+\\s*\\([^\\n)]*\\)\\s*[:：]\\s*)?';
+ const idHeading=new RegExp('(?:^|[\\n;|]|\\b(?:in )?row[- ]major order[^\\n:：]*[:：])\\s*'+rowHeading+indexed+'(?:(?:exact )?(?:label|ID)\\s*[:：]?\\s*)?["“‘\'(\\[]?('+id+')["”’\')\\]]?(?![\\w-])\\s*(?:[:：–—-]\\s*|[ \\t]+|(?=\\S))','gim');
+ const positionHeading=/(?:^|[\n;|:：]|\.\s+)\s*(?:case\s*\d+\s*\(\s*)?((?:top|upper|bottom|lower|middle)[ -]+(?:left|right|cent(?:er|re)|middle)|left|right|cent(?:er|re)|middle)(?:[ \t]+(?:figure|panel|cell|quadrant))?\s*\)?\s*(?:(?:\(?([A-Z][A-Z0-9_]*\d{2,}[FP]?)\)?\s*)?[:：–—]\s*|\(?([A-Z][A-Z0-9_]*\d{2,}[FP]?)\)?\s+|(?=[a-z0-9]))/gim;
+ const castingHeading=/^(ACTOR|MAIN|FRONT|THREE_QUARTER|PERFORMANCE):[ \t]*/gm;
+ const numberedHeadings=[/\[(\d+)\]\s+/g,/\((\d+)\)\s+(?=[A-Z][a-z])/g,/(?:^|[.!?]\s+|\n)(\d+)\s+(?=[A-Z]{2})/gm];
+ const castingViews={object:'MAIN',auto:'MAIN',front:'FRONT','three-quarter':'THREE_QUARTER',performance:'PERFORMANCE'};
+ const archiveLayout=/(?:contact[- ]sheet|row[- ]major|\bgrid(?:lines?)?\b|\b(?:columns|rows|gutters|midlines|midpoints)\b|\b(?:central|panel|cell|quadrant|vertical|horizontal)\s+(?:labels?|boundaries|separators|dividers)\b|\b(?:per|each|every|other|across|remaining|adjacent)\s+(?:[a-z-]+\s+)?(?:cells?|panels?|quadrants?|tiles?)\b|\b(?:exact|literal|small)\s+(?:short\s+)?(?:IDs?|identifier|code|labels?)\b|\b(?:both|all\s+(?:two|three|four|six|eight|\d+)|exactly\s+(?:two|three|four|six|eight|\d+)|(?:two|three|four|six|eight|\d+)\s+(?:equal|separate|independent))\s+(?:[\w-]+\s+){0,3}(?:panels?|tiles?|cells?|quadrants?|photographs?|comparison figures|pictures)\b|(?:多格|图鉴网格|格子编号|按行排列|逐格|每格|整页))/i;
+ const groupDirections=/(?:\b(?:all|same|entire|every|each)\b[^.!?]{0,30}\b(?:examples|tiles|cells|panels|photos|figures|portraits|squares)\b|\b(?:the|all)\s+(?:two|three|four|six|eight|\d+)\b|\b(?:two|three|four|six|eight|\d+)\s+(?:[a-z-]+\s+){0,2}(?:women|subjects|separate figures|photos)\b|\b(?:layout instructions|separated cells|overall canvas|comparison figures|sequence of proportions|gradual decrease|when compared|in reading order)\b)/i;
+ const outerDirections=/(?:^(?:(?:cells?|panels?) read|make this a clear gradual (?:decrease|increase)|(?:two|three|four|six|eight|\d+)\s+comparison figures)|\b(?:no overlapping cells|by grid position|corresponding clean square|panel insets|(?:each|every) square|dividing lines|exact cell ID|vertical separator exactly|(?:within|into) another quadrant|as requested within that quadrant)\b)/i;
+ const sourceDependency=/(?:\b(?:supplied|attached|prior|existing|(?:the|this) (?:reference|original))\b[\w -]{0,30}\b(?:sheet|page|image|crop|plate)\b|\bimage \d+\b|\b(?:the reference|input) (?:for|in|is)\b|\b(?:corresponding|separate|adjacent) (?:source|example|variant)\b)/i;
+ const boilerplate=/^(?:use case:|asset(?: type)?:|primary request:|(?:final )?layout(?: priority)?:|specific ordered cells:|order left to right|in exact reading order|from left to right|redraw all|edit the (?:exact|supplied)|keep identical characters across|purpose is to compare|reference (?:sheet|atlas)|do not copy the prior|(?:同一图页的)?三格对照的[左中右]幅[.。．]?$)/i;
+ const trailingLayout=/(?:^|\n)\s*(?:layout priority|final layout|final check|critical constraints|general constraints):/i;
+ const linkedPositions=/^(?:(?:upper|lower|top|bottom|middle)[ -]+(?:left|right|centre|center|middle)|left|middle|right|centre|center)\s+(?=(?:naturalistic|neutral|cinematic|straight|eye.level|gentle|warm|soft|profile))/i;
+
+ function scan(text,pattern){
+  return [...text.matchAll(pattern)].map(match=>({
+   start:match.index,end:match.index+match[0].length,heading:match[1],code:match[2]||match[3],
+  }));
+ }
+ function bodyOf(text,markers,index){
+  return text.slice(markers[index].end,markers[index+1]?.start??text.length)
+   .split(trailingLayout,1)[0].replace(/\brow\s*\d+\s*:\s*$/i,'').replace(/[;|,\s]+$/,'').trim();
+ }
+ function positionKey(heading){
+  const words=heading.toLowerCase().replace(/upper/g,'top').replace(/lower/g,'bottom').replace(/centre/g,'center').split(/[ -]+/);
+  return words.length===1&&words[0]==='middle'?'center':words.length===2?words[0]+' '+words[1].replace('middle','center'):words[0];
+ }
+ function positionFor(visual){
+  const horizontal={1:[''],2:['left','right'],3:['left','center','right']}[visual.columns];
+  const vertical={1:[''],2:['top','bottom'],3:['top','middle','bottom']}[visual.rows];
+  if(!horizontal||!vertical)return [];
+  const positions=vertical.flatMap(row=>horizontal.map(col=>[row,col].filter(Boolean).join(' ')));
+  return [positions,positions[visual.row*visual.columns+visual.column]];
+ }
+ function selectCell(text,position,targets){
+  const [examples,cameraViews]=text.split(/^Required camera views:\s*/im);
+  const labeled=scan(examples,idHeading).map(marker=>({...marker,code:marker.heading}));
+  const positions=scan(text,positionHeading).filter(marker=>marker.code||
+   /[:：–—]\s*$/.test(text.slice(marker.start,marker.end))||/[ -]/.test(marker.heading));
+  for(const markers of [labeled,positions]){
+   const matches=markers.map((marker,index)=>targets.has(marker.code?.toUpperCase())?index:-1).filter(index=>index>=0);
+   if(matches.length===1){
+    const primary=markers===labeled?examples:text;
+    const view=cameraViews?.split(/[;\n]/).map(value=>value.trim())
+     .find(value=>targets.has(value.split(/\s+/,1)[0].toUpperCase()));
+    const angle=view?.replace(/^\S+\s+/,'').trim();
+    return {shared:primary.slice(0,markers[0].start),
+     body:[bodyOf(primary,markers,matches[0]),angle&&'Camera angle: '+angle+'.'].filter(Boolean).join('\n')};
+   }
+  }
+  if(position){
+   const [expected,target]=positionFor(position);
+   const keys=positions.map(marker=>positionKey(marker.heading));
+   if(target&&expected.length===keys.length&&expected.every(key=>keys.includes(key))){
+    return {shared:text.slice(0,positions[0].start),body:bodyOf(text,positions,keys.indexOf(target))};
+   }
+   const size=position.columns*position.rows;
+   const index=position.row*position.columns+position.column;
+   for(const pattern of numberedHeadings){
+    const markers=scan(text,pattern);
+    if(size>1&&markers.length===size&&markers.every((marker,offset)=>Number(marker.heading)===offset+1)){
+     return {shared:text.slice(0,markers[0].start),body:bodyOf(text,markers,index)};
+    }
+   }
+   const ordered=/\b(?:in (?:exact )?(?:reading order|order)|in exact (?:cell|panel) order)\s*:\s*/i.exec(text);
+   if(ordered){
+    const lastPart=text.slice(ordered.index+ordered[0].length);
+    const [list]=pieces(lastPart);
+    const items=list?.split(/;\s+/)||[];
+    if(items.length===position.columns*position.rows&&items.length>1){
+     return {shared:text.slice(0,ordered.index),body:items[position.row*position.columns+position.column]};
+    }
+   }
+  }
+  return null;
+ }
+ function pieces(text){
+  return text.replace(/\\n/g,'\n').split(/\n+|(?<=[.!?])\s+|(?<=[。！？])/u)
+   .map(part=>part.trim()).filter(Boolean);
+ }
+ function isolatedText(text,knownIds,shared=false){
+  return pieces(text).map(part=>part
+   .replace(/^in (?:each|every) (?:cell|panel|quadrant)[,:]?\s*/i,'Show ')
+   .replace(/^(?:every|each) (?:big )?(?:cell|panel|quadrant) (?:contains|has|shows|features)\s*/i,'Show ')
+   .replace(/^(?:all (?:two|three|four|six|eight|\d+)|everyone) wear\b/i,'The subject wears')
+   .replace(/\b(?:in|inside|within) (?:(?:each|its(?: own)?|the) )?(?:big )?(?:cell|panel|quadrant)\b/gi,'in frame')
+   .replace(/\bper (?:cell|panel|quadrant)\s*(?:,\s*same (?:adult )?(?:character|subject|woman) in all (?:two|three|four|six|eight),?\s*)?/gi,', ')
+   .replace(/\bextremely legible separated cells,\s*/gi,'')
+   .replace(/\s+for all so silhouettes can be compared\b/gi,'')
+   .replace(/\b(?:within|in) every story\b/gi,'throughout the sequence')
+   .replace(/\bwithin their own (?:cells|panels)\b/gi,'in frame')
+   .replace(/\breference page\b/gi,'reference image')
+   .replace(/^a reference sheet of camera photographs\b/i,'Create a reference photograph')
+   .replace(/,\s*mirrored direction of panel \d+\b/gi,'')
+   .replace(/^all primary subjects in every cell are women, female adult models\b/i,'Use an adult female model')
+   .replace(/^no captions other than IDs\b/i,'No captions or IDs')
+   .replace(/\b(?:rightmost|leftmost|middle) figure\b/gi,'figure')
+   .replace(/\bin the corresponding clean square\b/gi,'in frame')
+   .replace(/\bfor \d+(?:\s*to\s*\d+)? percent of each square\b/gi,'for a little headroom')
+   .replace(/,\s*,/g,',')
+   .replace(/,\s*(?:same pose and wardrobe|at consistent scale across all (?:images|examples))(?=[.!?]|$)/i,'')
+   .replace(linkedPositions,'')
+   .trim())
+   .filter(part=>part&&!boilerplate.test(part)&&!archiveLayout.test(part)&&!outerDirections.test(part)&&!sourceDependency.test(part)&&
+    ![...part.matchAll(/\b[A-Z][A-Z0-9_]*\d{2,}[FP]?\b/g)].some(match=>knownIds.has(match[0]))&&
+    !(shared&&(groupDirections.test(part)||/^(?:two|three|four|six|eight|\d+)\s+|\b(?:compare|comparison of|differences among|several different examples|use a variety of)\b/i.test(part))))
+   .join(' ');
+ }
+ function casting(text,kind){
+  const markers=scan(text,castingHeading);
+  const actor=markers.findIndex(marker=>marker.heading==='ACTOR');
+  const view=markers.findIndex(marker=>marker.heading===castingViews[kind]);
+  if(actor<0||view<0)return null;
+  const description=bodyOf(text,markers,actor);
+  const viewBrief=bodyOf(text,markers,view).replace(/^(?:upper|lower|top|bottom)[ -]+(?:left|right)[\s,.:–—-]*/i,'');
+  return {shared:text.slice(0,markers[0].start),body:description+'\n\n'+viewBrief};
+ }
+ function make(records, options){
+  const {entry,visual,board,kind,alternate,description,intro,fallback}=options;
+  const ids=new Set(board.items.flatMap(item=>[item.entry_id,item.label]).filter(Boolean));
+  const viewCode=entry.id+(kind==='fullbody'?'F':'P');
+  const targets=new Set([entry.id,viewCode,...(!alternate?[visual.label]:[])].filter(Boolean).map(String));
+  const base=records.find(([type])=>type!=='edit');
+  const singleCell=board.columns===1&&board.rows===1;
+  const isOriginalSingle=!alternate&&singleCell;
+  // A true one-cell board may itself be a storyboard or a comparison plate.
+  const explicitCellList=base&&/\b(?:row[- ]major order|specific ordered cells)\b/i.test(base[1]);
+  const preserve=base&&!explicitCellList&&!sourceDependency.test(base[1])&&
+   (isOriginalSingle||base[0]==='single'&&!/contact[- ]sheet/i.test(base[1]));
+  if(preserve&&records.length===1)return {text:base[1],label:'single'};
+
+  let content='', shared='';
+  if(base){
+   const original=base[1].replace(/\\n/g,'\n');
+   const selected=entry.casting_views?casting(original,kind):selectCell(original,alternate?null:visual,targets);
+   if(selected){
+    content=isolatedText(selected.body,ids);
+    shared=isolatedText(selected.shared,ids,true);
+   }else if(preserve){
+    content=base[1];
+   }else{
+    // Without a reliable cell boundary, don't reuse any unscoped description.
+    shared=pieces(original).filter(part=>/^(?:style|art direction|lighting|background):/i.test(part))
+     .map(part=>isolatedText(part,ids,true)).filter(Boolean).join(' ');
+   }
+  }
+  const edits=records.filter(([type])=>type==='edit').map(([,text])=>{
+   const selected=selectCell(text.replace(/\\n/g,'\n'),null,targets);
+   if(selected)return isolatedText(selected.body,ids);
+   const targetEdits=[...text.matchAll(/\bchange only (?:cell\s+)?([a-z][a-z0-9_]*\d{2,}[fp]?)(?:\s*\([^)]*\)|,\s*[^:!.?]{1,60})?\s*[:：]\s*/gi)];
+   const edit=targetEdits[0];
+   if(targetEdits.length===1&&targets.has(edit[1].toUpperCase()))
+    return isolatedText(text.slice(edit.index+edit[0].length).replace(/^its\b/i,'The example’s'),ids);
+   if(isOriginalSingle&&!archiveLayout.test(text)&&!sourceDependency.test(text))return text;
+   return '';
+  }).filter(Boolean);
+  const context=content?(shared||fallback):[shared,fallback].filter(Boolean).join(' ');
+  return {text:[intro,content||description,context,...new Set(edits)].filter(Boolean).join('\n\n'),
+   label:content?'prepared':'reconstructed'};
+ }
+ return {make};
+})();
+
 // Decode an origin-clean source so local file pages can export their cropped tiles.
 const exportImageCache=new Map(),imageExportTimers=new WeakMap();
 function getExportImage(image){
@@ -1319,9 +1486,9 @@ const detailVersionLabels={
  ja:['画像のバージョン','原図','写実版','アニメ風'],
 };
 const imagePromptLabels={
- zh:{title:'生成提示词',single:'单图提示词',sheet:'整张图页提示词',edit:'修图提示词',loading:'正在读取提示词…',empty:'这张图暂无已保存的生成提示词。',failed:'提示词加载失败，可收起后重新展开。'},
- en:{title:'Generation prompt',single:'Individual image prompt',sheet:'Full sheet prompt',edit:'Editing prompt',loading:'Loading prompt…',empty:'No saved generation prompt is available for this image.',failed:'Could not load the prompt. Close and reopen to retry.'},
- ja:{title:'生成プロンプト',single:'個別画像のプロンプト',sheet:'シート全体のプロンプト',edit:'編集プロンプト',loading:'プロンプトを読み込み中…',empty:'この画像の生成プロンプトは残っていません。',failed:'読み込みに失敗しました。閉じてから開き直してください。'},
+ zh:{title:'生成提示词',boardTitle:'生成提示词（所属总图）',prepared:'按当前图例整理，可直接复用',reconstructed:'根据图例说明整理，缺少可单独提取的原文',single:'原始单图提示词',sheet:'原始整图提示词',edit:'原始修图提示词',loading:'正在读取提示词…',empty:'这张总图暂无已保存的生成提示词。',failed:'提示词加载失败，可收起后重新展开。',intro:'生成一幅独立的参考图，只呈现下述图例。',photo:'写实摄影，构图清楚，保留真实的材质、比例和光影。',drawing:'绘画参考图，构图清楚，准确呈现本例的形态和细节。',fullbody:'展示完整全身，保留头顶和双脚。',portrait:'使用头肩近景，完整展示发顶和肩部。',wearing:'展示物件实际穿戴时的位置、材质和结构。'},
+ en:{title:'Generation prompt',boardTitle:'Generation prompts for the full sheet',prepared:'Prepared for reuse with this example',reconstructed:'Reconstructed from the example description because no individual prompt was recorded',single:'Original individual prompt',sheet:'Original full-sheet prompt',edit:'Original editing prompt',loading:'Loading prompt…',empty:'No saved generation prompt is available for this sheet.',failed:'Could not load the prompt. Close and reopen to retry.',intro:'Create one standalone reference image depicting only the example described below.',photo:'Use realistic photography, clear framing, and believable materials, proportions, and lighting.',drawing:'Make a clearly framed illustration that faithfully shows the form and details of this example.',fullbody:'Show the entire figure, from the top of the head to both feet.',portrait:'Frame the head and shoulders with the full crown in view.',wearing:'Show how the item is worn, including its placement, materials, and structure.'},
+ ja:{title:'生成プロンプト',boardTitle:'シート全体の生成プロンプト',prepared:'この作例用に再構成したプロンプト',reconstructed:'個別の原文を抽出できないため、作例の説明から再構成',single:'元の個別画像プロンプト',sheet:'元のシート全体のプロンプト',edit:'元の編集プロンプト',loading:'プロンプトを読み込み中…',empty:'このシートの生成プロンプトは残っていません。',failed:'読み込みに失敗しました。閉じてから開き直してください。',intro:'以下に示す作例だけを、一枚の独立した参考画像として描写する。',photo:'写実的な写真。見やすい構図で、素材、比率、光を自然に表現する。',drawing:'見やすい構図の参考イラストにして、この作例の形と細部を正確に描く。',fullbody:'頭頂から両足まで全身を画面に収める。',portrait:'頭頂と両肩が見える頭肩のクローズアップ。',wearing:'着用したときの位置、素材、構造を見せる。'},
 };
 const imagePromptLoads=new Map();
 const imagePromptRequests=new WeakMap();
@@ -1339,68 +1506,90 @@ function loadImagePromptScript(path){
  pending.catch(()=>{if(imagePromptLoads.get(path)===pending)imagePromptLoads.delete(path)});
  return pending;
 }
-async function imagePromptRecords(entry,visual){
- if(!visual)return [];
- if(visual.image.startsWith('.work/local-photoreal/assets/')||visual.image.startsWith('images/photo-atlas/')){
-  const path=window.ATLAS_LOCAL_PHOTOREAL?.generationPrompts;
-  if(!path)return [];
-  await loadImagePromptScript(path);
-  const local=globalThis.__atlasLocalImagePrompts;
-  const ids=local?.images[visual.image]?.[entry.id]||[];
-  return ids.map(id=>local.records[id]);
- }
- const board=imagePromptBoards.get(visual.board);
- if(!board)return [];
- let record=board;
+function isLocalPromptImage(image){
+ return image.startsWith('.work/local-photoreal/assets/')||image.startsWith('images/photo-atlas/');
+}
+async function localImagePromptRecords(image,entryId){
+ const path=window.ATLAS_LOCAL_PHOTOREAL?.generationPrompts;
+ if(!path)return [];
+ await loadImagePromptScript(path);
+ const local=globalThis.__atlasLocalImagePrompts;
+ const indexed=local?.images[image]||{};
+ const ids=entryId?(indexed[entryId]||[]):Object.values(indexed).flat();
+ return [...new Set(ids)].map(id=>local.records[id]).filter(Boolean);
+}
+async function boardPromptRecord(board){
  const web=window.ATLAS_WEB;
- if(web){
-  const first=E.get(board.items[0]?.entry_id);
-  const domain=web.detailDomains[first?.category]||'other';
-  const path=web.imagePromptChunks?.[domain];
-  if(!path)return [];
-  await loadImagePromptScript(path);
-  record=globalThis.__atlasImagePrompts?.[domain]?.[board.id]||{};
- }
+ if(!web)return board;
+ const first=E.get(board.items[0]?.entry_id);
+ const domain=web.detailDomains[first?.category]||'other';
+ const path=web.imagePromptChunks?.[domain];
+ if(!path)return {};
+ await loadImagePromptScript(path);
+ return globalThis.__atlasImagePrompts?.[domain]?.[board.id]||{};
+}
+async function imagePromptRecords(board,image,entryId){
+ if(isLocalPromptImage(image))return localImagePromptRecords(image,entryId);
+ const record=await boardPromptRecord(board);
  const text=record.original_generation_prompt||record.prompt;
  const records=text?[[board.columns*board.rows===1?'single':'sheet',text]]:[];
  if(record.edit_prompt){
   const ids=new Set(record.edit_prompt.match(/\b[A-Z][A-Z0-9_]*\d{3,}\b/g)||[]);
   const affected=board.items.filter(item=>ids.has(item.entry_id)||ids.has(item.label));
-  if(!affected.length||affected.some(item=>item.entry_id===entry.id))
-   records.push(['edit',record.edit_prompt]);
+  if(!entryId||!affected.length||affected.some(item=>item.entry_id===entryId))records.push(['edit',record.edit_prompt]);
  }
  for(const edit of record.edit_history||[]){
-  if(edit.image===board.image&&edit.affected_entries?.includes(entry.id)&&edit.prompt&&edit.prompt!==record.edit_prompt)
-   records.push(['edit',edit.prompt]);
+  const entries=edit.affected_entries||edit.entry_ids;
+  const prompt=edit.prompt||edit.edit_prompt;
+  if(edit.image===board.image&&(!entryId||!entries||entries.includes(entryId))&&
+    prompt&&!records.some(([,text])=>text===prompt))records.push(['edit',prompt]);
  }
  return records;
 }
-function imagePromptDisclosure(){
+function imagePromptDisclosure(board,image){
  const labels=imagePromptLabels[AtlasI18n.locale]||imagePromptLabels.zh;
- return `<details data-image-generation class="image-generation" data-i18n-skip><summary>${labels.title}</summary><div class="image-generation-content" aria-live="polite"></div></details>`;
+ const attributes=board?` data-image-prompt-board="${esc(board.id)}" data-image-prompt-source="${esc(image)}"`:'';
+ return `<details data-image-generation${attributes} class="image-generation" data-i18n-skip><summary>${board?labels.boardTitle:labels.title}</summary><div class="image-generation-content" aria-live="polite"></div></details>`;
+}
+function renderImagePromptRecords(records,labels){
+ return records.map(([kind,text])=>`<div class="image-generation-kind">${labels[kind]}</div><pre>${esc(text)}</pre>`).join('');
+}
+function individualImagePrompt(records,entry,visual,board,kind,labels){
+ const style=visual.presentation==='animation'?labels.drawing:
+  isLocalPromptImage(visual.image)||entry.photographic_reference?labels.photo:labels.drawing;
+ const framing=kind==='fullbody'?labels.fullbody:kind==='wearing'?labels.wearing:
+  (entry.fullbody_visual&&kind==='object')||entry.category==='female_head_appearance'?labels.portrait:'';
+ const description=[entryName(entry),entryText(entry,'description')].filter(Boolean).join('\n');
+ return imagePromptScope.make(records,{entry,visual,board,kind,alternate:isLocalPromptImage(visual.image),
+  description,intro:labels.intro,fallback:[style,framing].filter(Boolean).join(' ')});
 }
 async function refreshImagePrompt(disclosure){
  if(!disclosure?.open)return;
- const figure=disclosure.closest('.detail-image-item')||disclosure.closest('.detail-image')?.querySelector('.detail-image-item');
- if(!figure)return;
- const entry=E.get(figure.dataset.visualEntry);
- const kind=figure.dataset.visualKind;
- const version=figure.querySelector('[data-image-export]').dataset.exportVersion;
- if(disclosure.dataset.promptVersion===version)return;
- const visual=version==='photoreal'?photorealVisual(entry,kind):entryVisual(entry,kind);
+ const figure=disclosure.closest('.detail-image-item');
+ const entry=figure?E.get(figure.dataset.visualEntry):null;
+ const kind=figure?.dataset.visualKind;
+ const version=figure?.querySelector('[data-image-export]')?.dataset.exportVersion;
+ const visual=entry&&(version==='photoreal'?photorealVisual(entry,kind):entryVisual(entry,kind));
+ const board=imagePromptBoards.get(visual?.board||disclosure.dataset.imagePromptBoard);
+ if(!board)return;
+ const image=visual?.image||disclosure.dataset.imagePromptSource;
+ const promptKey=`${board.id}|${image}|${entry?.id||''}|${kind||''}`;
+ if(disclosure.dataset.promptVersion===promptKey)return;
  const content=disclosure.querySelector('.image-generation-content');
  const labels=imagePromptLabels[AtlasI18n.locale]||imagePromptLabels.zh;
  const request={};
  imagePromptRequests.set(disclosure,request);
  content.textContent=labels.loading;
  try{
-  const records=await imagePromptRecords(entry,visual);
+  const records=await imagePromptRecords(board,image,entry?.id);
   if(!disclosure.isConnected||imagePromptRequests.get(disclosure)!==request)return;
-  const scope=entry.category==='female_head_appearance'&&records.some(([kind])=>kind==='sheet')
-   ? `<p class="image-generation-scope">${esc(uiFormat('原始提示词用于整张图页。当前头像对应第 {row} 行第 {column} 列。',{row:visual.row+1,column:visual.column+1}))}</p>`:'';
-  content.innerHTML=records.length?scope+records.map(([kind,text])=>
-   `<div class="image-generation-kind">${labels[kind]}</div><pre>${esc(text)}</pre>`).join(''):esc(labels.empty);
-  disclosure.dataset.promptVersion=version;
+  if(entry){
+   const prompt=individualImagePrompt(records,entry,visual,board,kind,labels);
+   content.innerHTML=renderImagePromptRecords([[prompt.label,prompt.text]],labels);
+  }else{
+   content.innerHTML=records.length?renderImagePromptRecords(records,labels):esc(labels.empty);
+  }
+  disclosure.dataset.promptVersion=promptKey;
  }catch{
   if(disclosure.isConnected&&imagePromptRequests.get(disclosure)===request)content.textContent=labels.failed;
  }
@@ -1408,7 +1597,7 @@ async function refreshImagePrompt(disclosure){
 document.addEventListener('toggle',event=>{
  if(event.target.matches?.('details[data-image-generation]'))refreshImagePrompt(event.target);
 },true);
-function detailImageFigure(e,kind,label='',includePrompt=true){
+function detailImageFigure(e,kind,label=''){
  const original=entryVisual(e,kind),variant=photorealVisual(e,kind);
  const hasAlternate=Boolean(variant&&variant!==original);
  const labels=detailVersionLabels[AtlasI18n.locale]||detailVersionLabels.zh;
@@ -1420,7 +1609,7 @@ function detailImageFigure(e,kind,label='',includePrompt=true){
  const image=thumb(e,kind,photo?variant:original,photo?labels[2]:animated?originalLabel:label);
  const art=hasAlternate?`<div class="detail-image-tile">${image}</div>`:image;
  const zoom=isCostumePlate(e)&&original?`<button type="button" class="image-button costume-plate-zoom" data-board="${esc(original.board)}" aria-label="${esc(uiFormat('放大{name}',{name:entryName(e)}))}">${art}</button>`:art;
- return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${esc(label)}</figcaption>`:''}${toggle}${zoom}${detailImageActions(e,kind,version)}${includePrompt?imagePromptDisclosure():''}</figure>`;
+ return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${esc(label)}</figcaption>`:''}${toggle}${zoom}${detailImageActions(e,kind,version)}${imagePromptDisclosure()}</figure>`;
 }
 function switchDetailImageVersion(button){
  if(button.getAttribute('aria-pressed')==='true')return;
@@ -1504,8 +1693,8 @@ const castingImageLabels={object:'选角主照',front:'正面参考','three-quar
 function detailImages(e){
  if(!e.visual)return '';
  if(e.casting_views){
-  const figures=Object.entries(castingImageLabels).map(([kind,label])=>detailImageFigure(e,kind,t(label),false));
-  return `<div class="detail-image"><div class="detail-image-pair casting-image-grid">${figures.join('')}</div>${imagePromptDisclosure()}</div>`;
+  const figures=Object.entries(castingImageLabels).map(([kind,label])=>detailImageFigure(e,kind,t(label)));
+  return `<div class="detail-image"><div class="detail-image-pair casting-image-grid">${figures.join('')}</div></div>`;
  }
  if(e.fullbody_visual)return `<div class="detail-image"><div class="detail-image-pair">${detailImageFigure(e,'fullbody','全身参考')}${detailImageFigure(e,'object','人像近景')}</div></div>`;
  if(!e.wearing_visual)return `<div class="detail-image">${detailImageFigure(e,'auto')}</div>`;
@@ -1572,7 +1761,7 @@ function showDetailContent(id){const e=E.get(id);if(!e)return;currentEntryId=id;
   return;
  }
  const reading=e.related_reading.map(id=>R.get(id));$('detail-content').innerHTML=`<div class="detail ${e.visual?'':'no-image'}${isCostumePlate(e)?' costume-plate-detail':''}">${detailImages(e)}<div class="detail-copy"><span class="eyebrow">${esc(localizedText(e.dimension))}</span><h2>${esc(entryName(e))}</h2>${entrySecondaryName(e)}${entryField(e,'description')}${sequenceNote(e)}${facetLabels(e)}${metricSummary(e)}${shapePairButton(e)}${studyComparisonNote(e)}<h3>${e.scene_reference?'场景与人物要点':e.visual_language_reference?'画面设计要点':e.fashion_history_reference?'形制与出处':'角色设计要点'}</h3>${entryField(e,'design_tip')}${historyNeighbors(e)}${costumeRelatedEntries(e)}${e.visual?`<p class="en">图像：${e.visual.label} · AI 创作示意${e.visual.board==='clothing'?' · 画面是整套穿搭，词条说明针对其中主部件。':''}</p>`:''}<h3>英文检索词</h3><p lang="en">${esc(e.search_query)}</p>${reading.length?`<h3>相关阅读</h3><ul>${reading.map(r=>`<li><a href="${r.url}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></li>`).join('')}</ul>`:'<p class="en">独立创作参考分类；可根据设定调整形态。</p>'}<div class="card-actions">${saveEntryButton(e.id,'btn primary')}<a class="btn" data-entry-feedback="${esc(e.id)}" href="${esc(entryIssueURL(e))}" target="_blank" rel="noopener noreferrer">纠错与反馈 ↗</a><a class="btn" href="https://www.google.com/search?tbm=isch&amp;q=${encodeURIComponent(e.search_query)}" target="_blank" rel="noopener noreferrer">检索图像 ↗</a>${e.fullbody_visual?`<button class="btn" data-board="${e.fullbody_visual.board}">查看全身对照图</button><button class="btn" data-board="${e.visual.board}">查看近景对照图</button>`:e.wearing_visual?`<button class="btn" data-board="${e.wearing_visual.board}">${isClothingWearingReference(e)?'查看上身总图':'查看佩戴总图'}</button><button class="btn" data-board="${e.visual.board}">${isClothingWearingReference(e)?'查看结构总图':'查看物件总图'}</button>`:e.visual?`<button class="btn" data-board="${e.visual.board}">查看所属总图</button>`:''}</div></div></div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
-function showBoard(id,version){detailRequestSerial++;const b=D.boards.find(x=>x.id===id);if(!b)return;const display=displayedBoard(b,b.items,version==='original'?'drawing':version);currentEntryId=null;$('detail-heading').textContent=b.title+' · AI 创作示意';$('detail-content').innerHTML=`<div class="big-board"><img src="${esc(display.image)}" alt="${esc(b.title)}"><div class="caption-list">${display.items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div></div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
+function showBoard(id,version){detailRequestSerial++;const b=D.boards.find(x=>x.id===id);if(!b)return;const display=displayedBoard(b,b.items,version==='original'?'drawing':version);currentEntryId=null;$('detail-heading').textContent=b.title+' · AI 创作示意';$('detail-content').innerHTML=`<div class="big-board"><img src="${esc(display.image)}" alt="${esc(b.title)}"><div class="caption-list">${display.items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div>${imagePromptDisclosure(b,display.image)}</div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
 const poseGroupLabels={standing_balance:'站姿与重心',arms_gestures:'上肢与手势',sit_crouch_rise:'坐蹲跪与起身',lying_ground:'卧姿与地面',locomotion_phases:'走跑跳阶段',daily_objects:'日常持物',emotion_body:'情绪肢体',paired_interaction:'双人互动',sport_adventure:'运动与冒险'};
 const hairAccessoryLabels={clip:'发卡发型',tie:'发绳发型',headband:'发箍发型',pin:'发簪发型'};
 document.addEventListener('click',ev=>{const b=ev.target.closest('button[data-styled-hair]');if(!b)return;const dim=b.dataset.styledHair;changeCategory('hair_with_accessories');$('dimension-filter').value=dim;renderTerms();[...document.querySelectorAll('[data-styled-hair]')].find(x=>x.dataset.styledHair===dim)?.focus({preventScroll:true})});

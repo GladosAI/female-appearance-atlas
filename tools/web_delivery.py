@@ -104,9 +104,13 @@ def image_prompt_groups(output, boards, data, domains):
         record = {'prompt': text}
         if board.get('edit_prompt'):
             record['edit_prompt'] = board['edit_prompt']
-        scoped_edits = [edit for edit in board.get('edit_history', [])
-                        if edit.get('image') == board['image'] and edit.get('affected_entries')
-                        and edit.get('prompt') and edit['prompt'] != record.get('edit_prompt')]
+        scoped_edits = []
+        for edit in board.get('edit_history', []):
+            prompt = edit.get('prompt') or edit.get('edit_prompt')
+            if edit.get('image') == board['image'] and prompt and prompt != record.get('edit_prompt'):
+                entries = edit.get('affected_entries') or edit.get('entry_ids')
+                scoped_edits.append({'image': edit['image'], 'prompt': prompt,
+                                     **({'affected_entries': entries} if entries is not None else {})})
         if scoped_edits:
             record['edit_history'] = scoped_edits
         groups.setdefault(domains.get(category, 'other'), {})[board['id']] = record

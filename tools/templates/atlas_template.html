@@ -151,6 +151,7 @@ const categoryName=id=>localizedText(N.category_labels?.[id]||C.get(id)?.name||s
 __CARD_LIBRARY_SCRIPT__
 __CARD_SYNTHESIS_SCRIPT__
 __CARD_BACKUP_SCRIPT__
+__IMAGE_PROMPT_SCOPE_SCRIPT__
 __IMAGE_EXPORT_SCRIPT__
 __LOADING_SCRIPT__
 function toast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,2600)}
@@ -171,8 +172,8 @@ const castingImageLabels={object:'选角主照',front:'正面参考','three-quar
 function detailImages(e){
  if(!e.visual)return '';
  if(e.casting_views){
-  const figures=Object.entries(castingImageLabels).map(([kind,label])=>detailImageFigure(e,kind,t(label),false));
-  return `<div class="detail-image"><div class="detail-image-pair casting-image-grid">${figures.join('')}</div>${imagePromptDisclosure()}</div>`;
+  const figures=Object.entries(castingImageLabels).map(([kind,label])=>detailImageFigure(e,kind,t(label)));
+  return `<div class="detail-image"><div class="detail-image-pair casting-image-grid">${figures.join('')}</div></div>`;
  }
  if(e.fullbody_visual)return `<div class="detail-image"><div class="detail-image-pair">${detailImageFigure(e,'fullbody','全身参考')}${detailImageFigure(e,'object','人像近景')}</div></div>`;
  if(!e.wearing_visual)return `<div class="detail-image">${detailImageFigure(e,'auto')}</div>`;
@@ -229,7 +230,7 @@ function showDetailContent(id){const e=E.get(id);if(!e)return;currentEntryId=id;
   return;
  }
  const reading=e.related_reading.map(id=>R.get(id));$('detail-content').innerHTML=`<div class="detail ${e.visual?'':'no-image'}${isCostumePlate(e)?' costume-plate-detail':''}">${detailImages(e)}<div class="detail-copy"><span class="eyebrow">${esc(localizedText(e.dimension))}</span><h2>${esc(entryName(e))}</h2>${entrySecondaryName(e)}${entryField(e,'description')}${sequenceNote(e)}${facetLabels(e)}${metricSummary(e)}${shapePairButton(e)}${studyComparisonNote(e)}<h3>${e.scene_reference?'场景与人物要点':e.visual_language_reference?'画面设计要点':e.fashion_history_reference?'形制与出处':'角色设计要点'}</h3>${entryField(e,'design_tip')}${historyNeighbors(e)}${costumeRelatedEntries(e)}${e.visual?`<p class="en">图像：${e.visual.label} · AI 创作示意${e.visual.board==='clothing'?' · 画面是整套穿搭，词条说明针对其中主部件。':''}</p>`:''}<h3>英文检索词</h3><p lang="en">${esc(e.search_query)}</p>${reading.length?`<h3>相关阅读</h3><ul>${reading.map(r=>`<li><a href="${r.url}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></li>`).join('')}</ul>`:'<p class="en">独立创作参考分类；可根据设定调整形态。</p>'}<div class="card-actions">${saveEntryButton(e.id,'btn primary')}<a class="btn" data-entry-feedback="${esc(e.id)}" href="${esc(entryIssueURL(e))}" target="_blank" rel="noopener noreferrer">纠错与反馈 ↗</a><a class="btn" href="https://www.google.com/search?tbm=isch&amp;q=${encodeURIComponent(e.search_query)}" target="_blank" rel="noopener noreferrer">检索图像 ↗</a>${e.fullbody_visual?`<button class="btn" data-board="${e.fullbody_visual.board}">查看全身对照图</button><button class="btn" data-board="${e.visual.board}">查看近景对照图</button>`:e.wearing_visual?`<button class="btn" data-board="${e.wearing_visual.board}">${isClothingWearingReference(e)?'查看上身总图':'查看佩戴总图'}</button><button class="btn" data-board="${e.visual.board}">${isClothingWearingReference(e)?'查看结构总图':'查看物件总图'}</button>`:e.visual?`<button class="btn" data-board="${e.visual.board}">查看所属总图</button>`:''}</div></div></div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
-function showBoard(id,version){detailRequestSerial++;const b=D.boards.find(x=>x.id===id);if(!b)return;const display=displayedBoard(b,b.items,version==='original'?'drawing':version);currentEntryId=null;$('detail-heading').textContent=b.title+' · AI 创作示意';$('detail-content').innerHTML=`<div class="big-board"><img src="${esc(display.image)}" alt="${esc(b.title)}"><div class="caption-list">${display.items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div></div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
+function showBoard(id,version){detailRequestSerial++;const b=D.boards.find(x=>x.id===id);if(!b)return;const display=displayedBoard(b,b.items,version==='original'?'drawing':version);currentEntryId=null;$('detail-heading').textContent=b.title+' · AI 创作示意';$('detail-content').innerHTML=`<div class="big-board"><img src="${esc(display.image)}" alt="${esc(b.title)}"><div class="caption-list">${display.items.map(x=>`<button data-detail="${x.entry_id}">${esc(x.label+' '+entryName(E.get(x.entry_id)))}</button>`).join('')}</div>${imagePromptDisclosure(b,display.image)}</div>`;if(!$('detail-dialog').open)$('detail-dialog').showModal()}
 const poseGroupLabels={standing_balance:'站姿与重心',arms_gestures:'上肢与手势',sit_crouch_rise:'坐蹲跪与起身',lying_ground:'卧姿与地面',locomotion_phases:'走跑跳阶段',daily_objects:'日常持物',emotion_body:'情绪肢体',paired_interaction:'双人互动',sport_adventure:'运动与冒险'};
 const hairAccessoryLabels={clip:'发卡发型',tie:'发绳发型',headband:'发箍发型',pin:'发簪发型'};
 document.addEventListener('click',ev=>{const b=ev.target.closest('button[data-styled-hair]');if(!b)return;const dim=b.dataset.styledHair;changeCategory('hair_with_accessories');$('dimension-filter').value=dim;renderTerms();[...document.querySelectorAll('[data-styled-hair]')].find(x=>x.dataset.styledHair===dim)?.focus({preventScroll:true})});

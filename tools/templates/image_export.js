@@ -154,9 +154,9 @@ const detailVersionLabels={
  ja:['画像のバージョン','原図','写実版','アニメ風'],
 };
 const imagePromptLabels={
- zh:{title:'生成提示词',single:'单图提示词',sheet:'整张图页提示词',edit:'修图提示词',loading:'正在读取提示词…',empty:'这张图暂无已保存的生成提示词。',failed:'提示词加载失败，可收起后重新展开。'},
- en:{title:'Generation prompt',single:'Individual image prompt',sheet:'Full sheet prompt',edit:'Editing prompt',loading:'Loading prompt…',empty:'No saved generation prompt is available for this image.',failed:'Could not load the prompt. Close and reopen to retry.'},
- ja:{title:'生成プロンプト',single:'個別画像のプロンプト',sheet:'シート全体のプロンプト',edit:'編集プロンプト',loading:'プロンプトを読み込み中…',empty:'この画像の生成プロンプトは残っていません。',failed:'読み込みに失敗しました。閉じてから開き直してください。'},
+ zh:{title:'生成提示词',boardTitle:'生成提示词（所属总图）',prepared:'按当前图例整理，可直接复用',reconstructed:'根据图例说明整理，缺少可单独提取的原文',single:'原始单图提示词',sheet:'原始整图提示词',edit:'原始修图提示词',loading:'正在读取提示词…',empty:'这张总图暂无已保存的生成提示词。',failed:'提示词加载失败，可收起后重新展开。',intro:'生成一幅独立的参考图，只呈现下述图例。',photo:'写实摄影，构图清楚，保留真实的材质、比例和光影。',drawing:'绘画参考图，构图清楚，准确呈现本例的形态和细节。',fullbody:'展示完整全身，保留头顶和双脚。',portrait:'使用头肩近景，完整展示发顶和肩部。',wearing:'展示物件实际穿戴时的位置、材质和结构。'},
+ en:{title:'Generation prompt',boardTitle:'Generation prompts for the full sheet',prepared:'Prepared for reuse with this example',reconstructed:'Reconstructed from the example description because no individual prompt was recorded',single:'Original individual prompt',sheet:'Original full-sheet prompt',edit:'Original editing prompt',loading:'Loading prompt…',empty:'No saved generation prompt is available for this sheet.',failed:'Could not load the prompt. Close and reopen to retry.',intro:'Create one standalone reference image depicting only the example described below.',photo:'Use realistic photography, clear framing, and believable materials, proportions, and lighting.',drawing:'Make a clearly framed illustration that faithfully shows the form and details of this example.',fullbody:'Show the entire figure, from the top of the head to both feet.',portrait:'Frame the head and shoulders with the full crown in view.',wearing:'Show how the item is worn, including its placement, materials, and structure.'},
+ ja:{title:'生成プロンプト',boardTitle:'シート全体の生成プロンプト',prepared:'この作例用に再構成したプロンプト',reconstructed:'個別の原文を抽出できないため、作例の説明から再構成',single:'元の個別画像プロンプト',sheet:'元のシート全体のプロンプト',edit:'元の編集プロンプト',loading:'プロンプトを読み込み中…',empty:'このシートの生成プロンプトは残っていません。',failed:'読み込みに失敗しました。閉じてから開き直してください。',intro:'以下に示す作例だけを、一枚の独立した参考画像として描写する。',photo:'写実的な写真。見やすい構図で、素材、比率、光を自然に表現する。',drawing:'見やすい構図の参考イラストにして、この作例の形と細部を正確に描く。',fullbody:'頭頂から両足まで全身を画面に収める。',portrait:'頭頂と両肩が見える頭肩のクローズアップ。',wearing:'着用したときの位置、素材、構造を見せる。'},
 };
 const imagePromptLoads=new Map();
 const imagePromptRequests=new WeakMap();
@@ -174,68 +174,90 @@ function loadImagePromptScript(path){
  pending.catch(()=>{if(imagePromptLoads.get(path)===pending)imagePromptLoads.delete(path)});
  return pending;
 }
-async function imagePromptRecords(entry,visual){
- if(!visual)return [];
- if(visual.image.startsWith('.work/local-photoreal/assets/')||visual.image.startsWith('images/photo-atlas/')){
-  const path=window.ATLAS_LOCAL_PHOTOREAL?.generationPrompts;
-  if(!path)return [];
-  await loadImagePromptScript(path);
-  const local=globalThis.__atlasLocalImagePrompts;
-  const ids=local?.images[visual.image]?.[entry.id]||[];
-  return ids.map(id=>local.records[id]);
- }
- const board=imagePromptBoards.get(visual.board);
- if(!board)return [];
- let record=board;
+function isLocalPromptImage(image){
+ return image.startsWith('.work/local-photoreal/assets/')||image.startsWith('images/photo-atlas/');
+}
+async function localImagePromptRecords(image,entryId){
+ const path=window.ATLAS_LOCAL_PHOTOREAL?.generationPrompts;
+ if(!path)return [];
+ await loadImagePromptScript(path);
+ const local=globalThis.__atlasLocalImagePrompts;
+ const indexed=local?.images[image]||{};
+ const ids=entryId?(indexed[entryId]||[]):Object.values(indexed).flat();
+ return [...new Set(ids)].map(id=>local.records[id]).filter(Boolean);
+}
+async function boardPromptRecord(board){
  const web=window.ATLAS_WEB;
- if(web){
-  const first=E.get(board.items[0]?.entry_id);
-  const domain=web.detailDomains[first?.category]||'other';
-  const path=web.imagePromptChunks?.[domain];
-  if(!path)return [];
-  await loadImagePromptScript(path);
-  record=globalThis.__atlasImagePrompts?.[domain]?.[board.id]||{};
- }
+ if(!web)return board;
+ const first=E.get(board.items[0]?.entry_id);
+ const domain=web.detailDomains[first?.category]||'other';
+ const path=web.imagePromptChunks?.[domain];
+ if(!path)return {};
+ await loadImagePromptScript(path);
+ return globalThis.__atlasImagePrompts?.[domain]?.[board.id]||{};
+}
+async function imagePromptRecords(board,image,entryId){
+ if(isLocalPromptImage(image))return localImagePromptRecords(image,entryId);
+ const record=await boardPromptRecord(board);
  const text=record.original_generation_prompt||record.prompt;
  const records=text?[[board.columns*board.rows===1?'single':'sheet',text]]:[];
  if(record.edit_prompt){
   const ids=new Set(record.edit_prompt.match(/\b[A-Z][A-Z0-9_]*\d{3,}\b/g)||[]);
   const affected=board.items.filter(item=>ids.has(item.entry_id)||ids.has(item.label));
-  if(!affected.length||affected.some(item=>item.entry_id===entry.id))
-   records.push(['edit',record.edit_prompt]);
+  if(!entryId||!affected.length||affected.some(item=>item.entry_id===entryId))records.push(['edit',record.edit_prompt]);
  }
  for(const edit of record.edit_history||[]){
-  if(edit.image===board.image&&edit.affected_entries?.includes(entry.id)&&edit.prompt&&edit.prompt!==record.edit_prompt)
-   records.push(['edit',edit.prompt]);
+  const entries=edit.affected_entries||edit.entry_ids;
+  const prompt=edit.prompt||edit.edit_prompt;
+  if(edit.image===board.image&&(!entryId||!entries||entries.includes(entryId))&&
+    prompt&&!records.some(([,text])=>text===prompt))records.push(['edit',prompt]);
  }
  return records;
 }
-function imagePromptDisclosure(){
+function imagePromptDisclosure(board,image){
  const labels=imagePromptLabels[AtlasI18n.locale]||imagePromptLabels.zh;
- return `<details data-image-generation class="image-generation" data-i18n-skip><summary>${labels.title}</summary><div class="image-generation-content" aria-live="polite"></div></details>`;
+ const attributes=board?` data-image-prompt-board="${esc(board.id)}" data-image-prompt-source="${esc(image)}"`:'';
+ return `<details data-image-generation${attributes} class="image-generation" data-i18n-skip><summary>${board?labels.boardTitle:labels.title}</summary><div class="image-generation-content" aria-live="polite"></div></details>`;
+}
+function renderImagePromptRecords(records,labels){
+ return records.map(([kind,text])=>`<div class="image-generation-kind">${labels[kind]}</div><pre>${esc(text)}</pre>`).join('');
+}
+function individualImagePrompt(records,entry,visual,board,kind,labels){
+ const style=visual.presentation==='animation'?labels.drawing:
+  isLocalPromptImage(visual.image)||entry.photographic_reference?labels.photo:labels.drawing;
+ const framing=kind==='fullbody'?labels.fullbody:kind==='wearing'?labels.wearing:
+  (entry.fullbody_visual&&kind==='object')||entry.category==='female_head_appearance'?labels.portrait:'';
+ const description=[entryName(entry),entryText(entry,'description')].filter(Boolean).join('\n');
+ return imagePromptScope.make(records,{entry,visual,board,kind,alternate:isLocalPromptImage(visual.image),
+  description,intro:labels.intro,fallback:[style,framing].filter(Boolean).join(' ')});
 }
 async function refreshImagePrompt(disclosure){
  if(!disclosure?.open)return;
- const figure=disclosure.closest('.detail-image-item')||disclosure.closest('.detail-image')?.querySelector('.detail-image-item');
- if(!figure)return;
- const entry=E.get(figure.dataset.visualEntry);
- const kind=figure.dataset.visualKind;
- const version=figure.querySelector('[data-image-export]').dataset.exportVersion;
- if(disclosure.dataset.promptVersion===version)return;
- const visual=version==='photoreal'?photorealVisual(entry,kind):entryVisual(entry,kind);
+ const figure=disclosure.closest('.detail-image-item');
+ const entry=figure?E.get(figure.dataset.visualEntry):null;
+ const kind=figure?.dataset.visualKind;
+ const version=figure?.querySelector('[data-image-export]')?.dataset.exportVersion;
+ const visual=entry&&(version==='photoreal'?photorealVisual(entry,kind):entryVisual(entry,kind));
+ const board=imagePromptBoards.get(visual?.board||disclosure.dataset.imagePromptBoard);
+ if(!board)return;
+ const image=visual?.image||disclosure.dataset.imagePromptSource;
+ const promptKey=`${board.id}|${image}|${entry?.id||''}|${kind||''}`;
+ if(disclosure.dataset.promptVersion===promptKey)return;
  const content=disclosure.querySelector('.image-generation-content');
  const labels=imagePromptLabels[AtlasI18n.locale]||imagePromptLabels.zh;
  const request={};
  imagePromptRequests.set(disclosure,request);
  content.textContent=labels.loading;
  try{
-  const records=await imagePromptRecords(entry,visual);
+  const records=await imagePromptRecords(board,image,entry?.id);
   if(!disclosure.isConnected||imagePromptRequests.get(disclosure)!==request)return;
-  const scope=entry.category==='female_head_appearance'&&records.some(([kind])=>kind==='sheet')
-   ? `<p class="image-generation-scope">${esc(uiFormat('原始提示词用于整张图页。当前头像对应第 {row} 行第 {column} 列。',{row:visual.row+1,column:visual.column+1}))}</p>`:'';
-  content.innerHTML=records.length?scope+records.map(([kind,text])=>
-   `<div class="image-generation-kind">${labels[kind]}</div><pre>${esc(text)}</pre>`).join(''):esc(labels.empty);
-  disclosure.dataset.promptVersion=version;
+  if(entry){
+   const prompt=individualImagePrompt(records,entry,visual,board,kind,labels);
+   content.innerHTML=renderImagePromptRecords([[prompt.label,prompt.text]],labels);
+  }else{
+   content.innerHTML=records.length?renderImagePromptRecords(records,labels):esc(labels.empty);
+  }
+  disclosure.dataset.promptVersion=promptKey;
  }catch{
   if(disclosure.isConnected&&imagePromptRequests.get(disclosure)===request)content.textContent=labels.failed;
  }
@@ -243,7 +265,7 @@ async function refreshImagePrompt(disclosure){
 document.addEventListener('toggle',event=>{
  if(event.target.matches?.('details[data-image-generation]'))refreshImagePrompt(event.target);
 },true);
-function detailImageFigure(e,kind,label='',includePrompt=true){
+function detailImageFigure(e,kind,label=''){
  const original=entryVisual(e,kind),variant=photorealVisual(e,kind);
  const hasAlternate=Boolean(variant&&variant!==original);
  const labels=detailVersionLabels[AtlasI18n.locale]||detailVersionLabels.zh;
@@ -255,7 +277,7 @@ function detailImageFigure(e,kind,label='',includePrompt=true){
  const image=thumb(e,kind,photo?variant:original,photo?labels[2]:animated?originalLabel:label);
  const art=hasAlternate?`<div class="detail-image-tile">${image}</div>`:image;
  const zoom=isCostumePlate(e)&&original?`<button type="button" class="image-button costume-plate-zoom" data-board="${esc(original.board)}" aria-label="${esc(uiFormat('放大{name}',{name:entryName(e)}))}">${art}</button>`:art;
- return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${esc(label)}</figcaption>`:''}${toggle}${zoom}${detailImageActions(e,kind,version)}${includePrompt?imagePromptDisclosure():''}</figure>`;
+ return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${esc(label)}</figcaption>`:''}${toggle}${zoom}${detailImageActions(e,kind,version)}${imagePromptDisclosure()}</figure>`;
 }
 function switchDetailImageVersion(button){
  if(button.getAttribute('aria-pressed')==='true')return;

@@ -523,6 +523,7 @@ def build(partial=False, package=True, image_exports=True, check_assets=True):
         template=template.replace(placeholder,(ROOT/f'tools/templates/card_synthesis.{suffix}').read_text(encoding='utf-8'))
     for suffix,placeholder in [('css','__IMAGE_EXPORT_STYLES__'),('js','__IMAGE_EXPORT_SCRIPT__')]:
         template=template.replace(placeholder,(ROOT/f'tools/templates/image_export.{suffix}').read_text(encoding='utf-8'))
+    template=template.replace('__IMAGE_PROMPT_SCOPE_SCRIPT__',(ROOT/'tools/templates/image_prompt_scope.js').read_text(encoding='utf-8'))
     template=apply_theme_palettes(ROOT,template)
     from build_provenance import application_info
     app_release=application_info(ROOT)
