@@ -4,7 +4,7 @@
 
 **女性角色外观图鉴**
 
-面向游戏、动漫和角色创作的可检索素材仓库。内容版 81.1：7,539 个配图词条、782 张图页、219 个类别、9 个领域。支持检索、筛选、外观卡收藏、同类参考排列与 AI 提示词导出；不规定角色必填部件或自动生成流程。
+面向游戏、动漫和角色创作的可检索素材仓库。内容版 81.1：7,648 个配图词条、891 张图页、219 个类别、9 个领域。支持检索、筛选、外观卡收藏、同类参考排列与 AI 提示词导出；不规定角色必填部件或自动生成流程。
 
 > **代码采用[MIT](LICENSE)；项目有权授权的图鉴文字、数据、提示词、AI配图与Logo采用[CC BY-NC 4.0](CONTENT-LICENSE)，仅非商业使用。** 六张Met馆藏照片等第三方例外保留原许可。范围见[LICENSE-SCOPE.md](LICENSE-SCOPE.md)，详见[素材说明](NOTICE.md)与[当前许可决策](docs/licensing-proposal.md)。当前未授予商用或广告盈利镜像例外。
 
@@ -37,7 +37,7 @@
 | [脸部与表情](index.html?section=topic_face_design) | 20 | 846 |
 | [身体与动作](index.html?section=topic_body_design) | 14 | 802 |
 | [服装单件与日常穿搭](index.html?section=topic_everyday) | 29 | 2095 |
-| [职业、主题与历史服装](index.html?section=topic_role_costumes) | 58 | 1508 |
+| [职业、主题与历史服装](index.html?section=topic_role_costumes) | 58 | 1617 |
 | [配饰与随身物品](index.html?section=topic_accessory_design) | 25 | 646 |
 | [幻想形态与Cosplay](index.html?section=topic_fantasy_design) | 21 | 522 |
 | [材质、纹样与配色](index.html?section=topic_surface_design) | 4 | 183 |

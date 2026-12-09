@@ -1,6 +1,6 @@
 # 图鉴总目录
 
-9个领域 → 57个分组 → 219个类别 → 类别内细分，共7539项配图。每个类别只有一个主要归属。
+9个领域 → 57个分组 → 219个类别 → 类别内细分，共7648项配图。每个类别只有一个主要归属。
 
 [打开图鉴目录](../index.html?view=directory) · [查找与筛选说明](find-and-browse.md)
 
@@ -254,11 +254,11 @@
 
 ## 职业、主题与历史服装
 
-职业工作、历史文化、幻想身份、舞台礼服、经典人设与衣物特殊状态。 共1508项。 [领域全部](../index.html?section=topic_role_costumes)
+职业工作、历史文化、幻想身份、舞台礼服、经典人设与衣物特殊状态。 共1617项。 [领域全部](../index.html?section=topic_role_costumes)
 
 ### 传统、国风与年代
 
-[分组全部 · 340项](../index.html?section=branch_history_culture)
+[分组全部 · 449项](../index.html?section=branch_history_culture)
 
 | 类别 | 配图词条 | 浏览 |
 | --- | ---: | --- |
@@ -267,7 +267,7 @@
 | 传统服饰与历史灵感 | 68 | [词条](../index.html?section=traditional) · [详表](atlas.md#traditional) |
 | 复古剪影与历史改编 | 32 | [词条](../index.html?section=historical_outfits) · [详表](atlas.md#historical_outfits) |
 | 20世纪初女装（1900–1929） | 64 | [词条](../index.html?section=early20c_outfits) · [详表](atlas.md#early20c_outfits) |
-| 女装历史与演变 | 96 | [词条](../index.html?section=fashion_history) · [详表](atlas.md#fashion_history) |
+| 女装历史与演变 | 205 | [词条](../index.html?section=fashion_history) · [详表](atlas.md#fashion_history) |
 | 日本近现代复古穿搭 | 12 | [词条](../index.html?section=japanese_retro_outfits) · [详表](atlas.md#japanese_retro_outfits) |
 | 史前与原始幻想装束 | 4 | [词条](../index.html?section=prehistoric_fantasy) · [详表](atlas.md#prehistoric_fantasy) |
 | 西部牛仔与牧场造型 | 4 | [词条](../index.html?section=western_cowgirls) · [详表](atlas.md#western_cowgirls) |

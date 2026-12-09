@@ -25549,6 +25549,2622 @@
         "declared_inputs": [],
         "input_scope": "Text prompt only. The full sheet is the exact generated image. Independent gallery tiles are defined by the reviewed grid."
       }
+    },
+    {
+      "path": "images/sheet-fh097-costume.png",
+      "sha256": "8e4a3a1a99950b066640c49d4b7d5ec35ea73f90faf1f5e3b103a868a82f45be",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh097-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "8e4a3a1a99950b066640c49d4b7d5ec35ea73f90faf1f5e3b103a868a82f45be",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh097-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh098-costume.png",
+      "sha256": "3d4a5be65d80c1f8c003676f0ea3b9f479c6cdeb8b9dc8d34acc4e8ac6f65823",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh098-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "3d4a5be65d80c1f8c003676f0ea3b9f479c6cdeb8b9dc8d34acc4e8ac6f65823",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh098-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh099-costume.png",
+      "sha256": "6cc7f241e3e9b7a310b905a6d49c255335040e1d9c32398e3863b856c369a82b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh099-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "6cc7f241e3e9b7a310b905a6d49c255335040e1d9c32398e3863b856c369a82b",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh099-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh100-costume.png",
+      "sha256": "68950b1b4c281dca813376030765137696b33db8a7a9e6db69835c66c2c4cf68",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh100-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "68950b1b4c281dca813376030765137696b33db8a7a9e6db69835c66c2c4cf68",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh100-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh101-costume.png",
+      "sha256": "0ace57ea30487af4bdfe941152edeaa4ffcfc3694da0203426650b01a071d727",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh101-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "0ace57ea30487af4bdfe941152edeaa4ffcfc3694da0203426650b01a071d727",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh101-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/4/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh102-costume.png",
+      "sha256": "892ff144c16bfecb52ece456b8bfc877f55878cbaa3c613a5d3c0f42db83d1f3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh102-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "892ff144c16bfecb52ece456b8bfc877f55878cbaa3c613a5d3c0f42db83d1f3",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh102-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/5/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh103-costume.png",
+      "sha256": "16395ca89fa1a075889aabc36f3ee85484f374f9c186fc236eb2f9e9505bbe52",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh103-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "16395ca89fa1a075889aabc36f3ee85484f374f9c186fc236eb2f9e9505bbe52",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh103-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/6/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh104-costume.png",
+      "sha256": "af9d5689a15e95d0d550b0787c5324d647e39c82891a1fee09eecfefc8ea6294",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh104-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "af9d5689a15e95d0d550b0787c5324d647e39c82891a1fee09eecfefc8ea6294",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh104-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/7/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh105-costume.png",
+      "sha256": "18de3cae3abe098a7cd5cce1711e3734b0ec30ece93c74be5c8e2b921a4329ce",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh105-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "18de3cae3abe098a7cd5cce1711e3734b0ec30ece93c74be5c8e2b921a4329ce",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh105-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/8/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh106-costume.png",
+      "sha256": "8bdb60ddae569544568a320f87470f0db2c68ad8d009429ac12fab3964d9ab91",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh106-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "8bdb60ddae569544568a320f87470f0db2c68ad8d009429ac12fab3964d9ab91",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh106-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/9/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh107-costume.png",
+      "sha256": "ccc0743ce23a04313efc8045cf8663f6c1ce337237c4a99a15fb04ef69cdad1f",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh107-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "ccc0743ce23a04313efc8045cf8663f6c1ce337237c4a99a15fb04ef69cdad1f",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh107-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/10/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh108-costume.png",
+      "sha256": "9d43f7f285b511065582e5ef8b09df6a45878d83e74ca454909f3ef5d52b47a8",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh108-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "9d43f7f285b511065582e5ef8b09df6a45878d83e74ca454909f3ef5d52b47a8",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh108-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/11/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh109-costume.png",
+      "sha256": "24b1fdffc9b0e67e2be80a3effe2d466ce88b1cc06309ee50dd30bc9575d4bf1",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh109-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "24b1fdffc9b0e67e2be80a3effe2d466ce88b1cc06309ee50dd30bc9575d4bf1",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh109-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/12/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh110-costume.png",
+      "sha256": "72077fde5f252f2cff97b677d948b187920fecb19c34c73c8941762bd802a0d9",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh110-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "72077fde5f252f2cff97b677d948b187920fecb19c34c73c8941762bd802a0d9",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh110-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/13/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh111-costume.png",
+      "sha256": "657c0661e9a18ea603e5a4f3bdcf25a16933ec96a389598a00a3699d226b8df3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh111-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "657c0661e9a18ea603e5a4f3bdcf25a16933ec96a389598a00a3699d226b8df3",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh111-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/14/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh112-costume.png",
+      "sha256": "40deaee57dad436440e598c037fb05c302d7b0e59c792ffac595e898040043b6",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh112-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "40deaee57dad436440e598c037fb05c302d7b0e59c792ffac595e898040043b6",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh112-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/15/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh113-costume.png",
+      "sha256": "90dad98512962d13cedf26a71a57fe646863f53c85b4476e68d4837ba5545bf3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh113-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "90dad98512962d13cedf26a71a57fe646863f53c85b4476e68d4837ba5545bf3",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh113-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/16/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh114-costume.png",
+      "sha256": "d5d0c6d16c64d6cb9f153e87042f0edcde6ab72cb48e0318be4d954120c1c1bf",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh114-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "d5d0c6d16c64d6cb9f153e87042f0edcde6ab72cb48e0318be4d954120c1c1bf",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh114-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/17/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh115-costume.png",
+      "sha256": "415ca26d1be3b456e11ac31f5a4d3f8315ebbf50b89d287f8932230b58d5149e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh115-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "415ca26d1be3b456e11ac31f5a4d3f8315ebbf50b89d287f8932230b58d5149e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh115-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/18/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh116-costume.png",
+      "sha256": "efdb25c04e4c47fc6192f01477ca47511cc634009098ced8efdb8743f3954e10",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh116-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "efdb25c04e4c47fc6192f01477ca47511cc634009098ced8efdb8743f3954e10",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh116-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/19/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh117-costume.png",
+      "sha256": "4751514ca0293b8617f1b27c2fd26caf7687bb000a3ced6cbddab753aff05f3d",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh117-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "4751514ca0293b8617f1b27c2fd26caf7687bb000a3ced6cbddab753aff05f3d",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh117-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/20/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh118-costume.png",
+      "sha256": "962106f0beac8afc8c45e37c9c93e7ac1af3fdae0930566c92866d08e1e00696",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh118-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "962106f0beac8afc8c45e37c9c93e7ac1af3fdae0930566c92866d08e1e00696",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh118-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/21/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh119-costume.png",
+      "sha256": "4063622d2d439418d510922dbd9f4af2068bacb45ba0d2b9c518d8fa20f97aaa",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh119-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "4063622d2d439418d510922dbd9f4af2068bacb45ba0d2b9c518d8fa20f97aaa",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh119-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/22/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh120-costume.png",
+      "sha256": "0c9803cba42d4cb1ddc040844b429bcfa1575bd5817d633a9072a783eb2feb34",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh120-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "0c9803cba42d4cb1ddc040844b429bcfa1575bd5817d633a9072a783eb2feb34",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh120-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/23/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh121-costume.png",
+      "sha256": "08bffdfa59257c92b1095af863b74da2534f2f0c5f68aeae1aa7ec47d89074a0",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh121-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "08bffdfa59257c92b1095af863b74da2534f2f0c5f68aeae1aa7ec47d89074a0",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh121-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/24/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh122-costume.png",
+      "sha256": "c321535108147cff5acaf2de0b520d876cfdc32363f5cf53a82ad8d4c51f38d4",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh122-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "c321535108147cff5acaf2de0b520d876cfdc32363f5cf53a82ad8d4c51f38d4",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh122-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/25/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh123-costume.png",
+      "sha256": "5af7fc5d01aab878e59fa1430fa069891a6852cc260a09d9874f3c8880639dd6",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh123-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "5af7fc5d01aab878e59fa1430fa069891a6852cc260a09d9874f3c8880639dd6",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh123-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/26/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh124-costume.png",
+      "sha256": "c252feb20d25e5eebf9342a36c56c0be789f979c466a3168971056724cc2a0d6",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh124-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "c252feb20d25e5eebf9342a36c56c0be789f979c466a3168971056724cc2a0d6",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh124-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/27/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh125-costume.png",
+      "sha256": "34e84381c60973d3d7dceb4f226af113efb4722b90c125bed75ebd9f884f2b52",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh125-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "34e84381c60973d3d7dceb4f226af113efb4722b90c125bed75ebd9f884f2b52",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh125-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/28/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh126-costume.png",
+      "sha256": "e537d39b68d1df2acc992ee8ae6e883db3c0b931c871a244006e1f7b451a44f3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh126-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "e537d39b68d1df2acc992ee8ae6e883db3c0b931c871a244006e1f7b451a44f3",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh126-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/29/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume notes; no external image used. The sheet is the unchanged generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh127-costume.png",
+      "sha256": "ae37bd8e79d7eff09893676b58849175266d5f45df39d83a207fb2afdc52ceb9",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh127-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "ae37bd8e79d7eff09893676b58849175266d5f45df39d83a207fb2afdc52ceb9",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh127-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/30/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh128-costume.png",
+      "sha256": "d0ed07a79112c15d12ca389004c9047159552423e8137045417cc96f1b056ca8",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh128-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "d0ed07a79112c15d12ca389004c9047159552423e8137045417cc96f1b056ca8",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh128-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/31/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh129-costume.png",
+      "sha256": "376fa367e2a2ef338dbc1eb9d3ce957f9dad5f46376e452beddea6b45c11c7bb",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh129-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "376fa367e2a2ef338dbc1eb9d3ce957f9dad5f46376e452beddea6b45c11c7bb",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh129-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/32/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh130-costume.png",
+      "sha256": "86ac898aa214e03cec06d38e4111cc5c0c8cf34f3eda655375bc2d53046e5460",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh130-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "86ac898aa214e03cec06d38e4111cc5c0c8cf34f3eda655375bc2d53046e5460",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh130-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/33/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh131-costume.png",
+      "sha256": "02ee64630cf6aede18b2c7d76522dc53343c03c4f4349ca16f09787e5ac960b6",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh131-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "02ee64630cf6aede18b2c7d76522dc53343c03c4f4349ca16f09787e5ac960b6",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh131-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/34/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh132-costume.png",
+      "sha256": "b443e847664f4ca83c8ef5b44aa2b7a2c4e773f0a1e476b0858daac8ecfa1437",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh132-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "b443e847664f4ca83c8ef5b44aa2b7a2c4e773f0a1e476b0858daac8ecfa1437",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh132-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/35/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh133-costume.png",
+      "sha256": "3a8686b835947b915c636d1f9238cbf7960d5b5ae7867e5fed8cf5b778bfe03d",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh133-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "3a8686b835947b915c636d1f9238cbf7960d5b5ae7867e5fed8cf5b778bfe03d",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh133-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/36/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh134-costume.png",
+      "sha256": "a98fe2aa158562f29d308844de72c41d3f2e4a0629f226bdfd44f3753d812749",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh134-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "a98fe2aa158562f29d308844de72c41d3f2e4a0629f226bdfd44f3753d812749",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh134-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/37/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh135-costume.png",
+      "sha256": "0b3f808b9476c8dd6328cc76cdfa1f07e3b73ac6165ca6a8ea51f6b24189312b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh135-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "0b3f808b9476c8dd6328cc76cdfa1f07e3b73ac6165ca6a8ea51f6b24189312b",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh135-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/38/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh136-costume.png",
+      "sha256": "6cf3f4e0a4e1f37ba468a1d3707fa2f22a6d24c6034fed44e8213b2625fda36e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh136-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "6cf3f4e0a4e1f37ba468a1d3707fa2f22a6d24c6034fed44e8213b2625fda36e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh136-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/39/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh137-costume.png",
+      "sha256": "d9214e99bccad46c00dff045070706831f3dbe5a2b2ed79244dffe15e842e97a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh137-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "d9214e99bccad46c00dff045070706831f3dbe5a2b2ed79244dffe15e842e97a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh137-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/40/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh138-costume.png",
+      "sha256": "7b617976a3cf5f258310c9f59f82bbbd62f7490a080f001ccab18e170eeed5ac",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh138-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "7b617976a3cf5f258310c9f59f82bbbd62f7490a080f001ccab18e170eeed5ac",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh138-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/41/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh139-costume.png",
+      "sha256": "46f835f5778ec85f9b0567516eaa2a9dde36e795a2000d28627f94bc0cbbad73",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh139-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "46f835f5778ec85f9b0567516eaa2a9dde36e795a2000d28627f94bc0cbbad73",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh139-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/42/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh140-costume.png",
+      "sha256": "8f89e316a67a0948ec5f7ddc00e211c5f7b3589f61320d5f05dea9ccfd70028d",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh140-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "8f89e316a67a0948ec5f7ddc00e211c5f7b3589f61320d5f05dea9ccfd70028d",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh140-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/43/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh141-costume.png",
+      "sha256": "6797531154d1c1fceab61461f556f02f6cf5e9dd4a5954480268eb43836b5b68",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh141-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "6797531154d1c1fceab61461f556f02f6cf5e9dd4a5954480268eb43836b5b68",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh141-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/44/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh142-costume.png",
+      "sha256": "37dd95ec3a112fc8ae37b802a4f06750624f66bba3ff60c52abe514d2cb34eda",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh142-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-07",
+      "reviewed_at": "2026-12-07",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "37dd95ec3a112fc8ae37b802a4f06750624f66bba3ff60c52abe514d2cb34eda",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh142-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/45/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh143-costume.png",
+      "sha256": "8c1f8c8455c6f6988c11ee2db656f1b1d8236fd8a528bd94a3f5672bb5a13152",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh143-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "8c1f8c8455c6f6988c11ee2db656f1b1d8236fd8a528bd94a3f5672bb5a13152",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh143-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/46/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh144-costume.png",
+      "sha256": "b8c49681473fc700472c98c20dac9b4684c9c70a8239db2825901d23b17d278b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh144-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "b8c49681473fc700472c98c20dac9b4684c9c70a8239db2825901d23b17d278b",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh144-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/47/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh145-costume.png",
+      "sha256": "ce6405ef0c6fe2a2cf1dd3867ce1283e711edd8144b56b2025a77628f9c344b7",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh145-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "ce6405ef0c6fe2a2cf1dd3867ce1283e711edd8144b56b2025a77628f9c344b7",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh145-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/48/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh146-costume.png",
+      "sha256": "c2f54a15bd7c3149bcbde5a4275d3fbbdfe871519b46652443680bab3b47eada",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh146-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "c2f54a15bd7c3149bcbde5a4275d3fbbdfe871519b46652443680bab3b47eada",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh146-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/49/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh147-costume.png",
+      "sha256": "e7968f23e14f3f673841809998926e3ac9470197658a516b4f7e1f51f76ed37a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh147-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "e7968f23e14f3f673841809998926e3ac9470197658a516b4f7e1f51f76ed37a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh147-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/50/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh148-costume.png",
+      "sha256": "7e079e58898948c2132f7d1229bc3ff12e2688b1998cfcf3ca67df49656dda98",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh148-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "7e079e58898948c2132f7d1229bc3ff12e2688b1998cfcf3ca67df49656dda98",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh148-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/51/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh149-costume.png",
+      "sha256": "fda05c454729ec20fe880af506f44b0cfccf69b54d70dfb289934014c4b46970",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh149-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "fda05c454729ec20fe880af506f44b0cfccf69b54d70dfb289934014c4b46970",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh149-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/52/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh150-costume.png",
+      "sha256": "d302640465266638b98d27cb81a1324f1f6b9b14d065a362cebd46a95476b416",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh150-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "d302640465266638b98d27cb81a1324f1f6b9b14d065a362cebd46a95476b416",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh150-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/53/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh151-costume.png",
+      "sha256": "55d3d104ca48149736d598551dcb8cab291bf1f779cb880d7dce1226662daa85",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh151-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "55d3d104ca48149736d598551dcb8cab291bf1f779cb880d7dce1226662daa85",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh151-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/54/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh152-costume.png",
+      "sha256": "fcba75af0a4f15f70adfd6f02309f9f7063879cf88f680eb969e8c9b29ee0c1d",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh152-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "fcba75af0a4f15f70adfd6f02309f9f7063879cf88f680eb969e8c9b29ee0c1d",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh152-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/55/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh153-costume.png",
+      "sha256": "4908c6fe82df685d3ecbaebc34424ce44db78bf3a15c7fbd5cefbb9804018cf5",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh153-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "4908c6fe82df685d3ecbaebc34424ce44db78bf3a15c7fbd5cefbb9804018cf5",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh153-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/56/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh154-costume.png",
+      "sha256": "29abd1fbcf3fbe5e64381285750650fbf98399c22de7f94fa8977aa558cd057e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh154-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "29abd1fbcf3fbe5e64381285750650fbf98399c22de7f94fa8977aa558cd057e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh154-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/57/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh155-costume.png",
+      "sha256": "faf514ed9815e798b1c4eccf588cf9ffac61db4b21a2aad0334262ffead4d36e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh155-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "faf514ed9815e798b1c4eccf588cf9ffac61db4b21a2aad0334262ffead4d36e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh155-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/58/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh156-costume.png",
+      "sha256": "ece825cf097c2c7f404d989f841f1fc37b2fa6d97f58dd9bc4aa1d7e4a0ffc1c",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh156-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "ece825cf097c2c7f404d989f841f1fc37b2fa6d97f58dd9bc4aa1d7e4a0ffc1c",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh156-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/59/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh157-costume.png",
+      "sha256": "8f1381765de96b8bb19ff6003325dc6e412aba851ca226656c10fef407f1aeb1",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh157-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "8f1381765de96b8bb19ff6003325dc6e412aba851ca226656c10fef407f1aeb1",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh157-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/60/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh158-costume.png",
+      "sha256": "9130170501fe3462c19804166c9bbee88d726f611fcffb1b91d0a5063afd4910",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh158-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "9130170501fe3462c19804166c9bbee88d726f611fcffb1b91d0a5063afd4910",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh158-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/61/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh159-costume.png",
+      "sha256": "eb8e844b34345163ee02b2ae2d69bdfd66555b8b82ef57ede477726455bee4ef",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh159-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "eb8e844b34345163ee02b2ae2d69bdfd66555b8b82ef57ede477726455bee4ef",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh159-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/62/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh160-costume.png",
+      "sha256": "29cb707d1d4f001d7b64aebbe19bb4fb188e96c1e1cb5822ac71d4b070d870dc",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh160-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "29cb707d1d4f001d7b64aebbe19bb4fb188e96c1e1cb5822ac71d4b070d870dc",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh160-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/63/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh161-costume.png",
+      "sha256": "ad0c5bdc906f34523d4862ca9189c7391c8dcc21e5268dae994f35c04827f3e6",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh161-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "ad0c5bdc906f34523d4862ca9189c7391c8dcc21e5268dae994f35c04827f3e6",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh161-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/64/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh162-costume.png",
+      "sha256": "431f81e3b3825855478329363448014bb5542b216950b6acc4e1bc17255c06cc",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh162-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "431f81e3b3825855478329363448014bb5542b216950b6acc4e1bc17255c06cc",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh162-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/65/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh163-costume.png",
+      "sha256": "be71eec46cbde19969b5e8440fea5515dca4d75be937759401996d49bdcf9a2d",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh163-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "be71eec46cbde19969b5e8440fea5515dca4d75be937759401996d49bdcf9a2d",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh163-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/66/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh164-costume.png",
+      "sha256": "f0efb023b8ee7edf3deb338465e6a02695d09ace26e7656a47d3c8a58d4ec7e4",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh164-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "f0efb023b8ee7edf3deb338465e6a02695d09ace26e7656a47d3c8a58d4ec7e4",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh164-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/67/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh165-costume.png",
+      "sha256": "fe1a0d0d8196f7c3fc135237aebff4174fc3c87a11c2b3fb3725e89a12d25e48",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh165-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "fe1a0d0d8196f7c3fc135237aebff4174fc3c87a11c2b3fb3725e89a12d25e48",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh165-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/68/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh166-costume.png",
+      "sha256": "914522000f09744d34c783cb256550377b03590ce34bb5ac0e2471e3e054c788",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh166-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "914522000f09744d34c783cb256550377b03590ce34bb5ac0e2471e3e054c788",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh166-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/69/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh167-costume.png",
+      "sha256": "e4059da5f571ef693ae3e585d74c5ee5698c6ed09fb2a3918da6ad8193b7e58e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh167-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "e4059da5f571ef693ae3e585d74c5ee5698c6ed09fb2a3918da6ad8193b7e58e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh167-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/70/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh168-costume.png",
+      "sha256": "8f387ab1e4ddeb32487709ecb89f57b63bc1721ff35a463a4bf2d72ff8221a27",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh168-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "8f387ab1e4ddeb32487709ecb89f57b63bc1721ff35a463a4bf2d72ff8221a27",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh168-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/71/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh169-costume.png",
+      "sha256": "54186cf57813127de1c7ec96b67456370b1f5e62541e736449aa3006a63c4716",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh169-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "54186cf57813127de1c7ec96b67456370b1f5e62541e736449aa3006a63c4716",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh169-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/72/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh170-costume.png",
+      "sha256": "436d43740153ce780e6c7d0827ad31b6f6fc938abebb26d46d4b59915b802247",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh170-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "436d43740153ce780e6c7d0827ad31b6f6fc938abebb26d46d4b59915b802247",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh170-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/73/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh171-costume.png",
+      "sha256": "fa71c55ce333f4064749b4ade78dbad512323e400d7b4565571d7f1125052493",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh171-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "fa71c55ce333f4064749b4ade78dbad512323e400d7b4565571d7f1125052493",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh171-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/74/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh172-costume.png",
+      "sha256": "e36f358057ed6d4724131fd89422cb5d7efdd76afffcc405a7e3066b37d8b7d9",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh172-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "e36f358057ed6d4724131fd89422cb5d7efdd76afffcc405a7e3066b37d8b7d9",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh172-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/75/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh173-costume.png",
+      "sha256": "159c6e5ac3b0ceb110107db27fa1d749ddd2f12c0f775d20567a06f493e05bdd",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh173-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "159c6e5ac3b0ceb110107db27fa1d749ddd2f12c0f775d20567a06f493e05bdd",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh173-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/76/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh174-costume.png",
+      "sha256": "d1566cb8835582e960a69fd54a9a7ed443cb1aa48fa6a6edf594fdd358bb00c9",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh174-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult costume fitting intended for local atlas review.",
+      "provenance": {
+        "observed_sha256": "d1566cb8835582e960a69fd54a9a7ed443cb1aa48fa6a6edf594fdd358bb00c9",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh174-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/77/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh175-costume.png",
+      "sha256": "42ab62ffba57d163514cf368f544bd9625e136c7333e01df1de5c223d801258a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh175-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "42ab62ffba57d163514cf368f544bd9625e136c7333e01df1de5c223d801258a",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh175-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/78/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh176-costume.png",
+      "sha256": "6241f4e360b0e49a3b377594caa13fffa167e4db848abf878e2664cd30cdbf07",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh176-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "6241f4e360b0e49a3b377594caa13fffa167e4db848abf878e2664cd30cdbf07",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh176-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/79/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh177-costume.png",
+      "sha256": "bc8c559ad65632761afbd3efefd9d7f4f7e84663214dc2486ca8221bdd7804c2",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh177-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "bc8c559ad65632761afbd3efefd9d7f4f7e84663214dc2486ca8221bdd7804c2",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh177-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/80/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh178-costume.png",
+      "sha256": "edb08cd4ba2a4d209efac46a396f8201f6b52f84841a32fd40a75bd10a4095cc",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh178-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "edb08cd4ba2a4d209efac46a396f8201f6b52f84841a32fd40a75bd10a4095cc",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh178-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/81/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh179-costume.png",
+      "sha256": "33f3b81973bb1317aa43519810fda1bff8dde9353a45a180b8e0ec45a7123bfa",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh179-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "33f3b81973bb1317aa43519810fda1bff8dde9353a45a180b8e0ec45a7123bfa",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh179-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/82/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh180-costume.png",
+      "sha256": "e172603c87c79884636fcd830ec677f67bc6d44c5b881789724efb7d5ea3853f",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh180-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "e172603c87c79884636fcd830ec677f67bc6d44c5b881789724efb7d5ea3853f",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh180-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/83/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh181-costume.png",
+      "sha256": "001142a959ed5e89eeb9f0c82f5a8f93b655d2cb1031ae70c0e3b4d92fd74c84",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh181-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "001142a959ed5e89eeb9f0c82f5a8f93b655d2cb1031ae70c0e3b4d92fd74c84",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh181-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/84/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh182-costume.png",
+      "sha256": "a87724486ddbb1a9ee91b1337cf115fa80140d799a4317bed5ed0f7f1c94b172",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh182-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "a87724486ddbb1a9ee91b1337cf115fa80140d799a4317bed5ed0f7f1c94b172",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh182-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/85/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh183-costume.png",
+      "sha256": "a601cefc44c43f96a1181208b6e5ce5ee238cca0f569070911ae9b5ef732acc9",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh183-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "a601cefc44c43f96a1181208b6e5ce5ee238cca0f569070911ae9b5ef732acc9",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh183-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/86/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh184-costume.png",
+      "sha256": "8dbfc4e8c52a3c0969f47fdaaf922deb16b3ae13e03608896581eb78cff3a121",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh184-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "8dbfc4e8c52a3c0969f47fdaaf922deb16b3ae13e03608896581eb78cff3a121",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh184-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/87/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh185-costume.png",
+      "sha256": "fac1f5a69faf2ac79a0b02b0707086fc30a360e7664960bd6fab36e83a54dc7e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh185-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "fac1f5a69faf2ac79a0b02b0707086fc30a360e7664960bd6fab36e83a54dc7e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh185-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/88/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh186-costume.png",
+      "sha256": "e6e4b0517b2ade392cb2c6ccf33f2f42a8526ee7c7eb945b0eeea560cf2917e3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh186-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "e6e4b0517b2ade392cb2c6ccf33f2f42a8526ee7c7eb945b0eeea560cf2917e3",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh186-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/89/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh187-costume.png",
+      "sha256": "02262707ce1732348edb6de6ba79f3ecdd6ba15b9b68debd4eacf17c81d54b11",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh187-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "02262707ce1732348edb6de6ba79f3ecdd6ba15b9b68debd4eacf17c81d54b11",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh187-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/90/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh188-costume.png",
+      "sha256": "c6cc802a4401aaa35e81393778d668c277c468c0dc0b9a79579c54ff0f05a190",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh188-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "c6cc802a4401aaa35e81393778d668c277c468c0dc0b9a79579c54ff0f05a190",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh188-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/91/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh189-costume.png",
+      "sha256": "9df5e6443adb31ec8347b7919386c448962e6df61d3e702297cbd6b7e248e33d",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh189-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "9df5e6443adb31ec8347b7919386c448962e6df61d3e702297cbd6b7e248e33d",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh189-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/92/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh190-costume.png",
+      "sha256": "52bcfd4cfdb5df9e97128e0cd3b7c533f65159648509531eb3ded71c811f77bb",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh190-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "52bcfd4cfdb5df9e97128e0cd3b7c533f65159648509531eb3ded71c811f77bb",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh190-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/93/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh191-costume.png",
+      "sha256": "aeff0b265fca308d927f8783c1ebe6958fe7f869ff9ddfffc0d051c8e80e2e36",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh191-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "aeff0b265fca308d927f8783c1ebe6958fe7f869ff9ddfffc0d051c8e80e2e36",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh191-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/94/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh192-costume.png",
+      "sha256": "025bbdd95dd8249c637a6b1b6b9e1dd8b1da4c80621fc3730025618e32591152",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh192-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "025bbdd95dd8249c637a6b1b6b9e1dd8b1da4c80621fc3730025618e32591152",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh192-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/95/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh193-costume.png",
+      "sha256": "6f4958461cccefec74d68edbd60b84a275e0a1b554ee2a5a000c7407a2907c55",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh193-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "6f4958461cccefec74d68edbd60b84a275e0a1b554ee2a5a000c7407a2907c55",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh193-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/96/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh194-costume.png",
+      "sha256": "4842de88dafe7b6beb31b0079de9a9ffc9212301107169abd1702f335804aa5e",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh194-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "4842de88dafe7b6beb31b0079de9a9ffc9212301107169abd1702f335804aa5e",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh194-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/97/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh195-costume.png",
+      "sha256": "44473479aa34cdc0682beea9cc1f4441b63565d719fd18357cabd17cdb7b3e15",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh195-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "44473479aa34cdc0682beea9cc1f4441b63565d719fd18357cabd17cdb7b3e15",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh195-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/98/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh196-costume.png",
+      "sha256": "293b0d8a736187bac2d8ed1532db596333f4649ca1d07b9a5195d691cbbc859c",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh196-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "293b0d8a736187bac2d8ed1532db596333f4649ca1d07b9a5195d691cbbc859c",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh196-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/99/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh197-costume.png",
+      "sha256": "a6815313cef0f715de800ffb2ab2da9b718e39acf4a2d406da969383d0ef54ee",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh197-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "a6815313cef0f715de800ffb2ab2da9b718e39acf4a2d406da969383d0ef54ee",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh197-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/100/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh198-costume.png",
+      "sha256": "bc6080c4e6e3e61148405fa5976844c9c17053947b50d40e58d108ce79185c73",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh198-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "bc6080c4e6e3e61148405fa5976844c9c17053947b50d40e58d108ce79185c73",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh198-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/101/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh199-costume.png",
+      "sha256": "64b54e0afc3e62f30f65f45486d1c5bb736adff00f232def5e22475aba075ed2",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh199-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "64b54e0afc3e62f30f65f45486d1c5bb736adff00f232def5e22475aba075ed2",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh199-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/102/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh200-costume.png",
+      "sha256": "56ae8b6c7dc3ce5bdf0aaf9a933d3b4dbc9259839756ca194bf9d1efe4571596",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh200-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "56ae8b6c7dc3ce5bdf0aaf9a933d3b4dbc9259839756ca194bf9d1efe4571596",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh200-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/103/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh201-costume.png",
+      "sha256": "0a596a621caa132326d3a1c543563900dcc064171c211e3d86cdc3e45bc64402",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh201-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "0a596a621caa132326d3a1c543563900dcc064171c211e3d86cdc3e45bc64402",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh201-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/104/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh202-costume.png",
+      "sha256": "ccd8ee0516d030cef5f5509d625621282c83210ab96cff88a11d29da833a30cc",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh202-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "ccd8ee0516d030cef5f5509d625621282c83210ab96cff88a11d29da833a30cc",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh202-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/105/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh203-costume.png",
+      "sha256": "2182ecd181719cea2b1821097bf45ab97a10e92fe69e85bf296636a1cf74c4cf",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh203-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "2182ecd181719cea2b1821097bf45ab97a10e92fe69e85bf296636a1cf74c4cf",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh203-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/106/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh204-costume.png",
+      "sha256": "cb1a6d367e8d9545757dfe630a26a171e6f81e868df9b6c2f954aea8264bb8d1",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh204-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "cb1a6d367e8d9545757dfe630a26a171e6f81e868df9b6c2f954aea8264bb8d1",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh204-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/107/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
+    },
+    {
+      "path": "images/sheet-fh205-costume.png",
+      "sha256": "f1ba5b82ca6fa167ff35ab73d94aa54f1503400b652ff56fbac75655cda2f4cc",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "sheet-fh205-costume",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Original historical dress image or reference plate for the local atlas.",
+      "provenance": {
+        "observed_sha256": "f1ba5b82ca6fa167ff35ab73d94aa54f1503400b652ff56fbac75655cda2f4cc",
+        "status": "generated-file-match",
+        "board_id": "sheet-fh205-costume",
+        "prompt_sources": [
+          "source/contributions/chinese-historical-costume.json#/boards/108/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text-only generation from costume research. The project image is the unmodified generated PNG."
+      }
     }
   ],
   "audit": {

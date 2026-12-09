@@ -72,12 +72,14 @@ function score(e,q=query){const n=normalize(q),translated=globalThis.ATLAS_LOCAL
 function getResults({scope=category,dimension=$('dimension-filter').value,style=styleFilter,q=query}={}){
  const ts=tokensFor(q);return D.entries.filter(e=>matchesCategory(e,scope)&&(dimension==='all'||!dimension||e.dimension===dimension)&&(!style||clothingCategories.has(e.category)&&e.styles.includes(style))&&ts.every(t=>matchesToken(e,t)));
 }
+const directoryEntryOrder=new Map(D.categories.flatMap(c=>(c.directory_order||[]).map((id,i)=>[id,i])));
 function sortResults(arr){return arr.sort((a,b)=>{
  if(sortOrder==='relevance'&&query){const diff=score(b)-score(a);if(diff)return diff}
  if(sortOrder==='name')return entryName(a).localeCompare(entryName(b),AtlasI18n.localeTag());if(sortOrder==='id')return a.id.localeCompare(b.id,undefined,{numeric:true});
  if(mode==='illustrated')return (boardOrder.get(a.visual?.board)??9999)-(boardOrder.get(b.visual?.board)??9999)||a.visual.row*a.visual.columns+a.visual.column-(b.visual.row*b.visual.columns+b.visual.column);
  return categoryOrder.get(a.category)-categoryOrder.get(b.category)
   ||Number(Boolean(b.denier))-Number(Boolean(a.denier))
+  ||(directoryEntryOrder.get(a.id)??Number.MAX_SAFE_INTEGER)-(directoryEntryOrder.get(b.id)??Number.MAX_SAFE_INTEGER)
   ||a.id.localeCompare(b.id,undefined,{numeric:true});
 })}
 function categoryButton(id,label,count){return `<button data-category="${id}"><span>${esc(localizedText(label))}</span><small>${count}</small></button>`}
@@ -141,6 +143,7 @@ function isAgeComparisonCategory(){return category==='female_life_stages'||categ
 function comparisonPanel(){
  if(view!=='terms')return '';
  if(category==='body')return 'body-dimensions';
+ if(costumeComparisonIsActive())return 'costume-comparisons';
  return isAgeComparisonCategory()?'age-stage-comparison':'';
 }
 function renderComparison(){
@@ -149,9 +152,11 @@ function renderComparison(){
  $('reference-entries-title').hidden=!panel;
  $('body-dimensions').hidden=panel!=='body-dimensions';
  $('age-stage-comparison').hidden=panel!=='age-stage-comparison';
+ $('costume-comparisons').hidden=panel!=='costume-comparisons';
  comparisonEntryIds=[];
  if(panel==='body-dimensions')renderBodyDimensions();
  if(panel==='age-stage-comparison')renderAgeComparison();
+ if(panel==='costume-comparisons')renderCostumeComparisons();
 }
 function renderTerms(){
  resetTermAutoLoad();
@@ -161,6 +166,7 @@ function renderTerms(){
  $('entry-grid').innerHTML=count?filteredEntries.slice(0,limit).map(entryCard).join(''):`<div class="empty" style="grid-column:1/-1"><strong>当前条件下没有结果</strong><p>可以先移除细分或风格，再扩大目录范围。</p><div class="empty-actions"><button class="btn" data-remove-filter="facets">清空筛选</button><button class="btn" data-remove-filter="scope">保留关键词，查全部图鉴</button></div></div>`;
  renderedTermCount=Math.min(limit,count);
  renderTopicContext();renderActiveFilters();renderAccessoryContext();renderWearingPreviewControls(filteredEntries);$('pose-group-index').hidden=true;$('role-kind-quicklinks').hidden=true;
+ renderCostumeNavigation();
  renderComparison();
  renderSubdivisionNavigation();
  for(const b of document.querySelectorAll('[data-result-view]'))b.setAttribute('aria-pressed',b.dataset.resultView===view);

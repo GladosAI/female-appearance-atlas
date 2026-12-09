@@ -2,7 +2,7 @@
 
 [打开配图词条](../index.html?section=fashion_history) · [传统、国风与年代](../index.html?section=branch_history_culture) · [第38版提示词](../prompts/image-prompts-v38.json) · [第39版提示词](../prompts/image-prompts-v39.json)
 
-第39版继续增加48项，本专题现有96项、六个分组，各16项。保留原有中国、欧洲与近现代三组，新增中国时段补充、日本与朝鲜半岛及其他地域选编。卡片标明参考年代、地域与结构观察点。
+本专题现有 205 项、11 个分组。[中国古代衣冠与定妆](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86)包含常服、婚服与后妃命妇礼服的并排对照。服装结构、冠妆、鞋履和织物可分别浏览，图例详情可往返查看相关服饰和细节。
 
 中国和欧美组按各自时间线观察。日韩组包含两条并行路线，详情中的相邻参照只显示日本或朝鲜半岛各自的服装。地域选编按区域提供并列参照，年代用于定位，不表示国家、族群或文化之间存在先后替代关系。搜索和名称排序会改变展示顺序。
 
@@ -160,9 +160,153 @@
 | FH095 | 约20世纪中叶 · 南亚·旁遮普地区 | 旁遮普萨尔瓦卡米兹 | 长上衣配宽裆收口长裤与披巾，裤量成为识别点；同属南亚，长裤组合与裙装、纱丽是并行的区域穿法。参照范围：南亚。 |
 | FH096 | 约1950年代 · 东南亚·海峡土生华人社群 | 1950年代娘惹卡巴雅 | 花绣短上衣配沙龙长裙，以扣饰连接前襟；与爪哇样式并看区域交流，图例用内层覆盖并简化刺绣。参照范围：东南亚。 |
 
+## 中国古代衣冠与定妆
+
+商代晚期至清末的女性衣冠，涵盖常服、婚服、礼服、女童服饰与舞台造型。 [浏览本组图例](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86)
+
+| 编号 | 年代与地域 | 名称 | 形制与演变观察 |
+| --- | --- | --- | --- |
+| [FH103](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH103) | 商代晚期 · 中国·安阳殷墟 | 晚商贵族女子玉笄裙装 | 玉笄横穿高髻，深色短衣与及踝褶裳分层，腰前垂短蔽膝。比较玉笄、衣摆与围腰垂片的位置。 |
+| [FH104](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH104) | 先秦周礼语境 · 中国·先秦 | 周礼玄纁婚服定妆 | 近黑交领长衣沿领襟、袖缘和衣摆施纁红细边，窄带束腰，玉笄固髻。从素底与窄缘的深浅对比辨认衣襟走向。 |
+| [FH159](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH159) | 西周晚期题材 · 中国·晋地曲沃 | 西周晋国多璜组玉佩礼装 | 多列玉璜与珠串从颈前垂到膝下，深色短上衣和赭色长裳衬出玉饰。看颈挂组佩的垂挂方式、玉璜排列与衣裳底色。。 |
+| [FH105](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH105) | 战国 · 中国·战国 | 战国采桑女劳作装 | 窄袖短襦、长裙与系带围腰组合，低髻用素笄固定，便于看清手臂活动范围。观察围腰怎样覆住裙前，以及窄袖怎样给手臂留出活动空间。 |
+| [FH106](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH106) | 战国 · 中国·战国 | 战国楚风修袖舞衣 | 窄身绕裹长衣搭特别长的窄袖，几何织锦边沿衣襟和延长的袖缘分布。看画面两侧垂袖长短的差异，以及下摆的斜向绕裹。 |
+| [FH127](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH127) | 战国中晚期 · 中国·楚地江陵 | 战国楚地龙凤虎纹绣罗衣 | 交领直裾的薄罗衣罩在内袍外，龙、凤、虎纹沿袖和袍身排布。对照 FH049 绵袍示意观察薄罗衣的轻量和垂感。 |
+| [FH128](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH128) | 西汉前期 · 中国·长沙国 | 西汉直裾素纱襌衣叠穿 | 浅色无里素纱衣配较厚的深色锦缘，直裾外衣与完整内袍分层。看同一束光下素纱、锦边与内袍的透光差别。 |
+| [FH160](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH160) | 西汉前期 · 中国·长沙马王堆 | 西汉马王堆朱红菱纹曲裾绵袍 | 朱红菱纹罗衣从交领向腰胯合围，曲裾斜边延至近地衣摆，袖量宽而袖口收窄。可与直裾素纱襌衣对照交叠下摆和面料厚度。。 |
+| [FH143](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH143) | 约前2世纪 · 中国·滇池地区 | 古滇女织工短衣裹裙 | 对襟短衣的织纹缘边与裹裙分层，扁髻从两侧伸展，坐姿留出腰机操作空间。看短衣袖长、围裹裙与大腿上的织带在坐姿中怎样错开。 |
+| [FH129](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH129) | 约前2世纪后半 · 中国·西汉中山国 | 西汉中山巾帼广袖侍灯装 | 发髻覆巾，广袖长衣在跪坐时拢至身侧，袖缘和衣摆落褶清楚。对照站姿长袍，看跪坐时宽袖与裙摆怎样堆叠。 |
+| [FH107](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH107) | 东汉 · 中国·东汉 | 东汉间色襦裙日装 | 窄袖短襦与高腰间色长裙分开穿，侧偏低髻搭一枚素钗。从上衣下缘辨认分体结构，再看彩色裙片怎样垂落。 |
+| [FH108](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH108) | 东汉 · 中国·东汉 | 东汉宽袖乐舞衣 | 大幅宽袖接在连续长衣上，抬起一袖时能看到袖腔和布料弧线。对比抬手与收手两侧的袖腔形状。 |
+| [FH097](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH097) | 东汉永平年间以降至220年 · 中国·东汉宫廷 | 东汉皇后谒庙步摇礼服 | 深绀上身与皂色下部连成深衣式长衣，交领与袖缘用窄边标示，假髻上配金枝垂珠步摇。看上下色的分界、长衣连续的轮廓，以及小型枝状首饰怎样随发髻固定。 |
+| [FH144](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH144) | 东汉后期 · 中国·巴蜀彭山 | 东汉巴蜀挽袖提水女装 | 布巾包发，交领工作衣以织带束住，袖口挽起，两手提桶。从正面观察挽袖后的手臂露出量与工作衣的开合。 |
+| [FH145](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH145) | 约3—4世纪 · 中国·河西嘉峪关 | 魏晋河西庖厨和面围腰装 | 窄袖交领衣配工作围腰和长裤，俯身和面时前臂仍留有活动空间。看袖口、围腰与裤腿各自的长度，以及俯身时衣角的落点。 |
+| [FH109](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH109) | 约3—6世纪 · 中国·魏晋六朝 | 魏晋杂裾垂髾造型 | 宽袖交领上衣配长裙，腰侧垂下几片尖角衣片与细长布带。看尖角垂片、细带与长裙之间的重叠。 |
+| [FH111](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH111) | 约3—6世纪 · 中国·魏晋六朝 | 六朝女侍短襦围腰装 | 短襦与工作裤外系窄长围腰，布条在腿边约束裤脚，便于活动。看工作裤、围腰与绑腿如何收住各自的余量。 |
+| [FH110](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH110) | 约4世纪末—6世纪后半 · 中国·北朝 | 北朝裲裆叠穿裤褶女装 | 独立无袖裲裆叠在窄袖长褶衣外，宽裤在小腿束住，搭软靴。比较无袖外层、窄袖长衣和绑腿下装的衔接。 |
+| [FH161](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH161) | 北魏平城时期题材 · 中国·平城大同 | 北魏平城风帽女乐琵琶装 | 黑色风帽护住耳后与颈背，交襟长袖衣配暗红长裙，坐姿保留双手与琵琶位置。看风帽垂片、窄袖腕部和坐姿的裙摆堆叠。。 |
+| [FH175](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH175) | 北朝中晚期题材 · 中国·河北景县与晋阳女俑题材 | 北朝漆纱笼冠女官襦裙 | 黑色笼冠固定发髻，交领长袖襦在腰间过渡到深色长褶裙。看笼冠包住发髻的位置，以及短襦与裙腰的分界。 |
+| [FH146](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH146) | 西魏 · 中国·敦煌莫高窟 | 西魏敦煌女供养人层袖裙装 | 浅色内襟与暖赭外层分开，长裙搭肩带和下垂窄系带。看宽袖落在肩带外侧时，上衣和长裙各自保留的轮廓。 |
+| [FH098](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH098) | 约6世纪中后期 · 中国·北齐 | 北齐小冠女侍裙装 | 小冠束住发髻，交领襦的长袖贴近前臂，下接高腰长裙。对照女侍俑观察小冠、袖口的收窄和裙腰的位置。 |
+| [FH147](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH147) | 北周 · 中国·长安粟特家庭 | 北周粟特联珠鸟纹翻领袍 | 翻领长袍以联珠成圈，圈内排双鸟，窄袖与贴腿裤便于移动。分别看翻领边线、贯穿长袍的成组织纹与下方裤装。 |
+| [FH130](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH130) | 隋代开皇年间 · 中国·安阳 | 隋代跽坐女乐间色裙装 | 平髻后插梳，窄袖襦配高系间色长裙，跽坐时裙片向两膝垂落。观察胸前裙带、膝部裙褶和乐器之间的空间。 |
+| [FH099](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH099) | 唐代（618—907年） · 中国·唐代北方 | 唐代帷帽骑马女装 | 帷帽搭配贴臂短衣、窄围巾和宽裤，裤装与腰线在正面清楚可见。看短衣衣摆和裤腿的分界，以及帽檐的垂纱如何留出正面视线。 |
+| [FH113](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH113) | 唐代 · 中国·唐代 | 唐代西域乐舞裤装 | 窄袖短衣、宽腰带、分片摆和长裤形成可活动的层次，细披带落在手臂外侧。注意屈膝时裤装的活动余量，以及独立腰带如何固定短摆。 |
+| [FH114](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH114) | 唐代 · 中国·唐代 | 唐代市井女工半臂布裙 | 素色窄袖衫外搭短袖半臂，配自然下垂的粗布长裙，低髻便于劳作。对照半臂的袖口、内衫的长袖和低调的布纹。 |
+| [FH178](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH178) | 唐代婚服制度题材 · 中国·唐代官宦家婚礼题材 | 唐代花钗大袖连裳婚服 | 花钗插在高髻上，青色大袖衣与裙身相属，内缘和裙缘用小面积朱色提亮。看花钗与宽袖的比例，辨认衣裙上下相属的外轮廓。 |
+| [FH176](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH176) | 唐代宫廷题材 · 中国·唐代宫廷 | 唐代皇后钿钗礼衣 | 发髻上插金色钿钗，阔袖上衣与长裙分层，衣缘和垂帛勾出整套轮廓。看钿钗、阔袖和裙身如何分层。 |
+| [FH162](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH162) | 唐代约7世纪末至8世纪前半 · 中国·关中唐墓图像题材 | 唐代女侍幞头圆领袍 | 黑幞头配闭合圆领窄袖长袍，腰束窄革带，下穿宽裤和软靴。与翻领马球装并看时，领口、幞头和束带是辨认点。。 |
+| [FH148](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH148) | 约8世纪 · 中国·唐代骑乘题材 | 唐代女马球手翻领窄袖装 | 红翻领窄袖胡衫束皮带，下接骑裤和软靴，球杖放在体侧。对照 FH099 帷帽骑装，看两种骑乘造型的领口、袖量与靴口。 |
+| [FH112](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH112) | 约7世纪末—8世纪中叶 · 中国·盛唐前后 | 盛唐花钿与高腰襦裙 | 高系裙腰与圆弧领短衫搭披帛，小梳和额间花钿集中在面部上方。可对照高腰裙系带与披帛的搭法，同时留意额间花钿。 |
+| [FH149](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH149) | 唐代约8世纪 · 中国·吐鲁番阿斯塔那 | 唐代阿斯塔那弈棋裙装 | 高髻、宽袖衫与高系长裙在坐姿中保留轮廓，披帛落在肩与膝旁。看座面附近裙褶的方向和抬臂时露出的袖里。 |
+| [FH163](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH163) | 唐代题材·北宋画卷传本 · 中国·唐代宫中织作题材 | 唐代宫中捣练窄袖工作装 | 短外袖下露贴腕内袖，高束长裙配布鞋，站立握木杵时前臂与衣摆分开。看捣练施力时贴腕内袖的位置和长裙的垂量。。 |
+| [FH115](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH115) | 约9世纪中叶—10世纪 · 中国·晚唐至五代 | 晚唐五代簪花大袖礼装 | 高髻簪花，宽阔对襟长衫外廓与垂帛围出纵向层次，高腰裙从衣襟间显露。看对襟宽衣与内层高腰裙怎样同时显露。 |
+| [FH164](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH164) | 五代时期 · 中国·敦煌 | 五代敦煌比丘尼袈裟与裙装 | 赭褐袈裟斜披在窄袖上衣和长裙外，方片拼缝可辨，足着布履。斜披田相缝线与内衣袖口能提示人物身份。。 |
+| [FH131](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH131) | 五代·前蜀末期 · 中国·成都 | 前蜀宫中金莲冠云霞衣 | 低冠如开放金莲，浅青长衣用小幅云纹装饰袖和衣身，衣层自下摆露出。看小冠与长衣的体量差，以及云纹对素色衣身的点缀。 |
+| [FH132](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH132) | 五代十国·南唐 · 中国·江南 | 南唐夜宴乐舞披巾裙装 | 素色短上衣配朱红长裙，深色软巾从肩背垂至臂侧，裙褶随侧向舞步偏移。看紧袖和披巾在侧向迈步时各自的轮廓。 |
+| [FH116](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH116) | 北宋 · 中国·北宋宫廷 | 北宋皇后花钗冠袆衣 | 花钗礼冠与面部珠钿呼应，深青袆衣用对鸟纹和深红衣缘组织层次。比较礼冠首饰、额面珠钿与袆衣对鸟纹的分布。 |
+| [FH150](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH150) | 宋代 · 中国·宋代蹴鞠题材 | 宋代女子蹴鞠束裙装 | 短衣配侧边收起的长裙，低抬脚时可看见内搭裤脚与布鞋，球贴近脚背。比较支撑脚和低抬脚周围的布量，留意收裙后露出的裤脚。 |
+| [FH133](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH133) | 约10世纪末至北宋初 · 中国·敦煌与于阗 | 敦煌壁画于阗女供养人高冠礼衣 | 金饰高冠两侧配垂珠与簪饰，额间贴花，绛色长衣配素色内袖。看高冠、面妆与衣身纹饰如何分布在不同高度。 |
+| [FH165](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH165) | 北宋题材 · 中国·北宋城市家居 | 北宋执筅点茶衫裙 | 青灰直领外衫搭长裙，袖口贴腕，垂手将竹筅落入黑釉茶盏。看短桌前的收袖、两手分工和茶筅的落点。。 |
+| [FH179](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH179) | 两宋婚服题材 · 中国·宋代城居礼俗 | 宋代青绿大袖新妇衣裙 | 青绿色大袖衫两襟近直，长裙内叠，冠钗和少量垂饰分布在头肩附近。观察大袖衫与内裙的长度、直襟和佩饰所在位置。 |
+| [FH134](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH134) | 约11世纪中叶—12世纪初 · 中国·辽境契丹 | 辽代契丹白额带左衽长袍 | 白额带包住前额，宽身长袍交领左衽，窄缘标出襟线，衣摆近地。从襟缘看开衽方向，再比较袍身到襟口的宽窄。 |
+| [FH182](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH182) | 两宋童装题材 · 中国·宋代家居 | 宋代女童补缀小衣与长裙 | 短衣以数块近色布料拼缀，下配深色长裙和软布鞋，双髻体量小。看小衣的拼缝、袖长与裙腰位置。 |
+| [FH135](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH135) | 辽晚期 · 中国·河北宣化 | 辽代宣化襦裙阔裤叠穿 | 短襦、覆裙、阔裤分成三层，迈步时裙下的两条裤腿清楚可见。比较裙片翻起时外裙的直面与独立裤脚。 |
+| [FH136](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH136) | 北宋晚期 · 中国·汴京 | 北宋汴京媒人黄包髻背子 | 黄布包髻与直身开襟背子相配，内搭长裙，手执收拢的青凉伞。看包髻、背子和伞三处职业线索如何在全身图里读出。 |
+| [FH151](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH151) | 西夏中晚期 · 中国·河西敦煌 | 西夏敦煌侍女桃髻开衩短衫 | 桃形髻配交领窄袖短衫，侧衩下露细褶裙，鞋头微翘。与 FH137 的贵族礼装对照，辨认发髻和莲蕾冠、短衫和长袍。 |
+| [FH117](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH117) | 南宋 · 中国·南宋市井 | 南宋市井女贩围腰衫裙 | 对襟短衫与包裹裙搭工作围腰，素簪配低髻，衣层与手边的浅篮分明。看围腰上缘怎样把短衫和长裙的层次分开。 |
+| [FH100](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH100) | 约12世纪中后期 · 中国·金代北方 | 金代贵妇盘领丝袍 | 盘领丝袍采用窄袖与侧开裾，开口可见深色内层，配束带和软靴。看盘领、侧开裾和内外丝织物的层次。 |
+| [FH137](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH137) | 西夏中晚期 · 中国·瓜州榆林窟 | 西夏莲蕾冠开衩窄袖女袍 | 闭合的莲蕾状冠罩髻，窄袖开衩长袍下露出百褶裙，裙前垂带。看帽体怎样罩住发髻，以及袍侧开处如何露出细褶。 |
+| [FH166](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH166) | 金代晚期题材 · 中国·山西侯马 | 金代侯马团花袄装旦定妆 | 团花窄袖红袄以黄巾束腰，花状发髻配扇，交步时布鞋仍看得清。区别金代杂剧装旦的窄袖红袄与后世戏曲定妆。。 |
+| [FH138](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH138) | 约13世纪前半 · 中国·南宋福州 | 南宋福州印金花边罗单衣 | 紫褐色窄袖罗衣两襟自然垂下，花边沿前襟排列，下搭浅色细褶长裙。放大比较素罗衣身、花边以及裙面的不同质感。 |
+| [FH167](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH167) | 南宋晚期 · 中国·江西德安 | 南宋德安暗花罗衣与罗裙 | 褐黄罗衣有浅淡植物暗纹，窄袖与平直前缘分明，外衣侧开处露出浅色细褶裙。看罗地暗纹、侧开与细褶裙的质感差异。。 |
+| [FH139](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH139) | 元初 · 中国·湖南华容 | 元初华容水草双鱼纹罗夹袍 | 有内里的罗袍罩在长裙外，成对水草鱼纹分布在衣身，袖口与裙底层次可辨。观察低反差织纹怎样沿着袍面的褶线变化。 |
+| [FH118](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH118) | 元代 · 中国·元代 | 元杂剧女伶云肩戏装 | 短衣、独立云肩、长裙和小帽组合成舞台轮廓，衣缘保留低调织绣。观察抬臂后独立云肩是否仍能清楚辨认。 |
+| [FH119](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH119) | 元代 · 中国·元代 | 元代江南短衫坎肩日装 | 素色短衫外搭直襟坎肩，下配长裙与布鞋，低髻用布绳固定。从领边和系结辨认坎肩与短衫这两层。 |
+| [FH120](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH120) | 元代 · 中国·元代 | 元代罟罟冠侧面礼装 | 冠底兜帽贴头，上承细长高冠，顶部前后外张，斜侧角度能看清两端与袍服分量。斜侧看冠顶张出的轮廓、帽体高度与贴头兜帽。 |
+| [FH152](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH152) | 约14世纪前半 · 中国·山西永乐宫 | 元代永乐宫玉女执盒定妆 | 双髻配宽袖长衣，肩带分垂于盒两侧，下摆露出分层裙料。看拿起长盒时宽袖怎样弯折，以及肩带和袖缘如何分开。 |
+| [FH168](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH168) | 元代约1320年代 · 中国·山西洪洞广胜寺 | 元代洪洞尚食女侍奉盘衣裙 | 交领上衣与长裙在腰部换层，花枝纹局部点缀，双手平托盛有盖碗的漆盘。看奉盘时两袖的走向、腰线和步幅。。 |
+| [FH126](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH126) | 明初 · 中国·江阴 | 明初江阴乌霞衣婚礼定妆 | 淡粉上衣与暗红分体长裙叠穿，深色圆纹乌霞衣覆肩，从领口两侧垂下。分辨披肩垂片与上衣的前襟，看头饰如何配合。 |
+| [FH121](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH121) | 明代 · 中国·明代宫廷 | 明代皇后凤冠霞帔大衫 | 凤式礼冠配朱色宽袖大衫，两条深色霞帔从肩垂到身前，末端缀小坠。用前垂双帔与直身长衣对照皇冠及宽袖的体量。 |
+| [FH140](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH140) | 约15世纪中叶 · 中国·明代湖北藩府 | 明代湖北藩府金饰髻架袄裙 | 深色髻架托住顶花，金箍与鬓边簪饰分层，下搭深青袄与朱褐长裙。区分髻架底部金箍、顶花及两侧小件的位置。 |
+| [FH180](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH180) | 明代婚俗题材 · 中国·明代民间 | 明代民间花钗大袖嫁衣 | 花钗配交领红色大袖衣，深红长裙露出正中的平整裙面。看花钗的体量、上衣的袖幅和外衣覆过裙腰的位置。 |
+| [FH183](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH183) | 明代童装题材 · 中国·明代家居 | 明代女童交领夹袄与褶裙 | 交领夹袄用窄带系合，衣摆覆住褶裙腰，发分双髻。读交领方向、夹层厚度、袖口与裙褶。 |
+| [FH169](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH169) | 明代中前期题材 · 中国·吴门 | 明代吴门纨扇仕女襟边衫裙 | 浅色阔袖衣襟沿深色窄边转折，下接素长裙，圆纨扇握于腰腿一侧。纨扇、宽袖和斜襟线同时清晰可见。。 |
+| [FH153](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH153) | 明中后期题材 · 中国·山东曲阜 | 明代曲阜妆花纱圆领叠裙 | 妆花纱圆领外衫叠在实色里衣外，肩袖织纹与下裙的结构分开。比较圆领外纱、袖带纹和实色内层的边缘。 |
+| [FH122](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH122) | 约16世纪中叶—17世纪前半 · 中国·明代中晚期 | 明中晚期立领琵琶袖马面裙 | 立领袄覆住裙腰，袖身鼓宽而袖口收窄，马面裙平整裙门至脚背。以收窄袖口和凸出的袖腹确认琵琶袖的形状。 |
+| [FH170](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH170) | 明代晚期题材 · 中国·明代汉式女装 | 明代直领对襟长披风 | 桃红长外衣有直领对襟和阔袖，前缘顺直下垂，露出浅色里衣与深色褶裙。看袖身和两条垂直襟缘，掌握有袖外衣的轮廓。。 |
+| [FH177](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH177) | 明代大典礼服题材 · 中国·明代宫廷 | 明代皇后大典翟衣 | 深青礼衣排布成组长尾翟纹，正中垂蔽膝，冠饰镶珠并缀龙凤。与凤冠霞帔大衫并看衣身翟纹、蔽膝与大衫的轮廓差别。 |
+| [FH101](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH101) | 约明末（16世纪末—17世纪前半） · 中国·江西九江 | 明末折枝花卉单衣与罗裙 | 折枝花卉暗纹单衣作交领斜襟，长袖宽垂，下配有内衬的罗裙。看同色暗花与织物光泽的变化、宽袖垂坠和上下分体。 |
+| [FH141](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH141) | 清代康熙至雍正 · 中国·江南农桑 | 清初江南整经女工围腰装 | 斜襟窄袖短衫搭深色围腰和长裤，手旁留出整经所用纱线。观察前臂袖口、围腰与宽裤为动作预留的余量。 |
+| [FH171](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH171) | 清代康雍题材 · 中国·清初室内女装题材 | 清初绒边冬衣对镜定妆 | 棕色冬衣的领缘和袖口露一层短绒，长裙垂地，手持圆镜查看衣领。看冬衣领缘、袖缘与内层绒面的质感。。 |
+| [FH123](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH123) | 约18世纪—19世纪初 · 中国·清代中期 | 清中期满族箭袖袍与坎肩 | 低贴的小两把头配大襟袍和独立坎肩，箭袖宽端顺手背伸出。注意箭袖对手背的覆盖，以及大襟外叠穿坎肩的体量。 |
+| [FH142](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH142) | 清代乾隆年间 · 中国·清代宫廷 | 清乾隆皇后冬朝褂与皮朝袍 | 冬朝冠、石青朝褂与明黄朝袍分层，马蹄袖和毛缘从外褂两侧显露。分辨厚内袍的马蹄袖、长朝褂和朝冠的分工。 |
+| [FH154](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH154) | 近世传统服饰定妆 · 中国·贵州桐梓 | 黔北桐梓苗族挑花袖筒与蜡染褶裙 | 对襟布衣配独立挑花袖筒、蜡染百褶裙和围腰，小腿用布绑扎。看袖筒和绑腿的织绣边界，以及围腰和蜡染褶裙各自的长度。 |
+| [FH172](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH172) | 清代题材 · 中国·内蒙古鄂尔多斯 | 清代鄂尔多斯四开裾长坎肩 | 无袖长坎肩罩过窄袖长袍，前后和两侧分裾，侧面开口露出内层袍料。看衣摆的分片、侧裾开口和袍袖的层次。。 |
+| [FH155](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH155) | 清代19世纪 · 中国·清代家居服 | 清代博古团纹绣纱便衣 | 宽袖便衣错置器物纹团窠，袖缘较深，与下方素面长裙形成对照。放大比较不同的瓶、鼎和文房器物在团纹内的组合。 |
+| [FH157](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH157) | 清晚期 · 中国·清代汉式命妇礼装 | 晚清汉式白鹇补子长霞帔 | 无袖长霞帔罩在宽袖袍与长裙外，胸前方补呈白鹇纹。看方补如何随前襟分合，比较无袖外帔与内袍袖量。 |
+| [FH102](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH102) | 约19世纪后半—清末 · 中国·清晚期江南 | 清晚期江南云肩袄裙 | 四合如意云肩独立覆在大襟宽袖袄上，镶滚边勾出襟袖，下搭马面裙。看云肩的覆盖范围、袖口镶滚和马面裙中间平整的裙门。 |
+| [FH124](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH124) | 约19世纪后半—清末 · 中国·清晚期 | 晚清大拉翅氅衣与花盆底 | 黑缎大拉翅横展，宽袖蓝氅衣由侧开裾露出内袍，前侧伸足便于看鞋底中部承台。比较横向头饰、侧开叠襟和鞋底承台。 |
+| [FH125](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH125) | 约19世纪后半—清末 · 中国·清晚期 | 晚清汉式黑褂红裙婚装 | 黑缎对襟褂下配红色褶裙，裙门相对平整，帽饰与折起的红头巾留出面部。辨认黑褂中心开合、红裙的平直裙门与侧面的褶量。 |
+| [FH156](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH156) | 约19世纪中后期 · 中国·广州珠江 | 晚清珠江船家女头巾衫裤 | 格纹头巾包发，短斜襟衣配宽裤，收袖后便于握桨。对照同组的客家长衫，看短衫、袖口和裤脚的劳动余量。 |
+| [FH184](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH184) | 晚清童装题材 · 中国·清代冬季童装 | 清代女童虎头帽与夹坎肩 | 软质虎头帽护住头顶，夹坎肩外叠在有袖衣上，搭长裤和布鞋。看帽耳、护边和无袖坎肩露出的袖层。 |
+| [FH158](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH158) | 清末题材 · 台湾南部·六堆 | 清末六堆客家靛蓝大襟长衫 | 靛蓝布衫沿右大襟扣合，黑缘袖口配宽直裤，衣摆及膝前上方。沿右襟看固定点，看黑色滚边怎样凸显袖口和领口。 |
+| [FH173](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH173) | 清末题材·依据传承服饰设计 · 中国·闽东罗源 | 闽东罗源畲族凤凰冠绣缘礼装 | 凤冠扣在盘发上，大襟上衣的领肩袖缘施彩绣，长裙、围身裙与脚绑分层。看绣缘、围身裙和脚绑三处分层，把礼装与头饰连起来观察。。 |
+| [FH181](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH181) | 清代光绪十五年大婚题材 · 中国·清代满族宫廷 | 清代满族宫廷大婚同合袍与龙凤褂 | 红色同合袍与深色前开外褂叠穿，团绣和袖端构成分层。并看袍、褂、袖端与汉式黑褂红裙的衣裙关系。 |
+| [FH174](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E4%B8%8E%E5%AE%9A%E5%A6%86&entry=FH174) | 清末宣统时期 · 中国·山西太原 | 清末太原女学堂教员衫裙 | 低立领大襟衫与深色长裙分层，素发髻和线装书提示学堂情境。看大襟与深裙的分层，亦可用于识别清末学堂题材。。 |
+
+## 中国古代衣冠结构
+
+以平铺、侧面、后侧与局部对照观察衣物的穿戴、开合和裁片。 [浏览本组图例](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E7%BB%93%E6%9E%84)
+
+| 编号 | 年代与地域 | 名称 | 形制与演变观察 |
+| --- | --- | --- | --- |
+| [FH185](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E7%BB%93%E6%9E%84&entry=FH185) | 西汉前期 · 中国·长沙马王堆 | 汉代曲裾展开与绕襟 | 左为展开衣身，中为侧面包绕，右为后侧覆搭。从平铺衣缘追到侧面、后侧的斜襟。 |
+| [FH186](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E7%BB%93%E6%9E%84&entry=FH186) | 唐代 · 中国·唐代衫裙 | 唐代半臂与长袖内衫分层 | 左为短袖外衣、内衫和裙的平铺，中为侧面，右为背面。顺着肘部短袖缘辨认内袖从何处露出。 |
+| [FH187](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E7%BB%93%E6%9E%84&entry=FH187) | 唐代 · 中国·唐代襦裙 | 唐代坦领、高裙腰与披帛 | 平铺显示圆弧领边，正面显示裙腰与内层，后侧显示披帛绕肩。对照坦领弧线与披帛的前后节奏。 |
+| [FH188](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E7%BB%93%E6%9E%84&entry=FH188) | 两宋 · 中国·宋代罗衣与褙子 | 宋代褙子直襟与侧开衩 | 平铺可见双直襟，侧面露出开衩和里裙，后侧显示外衣垂量。沿直襟下看，再从侧衩识别被遮住的内裙。 |
+| [FH190](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E7%BB%93%E6%9E%84&entry=FH190) | 元代 · 中国·元代蒙古冠饰 | 元代罟罟冠冠架与兜帽 | 左侧分陈冠架、覆面与兜帽，中右显示高冠的侧面和后侧罩接。看兜帽包头与高冠基座的交接。 |
+| [FH189](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%A1%A3%E5%86%A0%E7%BB%93%E6%9E%84&entry=FH189) | 明代马面裙题材 · 中国·明代裙装 | 明代马面裙裙门、侧褶与围裹 | 平铺看腰带和褶带，正面看平裙门，后侧看重叠与褶片转折。看平整裙门如何与左右的密褶相接。 |
+
+## 中国古代发髻冠妆
+
+从发髻、冠饰、妆面与耳饰近景观察不同时代和地区的头部装束。 [浏览本组图例](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86)
+
+| 编号 | 年代与地域 | 名称 | 形制与演变观察 |
+| --- | --- | --- | --- |
+| [FH191](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH191) | 晚商至西周题材 · 中国·商周礼俗 | 商周高髻、玉笄与玉玦 | 正面与侧面呈现盘髻和插笄，器物近景可辨笄首和玉玦缺口。辨认长杆玉笄和带缺口的玉玦。 |
+| [FH192](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH192) | 东汉题材 · 中国·东汉首饰 | 东汉偏髻、步摇与耳珰 | 正侧近景呈现偏低发髻与垂珠步摇，器物列给出步摇长杆和耳珰。分辨偏在后侧的发结、带垂珠的步摇与塞形耳饰。 |
+| [FH193](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH193) | 南北朝题材 · 中国·六朝妆发 | 六朝高环髻与额黄 | 前侧两角度看高环髻与额心黄粉区域，单列花簪和粉盒。观察发环架高的位置和额黄的局部色区。 |
+| [FH194](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH194) | 盛唐至中唐题材 · 中国·唐代首饰与妆面 | 唐妆花钿、面靥、斜红与插梳 | 额间花钿、唇侧面靥与鬓前斜红分区，同图对照半月形插梳。分别辨识额心、两颊近口处与鬓边的妆饰。 |
+| [FH195](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH195) | 两宋宫廷妆饰题材 · 中国·宋代宫廷 | 宋代珠钿妆与高髻冠梳 | 正侧近景比较贴在额颊附近的珠钿与高髻冠梳，列出散珠和梳形。用侧面区分珠钿贴在脸上与耳饰垂在耳下的位置。 |
+| [FH196](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH196) | 辽代题材 · 中国·辽境契丹 | 辽代契丹额带、发辫与鱼形耳饰 | 侧面显示白额带后结和露耳位置，器物近景显示鱼形垂件。观察白额带绕头固定、发辫垂下的位置。 |
+| [FH197](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH197) | 元代 · 中国·元代蒙古装束 | 元代罟罟冠正侧近景与冠底 | 正侧位并看高冠轮廓、冠底帽缘和耳旁发辫，器物列显示兜帽与承托件。读高冠体量，以及织物帽缘如何贴近发际。 |
+| [FH198](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH198) | 明代 · 中国·明代女用头面 | 明代䯼髻与分心、挑心、掩鬓 | 正侧后角度呈现黑纱髻架和首饰在髻前、髻顶与两鬓的落点。辨认髻架与可单独插戴的成套头面。 |
+| [FH199](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%8F%91%E9%AB%BB%E5%86%A0%E5%A6%86&entry=FH199) | 清代 · 中国·清代满族冠妆 | 清代小两把头、大拉翅与一耳三钳 | 由左到右看低髻与横插扁方、晚清横展大拉翅、一侧耳垂三枚细环。看发架高低、扁方的插向与耳环各自的固定点。 |
+
+## 中国古代鞋履
+
+分时段并看鞋头、承台、鞋底与鞋帮构造。 [浏览本组图例](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E9%9E%8B%E5%B1%A5)
+
+| 编号 | 年代与地域 | 名称 | 形制与演变观察 |
+| --- | --- | --- | --- |
+| [FH200](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E9%9E%8B%E5%B1%A5&entry=FH200) | 战国至南北朝题材 · 中国·早期鞋履比较 | 楚式方头履、汉代岐头履与齿屐 | 鞋头由方头变化为分岐翘头，另列露出两道底齿的木屐。看前端的形状与鞋底结构，特别留意木屐厚度。 |
+| [FH201](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E9%9E%8B%E5%B1%A5&entry=FH201) | 唐宋元题材 · 中国·中世鞋靴比较 | 唐代翘头鞋、宋式布履与元式长靴 | 左为翘头绣边，中为低口布履，右为包住小腿的皮靴。比较鞋头前翘、鞋口深浅与靴筒高度。 |
+| [FH202](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E9%9E%8B%E5%B1%A5&entry=FH202) | 明清题材 · 中国·明清日常与童用鞋 | 明清平底绣履、花盆底与虎头鞋 | 平底绣鞋、底部中央设承台的花盆底与小码虎头童鞋并列。辨认鞋底中央承台、平底厚度与儿童鞋的尺度。 |
+
+## 中国古代织物纹样
+
+用相近取景比较织法、透感、绣线与礼服纹样。 [浏览本组图例](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E7%BB%87%E7%89%A9%E7%BA%B9%E6%A0%B7)
+
+| 编号 | 年代与地域 | 名称 | 形制与演变观察 |
+| --- | --- | --- | --- |
+| [FH203](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E7%BB%87%E7%89%A9%E7%BA%B9%E6%A0%B7&entry=FH203) | 汉宋明清样片 · 中国·丝织物 | 素纱、暗花罗、妆花与缂丝近景 | 左上素纱、右上暗花罗、左下妆花、右下缂丝，统一取景比较纱眼与织纹。比较开孔、低反差暗花、补色织纹和缂织轮廓。 |
+| [FH204](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E7%BB%87%E7%89%A9%E7%BA%B9%E6%A0%B7&entry=FH204) | 北朝至清代样片 · 中国·织锦、织金与盘金绣 | 联珠纹、纳石失织金、妆花纱与盘金绣 | 四块样片依次展示联珠圈、织入金线、纱地妆花与绣面盘线。比较金线进入经纬或停在绣面时的质感。 |
+| [FH205](../index.html?section=fashion_history&dimension=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E7%BB%87%E7%89%A9%E7%BA%B9%E6%A0%B7&entry=FH205) | 宋明清礼服纹样样片 · 中国·冠服纹样比较 | 凤纹、翟鸟纹、白鹇补子与海水江崖 | 同图并看长尾凤纹、成行翟鸟、方补单鸟与下摆波水立崖。注意成行纹带、方补与下摆边饰各自对应的位置。 |
+
 ## 资料与图像来源
 
-6张图页通过内置 image_gen 生成，保存在 images/，按FH001—FH096逐格对应。每项的相关阅读可进一步核对形制；下列来源作为研究入口与术语依据，部分细节和配色是结合材料所作的示意推演。
+116 张图页通过内置 ImageGen 生成。词条详情保留原始生成提示词和相关史料。部分细节和配色为根据资料创作的示意。
 
 - [中国丝绸博物馆 · 中国服饰的时代变化与服装结构](https://www.chinasilkmuseum.com/gwgk/info_4.aspx?itemid=26483&lcid=628)：历代服装的外形、衣裙比例和文化交融是本专题中国时间线的阅读起点；图例选取代表轮廓，配色与具体细节为原创示意。
 - [中国丝绸博物馆 · 南宋褙子、围裹式两片裙的裁剪与制作](https://www.chinasilkmuseum.com/yg/info_13.aspx?itemid=31106)：以南宋周氏墓出土衣裙为基础讨论褙子和围裹式两片裙，用于分辨长外衣、裙片与腰部固定结构。
@@ -199,3 +343,112 @@
 - [Kyoto National Museum · Kimono and Fashion: The Beauty of Kosode](https://www.kyohaku.go.jp/old/eng/theme/floor1_4/past/1F-4_20220209.html)：说明平安重衫内的小袖、外着用途的变化，以及江户纹样与印刷文化的关系。
 - [The Metropolitan Museum of Art · Outer Robe (Uchikake) with Mandarin Oranges and Folded-Paper Butterflies](https://www.metmuseum.org/art/collection/search/65607)：打挂在小袖外不束外带、衣裾加衬及礼仪使用的关系，图鉴仅比较穿法与衣物层次。
 - [Museum With No Frontiers · Sadberk Hanım Museum · Bindallı entari](https://sharinghistory.museumwnf.org/database_item.php?id=object%3BAWE%3Btr%3B22%3Ben%3BN)：19世纪奥斯曼绒面长衣与花枝金银线刺绣，可与18世纪开襟恩塔里的结构、材质和使用场景并列比较。
+- [故宫博物院 · 隋初皇后礼服“改制”考论](https://img.dpm.org.cn/Uploads/File/2021/07/23/u60fa916c79794.pdf#page=2)：第二页引《续汉书·舆服志》讨论东汉皇后谒庙服的上下色与连属形制。
+- [国立故宫博物院学术季刊 · 试论东魏北齐时期官方样式——邺城与晋阳随葬俑的特征研究](https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4766#page=11)：比较邺城、晋阳墓出土随葬俑，记录部分女侍的窄袖、高腰长裙及小冠。
+- [河南博物院 · 彩绘戴帷帽骑马女俑](https://www.chnmus.net/ch/collection/appraise/details.html?id=512157604994293381)：馆藏解析记录唐代骑马女俑的帷帽、紧袖短衣、围巾和宽裤。
+- [黑龙江省博物馆 · 金代齐国王墓丝织品服饰](https://bwgzl.hljmus.org.cn/b/cp/info/YjYtLTk3MzUyNTJmLTYyNDEtNDIyNy05ZWM0LTlhMDA3OTVkY2I0Mw%3D%3D)：出土衣物涵盖袍、裙、鞋、带和多种丝织品，馆藏说明提供盘领与开裾袍衫的观察依据。
+- [中国丝绸博物馆 · 黄绮折枝花卉女单衣与曲水如意云罗裙](https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=27787)：馆藏资料介绍九江万黄氏墓出土衣裙，结合织款判断织物年代，并说明斜襟和暗花组织。
+- [江西服装学院服饰博物馆 · 鬓云欲度绣罗襦——清代汉式女装馆藏展](https://museum.jift.edu.cn/info/1075/1048.htm)：馆藏展列出清代汉式女袄、袍裙及配饰，可对照大襟、镶边、衣袖和裙式。
+- [上海博物馆 · 罟罟冠（内蒙古博物院藏）](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00160870)：展品页介绍桦皮胎高冠从侧面看的叉状轮廓，区分现存冠体与织物兜帽、羽饰等整套构件。
+- [复旦大学出土文献与古文字研究中心 · 繁华致饰——洛阳西朱村曹魏大墓出土“三䥖蔽结”石楬初探](https://www.fdgwz.org.cn/Web/Show/4294)：研究引用皇后庙服步摇的枝珠记载，并与花枝状金属饰件互证。
+- [江西服装学院服饰博物馆 · 清代汉族女子服饰衍变](https://museum.jift.edu.cn/info/1085/1354.htm)：馆方说明并列袄裙、马面裙和清末江南云肩的穿用语境。
+- [中国国家博物馆 · 商邑翼翼 四方之极——殷墟文物里的晚商盛世](https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32319.shtml)：殷墟贵族墓中的玉笄、玉梳等日用器物，为发饰定妆提供实物参照。
+- [故宫博物院 · 宴乐渔猎攻战纹图壶](https://www.dpm.org.cn/collection/bronze/234670.html)：图壶纹饰中有采桑与运桑场景。馆方也提出采桑图可能具有礼仪语境。
+- [中国哲学书电子化计划 · 仪礼注疏·士昏礼](https://ctext.org/wiki.pl?chapter=242647&if=en&remap=gb)：传世礼书记录新妇的衣色、纁色缘饰与发式语境。
+- [中国文化遗产研究院 · 古墓中出土纺织物的清理与保护研究](https://www.cactch.org.cn/webfile/upload/2021/02-11/08-01-050735-703374021.pdf#page=1)：讨论马山楚墓服装织物，以及交领、长袖、锦绣缘边等结构。
+- [故宫博物院 · 陶女舞俑](https://www.dpm.org.cn/collection/sculpture/233369.html)：东汉陶女舞俑的宽袖舞衣提供表演服轮廓和动作参照。
+- [故宫博物院 · 洛神赋图卷（宋摹）](https://www.dpm.org.cn/collection/paint/234597.html)：传为顾恺之原作的宋摹本，保留了观察六朝人物服饰和衣带表现的图像线索。
+- [中国国家博物馆 · 侍从陶俑](https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211111_252106.shtml)：馆藏北魏侍从俑与服饰说明，可作为北朝袴褶、窄袖与裤装结构的一项参照。
+- [洛阳博物馆 · 唐代“女神”出门不简单](https://www.lymuseum.cn/lbmoment/1193.html)：馆方介绍唐墓彩绘仕女俑与相关妆容、发式、出行服饰。
+- [清华大学艺术博物馆 · 世有解语花，凭谁解花语](https://www.artmuseum.tsinghua.edu.cn/xsyj/gk/202107/W020210720595293052625.pdf#page=19)：馆刊收录辽宁省博物馆藏《簪花仕女图》图例，可观察花饰发髻与宽衣轮廓。
+- [国立故宫博物院 · 权力的形状——南薰殿帝后像](https://theme.npm.edu.tw/exh110/FacetsofAuthority/ch/page-3.html)：馆方说明宋后像中的龙凤花钗冠、珠钿、深蓝色袆衣及对雉纹饰。
+- [故宫博物院 · 李嵩货郎图卷](https://www.dpm.org.cn/collection/paint/228205.html)：提供南宋市井交易和生活场景的图像材料。
+- [上海博物馆 · 山西博物院藏古代壁画艺术展·广胜寺](https://www.shanghaimuseum.net/mu/asset2/20180316100826831/xzsx.html)：介绍洪洞广胜寺水神庙元代散乐班演出壁画的历史和舞台语境。
+- [中国丝绸博物馆 · 湘湖有远意——湖南省博物馆藏宋元服饰展](https://www.chinasilkmuseum.com/info_182.aspx?itemid=30946)：华容元墓的女服、衫裙、鞋履和首饰实物可用于参照南方宋元衣着延续。
+- [故宫博物院 · 图说明代宫廷服饰（八）——皇后常服](https://img.dpm.org.cn/Uploads/File/2020/04/23/u5ea1462ea9baa.pdf#page=1)：列出历代明宫皇后常服中的冠、大衫与霞帔组合，并讨论样式的时期变化。
+- [沈阳故宫博物院 · 故都旗装——沈阳故宫珍藏清宫旗袍展](https://www.sypm.org.cn/zhanlan_3/111.html)：馆方说明清代女袍中的马蹄袖、侧开裾和氅衣、坎肩等叠穿关系。
+- [香港历史博物馆 · 清代宫廷服饰展·便服与花盆底](https://hk.history.museum/documents/Collections-and-Services/Resources/Teaching-Kits/Qing-Cour-Attire_Exh.pdf#page=6)：展示花盆底裕鞋实物，并说明清晚期便装中高底鞋与大拉翅的搭配。
+- [大都会艺术博物馆 · 清末刺绣女子婚服套装](https://www.metmuseum.org/art/collection/search/65367?pg=1)：清末婚服实物由直身褂与分区褶裙组成，供观察对襟和马面形制。
+- [上海博物馆 · 罟罟冠兜帽](https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00160871)：出土兜帽为观察帽体包覆方式与织金缘饰提供补充实物材料。
+- [北京考古遗址博物馆 · 从出土服饰看北京地区明代女性社会生活](https://wwj.beijing.gov.cn/bjww/resource/cms/article/bjww_362762/744041239/2026061517055186218.pdf#page=44)：整理定陵等明墓女装的不同领型、开襟方式与上下分身结构。
+- [中国国家博物馆 · 彩绘长袖舞女陶俑](https://www.chnmuseum.cn/zp/zpml/kgfjp/202209/t20220901_257158.shtml)：馆方从舞俑讨论长袖舞衣的形象，以及汉代对早期乐舞传统的延续。
+- [江西服装学院服饰博物馆 · 黑色缎地对襟女褂](https://www.jift.edu.cn/fsbwgn/info/1301/9385.htm)：馆藏黑缎对襟褂为面料、颜色和开合的参照。婚礼中的上下配搭为图鉴推演。
+- [中央研究院近代史研究所 · 明代平民服饰的流行风尚与士大夫的反应](https://www.mh.sinica.edu.tw/FileUpload/62/%E6%98%8E%E4%BB%A3%E5%B9%B3%E6%B0%91%E6%9C%8D%E9%A3%BE%E7%9A%84%E6%B5%81%E8%A1%8C%E9%A2%A8%E5%B0%9A%E8%88%87%E5%A3%AB%E5%A4%A7%E5%A4%AB%E7%9A%84%E5%8F%8D%E6%87%89.pdf#page=10)：引徐咸《西园杂记》记述江阴明初婚嫁饮宴所见带圆纹的乌霞衣，衣片自领垂下。
+- [中国国家博物馆 · “假用”与“盛服”：明代庶人婚礼服饰考辨](https://www.chnmuseum.cn/yj/yjxshjl/hy/fsyjlt/fslt2023/zy2023/202311/t20231117_265479.shtml)：中国古代服饰研究论坛论文摘要。研究回到“盛服”记述理解明代庶人婚礼所着衣冠。
+- [中国丝绸博物馆 · 马山楚墓出土龙凤虎纹绣罗单衣的科学认知与工艺复原](https://www.chinasilkmuseum.com/uploadfiles/2023/05/20230530102956153.pdf#page=43)：馆方科研项目以马山一号楚墓龙凤虎纹绣罗单衣为对象，研究织造、刺绣与成衣结构。
+- [湖南省博物馆馆藏说明（存档） · 素纱襌衣（直裾）](https://web.archive.org/web/20190608173906/http://61.187.53.122/collection.aspx?id=1311&lang=zh-CN)：马王堆一号汉墓出土的直裾襌衣，以素纱作衣身，以几何纹绒圈锦作缘。
+- [故宫博物院展览平台 · 河北博物院藏 · 长信宫灯](https://ggzl.dpm.org.cn/pages/exhibit_works/details?id=10933)：西汉长信宫灯以跪坐执灯的宫女为造型，可观察执灯动作和长衣落地的体积。
+- [河南博物院 · 张盛墓出土彩绘乐伎俑](https://www.chnmus.net/ch/collection/appraise/details.html?id=512157282454020857)：安阳隋代女乐俑呈跽坐奏乐姿态，穿窄袖襦和间色高系裙，发髻后可见插梳。
+- [故宫博物院 · 唐寅《王蜀宫妓图》轴](https://www.dpm.org.cn/collection/paint/228271.html)：明代画家唐寅描绘前蜀故事中的金莲花冠与云霞道衣，馆方并列出相关史书记载。
+- [故宫博物院 · 顾闳中《韩熙载夜宴图》卷](https://www.dpm.org.cn/collection/paint/228200.html)：画卷第二段绘南唐夜宴中的六幺舞，馆方介绍舞者、乐器和宴席的视觉语境。
+- [敦煌研究院 · 莫高窟第61窟](https://www.dha.ac.cn/info/1425/3588.htm)：东壁北侧的北宋时期女供养人像以高冠、步摇与贴花钿见长，榜题记载与于阗王室有关的身份。
+- [王春燕 · 全国哲学社会科学工作办公室 · 辽朝服饰的考古学观察](https://www.nopss.gov.cn/n1/2024/0125/c458484-40166604.html)：研究辨析辽代服饰的不同系统，记录晚期契丹女装的白色额带、交领长袍，以及宣化壁画中襦裙叠穿阔裤的形象。
+- [孟元老 · 识典古籍 · 《东京梦华录》卷五·娶妇](https://www.shidianguji.com/book/HY0001/chapter/HY0001_48)：记述汴京婚仪，并描述媒人的冠髻、背子、裙与青凉伞。
+- [谢静 ·《敦煌研究》 · 敦煌石窟中西夏供养人服饰研究](https://www.fjdh.cn/wumin/2009/04/00565870044.html)：考察榆林窟第29窟女供养人的四瓣莲蕾冠、开衩窄袖长袍、百褶裙和尖钩鞋。
+- [郑嘉励 · 中国丝绸博物馆 · 南宋黄昇墓与紫褐色罗印金彩绘花边单衣](https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=31584)：考察福州出土紫褐罗单衣的合领、对襟、侧衩及印金填彩花边。
+- [张燕芬 · 故宫博物院院刊 · 明代内府金银器的制作机构与作品风貌](https://www.dpm.org.cn/Uploads/File/2018/06/01/u5b111ee2edbc7.pdf#page=6)：文中列举梁庄王妃金宝箍等明代王府女用金饰，供观察箍、簪等头面器物。
+- [故宫博物院 · 《御制耕织图》](https://www.dpm.org.cn/ancient/hall/161234.html)：康熙刊行的图册以江南农桑为题，织图记录从养蚕到成衣的生产场景。
+- [故宫博物院 · 明黄缎绣金龙皮朝袍](https://www.dpm.org.cn/collection/embroider/234486.html)：馆方说明乾隆时期皮朝袍的尺寸、结构及与石青金龙朝褂配套的用途。
+- [故宫博物院 · 清代皇后冠服](https://www.dpm.org.cn/court/culture/156240.html)：介绍朝冠、朝裙、朝袍和朝褂的用途及穿着关系，区分朝服与日常便服。
+- [中国国家博物馆 · 纺织场面青铜贮贝器](https://www.chnmuseum.cn/zp/zpml/kgfjp/202010/t20201013_247862.shtml)：器盖上的女性坐在地面使用腰机织布，提供古滇纺织及姿势的图像资料。
+- [重庆市文物考古研究院 · 云南滇池区域出土青铜器中所见女性形象初探](https://www.cqkaogu.cn/web/article/1420160500270596096/web/content_1420160500270596096.html)：整理滇池周围青铜器中的女性形象、年代与衣着，包括银锭式髻、对襟衣和长裙。
+- [故宫博物院 · 陶提水女俑](https://www.dpm.org.cn/collection/sculpture/233371.html)：四川彭山出土东汉女俑头系巾，穿束带的右衽衣，袖子挽起，双手分别提桶。
+- [甘肃省文物局 · 壁画砖里的魏晋风尚生活](https://www.gswbj.gov.cn/a/2023/06/02/17386.html)：介绍河西魏晋壁画砖中的庖厨和宴饮画面，包含侍女和面、备餐的动作。
+- [敦煌研究院 · 莫高窟第285窟](https://www.dha.ac.cn/info/1425/3698.htm)：记录西魏洞窟的年代和不同位置的画面，并展示说法图下的女性供养人。
+- [荣新江 · 北京大学中国古代史研究中心 · 一位粟特首领的丝路生涯——史君石椁图像素描](https://zggds.pku.edu.cn/xrlwyzj/28zggdsyjzx57702.htm)：研究北周长安石椁上的粟特家庭生活图像，包括夫妇供养与宴聚场面。
+- [吐鲁番市人民政府 · 让文物“活”起来：从联珠纹看中华文明的悠久博大](https://www.tlf.gov.cn/tlfs/c106301/202304/c402ca70f4ee438ca40e3fb78d3b6d2d.shtml)：介绍吐鲁番出土联珠纹丝织物，供观察珠环套纹样的组织方式。
+- [开放博物馆 · 唐 三彩马球仕女俑](https://plaza.openmuseum.tw/muse/digi_object/4c63d7213d2d4f153676d0b4892dcf22)：记录女骑手打马球的形象，并介绍翻领窄袖、软靴等适合骑乘的服装。
+- [张蕾 ·《中国民族》 · 这位女棋手不一般——吐鲁番出土《弈棋仕女图》小记](https://www.56-china.com.cn/show-case-7112.html)：新疆维吾尔自治区博物馆作者介绍阿斯塔那出土绢画的弈棋贵妇与观棋人物。
+- [中国国家博物馆 · 宋代的蹴鞠运动](https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33211.shtml)：馆方介绍蹴鞠纹铜镜上高髻女子以脚尖颠球的画面及宋代蹴鞠活动。
+- [山西省永乐宫壁画保护研究院 · 《朝元图》人物解读（七）丨玉女](https://www.sxrcylg.cn/a/zuixindongtai/819.html)：列举元代三清殿壁画中的双髻、执盒等侍者图像与装束。
+- [中国丝绸博物馆 · 山东曲阜孔府文物档案馆藏明代服装保护修复](https://www.chinasilkmuseum.com/jsfw/info_212.aspx?itemid=28024)：修复记录涉及明代妆花纱圆领衫与妆花纱蟒裙，说明圆领衫轻透的材料特点。
+- [国家民族事务委员会 · 百苗图](https://www.neac.gov.cn/seac/c103108/202105/1145494.shtml)：介绍清代黔地风俗图册的衣着、生产与织染图像。
+- [中国非物质文化遗产数字博物馆 · 苗族服饰](https://www.ihchina.cn/project_details/15054.html)：分地区介绍服饰传承，记录贵州桐梓部分地区的对襟上衣、蜡染裙、挑花袖筒与绑腿。
+- [大都会艺术博物馆 · 博古纹团窠绣纱女便衣](https://www.metmuseum.org/art/collection/search/42113)：记录19世纪绣纱女便衣上不同的博古器物团纹和下部的景物纹样。
+- [惠康收藏 · John Thomson 摄影 · 1869年广州两位船家女性](https://wellcomecollection.org/works/jjyd82ey)：19世纪广州水上人家的摄影资料，提供发式与生活场合参照。
+- [广东工业大学岭南衣裳博物馆 · 疍家女和自梳女](https://lingnancostume.gdut.edu.cn/jczs/jdtp/djnhzsn.htm)：馆方整理岭南水上女性的大襟或短上衣、下裤、帽巾，以及劳动衣着。
+- [圣路易斯艺术博物馆 · 五品文官夫人白鹇补子](https://www.slam.org/collection/objects/7843/)：馆藏女用白鹇补子，提供补纹图案及方幅结构的参照。
+- [斯宾塞艺术博物馆 · 女式长霞帔（清）](https://spencerart.ku.edu/art/collections-online/object/1097)：馆方介绍汉式长霞帔与宽袖袍、长裙、头饰及串珠的礼服叠穿。
+- [国立台湾历史博物馆 · 客家蓝布衫](https://women.nmth.gov.tw/?p=1909)：比较不同地区的客家衫裤，介绍以靛蓝棉布制作的女性大襟衣及其劳动用途。
+- [新北市客家文化典藏资料库 · 南部妇女大襟衫](https://www.hakka-portal.ntpc.gov.tw/article/%E5%8D%97%E9%83%A8%E5%A9%A6%E5%A5%B3%E5%A4%A7%E8%A5%9F%E8%A1%AB270218411171456624)：以典藏棉布女衫介绍右大襟与及膝衣长，并展示衫的正反与局部。
+- [北京市文物局 · 第三批禁止出境展览文物目录·西周晋侯夫人组玉佩](https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556644/bwgjcjzl/557087/index.html)：记录晋侯夫人组玉佩的时代、曲沃M63墓出土地点和山西博物院藏所。
+- [河南博物院 · 七璜联珠组玉佩·周代组佩比较](https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/mzyp/qhlzzyp/list1.html)：列举曲村北晋侯墓地长组玉佩，用于比较玉璜排列、串珠及悬垂位置。
+- [中国工艺美术学会 · 汉服美学文化解析·马王堆朱红菱纹罗丝绵袍](https://www.cnacs.net.cn/19/202605/8193.html)：文章附马王堆一号墓衣物图，说明朱红菱纹罗袍的交领、右衽、曲裾和上下分裁。
+- [故宫博物院院刊 · 礼乐文化视角下北魏王朝的华夏化——以墓葬中具有音乐内容的文物为中心](https://www.dpm.org.cn/journal/258114.html?_list=1)：从考古所见乐俑、乐器与演奏情景讨论北魏礼乐图像。
+- [动静新闻转载大同市考古研究所发布材料 · 山西大同出土北魏陶俑群](https://movement.gzstv.com/news/detail/mXQBA/)：报道大同北魏墓群考古发现，转述坐姿女乐俑的黑风帽与系带细节。
+- [陕西历史博物馆·程旭访谈 · 唐代女子着胡服女扮男装成时尚](https://www.sxhm.com/info/industry/detail/14764.html)：用陕西唐墓壁画和陶俑说明唐代女子借用男装、胡服的穿法。
+- [芝加哥大学东亚手卷项目·波士顿美术博物馆藏 · 捣练图（北宋摹本）](https://scrolls.uchicago.edu/view-scroll/42)：该馆典藏卷编号12.886，描绘捣练、理线与熨练等工序，是唐代题材的北宋传本。
+- [敦煌研究·台湾大学佛学数位图书馆书目 · 敦煌五代时期僧尼供养像服饰研究](https://dlbs.liberal.ntu.edu.tw/en/search/search_detail.jsp?seq=599338)：研究五代敦煌壁画僧尼供养像，分述比丘尼袈裟、上衣、裙、鞋的组合。
+- [中国国家博物馆 · 宋代妇女的生活场景](https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33209.shtml)：以北宋雕砖讨论妇女着装、烹茶和备餐，并说明点茶中的茶盏与茶筅。
+- [故宫博物院院刊 · 侯马董氏墓戏台砖雕与装旦形象](https://img.dpm.org.cn/Uploads/File/2023/11/06/u65489359ca6fa.pdf#page=8)：引侯马董氏墓戏台砖雕图及戏曲文献讨论五俑轮廓和杂剧演出形象。
+- [山西博物院·张慧国文物解读 · 侯马董氏墓戏俑，一场永不落幕的戏曲](https://sx.cri.cn/2022-05-20/ac10a526-6771-733e-5586-92a4bdb1738c.html)：博物院讲解单列装旦俑的团花红袄、黄色腰巾、扇与交步。
+- [中国丝绸博物馆 · 江西德安博物馆藏南宋丝织品的保护修复](https://www.chinasilkmuseum.com/kyjd/info_30.aspx?itemid=5506)：记录德安周氏墓出土两件罗衣与一条罗裙的保护修复。
+- [上海博物馆 · 褐黄色缠枝花纹暗花罗衫](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00160570)：展品档案载录德安周氏墓罗衫的质地、尺寸、出处及相应复制件。
+- [《艺术设计研究》·袁宣萍 · 从历史图像看宋元时期的织物纹样](https://ygx.sxu.edu.cn/db/%E6%9C%9F%E5%88%8A/s/s2020/2002pdf/200205.pdf#page=3)：对洪洞水神庙《尚食图》服装中的淡色花卉纹样和宫女持食器场景作讨论。
+- [河南博物院 · 水神庙元代壁画中的饮食用器](https://www.chnmus.net/ch/information/media/details.html?id=510163327526838752)：介绍山西洪洞广胜寺《尚食图》宴飨场景及其中食器。
+- [北京大学期刊网 · 论唐寅的视觉典故](https://ccj.pku.edu.cn/Article/DownLoad?id=271011276&type=ArticleFile#page=5)：讨论上海博物馆所藏唐寅《秋风纨扇图》的仕女、团扇与画面含义。
+- [《工业工程设计》 · 明清直领披风复原研究](https://www.designresearchj.com/CN/10.19798/j.cnki.2096-6946.2025.06.011)：结合明代妇人像、明清画作与实物，研究直领对襟披风的领型、袖型、衣缘和面料。
+- [孔子博物馆 · 明·桃红纱织暗花彩绣花鸟袷帔](https://www.kzbwg.cn/diancang/zhenpin/szp/107.html)：馆藏明代衣物用于参考桃红纱地与花鸟纹，具体穿法另据画像研究。
+- [故宫博物院 · 如花美眷，似水流年——雍正皇帝与美人图](https://www.dpm.org.cn/explode/others/252868.html)：介绍胤禛围屏美人图及其书斋生活情景，为虚构室内冬装试妆提供图像背景。
+- [中国民族博物馆 · 鄂尔多斯蒙古族妇女传统装束·长坎肩乌吉](https://www.cnmuseum.com/cn/category/2509/0258-1.htm)：记录长坎肩与长袍的礼服搭配、前后对襟和四开裾等特征。
+- [中国非物质文化遗产网·中国非物质文化遗产数字博物馆 · 畲族服饰](https://www.ihchina.cn/project_details/15254.html)：罗源一带畲族女性凤凰装的国家级非遗记录，列出凤冠、上衣、围身裙和脚绑等。
+- [中国国家博物馆 · 清末山西公立女学堂合影](https://www.chnmuseum.cn/zp/zpml/201812/t20181218_24041.shtml)：太原山西公立女学堂建校初期的师生照片，为宣统时期女教员的衣着与场景提供参照。
+- [中国国家地理·《中华遗产》 · 北朝笼冠女官陶俑与冠饰](https://www.dili360.com/ch/article/p58db7b35a8dec72.htm)：刊载河北景县封氏墓出土戴笼冠女官陶俑照片，用于比照漆纱冠的轮廓。
+- [古籍影印·超星古籍 · 新唐书·车服志](https://photoapps.yd.chaoxing.com/MobileApp/GDSL/pdf/gddj/1315422.pdf#page=125)：记钿钗礼衣及大袖连裳等礼服制度，并区分婚服的品级与使用情境。
+- [山西大学学术资源 · 以敦煌壁画为主要材料的唐代服饰史研究](https://ygx.sxu.edu.cn/db/%E5%AD%A6%E4%BD%8D/Y1864951.pdf#page=171)：综合唐代典章中的皇后钿钗礼衣、婚嫁冠服及壁画形象。
+- [中国国家博物馆 · 馆藏精品：孝端皇后九龙九凤冠](https://www.chnmuseum.cn/zx/gbxw/202603/t20260306_278223.shtml)：说明定陵出土皇后礼冠的形制、材料和文物背景。
+- [故宫博物院 · 明代帝后与宗室服饰述论](https://img.dpm.org.cn/Uploads/File/2019/12/15/u5df5edcb36fd7.pdf#page=5)：考述明代皇后冠服的礼服与常服，列出深青翟衣、黼领和裙缘等要点。
+- [故宫博物院 · 光绪大婚用红绸绣龙凤同合袍](https://www.dpm.org.cn/collection/embroider/233711.html)：清宫大婚用女吉服袍的藏品说明，记录红绸、团纹与档案名称。
+- [故宫博物院 · 清代皇后大婚吉服](https://img.dpm.org.cn/Uploads/pdf/2231/T00037_00.pdf#page=1)：并列光绪大婚红绸同合袍和石青龙凤褂，供观察婚礼叠穿。
+- [国立故宫博物院 · 宋苏汉臣秋庭戏婴图](https://digitalarchive.npm.gov.tw/Collection/Detail/34?dep=P)：画中儿童衣着为宋代童装比例和整体层次的图像参考。
+- [温州博物馆 · 温博里的明代陶制手办都穿啥](https://www.wzmuseum.cn/Art/Art_18/Art_18_12292.aspx)：介绍明代俑、儿童衣着及出土短袖百褶连裙，也解释马面裙的裙门和侧褶。
+- [故宫博物院 · 杏黄缎虎头式棉风帽](https://www.dpm.org.cn/collection/embroider/232028.html?hl=%E8%99%8E%E5%A4%B4%E5%B8%BD)：以宫藏风帽说明虎头童帽造型及用料。
+- [中国丝绸博物馆 · 背后的精彩——刺绣童帽帽尾展](https://www.chinasilkmuseum.com/yz/info_18.aspx?itemid=30994)：介绍童帽帽尾的护颈、保暖与刺绣装饰功能，示例包括清代虎纹童帽。
+- [上海博物馆 · 秋水伊人·古代女性的发式与首饰](https://www.shanghaimuseum.net/resource/museum_files/show_files/special/2013web_20130336/1.html)：馆藏专题说明步摇、狄髻、分心、挑心与掩鬓等形制和佩戴关系。
+- [中国国家博物馆 · 中国古代玉器](https://www.chnmuseum.cn/portals/0/web/zt/202308zggdyq/)：按年代陈列玉质饰物，相关说明包括古代发饰与明代狄髻分心。
+- [故宫博物院 · 馆藏首饰](https://www.dpm.org.cn/collection/jewelrys.html)：藏有扁方、耳饰与清代头面，可对照器形和佩用方向。
+- [宝石和宝石学杂志 · 器物、技术、权力——中国古代珍珠文化的演进历程](https://jogg.cug.edu.cn/cn/article/doi/10.15964/j.cnki.027jgg.2026.05.008)：结合宋后像讨论珠钿的位置和珍珠材质，并比较唐代花钿。
+- [济宁博物馆 · 脚底下的几千年——中国古代鞋履](https://www.jiningmuseum.com/list/article_details.do?articleId=5888)：介绍楚地与西汉的翘头履及木屐等鞋履样式，提供跨时代结构线索。
+- [故宫博物院 · 明黄缂丝五彩云蝠金龙团喜十二章吉服袍考析](https://www.dpm.org.cn/embroiders/talk/252596.html)：以袍服与细部研究说明缂丝、织物纹样、服装结构与年代。
+- [服装设计师 · 不啻青绿——宋代女服褙子文化与审美研考](https://fzkj.cbpt.cnki.net/portal/journal/portal/client/paper/34e4bffc67427dd1a3749440d7a0fc71)：以出土实物和文献比读宋代女衣色彩，为青绿衣色和褙子结构另提供样本。
+- [设计 · 唐代服饰与婚礼用衣形制研究](https://pdf.hanspub.org/design202494_571181292.pdf#page=3)：区分花钗礼衣与大袖连裳的礼仪身份，参照文献讨论色彩、裙长、冠饰等。

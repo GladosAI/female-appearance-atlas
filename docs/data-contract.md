@@ -13,6 +13,7 @@
 | 主目录 | `source/navigation.json` | `data/navigation.json` |
 | 阅读来源 | `source/references.json`（唯一主记录） | `data/references.json` |
 | 图页和裁剪 | `source/legacy-illustrations.json`、`source/extra-illustrations.json` | boards、visual、wearing_visual、fullbody_visual |
+| 中国古代服饰对照与互链 | `source/chinese-costume-atlas.json` | `data/catalog.json` 中的 `costume_atlas` |
 | 页面 | `tools/templates/` | `index.html` |
 | Agent 查询 | 构建后从完整数据提取 | `data/agent-index.jsonl` |
 | 中英日显示翻译 | `source/i18n/en.json`、`ja.json` 与原文文案清单 | `data/locales/`；在线版按内容哈希缓存的语言包 |
@@ -23,6 +24,8 @@
 
 详情页按当前图例的图页或已复核的本地版本读取生成记录。合成图页沿用生成时的整页提示词，局部修图按涉及的编号显示。在线版在展开「生成提示词」时读取对应的提示词文件。
 
+中国古代衣冠专题在常服、婚服和后妃命妇礼服对照中引用已有词条编号。每组按同一顺序列出领型、袖型、腰线、开合和衣装层次。结构、冠妆、鞋履和织物图例各自拥有可检索的词条与原图。维护源中的图例引用在构建时核对，再生成详情页的双向链接。
+
 ## 公共核心
 
 场景重绘可沿用 `tools/prepare_scenes_v71.py register --edition 73`：计划的 `replace_existing` 更新原贡献文件，`board_ids` 保留图页身份，`image_paths` 指向新的版本文件，`prompt_header` 指定本批画风与年龄语境，`review_checks` 列出登记前必须实际完成的复核项，`entry_aliases` 补充指定词条检索入口。重绘不得改写永久编号或最初 `added_in`。当前资源的权利记录只列现用图片；被替换的来源与哈希保存在 `source/rights-history/`，旧授权证据和既有Release保留。
@@ -30,6 +33,7 @@
 - `id`：永久、不复用、不随排序/分类而变化。初始 6,963 个已发布编号全部登记；旧记录即使退休仍留在登记表。
 - `category`：主归属类别，一个词条只有一个主类别；主题和风格可以跨类别集合。
 - `dimension`：类别内细分，不是完整的冲突判断规则。
+- 类别可用 `directory_order` 列出希望优先展示的永久词条编号。网页词条卡片的「目录顺序」按此排列，其他词条按编号排列。
 - `leg_shapes` 属于“身体与动作 → 体型、比例与年龄”。类别内按膝踝对位、腿长与分段比例、大腿与小腿轮廓、膝部与脚踝轮廓、足尖朝向细分。足尖朝向只描述站立时脚掌指向，与 O 型腿、X 型腿等膝踝对位分开；重心、步态等动作变化仍归“姿态”，鞋袜造型单独归档。既有全身体型参考（如 `BO019` 长腿比例）继续保留原分类与编号。
 - 脚部结构沿用“身体与动作 → 手足、甲面与皮肤细节 → 足部形态与绘画”（`feet`）。常见脚型分别按“脚趾长度排列”“前掌宽度”和“足弓高度”查找；与 `leg_shapes` 中的“足尖朝向”（脚掌朝哪边）分开。`FT017`–`FT020` 及 `FT012` 保留编号和旧名检索；“足弓高度”用同一站立侧视角对照扁平足和低足弓。旧图 `FT011` 仍归“整体轮廓与局部结构”。
 - `name` / `en` / `aliases`：中文主名、英文和检索别名。别名不是另一个词条。

@@ -1,6 +1,6 @@
 {
   "schema": "female-appearance-field-inventory/v1",
-  "entry_count": 7539,
+  "entry_count": 7648,
   "fields": {
     "accessory_anchor": {
       "count": 128,
@@ -27,7 +27,7 @@
       ]
     },
     "added_in": {
-      "count": 6506,
+      "count": 6615,
       "types": [
         "str"
       ]
@@ -39,7 +39,7 @@
       ]
     },
     "adult_only": {
-      "count": 2204,
+      "count": 2292,
       "types": [
         "bool"
       ]
@@ -57,7 +57,7 @@
       ]
     },
     "age_max": {
-      "count": 96,
+      "count": 99,
       "types": [
         "float",
         "int",
@@ -65,7 +65,7 @@
       ]
     },
     "age_min": {
-      "count": 1852,
+      "count": 1940,
       "types": [
         "int",
         "float"
@@ -84,7 +84,7 @@
       ]
     },
     "aliases": {
-      "count": 5211,
+      "count": 5320,
       "types": [
         "list"
       ]
@@ -114,7 +114,7 @@
       ]
     },
     "anthro_reference": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "bool"
       ]
@@ -223,13 +223,13 @@
       ]
     },
     "category": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
     },
     "category_name": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
@@ -343,7 +343,7 @@
       ]
     },
     "cosplay_reference": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "bool"
       ]
@@ -404,19 +404,19 @@
       ]
     },
     "description": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
     },
     "design_tip": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
     },
     "dimension": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
@@ -464,7 +464,7 @@
       ]
     },
     "en": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
@@ -512,7 +512,7 @@
       ]
     },
     "facial_reference": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "bool"
       ]
@@ -524,7 +524,7 @@
       ]
     },
     "fashion_history_reference": {
-      "count": 96,
+      "count": 205,
       "types": [
         "bool"
       ]
@@ -729,19 +729,19 @@
       ]
     },
     "history_change": {
-      "count": 96,
+      "count": 205,
       "types": [
         "str"
       ]
     },
     "history_comparison_kind": {
-      "count": 16,
+      "count": 125,
       "types": [
         "str"
       ]
     },
     "history_end": {
-      "count": 96,
+      "count": 205,
       "types": [
         "int"
       ]
@@ -759,13 +759,13 @@
       ]
     },
     "history_order": {
-      "count": 96,
+      "count": 205,
       "types": [
         "int"
       ]
     },
     "history_period": {
-      "count": 96,
+      "count": 205,
       "types": [
         "str"
       ]
@@ -777,31 +777,31 @@
       ]
     },
     "history_reference_scope": {
-      "count": 96,
+      "count": 205,
       "types": [
         "str"
       ]
     },
     "history_region": {
-      "count": 96,
+      "count": 205,
       "types": [
         "str"
       ]
     },
     "history_silhouette": {
-      "count": 96,
+      "count": 205,
       "types": [
         "str"
       ]
     },
     "history_start": {
-      "count": 96,
+      "count": 205,
       "types": [
         "int"
       ]
     },
     "history_track": {
-      "count": 96,
+      "count": 205,
       "types": [
         "str"
       ]
@@ -813,7 +813,7 @@
       ]
     },
     "hosiery_reference": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "bool"
       ]
@@ -855,7 +855,7 @@
       ]
     },
     "id": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
@@ -921,7 +921,7 @@
       ]
     },
     "keywords": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "list"
       ]
@@ -987,7 +987,7 @@
       ]
     },
     "minor_reference": {
-      "count": 2076,
+      "count": 2164,
       "types": [
         "bool"
       ]
@@ -1005,7 +1005,7 @@
       ]
     },
     "name": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
@@ -1017,7 +1017,7 @@
       ]
     },
     "origin": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
@@ -1137,7 +1137,7 @@
       ]
     },
     "photographic_reference": {
-      "count": 64,
+      "count": 173,
       "types": [
         "bool"
       ]
@@ -1299,7 +1299,7 @@
       ]
     },
     "related_reading": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "list"
       ]
@@ -1359,7 +1359,7 @@
       ]
     },
     "search_query": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "str"
       ]
@@ -1419,7 +1419,7 @@
       ]
     },
     "shoulder_type": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "NoneType",
         "str"
@@ -1540,7 +1540,7 @@
       ]
     },
     "styles": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "list"
       ]
@@ -1594,7 +1594,7 @@
       ]
     },
     "visual": {
-      "count": 7539,
+      "count": 7648,
       "types": [
         "dict"
       ]

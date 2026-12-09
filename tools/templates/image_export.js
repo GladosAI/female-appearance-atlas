@@ -250,7 +250,8 @@ function detailImageFigure(e,kind,label=''){
  const toggle=hasAlternate?`<div class="detail-image-version" role="group" aria-label="${labels[0]}" data-i18n-skip><button type="button" aria-pressed="${!photo}" data-image-version="original">${originalLabel}</button><button type="button" aria-pressed="${photo}" data-image-version="photoreal">${labels[2]}</button></div>`:'';
  const image=thumb(e,kind,photo?variant:original,photo?labels[2]:animated?originalLabel:'');
  const art=hasAlternate?`<div class="detail-image-tile">${image}</div>`:image;
- return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${label}</figcaption>`:''}${toggle}${art}${detailImageActions(e,kind,version)}${imagePromptDisclosure()}</figure>`;
+ const zoom=isCostumePlate(e)&&original?`<button type="button" class="image-button costume-plate-zoom" data-board="${esc(original.board)}" aria-label="${esc(uiFormat('放大{name}',{name:entryName(e)}))}">${art}</button>`:art;
+ return `<figure class="detail-image-item" data-visual-entry="${e.id}" data-visual-kind="${kind}">${label?`<figcaption>${label}</figcaption>`:''}${toggle}${zoom}${detailImageActions(e,kind,version)}${imagePromptDisclosure()}</figure>`;
 }
 function switchDetailImageVersion(button){
  if(button.getAttribute('aria-pressed')==='true')return;

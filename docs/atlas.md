@@ -2,7 +2,7 @@
 
 **女性角色外观图鉴**
 
-面向游戏与动漫角色设计。服装专辑包含 3445 条服装、护甲与套装参考。画风领域覆盖动画、游戏、摄影模拟、绘画和印刷等96种表现参考，并可切换全身图与人像近景。共 9 个领域、57 个分组、219 个类别和 7539 个词条，每个词条均有可点击图例。包含 782 张分类图页、六张服饰实物照片、220 个参考入口与 71 套造型组合。
+面向游戏与动漫角色设计。服装专辑包含 3554 条服装、护甲与套装参考。画风领域覆盖动画、游戏、摄影模拟、绘画和印刷等96种表现参考，并可切换全身图与人像近景。共 9 个领域、57 个分组、219 个类别和 7648 个词条，每个词条均有可点击图例。包含 891 张分类图页、六张服饰实物照片、329 个参考入口与 71 套造型组合。
 
 打开 [可搜索图鉴](../index.html) 查看卡片，按中文、英文、编号或描述搜索，并可将词条加入外观卡。发型、服饰和身体外观分开组织；头部视角、成年年龄表现与配色单列为创作参考，避免混作天然外貌分类。
 
@@ -88,7 +88,7 @@
 | 职业、主题与历史服装 | [传统服饰与历史灵感](#traditional) | 68 | 图例均为创作灵感改编；时代、地域、穿法和使用场合应另核对具体实物。 |
 | 职业、主题与历史服装 | [复古剪影与历史改编](#historical_outfits) | 32 | 按剪影与服装组合组织的创作改编。具体年代、地域、内层支撑和穿着方式请沿馆藏与研究入口核对。 |
 | 职业、主题与历史服装 | [20世纪初女装（1900–1929）](#early20c_outfits) | 64 | 按1900、1910、1920年代与中国近代分别整理；图例是基于时期轮廓的原创改编，年代与地区以每条说明为准。 |
-| 职业、主题与历史服装 | [女装历史与演变](#fashion_history) | 96 | 96项女装历史与地域对照，分为原有中国、欧洲、近现代三组，以及中国时段补充、日本与朝鲜半岛、南亚西亚及其他地域三组。卡片标明参考年代、地域和衣物结构；日韩各自查看同线相邻款式，地域选编只作并列参照，不构成文化之间的演化链。 |
+| 职业、主题与历史服装 | [女装历史与演变](#fashion_history) | 205 | 按参考年代、地域和衣物结构浏览女装。中国古代衣冠设有常服、婚服与礼服对照，另可查看服装结构、冠妆、鞋履和织物。日本与朝鲜半岛各有一条时间线。 |
 | 职业、主题与历史服装 | [日本近现代复古穿搭](#japanese_retro_outfits) | 12 | 12套日本近现代年代灵感造型，比较大正、昭和初中后期及平成初期。逐条注明参考时期；馆藏与研究为延伸阅读，原创图不代表全体日本女性衣着，也不是严格史实复原。 |
 | 职业、主题与历史服装 | [史前与原始幻想装束](#prehistoric_fantasy) | 4 | 原创史前幻想角色，以编织、皮革、植物纤维和石骨配件探索材料语言；不是考古复原，也不指代当代原住民族。 |
 | 职业、主题与历史服装 | [西部牛仔与牧场造型](#western_cowgirls) | 4 | 区分牧场工作、骑行、城镇旅行与舞台西部风；这里的牛仔指cowgirl身份，不只是丹宁面料。 |
@@ -6446,7 +6446,7 @@
 
 ### 女装历史与演变
 
-96项女装历史与地域对照，分为原有中国、欧洲、近现代三组，以及中国时段补充、日本与朝鲜半岛、南亚西亚及其他地域三组。卡片标明参考年代、地域和衣物结构；日韩各自查看同线相邻款式，地域选编只作并列参照，不构成文化之间的演化链。
+按参考年代、地域和衣物结构浏览女装。中国古代衣冠设有常服、婚服与礼服对照，另可查看服装结构、冠妆、鞋履和织物。日本与朝鲜半岛各有一条时间线。
 
 ![中国女装沿革 · 16项时间顺序对照](../images/sheet-fh001-fh016-v2.png)
 
@@ -6461,6 +6461,224 @@
 ![南亚、西亚与其他地域选编 · 16项配图](../images/sheet-fh081-fh096.png)
 
 ![素材完整构图修订 · fh022](../images/quality-v74-fh022.png)
+
+![东汉皇后谒庙步摇礼服 · 写实定妆](../images/sheet-fh097-costume.png)
+
+![北齐小冠女侍裙装 · 写实定妆](../images/sheet-fh098-costume.png)
+
+![唐代帷帽骑马女装 · 写实定妆](../images/sheet-fh099-costume.png)
+
+![金代贵妇盘领丝袍 · 写实定妆](../images/sheet-fh100-costume.png)
+
+![明末折枝花卉单衣与罗裙 · 写实定妆](../images/sheet-fh101-costume.png)
+
+![清晚期江南云肩袄裙 · 写实定妆](../images/sheet-fh102-costume.png)
+
+![晚商贵族女子玉笄裙装 · 写实定妆](../images/sheet-fh103-costume.png)
+
+![周礼玄纁婚服定妆 · 写实定妆](../images/sheet-fh104-costume.png)
+
+![战国采桑女劳作装 · 写实定妆](../images/sheet-fh105-costume.png)
+
+![战国楚风修袖舞衣 · 写实定妆](../images/sheet-fh106-costume.png)
+
+![东汉间色襦裙日装 · 写实定妆](../images/sheet-fh107-costume.png)
+
+![东汉宽袖乐舞衣 · 写实定妆](../images/sheet-fh108-costume.png)
+
+![魏晋杂裾垂髾造型 · 写实定妆](../images/sheet-fh109-costume.png)
+
+![北朝裲裆叠穿裤褶女装 · 写实定妆](../images/sheet-fh110-costume.png)
+
+![六朝女侍短襦围腰装 · 写实定妆](../images/sheet-fh111-costume.png)
+
+![盛唐花钿与高腰襦裙 · 写实定妆](../images/sheet-fh112-costume.png)
+
+![唐代西域乐舞裤装 · 写实定妆](../images/sheet-fh113-costume.png)
+
+![唐代市井女工半臂布裙 · 写实定妆](../images/sheet-fh114-costume.png)
+
+![晚唐五代簪花大袖礼装 · 写实定妆](../images/sheet-fh115-costume.png)
+
+![北宋皇后花钗冠袆衣 · 写实定妆](../images/sheet-fh116-costume.png)
+
+![南宋市井女贩围腰衫裙 · 写实定妆](../images/sheet-fh117-costume.png)
+
+![元杂剧女伶云肩戏装 · 写实定妆](../images/sheet-fh118-costume.png)
+
+![元代江南短衫坎肩日装 · 写实定妆](../images/sheet-fh119-costume.png)
+
+![元代罟罟冠侧面礼装 · 写实定妆](../images/sheet-fh120-costume.png)
+
+![明代皇后凤冠霞帔大衫 · 写实定妆](../images/sheet-fh121-costume.png)
+
+![明中晚期立领琵琶袖马面裙 · 写实定妆](../images/sheet-fh122-costume.png)
+
+![清中期满族箭袖袍与坎肩 · 写实定妆](../images/sheet-fh123-costume.png)
+
+![晚清大拉翅氅衣与花盆底 · 写实定妆](../images/sheet-fh124-costume.png)
+
+![晚清汉式黑褂红裙婚装 · 写实定妆](../images/sheet-fh125-costume.png)
+
+![明初江阴乌霞衣婚礼定妆 · 写实定妆](../images/sheet-fh126-costume.png)
+
+![战国楚地龙凤虎纹绣罗衣 · 写实定妆](../images/sheet-fh127-costume.png)
+
+![西汉直裾素纱襌衣叠穿 · 写实定妆](../images/sheet-fh128-costume.png)
+
+![西汉中山巾帼广袖侍灯装 · 写实定妆](../images/sheet-fh129-costume.png)
+
+![隋代跽坐女乐间色裙装 · 写实定妆](../images/sheet-fh130-costume.png)
+
+![前蜀宫中金莲冠云霞衣 · 写实定妆](../images/sheet-fh131-costume.png)
+
+![南唐夜宴乐舞披巾裙装 · 写实定妆](../images/sheet-fh132-costume.png)
+
+![敦煌壁画于阗女供养人高冠礼衣 · 写实定妆](../images/sheet-fh133-costume.png)
+
+![辽代契丹白额带左衽长袍 · 写实定妆](../images/sheet-fh134-costume.png)
+
+![辽代宣化襦裙阔裤叠穿 · 写实定妆](../images/sheet-fh135-costume.png)
+
+![北宋汴京媒人黄包髻背子 · 写实定妆](../images/sheet-fh136-costume.png)
+
+![西夏莲蕾冠开衩窄袖女袍 · 写实定妆](../images/sheet-fh137-costume.png)
+
+![南宋福州印金花边罗单衣 · 写实定妆](../images/sheet-fh138-costume.png)
+
+![元初华容水草双鱼纹罗夹袍 · 写实定妆](../images/sheet-fh139-costume.png)
+
+![明代湖北藩府金饰髻架袄裙 · 写实定妆](../images/sheet-fh140-costume.png)
+
+![清初江南整经女工围腰装 · 写实定妆](../images/sheet-fh141-costume.png)
+
+![清乾隆皇后冬朝褂与皮朝袍 · 写实定妆](../images/sheet-fh142-costume.png)
+
+![古滇女织工短衣裹裙 · 写实定妆](../images/sheet-fh143-costume.png)
+
+![东汉巴蜀挽袖提水女装 · 写实定妆](../images/sheet-fh144-costume.png)
+
+![魏晋河西庖厨和面围腰装 · 写实定妆](../images/sheet-fh145-costume.png)
+
+![西魏敦煌女供养人层袖裙装 · 写实定妆](../images/sheet-fh146-costume.png)
+
+![北周粟特联珠鸟纹翻领袍 · 写实定妆](../images/sheet-fh147-costume.png)
+
+![唐代女马球手翻领窄袖装 · 写实定妆](../images/sheet-fh148-costume.png)
+
+![唐代阿斯塔那弈棋裙装 · 写实定妆](../images/sheet-fh149-costume.png)
+
+![宋代女子蹴鞠束裙装 · 写实定妆](../images/sheet-fh150-costume.png)
+
+![西夏敦煌侍女桃髻开衩短衫 · 写实定妆](../images/sheet-fh151-costume.png)
+
+![元代永乐宫玉女执盒定妆 · 写实定妆](../images/sheet-fh152-costume.png)
+
+![明代曲阜妆花纱圆领叠裙 · 写实定妆](../images/sheet-fh153-costume.png)
+
+![黔北桐梓苗族挑花袖筒与蜡染褶裙 · 写实定妆](../images/sheet-fh154-costume.png)
+
+![清代博古团纹绣纱便衣 · 写实定妆](../images/sheet-fh155-costume.png)
+
+![晚清珠江船家女头巾衫裤 · 写实定妆](../images/sheet-fh156-costume.png)
+
+![晚清汉式白鹇补子长霞帔 · 写实定妆](../images/sheet-fh157-costume.png)
+
+![清末六堆客家靛蓝大襟长衫 · 写实定妆](../images/sheet-fh158-costume.png)
+
+![西周晋国多璜组玉佩礼装 · 写实定妆](../images/sheet-fh159-costume.png)
+
+![西汉马王堆朱红菱纹曲裾绵袍 · 写实定妆](../images/sheet-fh160-costume.png)
+
+![北魏平城风帽女乐琵琶装 · 写实定妆](../images/sheet-fh161-costume.png)
+
+![唐代女侍幞头圆领袍 · 写实定妆](../images/sheet-fh162-costume.png)
+
+![唐代宫中捣练窄袖工作装 · 写实定妆](../images/sheet-fh163-costume.png)
+
+![五代敦煌比丘尼袈裟与裙装 · 写实定妆](../images/sheet-fh164-costume.png)
+
+![北宋执筅点茶衫裙 · 写实定妆](../images/sheet-fh165-costume.png)
+
+![金代侯马团花袄装旦定妆 · 写实定妆](../images/sheet-fh166-costume.png)
+
+![南宋德安暗花罗衣与罗裙 · 写实定妆](../images/sheet-fh167-costume.png)
+
+![元代洪洞尚食女侍奉盘衣裙 · 写实定妆](../images/sheet-fh168-costume.png)
+
+![明代吴门纨扇仕女襟边衫裙 · 写实定妆](../images/sheet-fh169-costume.png)
+
+![明代直领对襟长披风 · 写实定妆](../images/sheet-fh170-costume.png)
+
+![清初绒边冬衣对镜定妆 · 写实定妆](../images/sheet-fh171-costume.png)
+
+![清代鄂尔多斯四开裾长坎肩 · 写实定妆](../images/sheet-fh172-costume.png)
+
+![闽东罗源畲族凤凰冠绣缘礼装 · 写实定妆](../images/sheet-fh173-costume.png)
+
+![清末太原女学堂教员衫裙 · 写实定妆](../images/sheet-fh174-costume.png)
+
+![北朝漆纱笼冠女官襦裙 · 历史服饰](../images/sheet-fh175-costume.png)
+
+![唐代皇后钿钗礼衣 · 历史服饰](../images/sheet-fh176-costume.png)
+
+![明代皇后大典翟衣 · 历史服饰](../images/sheet-fh177-costume.png)
+
+![唐代花钗大袖连裳婚服 · 历史服饰](../images/sheet-fh178-costume.png)
+
+![宋代青绿大袖新妇衣裙 · 历史服饰](../images/sheet-fh179-costume.png)
+
+![明代民间花钗大袖嫁衣 · 历史服饰](../images/sheet-fh180-costume.png)
+
+![清代满族宫廷大婚同合袍与龙凤褂 · 历史服饰](../images/sheet-fh181-costume.png)
+
+![宋代女童补缀小衣与长裙 · 历史服饰](../images/sheet-fh182-costume.png)
+
+![明代女童交领夹袄与褶裙 · 历史服饰](../images/sheet-fh183-costume.png)
+
+![清代女童虎头帽与夹坎肩 · 历史服饰](../images/sheet-fh184-costume.png)
+
+![汉代曲裾展开与绕襟 · 局部对照](../images/sheet-fh185-costume.png)
+
+![唐代半臂与长袖内衫分层 · 局部对照](../images/sheet-fh186-costume.png)
+
+![唐代坦领、高裙腰与披帛 · 局部对照](../images/sheet-fh187-costume.png)
+
+![宋代褙子直襟与侧开衩 · 局部对照](../images/sheet-fh188-costume.png)
+
+![明代马面裙裙门、侧褶与围裹 · 局部对照](../images/sheet-fh189-costume.png)
+
+![元代罟罟冠冠架与兜帽 · 局部对照](../images/sheet-fh190-costume.png)
+
+![商周高髻、玉笄与玉玦 · 局部对照](../images/sheet-fh191-costume.png)
+
+![东汉偏髻、步摇与耳珰 · 局部对照](../images/sheet-fh192-costume.png)
+
+![六朝高环髻与额黄 · 局部对照](../images/sheet-fh193-costume.png)
+
+![唐妆花钿、面靥、斜红与插梳 · 局部对照](../images/sheet-fh194-costume.png)
+
+![宋代珠钿妆与高髻冠梳 · 局部对照](../images/sheet-fh195-costume.png)
+
+![辽代契丹额带、发辫与鱼形耳饰 · 局部对照](../images/sheet-fh196-costume.png)
+
+![元代罟罟冠正侧近景与冠底 · 局部对照](../images/sheet-fh197-costume.png)
+
+![明代䯼髻与分心、挑心、掩鬓 · 局部对照](../images/sheet-fh198-costume.png)
+
+![清代小两把头、大拉翅与一耳三钳 · 局部对照](../images/sheet-fh199-costume.png)
+
+![楚式方头履、汉代岐头履与齿屐 · 局部对照](../images/sheet-fh200-costume.png)
+
+![唐代翘头鞋、宋式布履与元式长靴 · 局部对照](../images/sheet-fh201-costume.png)
+
+![明清平底绣履、花盆底与虎头鞋 · 局部对照](../images/sheet-fh202-costume.png)
+
+![素纱、暗花罗、妆花与缂丝近景 · 局部对照](../images/sheet-fh203-costume.png)
+
+![联珠纹、纳石失织金、妆花纱与盘金绣 · 局部对照](../images/sheet-fh204-costume.png)
+
+![凤纹、翟鸟纹、白鹇补子与海水江崖 · 局部对照](../images/sheet-fh205-costume.png)
 
 | 编号 | 中文 | English | 可见特征 |
 | --- | --- | --- | --- |
@@ -6560,6 +6778,115 @@
 | FH094 | 1930年代越南改良奥黛 | 1930s Vietnamese reformed ao dai | 约1930年代 · 东南亚·越南。衣身较贴合、前后长片覆盖长裤，袖领可吸收西式处理。区域对照：与五身长衣比较裁片与松量，具体改良款并不完全一致。 |
 | FH095 | 旁遮普萨尔瓦卡米兹 | Punjabi salwar kameez ensemble | 约20世纪中叶 · 南亚·旁遮普地区。长上衣配宽裆收口长裤与披巾，裤量成为识别点。区域对照：同属南亚，长裤组合与裙装、纱丽是并行的区域穿法。 |
 | FH096 | 1950年代娘惹卡巴雅 | 1950s Peranakan nonya kebaya | 约1950年代 · 东南亚·海峡土生华人社群。花绣短上衣配沙龙长裙，以扣饰连接前襟。区域对照：与爪哇样式并看区域交流，图例用内层覆盖并简化刺绣。 |
+| FH097 | 东汉皇后谒庙步摇礼服 | Eastern Han empress’s temple dress with buyao | 东汉永平年间以降至220年 · 中国·东汉宫廷。深绀上身与皂色下部连成深衣式长衣，交领与袖缘用窄边标示，假髻上配金枝垂珠步摇。看上下色的分界、长衣连续的轮廓，以及小型枝状首饰怎样随发髻固定。 |
+| FH098 | 北齐小冠女侍裙装 | Northern Qi attendant’s high-waisted skirt and small cap | 约6世纪中后期 · 中国·北齐。小冠束住发髻，交领襦的长袖贴近前臂，下接高腰长裙。对照女侍俑观察小冠、袖口的收窄和裙腰的位置。 |
+| FH099 | 唐代帷帽骑马女装 | Tang woman’s riding dress with a weimao | 唐代（618—907年） · 中国·唐代北方。帷帽搭配贴臂短衣、窄围巾和宽裤，裤装与腰线在正面清楚可见。看短衣衣摆和裤腿的分界，以及帽檐的垂纱如何留出正面视线。 |
+| FH100 | 金代贵妇盘领丝袍 | Jin noblewoman’s round-neck silk robe | 约12世纪中后期 · 中国·金代北方。盘领丝袍采用窄袖与侧开裾，开口可见深色内层，配束带和软靴。看盘领、侧开裾和内外丝织物的层次。 |
+| FH101 | 明末折枝花卉单衣与罗裙 | Late Ming floral silk blouse and gauze skirt | 约明末（16世纪末—17世纪前半） · 中国·江西九江。折枝花卉暗纹单衣作交领斜襟，长袖宽垂，下配有内衬的罗裙。看同色暗花与织物光泽的变化、宽袖垂坠和上下分体。 |
+| FH102 | 清晚期江南云肩袄裙 | Late Qing Jiangnan jacket, mamian skirt and cloud collar | 约19世纪后半—清末 · 中国·清晚期江南。四合如意云肩独立覆在大襟宽袖袄上，镶滚边勾出襟袖，下搭马面裙。看云肩的覆盖范围、袖口镶滚和马面裙中间平整的裙门。 |
+| FH103 | 晚商贵族女子玉笄裙装 | Late Shang noblewoman’s outfit with a jade hairpin | 商代晚期 · 中国·安阳殷墟。玉笄横穿高髻，深色短衣与及踝褶裳分层，腰前垂短蔽膝。 |
+| FH104 | 周礼玄纁婚服定妆 | Zhou ritual-inspired dark bridal robe with red edging | 先秦周礼语境 · 中国·先秦。近黑交领长衣沿领襟、袖缘和衣摆施纁红细边，窄带束腰，玉笄固髻。 |
+| FH105 | 战国采桑女劳作装 | Warring States mulberry-picker workwear | 战国 · 中国·战国。窄袖短襦、长裙与系带围腰组合，低髻用素笄固定，便于看清手臂活动范围。 |
+| FH106 | 战国楚风修袖舞衣 | Chu-inspired long narrow-sleeved dance robe | 战国 · 中国·战国。窄身绕裹长衣搭特别长的窄袖，几何织锦边沿衣襟和延长的袖缘分布。 |
+| FH107 | 东汉间色襦裙日装 | Eastern Han everyday jacket and striped-panel skirt | 东汉 · 中国·东汉。窄袖短襦与高腰间色长裙分开穿，侧偏低髻搭一枚素钗。 |
+| FH108 | 东汉宽袖乐舞衣 | Eastern Han broad-sleeved dance robe | 东汉 · 中国·东汉。大幅宽袖接在连续长衣上，抬起一袖时能看到袖腔和布料弧线。 |
+| FH109 | 魏晋杂裾垂髾造型 | Wei–Jin gown with pointed hanging panels | 约3—6世纪 · 中国·魏晋六朝。宽袖交领上衣配长裙，腰侧垂下几片尖角衣片与细长布带。 |
+| FH110 | 北朝裲裆叠穿裤褶女装 | Northern Dynasties sleeveless liangdang over jacket and trousers | 约4世纪末—6世纪后半 · 中国·北朝。独立无袖裲裆叠在窄袖长褶衣外，宽裤在小腿束住，搭软靴。 |
+| FH111 | 六朝女侍短襦围腰装 | Six Dynasties attendant’s short jacket and apron | 约3—6世纪 · 中国·魏晋六朝。短襦与工作裤外系窄长围腰，布条在腿边约束裤脚，便于活动。 |
+| FH112 | 盛唐花钿与高腰襦裙 | High Tang high-waisted ensemble with huadian makeup | 约7世纪末—8世纪中叶 · 中国·盛唐前后。高系裙腰与圆弧领短衫搭披帛，小梳和额间花钿集中在面部上方。 |
+| FH113 | 唐代西域乐舞裤装 | Tang Silk Road-inspired dancer’s trouser costume | 唐代 · 中国·唐代。窄袖短衣、宽腰带、分片摆和长裤形成可活动的层次，细披带落在手臂外侧。 |
+| FH114 | 唐代市井女工半臂布裙 | Tang craftworker’s plain banbi and skirt | 唐代 · 中国·唐代。素色窄袖衫外搭短袖半臂，配自然下垂的粗布长裙，低髻便于劳作。 |
+| FH115 | 晚唐五代簪花大袖礼装 | Late Tang–Five Dynasties floral coiffure and broad-sleeved robes | 约9世纪中叶—10世纪 · 中国·晚唐至五代。高髻簪花，宽阔对襟长衫外廓与垂帛围出纵向层次，高腰裙从衣襟间显露。 |
+| FH116 | 北宋皇后花钗冠袆衣 | Northern Song empress’s floral crown and huiyi | 北宋 · 中国·北宋宫廷。花钗礼冠与面部珠钿呼应，深青袆衣用对鸟纹和深红衣缘组织层次。 |
+| FH117 | 南宋市井女贩围腰衫裙 | Southern Song vendor’s jacket, skirt and apron | 南宋 · 中国·南宋市井。对襟短衫与包裹裙搭工作围腰，素簪配低髻，衣层与手边的浅篮分明。 |
+| FH118 | 元杂剧女伶云肩戏装 | Yuan zaju actress’s cloud-collar stage costume | 元代 · 中国·元代。短衣、独立云肩、长裙和小帽组合成舞台轮廓，衣缘保留低调织绣。 |
+| FH119 | 元代江南短衫坎肩日装 | Yuan Jiangnan short blouse and vest everyday outfit | 元代 · 中国·元代。素色短衫外搭直襟坎肩，下配长裙与布鞋，低髻用布绳固定。 |
+| FH120 | 元代罟罟冠侧面礼装 | Yuan ceremonial dress with a gugu crown in three-quarter profile | 元代 · 中国·元代。冠底兜帽贴头，上承细长高冠，顶部前后外张，斜侧角度能看清两端与袍服分量。 |
+| FH121 | 明代皇后凤冠霞帔大衫 | Ming empress’s phoenix-style crown, xiapei and dashan | 明代 · 中国·明代宫廷。凤式礼冠配朱色宽袖大衫，两条深色霞帔从肩垂到身前，末端缀小坠。 |
+| FH122 | 明中晚期立领琵琶袖马面裙 | Late Ming standing-collar pipa sleeves and mamian skirt | 约16世纪中叶—17世纪前半 · 中国·明代中晚期。立领袄覆住裙腰，袖身鼓宽而袖口收窄，马面裙平整裙门至脚背。 |
+| FH123 | 清中期满族箭袖袍与坎肩 | Mid-Qing Manchu robe with horseshoe cuffs and vest | 约18世纪—19世纪初 · 中国·清代中期。低贴的小两把头配大襟袍和独立坎肩，箭袖宽端顺手背伸出。 |
+| FH124 | 晚清大拉翅氅衣与花盆底 | Late Qing dalachi, changyi and pedestal shoes | 约19世纪后半—清末 · 中国·清晚期。黑缎大拉翅横展，宽袖蓝氅衣由侧开裾露出内袍，前侧伸足便于看鞋底中部承台。 |
+| FH125 | 晚清汉式黑褂红裙婚装 | Late Qing Han bridal black jacket and red skirt | 约19世纪后半—清末 · 中国·清晚期。黑缎对襟褂下配红色褶裙，裙门相对平整，帽饰与折起的红头巾留出面部。 |
+| FH126 | 明初江阴乌霞衣婚礼定妆 | Early Ming Jiangyin bridal styling with a dark shoulder garment | 明初 · 中国·江阴。淡粉上衣与暗红分体长裙叠穿，深色圆纹乌霞衣覆肩，从领口两侧垂下。 |
+| FH127 | 战国楚地龙凤虎纹绣罗衣 | Chu embroidered gauze robe with dragons, phoenixes and tigers | 战国中晚期 · 中国·楚地江陵。交领直裾的薄罗衣罩在内袍外，龙、凤、虎纹沿袖和袍身排布。 |
+| FH128 | 西汉直裾素纱襌衣叠穿 | Western Han straight-hem gauze robe layered over silk | 西汉前期 · 中国·长沙国。浅色无里素纱衣配较厚的深色锦缘，直裾外衣与完整内袍分层。 |
+| FH129 | 西汉中山巾帼广袖侍灯装 | Western Han Zhongshan lamp attendant with headcloth and broad sleeves | 约前2世纪后半 · 中国·西汉中山国。发髻覆巾，广袖长衣在跪坐时拢至身侧，袖缘和衣摆落褶清楚。 |
+| FH130 | 隋代跽坐女乐间色裙装 | Sui kneeling musician in a paneled skirt | 隋代开皇年间 · 中国·安阳。平髻后插梳，窄袖襦配高系间色长裙，跽坐时裙片向两膝垂落。 |
+| FH131 | 前蜀宫中金莲冠云霞衣 | Former Shu palace costume with a gold lotus crown and cloud robe | 五代·前蜀末期 · 中国·成都。低冠如开放金莲，浅青长衣用小幅云纹装饰袖和衣身，衣层自下摆露出。 |
+| FH132 | 南唐夜宴乐舞披巾裙装 | Southern Tang banquet dancer with draped scarf and red skirt | 五代十国·南唐 · 中国·江南。素色短上衣配朱红长裙，深色软巾从肩背垂至臂侧，裙褶随侧向舞步偏移。 |
+| FH133 | 敦煌壁画于阗女供养人高冠礼衣 | Khotanese donor high crown and dress from Dunhuang murals | 约10世纪末至北宋初 · 中国·敦煌与于阗。金饰高冠两侧配垂珠与簪饰，额间贴花，绛色长衣配素色内袖。 |
+| FH134 | 辽代契丹白额带左衽长袍 | Liao Khitan left-fastened robe with a white headband | 约11世纪中叶—12世纪初 · 中国·辽境契丹。白额带包住前额，宽身长袍交领左衽，窄缘标出襟线，衣摆近地。 |
+| FH135 | 辽代宣化襦裙阔裤叠穿 | Liao Xuanhua short top and skirt over wide trousers | 辽晚期 · 中国·河北宣化。短襦、覆裙、阔裤分成三层，迈步时裙下的两条裤腿清楚可见。 |
+| FH136 | 北宋汴京媒人黄包髻背子 | Northern Song Bianjing matchmaker with a yellow hair wrap and beizi | 北宋晚期 · 中国·汴京。黄布包髻与直身开襟背子相配，内搭长裙，手执收拢的青凉伞。 |
+| FH137 | 西夏莲蕾冠开衩窄袖女袍 | Western Xia lotus-bud crown and narrow-sleeved slit robe | 西夏中晚期 · 中国·瓜州榆林窟。闭合的莲蕾状冠罩髻，窄袖开衩长袍下露出百褶裙，裙前垂带。 |
+| FH138 | 南宋福州印金花边罗单衣 | Southern Song Fuzhou gauze jacket with gilt printed borders | 约13世纪前半 · 中国·南宋福州。紫褐色窄袖罗衣两襟自然垂下，花边沿前襟排列，下搭浅色细褶长裙。 |
+| FH139 | 元初华容水草双鱼纹罗夹袍 | Early Yuan Huarong lined gauze robe with double-fish motif | 元初 · 中国·湖南华容。有内里的罗袍罩在长裙外，成对水草鱼纹分布在衣身，袖口与裙底层次可辨。 |
+| FH140 | 明代湖北藩府金饰髻架袄裙 | Ming Hubei princely household coiffure and jacket-and-skirt outfit | 约15世纪中叶 · 中国·明代湖北藩府。深色髻架托住顶花，金箍与鬓边簪饰分层，下搭深青袄与朱褐长裙。 |
+| FH141 | 清初江南整经女工围腰装 | Early Qing Jiangnan warp worker’s apron and trousers | 清代康熙至雍正 · 中国·江南农桑。斜襟窄袖短衫搭深色围腰和长裤，手旁留出整经所用纱线。 |
+| FH142 | 清乾隆皇后冬朝褂与皮朝袍 | Qianlong empress’s winter court vest and fur-lined robe | 清代乾隆年间 · 中国·清代宫廷。冬朝冠、石青朝褂与明黄朝袍分层，马蹄袖和毛缘从外褂两侧显露。 |
+| FH143 | 古滇女织工短衣裹裙 | Ancient Dian weaver in a short jacket and wrap skirt | 约前2世纪 · 中国·滇池地区。对襟短衣的织纹缘边与裹裙分层，扁髻从两侧伸展，坐姿留出腰机操作空间。 |
+| FH144 | 东汉巴蜀挽袖提水女装 | Eastern Han Bashu water carrier with rolled sleeves | 东汉后期 · 中国·巴蜀彭山。布巾包发，交领工作衣以织带束住，袖口挽起，两手提桶。 |
+| FH145 | 魏晋河西庖厨和面围腰装 | Wei–Jin Hexi kitchen workwear with a tied apron | 约3—4世纪 · 中国·河西嘉峪关。窄袖交领衣配工作围腰和长裤，俯身和面时前臂仍留有活动空间。 |
+| FH146 | 西魏敦煌女供养人层袖裙装 | Western Wei Dunhuang patron with layered sleeves and skirt | 西魏 · 中国·敦煌莫高窟。浅色内襟与暖赭外层分开，长裙搭肩带和下垂窄系带。 |
+| FH147 | 北周粟特联珠鸟纹翻领袍 | Northern Zhou Sogdian lapelled coat with pearl-roundel birds | 北周 · 中国·长安粟特家庭。翻领长袍以联珠成圈，圈内排双鸟，窄袖与贴腿裤便于移动。 |
+| FH148 | 唐代女马球手翻领窄袖装 | Tang woman polo player in a narrow-sleeved lapelled tunic | 约8世纪 · 中国·唐代骑乘题材。红翻领窄袖胡衫束皮带，下接骑裤和软靴，球杖放在体侧。 |
+| FH149 | 唐代阿斯塔那弈棋裙装 | Tang Astana seated weiqi costume | 唐代约8世纪 · 中国·吐鲁番阿斯塔那。高髻、宽袖衫与高系长裙在坐姿中保留轮廓，披帛落在肩与膝旁。 |
+| FH150 | 宋代女子蹴鞠束裙装 | Song woman’s cuju outfit with secured skirt | 宋代 · 中国·宋代蹴鞠题材。短衣配侧边收起的长裙，低抬脚时可看见内搭裤脚与布鞋，球贴近脚背。 |
+| FH151 | 西夏敦煌侍女桃髻开衩短衫 | Western Xia attendant’s peach-shaped knot and slit short top | 西夏中晚期 · 中国·河西敦煌。桃形髻配交领窄袖短衫，侧衩下露细褶裙，鞋头微翘。 |
+| FH152 | 元代永乐宫玉女执盒定妆 | Yuan Yongle Palace attendant with a ritual box | 约14世纪前半 · 中国·山西永乐宫。双髻配宽袖长衣，肩带分垂于盒两侧，下摆露出分层裙料。 |
+| FH153 | 明代曲阜妆花纱圆领叠裙 | Ming Qufu round-neck patterned gauze and skirt | 明中后期题材 · 中国·山东曲阜。妆花纱圆领外衫叠在实色里衣外，肩袖织纹与下裙的结构分开。 |
+| FH154 | 黔北桐梓苗族挑花袖筒与蜡染褶裙 | Tongzi Miao outfit with embroidered sleeve guards and batik pleats | 近世传统服饰定妆 · 中国·贵州桐梓。对襟布衣配独立挑花袖筒、蜡染百褶裙和围腰，小腿用布绑扎。 |
+| FH155 | 清代博古团纹绣纱便衣 | Qing informal gauze jacket with antique-object roundels | 清代19世纪 · 中国·清代家居服。宽袖便衣错置器物纹团窠，袖缘较深，与下方素面长裙形成对照。 |
+| FH156 | 晚清珠江船家女头巾衫裤 | Late Qing Pearl River boatwoman’s headscarf and trousers | 约19世纪中后期 · 中国·广州珠江。格纹头巾包发，短斜襟衣配宽裤，收袖后便于握桨。 |
+| FH157 | 晚清汉式白鹇补子长霞帔 | Late Qing Han-style long xiapei with a silver pheasant badge | 清晚期 · 中国·清代汉式命妇礼装。无袖长霞帔罩在宽袖袍与长裙外，胸前方补呈白鹇纹。 |
+| FH158 | 清末六堆客家靛蓝大襟长衫 | Late Qing Liudui Hakka indigo side-fastened tunic | 清末题材 · 台湾南部·六堆。靛蓝布衫沿右大襟扣合，黑缘袖口配宽直裤，衣摆及膝前上方。 |
+| FH159 | 西周晋国多璜组玉佩礼装 | Western Zhou Jin ceremonial ensemble with tiered jade pendants | 西周晚期题材 · 中国·晋地曲沃。多列玉璜与珠串从颈前垂到膝下，深色短上衣和赭色长裳衬出玉饰。 |
+| FH160 | 西汉马王堆朱红菱纹曲裾绵袍 | Western Han vermilion diamond-gauze padded wrap robe | 西汉前期 · 中国·长沙马王堆。朱红菱纹罗衣从交领向腰胯合围，曲裾斜边延至近地衣摆，袖量宽而袖口收窄。 |
+| FH161 | 北魏平城风帽女乐琵琶装 | Northern Wei Pingcheng wind hood and lute-player dress | 北魏平城时期题材 · 中国·平城大同。黑色风帽护住耳后与颈背，交襟长袖衣配暗红长裙，坐姿保留双手与琵琶位置。 |
+| FH162 | 唐代女侍幞头圆领袍 | Tang female attendant in futou and round-neck robe | 唐代约7世纪末至8世纪前半 · 中国·关中唐墓图像题材。黑幞头配闭合圆领窄袖长袍，腰束窄革带，下穿宽裤和软靴。 |
+| FH163 | 唐代宫中捣练窄袖工作装 | Tang court silk-pounding ensemble with fitted cuffs | 唐代题材·北宋画卷传本 · 中国·唐代宫中织作题材。短外袖下露贴腕内袖，高束长裙配布鞋，站立握木杵时前臂与衣摆分开。 |
+| FH164 | 五代敦煌比丘尼袈裟与裙装 | Five Dynasties Dunhuang nun's kasaya and skirt | 五代时期 · 中国·敦煌。赭褐袈裟斜披在窄袖上衣和长裙外，方片拼缝可辨，足着布履。 |
+| FH165 | 北宋执筅点茶衫裙 | Northern Song tea-whisking jacket and skirt | 北宋题材 · 中国·北宋城市家居。青灰直领外衫搭长裙，袖口贴腕，垂手将竹筅落入黑釉茶盏。 |
+| FH166 | 金代侯马团花袄装旦定妆 | Jin Houma zhuangdan stage fitting with floral red jacket | 金代晚期题材 · 中国·山西侯马。团花窄袖红袄以黄巾束腰，花状发髻配扇，交步时布鞋仍看得清。 |
+| FH167 | 南宋德安暗花罗衣与罗裙 | Southern Song De'an patterned gauze jacket and skirt | 南宋晚期 · 中国·江西德安。褐黄罗衣有浅淡植物暗纹，窄袖与平直前缘分明，外衣侧开处露出浅色细褶裙。 |
+| FH168 | 元代洪洞尚食女侍奉盘衣裙 | Yuan Hongdong food-service attendant carrying a tray | 元代约1320年代 · 中国·山西洪洞广胜寺。交领上衣与长裙在腰部换层，花枝纹局部点缀，双手平托盛有盖碗的漆盘。 |
+| FH169 | 明代吴门纨扇仕女襟边衫裙 | Ming Wumen lady in a bound-edge jacket with a silk fan | 明代中前期题材 · 中国·吴门。浅色阔袖衣襟沿深色窄边转折，下接素长裙，圆纨扇握于腰腿一侧。 |
+| FH170 | 明代直领对襟长披风 | Late Ming sleeved straight-collar long outercoat | 明代晚期题材 · 中国·明代汉式女装。桃红长外衣有直领对襟和阔袖，前缘顺直下垂，露出浅色里衣与深色褶裙。 |
+| FH171 | 清初绒边冬衣对镜定妆 | Early Qing mirror pose in a fur-edged winter gown | 清代康雍题材 · 中国·清初室内女装题材。棕色冬衣的领缘和袖口露一层短绒，长裙垂地，手持圆镜查看衣领。 |
+| FH172 | 清代鄂尔多斯四开裾长坎肩 | Qing Ordos four-slit uji waistcoat over a long robe | 清代题材 · 中国·内蒙古鄂尔多斯。无袖长坎肩罩过窄袖长袍，前后和两侧分裾，侧面开口露出内层袍料。 |
+| FH173 | 闽东罗源畲族凤凰冠绣缘礼装 | Luoyuan She festive ensemble with phoenix headdress | 清末题材·依据传承服饰设计 · 中国·闽东罗源。凤冠扣在盘发上，大襟上衣的领肩袖缘施彩绣，长裙、围身裙与脚绑分层。 |
+| FH174 | 清末太原女学堂教员衫裙 | Late Qing Taiyuan girls' school teacher's jacket and skirt | 清末宣统时期 · 中国·山西太原。低立领大襟衫与深色长裙分层，素发髻和线装书提示学堂情境。 |
+| FH175 | 北朝漆纱笼冠女官襦裙 | Northern Dynasties woman official in a gauze cage cap | 北朝中晚期题材 · 中国·河北景县与晋阳女俑题材。黑色笼冠固定发髻，交领长袖襦在腰间过渡到深色长褶裙。 |
+| FH176 | 唐代皇后钿钗礼衣 | Tang empress's dianchai ceremonial dress | 唐代宫廷题材 · 中国·唐代宫廷。发髻上插金色钿钗，阔袖上衣与长裙分层，衣缘和垂帛勾出整套轮廓。 |
+| FH177 | 明代皇后大典翟衣 | Ming empress's diyi for grand ceremonies | 明代大典礼服题材 · 中国·明代宫廷。深青礼衣排布成组长尾翟纹，正中垂蔽膝，冠饰镶珠并缀龙凤。 |
+| FH178 | 唐代花钗大袖连裳婚服 | Tang bridal gown with wide sleeves and flower hairpins | 唐代婚服制度题材 · 中国·唐代官宦家婚礼题材。花钗插在高髻上，青色大袖衣与裙身相属，内缘和裙缘用小面积朱色提亮。 |
+| FH179 | 宋代青绿大袖新妇衣裙 | Song blue-green wide-sleeved bridal ensemble | 两宋婚服题材 · 中国·宋代城居礼俗。青绿色大袖衫两襟近直，长裙内叠，冠钗和少量垂饰分布在头肩附近。 |
+| FH180 | 明代民间花钗大袖嫁衣 | Ming civilian wedding ensemble with flower pins and broad sleeves | 明代婚俗题材 · 中国·明代民间。花钗配交领红色大袖衣，深红长裙露出正中的平整裙面。 |
+| FH181 | 清代满族宫廷大婚同合袍与龙凤褂 | Qing Manchu court wedding robe and dragon-phoenix surcoat | 清代光绪十五年大婚题材 · 中国·清代满族宫廷。红色同合袍与深色前开外褂叠穿，团绣和袖端构成分层。 |
+| FH182 | 宋代女童补缀小衣与长裙 | Song girl's patched jacket and long skirt | 两宋童装题材 · 中国·宋代家居。短衣以数块近色布料拼缀，下配深色长裙和软布鞋，双髻体量小。 |
+| FH183 | 明代女童交领夹袄与褶裙 | Ming girl's crossed-collar lined jacket and pleated skirt | 明代童装题材 · 中国·明代家居。交领夹袄用窄带系合，衣摆覆住褶裙腰，发分双髻。 |
+| FH184 | 清代女童虎头帽与夹坎肩 | Qing girl's tiger-head cap and lined vest | 晚清童装题材 · 中国·清代冬季童装。软质虎头帽护住头顶，夹坎肩外叠在有袖衣上，搭长裤和布鞋。 |
+| FH185 | 汉代曲裾展开与绕襟 | Han curved-hem robe laid flat and wrapped | 西汉前期 · 中国·长沙马王堆。左为展开衣身，中为侧面包绕，右为后侧覆搭。 |
+| FH186 | 唐代半臂与长袖内衫分层 | Tang half-arm jacket layered over a long-sleeved shirt | 唐代 · 中国·唐代衫裙。左为短袖外衣、内衫和裙的平铺，中为侧面，右为背面。 |
+| FH187 | 唐代坦领、高裙腰与披帛 | Tang open neckline, high skirt tie and shoulder scarf | 唐代 · 中国·唐代襦裙。平铺显示圆弧领边，正面显示裙腰与内层，后侧显示披帛绕肩。 |
+| FH188 | 宋代褙子直襟与侧开衩 | Song beizi straight fronts and side slit | 两宋 · 中国·宋代罗衣与褙子。平铺可见双直襟，侧面露出开衩和里裙，后侧显示外衣垂量。 |
+| FH189 | 明代马面裙裙门、侧褶与围裹 | Ming mamian skirt flat panels, pleats and wrap | 明代马面裙题材 · 中国·明代裙装。平铺看腰带和褶带，正面看平裙门，后侧看重叠与褶片转折。 |
+| FH190 | 元代罟罟冠冠架与兜帽 | Yuan gugu crown frame and cloth cap | 元代 · 中国·元代蒙古冠饰。左侧分陈冠架、覆面与兜帽，中右显示高冠的侧面和后侧罩接。 |
+| FH191 | 商周高髻、玉笄与玉玦 | Shang and Zhou high bun, jade pin and split ring | 晚商至西周题材 · 中国·商周礼俗。正面与侧面呈现盘髻和插笄，器物近景可辨笄首和玉玦缺口。 |
+| FH192 | 东汉偏髻、步摇与耳珰 | Eastern Han side bun, buyao and glass ear plug | 东汉题材 · 中国·东汉首饰。正侧近景呈现偏低发髻与垂珠步摇，器物列给出步摇长杆和耳珰。 |
+| FH193 | 六朝高环髻与额黄 | Six Dynasties looped high bun and forehead tint | 南北朝题材 · 中国·六朝妆发。前侧两角度看高环髻与额心黄粉区域，单列花簪和粉盒。 |
+| FH194 | 唐妆花钿、面靥、斜红与插梳 | Tang huadian, cheek dots, temple crescents and combs | 盛唐至中唐题材 · 中国·唐代首饰与妆面。额间花钿、唇侧面靥与鬓前斜红分区，同图对照半月形插梳。 |
+| FH195 | 宋代珠钿妆与高髻冠梳 | Song pearl facelets, high bun and crown comb | 两宋宫廷妆饰题材 · 中国·宋代宫廷。正侧近景比较贴在额颊附近的珠钿与高髻冠梳，列出散珠和梳形。 |
+| FH196 | 辽代契丹额带、发辫与鱼形耳饰 | Liao Khitan forehead band, braids and fish-shaped earring | 辽代题材 · 中国·辽境契丹。侧面显示白额带后结和露耳位置，器物近景显示鱼形垂件。 |
+| FH197 | 元代罟罟冠正侧近景与冠底 | Yuan gugu crown front, profile and cap base | 元代 · 中国·元代蒙古装束。正侧位并看高冠轮廓、冠底帽缘和耳旁发辫，器物列显示兜帽与承托件。 |
+| FH198 | 明代䯼髻与分心、挑心、掩鬓 | Ming di bun and front, raised and temple ornaments | 明代 · 中国·明代女用头面。正侧后角度呈现黑纱髻架和首饰在髻前、髻顶与两鬓的落点。 |
+| FH199 | 清代小两把头、大拉翅与一耳三钳 | Qing paired buns, large winged headdress and three ear rings | 清代 · 中国·清代满族冠妆。由左到右看低髻与横插扁方、晚清横展大拉翅、一侧耳垂三枚细环。 |
+| FH200 | 楚式方头履、汉代岐头履与齿屐 | Chu square-toed shoes, Han forked shoes and wooden clogs | 战国至南北朝题材 · 中国·早期鞋履比较。鞋头由方头变化为分岐翘头，另列露出两道底齿的木屐。 |
+| FH201 | 唐代翘头鞋、宋式布履与元式长靴 | Tang upturned shoes, Song cloth shoes and Yuan boots | 唐宋元题材 · 中国·中世鞋靴比较。左为翘头绣边，中为低口布履，右为包住小腿的皮靴。 |
+| FH202 | 明清平底绣履、花盆底与虎头鞋 | Ming and Qing embroidered flats, flowerpot shoes and tiger shoes | 明清题材 · 中国·明清日常与童用鞋。平底绣鞋、底部中央设承台的花盆底与小码虎头童鞋并列。 |
+| FH203 | 素纱、暗花罗、妆花与缂丝近景 | Plain silk gauze, figured leno, zhuanghua and kesi close-ups | 汉宋明清样片 · 中国·丝织物。左上素纱、右上暗花罗、左下妆花、右下缂丝，统一取景比较纱眼与织纹。 |
+| FH204 | 联珠纹、纳石失织金、妆花纱与盘金绣 | Pearl roundels, nasij gold brocade, zhuanghua gauze and couched gold | 北朝至清代样片 · 中国·织锦、织金与盘金绣。四块样片依次展示联珠圈、织入金线、纱地妆花与绣面盘线。 |
+| FH205 | 凤纹、翟鸟纹、白鹇补子与海水江崖 | Phoenix, pheasants, silver pheasant badge and ceremonial waves | 宋明清礼服纹样样片 · 中国·冠服纹样比较。同图并看长尾凤纹、成行翟鸟、方补单鸟与下摆波水立崖。 |
 
 相关阅读：[中国服饰的时代变化与服装结构](https://www.chinasilkmuseum.com/gwgk/info_4.aspx?itemid=26483&lcid=628)、[The Evergreen Classic – Transformation of the Qipao](https://hk.history.museum/en/web/mh/exhibition/2010_past_04.html)、[Fashion History Timeline · 按时期查找服饰史](https://fashionhistory.fitnyc.edu/)、[Fashion · 历史服装馆藏与专题](https://www.vam.ac.uk/collections/fashion)。
 
