@@ -1,10 +1,10 @@
 {
   "schema": "female-appearance-data-manifest/v1",
-  "catalog_version": "81.1",
+  "catalog_version": "81.2",
   "files": {
     "data/catalog.json": {
-      "bytes": 21250930,
-      "sha256": "e6dfba5287d11ea693bc98a4ef9926573e9a76589c22366941637b0da3d4a4ed"
+      "bytes": 21250928,
+      "sha256": "ed02141f96a3cdda502474fff02351bc2db2ac55fcee026a49e84366244f24f3"
     },
     "data/navigation.json": {
       "bytes": 75195,
