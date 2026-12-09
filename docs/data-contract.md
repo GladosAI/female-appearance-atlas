@@ -39,6 +39,7 @@
 - `description` / `design_tip`：编辑描述与设计要点；不自动灌入用户导出提示词。
 - `related_reading`：references 中存在的来源 ID。相关阅读不自动等于图片来源或图片授权。
 - `visual`：主图；可选 `wearing_visual` / `fullbody_visual`。每个 visual 指向有效 board，并具有完整裁剪依据。
+- 臀髋后视图通过 `body_shape_key` 对应既有正侧面词条，以 `body_shape_view: rear` 标记。同一图例含正背面和斜后侧，词条卡片与详情提供互访入口。
 - `casting_views`：虚拟影视演员选角的补充画面，`front`、`three-quarter`、`performance` 分别对应正面、四分之三侧面和表演近景。贡献图页的四个格子按 `main`、`front`、`three-quarter`、`performance` 标记 `casting_view`，共用一个演员词条编号。列表读取 `visual`，详情可分别查看和下载四个裁剪。
 - `camera_reference` / `cinematic_reference`：通用视角或镜头语言参考，供拍摄专题与提示词类别消费；不把它们误归为人物配饰。
 - `sequence_reference`：主图是同一词条的三格分镜；`sequence_labels` 为三个阶段标题，`sequence_order` 固定为 `left-to-right`。浏览卡片、详情与外观卡展示阶段顺序，提示词仍只导出词条名称。一个网格单元保存完整三格，不能把三格分配给三个词条。

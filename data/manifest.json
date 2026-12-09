@@ -3,16 +3,16 @@
   "catalog_version": "81.1",
   "files": {
     "data/catalog.json": {
-      "bytes": 20435662,
-      "sha256": "c482c730788327522cdd630a7a5a5f0c1569e806433e705d9b41f75726cdcc18"
+      "bytes": 20515125,
+      "sha256": "82de94147fba979c74c771644435bf3fbbe96d74c9baf89230eb73c06195cba2"
     },
     "data/navigation.json": {
       "bytes": 75195,
-      "sha256": "8f4e502a0bb9cb8f3ddb297a8eab1e46d2f7ab0648305fe258397c045d6bf946"
+      "sha256": "134426ceee7f547187e96f4eeb528c183218451f9fc8f6a6e165d2efb07833f4"
     },
     "data/agent-index.jsonl": {
-      "bytes": 4807017,
-      "sha256": "8a66db66b887709202ba384a4d5f7c23c81d12531e68c5a97815d335f8e8197d"
+      "bytes": 4819795,
+      "sha256": "cf8373de9e03a971d6985b40dd24671b1272837e1573cb18aa3b80b6bc82d67e"
     }
   }
 }

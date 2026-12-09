@@ -3,13 +3,13 @@
   "locales": {
     "en": {
       "path": "data/locales/en.js",
-      "sha256": "7e10c07c04e7c20744c802fbac40ca9d9c5e3fd7720cff2373984d8a13db420f",
-      "bytes": 2749620
+      "sha256": "1e37e723caa4c68e323ad65c6c939752d2ff8bf57c0406f28406d905de753387",
+      "bytes": 2758325
     },
     "ja": {
       "path": "data/locales/ja.js",
-      "sha256": "d77043b03e1ee2c35b2b7f5893f4d5815fcbbbadc8a816dafbb752ca0a7f3916",
-      "bytes": 3041382
+      "sha256": "7e29f2fe2d2142efb5546fbd5c89f02917b463ad3c4becac09c8ae40865b4439",
+      "bytes": 3050182
     }
   }
 }

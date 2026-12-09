@@ -9867,7 +9867,28 @@
     "顾青予 · 影视选角照": "Qingyu Gu · Casting portraits",
     "段清翎 · 影视选角照": "Qingling Duan · Casting portraits",
     "程晚笙 · 影视选角照": "Wansheng Cheng · Casting portraits",
-    "钟云岫 · 影视选角照": "Yunxiu Zhong · Casting portraits"
+    "钟云岫 · 影视选角照": "Yunxiu Zhong · Casting portraits",
+    "背面与斜后侧对照": "Rear and rear three-quarter comparison",
+    "臀部后凸轮廓·后视补图": "Projected hip contour · two rear views",
+    "臀髋多视角": "Hip contours from several angles",
+    "臀部平缓轮廓·后视补图": "Flatter hip contour · two rear views",
+    "臀髋上部饱满": "Upper-full hip contour · four views",
+    "臀髋下部饱满": "Lower-full hip contour · four views",
+    "侧髋自然凹陷": "Natural hip indent · four views",
+    "浅肤同人三种光线": "Light skin · three lighting setups",
+    "光线下的肤色对照": "Skin tone under different lighting",
+    "中等肤色同人三种光线": "Medium skin · three lighting setups",
+    "深肤同人三种光线": "Deep skin · three lighting setups",
+    "脸颈前臂膝部色差": "Cheek, neck, forearm and knee · local skin color",
+    "身体各部位肤色": "Skin tone across body areas",
+    "秀场人物比例·高挑窄肩": "Runway figure · tall, narrow shoulders",
+    "秀场人物比例": "Runway figure proportions",
+    "秀场人物比例·高挑宽肩": "Runway figure · tall, broad shoulders",
+    "秀场人物比例·躯干偏长": "Runway figure · relatively long torso",
+    "秀场人物比例·腿段偏长": "Runway figure · relatively long legs",
+    "成年漫画角色六、七与七点五头身对照": "Adult manga proportions · six, seven and seven and a half heads",
+    "相同头身比的三种漫画剪影": "Three manga silhouettes at the same head-to-body ratio",
+    "同头身比的身体剪影": "Silhouettes at the same body ratio"
   },
   "entries": {
     "HC001": {
@@ -48044,6 +48065,101 @@
       "name": "Yunxiu Zhong",
       "description": "Fictional 31-year-old adult Chinese woman with a rounded-square face, broad cheekbones and a softly defined jaw, deep warm-brown skin, expressive wide-set dark brown eyes, a clear crease in the upper lids, strong straight dark brows, a medium-wide straight nose bridge, and full natural lips. Dark tightly wavy hair swept back into a loose low bun with short waves around the temples. Plain muted moss-green canvas work jacket over a light ochre cotton crewneck, no jewelry, light cheek and lip makeup with true-to-life skin texture. Calm, grounded and quietly authoritative, suited to a post-disaster community drama.\n\nLower RIGHT, cinematic acting close-up. An off-camera neighbor confirms that everyone made it home safely. Her brow releases, she takes a small breath and gives a brief relieved half-smile while looking toward the speaker. No outdoor setting, props or other characters are shown.",
       "design_tip": "Fictional profile. The name, age, and personal details are invented, and the portrait is AI-generated."
+    },
+    "BO091": {
+      "name": "Projected hip silhouette · rear and rear three-quarter",
+      "description": "The left is the straight rear view and the right is the rear three-quarter view. Based on BO051, observe how the rounded rear contour transitions into the back of the thigh.",
+      "design_tip": "Locate the furthest rear point in profile, then compare it with the width visible from behind."
+    },
+    "BO092": {
+      "name": "Flatter hip silhouette · rear and rear three-quarter",
+      "description": "The left is the straight rear view and the right is the rear three-quarter view. Based on BO052, compare the shallower rear projection and its gradual transition into the upper thigh.",
+      "design_tip": "With a comparable stance, draw the rear width and side depth independently."
+    },
+    "BO093": {
+      "name": "Upper-full hip silhouette",
+      "description": "Front, side, rear, and rear three-quarter views. More of the outer fullness sits near the upper hip and tapers toward the thigh.",
+      "design_tip": "Find the widest part of the outer contour, then check its distance from the waist and upper thigh."
+    },
+    "BO094": {
+      "name": "Lower-full hip silhouette",
+      "description": "Front, side, rear, and rear three-quarter views. The outer volume is fuller closer to the upper thigh, with a narrower upper hip.",
+      "design_tip": "Check the height of the broadest point and how it connects to the outer thigh."
+    },
+    "BO095": {
+      "name": "Natural lateral hip indent",
+      "description": "Front, side, rear, and rear three-quarter views. A shallow inward curve lies between the upper outer hip and outer thigh, clearest from the front and rear.",
+      "design_tip": "Use a continuous shallow curve and preserve the transition above and below it."
+    },
+    "SK026": {
+      "name": "Light skin · neutral, warm and side light",
+      "description": "The same fictional light-skinned adult in soft neutral light, warm indoor light, and softly filled side light, from left to right.",
+      "design_tip": "Compare temperature shifts across the forehead and cheeks and the values around the nose and cheek under side light."
+    },
+    "SK027": {
+      "name": "Medium skin · neutral, warm and side light",
+      "description": "The same fictional medium-skinned adult in soft neutral light, warm indoor light, and softly filled side light, from left to right.",
+      "design_tip": "Observe the undertone in neutral light, then compare where warmth appears and where the midtones remain."
+    },
+    "SK028": {
+      "name": "Deep skin · neutral, warm and side light",
+      "description": "The same fictional deep-skinned adult in soft neutral light, warm indoor light, and softly filled side light, from left to right.",
+      "design_tip": "Observe reflected highlights on the forehead and cheekbones and retain the visible color gradations in the side-lit shadows."
+    },
+    "SD017": {
+      "name": "Skin across the same figure · cheek, neck, forearm and knee",
+      "description": "The four panels show the cheek and jaw, side of the neck, forearm, and a lightly bent knee. Soft neutral light makes it easier to compare color variation and natural texture.",
+      "design_tip": "Start from a shared base color and adjust temperature, value, texture, and reflection locally."
+    },
+    "BO096": {
+      "name": "Runway proportions · tall and narrow-shouldered",
+      "description": "The same adult stands front-on at left and walks the runway at right. The narrower shoulder line is visible in the reference and outlined by the sleeveless look.",
+      "design_tip": "Use the flat-shoe stance to compare shoulders and hips, then see how styling reveals or hides the shoulder line."
+    },
+    "BO097": {
+      "name": "Runway proportions · tall and broad-shouldered",
+      "description": "A front view and the same adult walking the runway in a structured blazer. Compare the shoulder span with the hip span in both frames.",
+      "design_tip": "Locate the natural shoulder edge, then identify where the jacket extends it."
+    },
+    "BO098": {
+      "name": "Runway proportions · relatively long torso",
+      "description": "A front view and the same adult walking the runway in a longline jacket. Compare the natural waist and hips with the visual break created by the jacket hem.",
+      "design_tip": "Compare the body's segments with the garment's divisions using shoulders, hips, and knees as landmarks."
+    },
+    "BO099": {
+      "name": "Runway proportions · relatively long legs",
+      "description": "A front view and the same adult walking the runway in high-waisted trousers and a cropped jacket. Compare hips, knees, shoe soles, and waistband.",
+      "design_tip": "Read the leg segments in the flat-shoe reference, then compare the effect of the cropped jacket and high waist."
+    },
+    "XA016": {
+      "name": "Adult manga character · approximately six heads",
+      "description": "Left panel of a three-way study. The same adult character, clothing, and stance are retained with the largest head-to-body ratio.",
+      "design_tip": "The rust, ochre, and teal ticks indicate shoulder, hip, and knee levels."
+    },
+    "XA017": {
+      "name": "Adult manga character · approximately seven heads",
+      "description": "Middle panel of the three-way study. Identical clothing and a level front view make the head, torso, and leg lengths comparable.",
+      "design_tip": "The rust, ochre, and teal ticks indicate shoulder, hip, and knee levels."
+    },
+    "XA018": {
+      "name": "Adult manga character · approximately seven and a half heads",
+      "description": "Right panel of the three-way study. A slightly smaller head is combined with a natural torso length and hip and knee placement.",
+      "design_tip": "The rust, ochre, and teal ticks indicate shoulder, hip, and knee levels."
+    },
+    "XA019": {
+      "name": "Equal-ratio manga silhouette · rounded",
+      "description": "Left panel. The shoulders and torso have soft edges, and the hips and thighs connect through rounded contours.",
+      "design_tip": "Keep the shared head-to-body ratio and observe how volume extends into the silhouette."
+    },
+    "XA020": {
+      "name": "Equal-ratio manga silhouette · streamlined",
+      "description": "Middle panel. Straighter transitions link the shoulders, waist, and hips, and the torso width varies less.",
+      "design_tip": "Use longer continuous strokes for the masses and compare them with the rounded silhouette."
+    },
+    "XA021": {
+      "name": "Equal-ratio manga silhouette · athletic",
+      "description": "Right panel. Broader shoulders and clearer upper-arm and thigh volume with the same stance and approximate head-to-body ratio.",
+      "design_tip": "Compare how the outward shoulder line and thigh volume work together to change the silhouette."
     }
   },
   "source_hashes": {
@@ -86221,6 +86337,101 @@
       "name": "d3f2958e74a22f6febea40d8837c0f78b4d59ded23bb792af1c18968af2f3f57",
       "description": "5d40b7b9dbd6f5fec41df8c8ab9031cfbaa1e3d7132abf8d3e9cdc47b11f2670",
       "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "BO091": {
+      "name": "5003411e37b07459220e58032edba1ba35978241bd3e8b33d68276872f8f1881",
+      "description": "a241982b8e61606a758bc27a724c74fbd793daba6ec39fa34b39f4dabe278522",
+      "design_tip": "691f800a747b09a303dfc19b8a229731c2c07e6bf83fedfa051431e638c65785"
+    },
+    "BO092": {
+      "name": "3e874005701f1fef4e93ab2b8d93010606e3c216c2de1c7a2eb17deea97d6b7e",
+      "description": "8f4341db93a0b7bb3e4406bcdc5e90729b3e0773243f912ad5cb84300b8a56bc",
+      "design_tip": "832fd64468faa8b8e248620e74281bd2907a823b024bd49630dbf30cf5964087"
+    },
+    "BO093": {
+      "name": "dec5faf9f06a5bdae4b543c40de4fcf891295cb538535498dbd90da7e3d2d212",
+      "description": "9584a4618119d6ff9a401e96f2b3dcfcaa46d1fb415749e8bb80521a6f19d200",
+      "design_tip": "c8bc1ac1143f6e43f5ca8deff72cb07202e1a94fdc420ffdf08434132ca0db1b"
+    },
+    "BO094": {
+      "name": "ead3423e0667d10b2bc33ea69d8208acd2916fc85c25e66d6b9f71938aeb7c55",
+      "description": "6be3e62a3ef1ffe1789c48add41865bcb4cfb3d5be7dcf2a847c37749c8f0c54",
+      "design_tip": "14609bc72079fc2938cf7bfff69628687e11100351429cc5903cd1aa265e386b"
+    },
+    "BO095": {
+      "name": "4580d8ed0e6fd69c0b5f5382d4b06fec189c1910740fbab090291373fcc5ff1b",
+      "description": "c5c8e1a8497d804add6f9574c4464f0c594f460231acf6f56a48b891911ee4ec",
+      "design_tip": "f5460101b72f54098dced71211ce12412c9e4e9da7ab2a0273cf8fdd5c67d321"
+    },
+    "SK026": {
+      "name": "8279ae37995c4a725401c45edeb35f9eaf5fd2897123066b3de2a316b51b0fcc",
+      "description": "92083bb75c065175d958541a59bd50900f8c290cc7906d0bb7a8a34f0977794e",
+      "design_tip": "9e915944b712520d16c11dddadb6e587edcafca1bf990df2804d7250d5831ee9"
+    },
+    "SK027": {
+      "name": "bdf02a35be06638497a1fd9f87e9c2702c1a395058a9e2b6085ced6a5519bfe6",
+      "description": "e6c5e1effd7c90d8d71e8d839418cc3062a98b2df8d4516d94aff5d0cd48a4fa",
+      "design_tip": "1da27ad7d8713c8cfd3765554a853272d1b44ff49d0608a8386525dd14589c40"
+    },
+    "SK028": {
+      "name": "4206c0960dac8c320226dad02dd4bbe9710fb5f5411a6ed8f8b7d5f18a287291",
+      "description": "e2cc3d6f4a4965649d3c9f3a513f52724c72a0df335dc61cd9eab274593ae54b",
+      "design_tip": "9f6fcb4fa9f57d8f7248cac41e55175911c6af093ffcfc403ce45a96d3bae37a"
+    },
+    "SD017": {
+      "name": "bf72febe6ebce1443186e3eb88f355a147663bedee6cf6ea19a0f67ec70a008e",
+      "description": "6b5ee3d437d787498826dc535340495fb130f49b92df26debecf11bece352e21",
+      "design_tip": "34ef41d72abbc7b49502898c84070594760dcb8693ca7b6d2191faafa5574663"
+    },
+    "BO096": {
+      "name": "00ff9215b41d9e0a72937e0b0a293aa8e982bfcb9f6d2457aa1fd6dd2532fd4b",
+      "description": "3ac8083d5f748c791f4afe56c6f628767e64748a9c05b414b56b694441f3223b",
+      "design_tip": "ab4856ef5f3595b7df5286b4822ed2eba985b17afebc3a5ab7fe600b2a147953"
+    },
+    "BO097": {
+      "name": "c0db5533264566a749c98289a299be039269d3fb318b0f3be9a3132195fdb679",
+      "description": "5097ea0d979c34dce1bf940499bd1aee4e93642c3e907d5c8358ad2e667469cd",
+      "design_tip": "bbb6a798ed1ee6e048b866acb1bc5507d2028449448e58aa1d1417831995ff33"
+    },
+    "BO098": {
+      "name": "2e49d6b6716c2248b0d2ca9c8b01c30d3b0fb49052280b86b176fbf8f8af1638",
+      "description": "8a793a8738c0d01c98c0f71309796b121be96fe7567e0b7cc1b21fbf0773d2a0",
+      "design_tip": "fb9fc11729d0b67884bfaed96ead14a71338bdbbcebd86e0f9c30218197caad2"
+    },
+    "BO099": {
+      "name": "4207e23a25950d348c658ba7b132cb9725dc2d2f464841b586ddc146ca6f25c7",
+      "description": "f8dfdb9f05aee470c515f303e380f9f406b4d371d6ddde12411692940754092c",
+      "design_tip": "fa27f46055dccc3b782cf24d69803ded265e28fa768283dd01bee689ae7f0127"
+    },
+    "XA016": {
+      "name": "dcae83af54b7407ed5bd1d5c6ac6c78e9800633f6eaaaac6a494b609aec1686f",
+      "description": "4b3b84011308ee20383c78bde3f9ba9e40521f6bb2510be6fe51c86a74b68236",
+      "design_tip": "dac096352e4e5655865f62f583bee5c4146b1e8a251d65deddc2567d181c1da4"
+    },
+    "XA017": {
+      "name": "a7feb0619cc9b81268f530a490a11ab3fa855fe78f30ee323c1a6bfb3fc8ef5e",
+      "description": "3e542cc5838e85c83fe49e3f2e4943add91ddf72c966f03145e39d2dd24a0db8",
+      "design_tip": "dac096352e4e5655865f62f583bee5c4146b1e8a251d65deddc2567d181c1da4"
+    },
+    "XA018": {
+      "name": "b373223151f4bdbfa3a5e6172cb7e736e39f1757983f8b553bcd0b34c88c5df0",
+      "description": "6298327c3af030e290e3dd3e019c7166d313d2ca1e14d3b8a33e0e590ad670c6",
+      "design_tip": "dac096352e4e5655865f62f583bee5c4146b1e8a251d65deddc2567d181c1da4"
+    },
+    "XA019": {
+      "name": "06b6d994f4a356a6f87349ba7089193f28010dfd79caf214df4e6f0ac0e793f1",
+      "description": "3de28635cdd4d98e0cc4274cf2f0e2c30b15479f678be6364d8e090bb62ad916",
+      "design_tip": "ac1942400ce842e21b5a7c8c88a81430f0c1ea2945a2f1c147f0a75fceee16a4"
+    },
+    "XA020": {
+      "name": "ed9c29a95be02e56c6e1e7041cb7a70c26899fef5f1704c9bbbb26bb1597adbc",
+      "description": "19024fdd94420f576f3f3d722b485bf198eca2d0864f97a49accc9fd080fe049",
+      "design_tip": "bb3ae294a4aff27596e4f8da7f495e9a060379f52afdd6e9b8a3a71f75110c5d"
+    },
+    "XA021": {
+      "name": "b53ba83e149a4969cf4055877231b4a805d4f25f69367a20f6cd10eac59007b8",
+      "description": "a87858f75e8f1902f9347738228ac246a5e6b2eccccd41fb8eb05269324c0734",
+      "design_tip": "8f5b1e11ea207e56afd134b8d11ec2ffd2b79f57cd25b630bb8d986d3e42e7cf"
     }
   },
   "review": {
@@ -124398,6 +124609,101 @@
       "name": "draft",
       "description": "draft",
       "design_tip": "draft"
+    },
+    "BO091": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO092": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO093": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO094": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO095": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SK026": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SK027": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SK028": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SD017": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO096": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO097": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO098": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO099": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA016": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA017": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA018": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA019": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA020": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA021": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
     }
   },
   "translation_provenance": {
@@ -125343,6 +125649,28 @@
     "顾青予 · 影视选角照": "draft",
     "段清翎 · 影视选角照": "draft",
     "程晚笙 · 影视选角照": "draft",
-    "钟云岫 · 影视选角照": "draft"
+    "钟云岫 · 影视选角照": "draft",
+    "背面与斜后侧对照": "draft",
+    "臀部后凸轮廓·后视补图": "draft",
+    "臀髋多视角": "draft",
+    "臀部平缓轮廓·后视补图": "draft",
+    "臀髋上部饱满": "draft",
+    "臀髋下部饱满": "draft",
+    "侧髋自然凹陷": "draft",
+    "浅肤同人三种光线": "draft",
+    "光线下的肤色对照": "draft",
+    "中等肤色同人三种光线": "draft",
+    "深肤同人三种光线": "draft",
+    "脸颈前臂膝部色差": "draft",
+    "身体各部位肤色": "draft",
+    "秀场人物比例·高挑窄肩": "draft",
+    "秀场人物比例": "draft",
+    "秀场人物比例·高挑宽肩": "draft",
+    "秀场人物比例·躯干偏长": "draft",
+    "秀场人物比例·腿段偏长": "draft",
+    "成年漫画角色六、七与七点五头身对照": "draft",
+    "头身比画风": "draft",
+    "相同头身比的三种漫画剪影": "draft",
+    "同头身比的身体剪影": "draft"
   }
 }

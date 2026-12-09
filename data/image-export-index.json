@@ -3584,6 +3584,81 @@
     "mime": "image/webp",
     "file": "images/export-data/bae140f98934-e7ac6809c14c.js"
   },
+  "images/sheet-shape-study-hip-flat.png": {
+    "source_sha256": "ed19070b2cb1fd3ba42920680cd64029daadefd296fcd6dbb9e69d7922cac8b2",
+    "mime": "image/png",
+    "file": "images/export-data/ffd2ca258c32-ed19070b2cb1.js"
+  },
+  "images/sheet-shape-study-hip-indent.png": {
+    "source_sha256": "cfd0d49aa06f949aab24380d42c2644f9fb0ff52689e5546f64ac9c8d975e39b",
+    "mime": "image/png",
+    "file": "images/export-data/a9d874167636-cfd0d49aa06f.js"
+  },
+  "images/sheet-shape-study-hip-lower.png": {
+    "source_sha256": "000c345b4936b34a39dc2b32e9629cc304fc1ec56fdd70babc4e4b1cdeb49eb1",
+    "mime": "image/png",
+    "file": "images/export-data/2b96655988d6-000c345b4936.js"
+  },
+  "images/sheet-shape-study-hip-projected.png": {
+    "source_sha256": "589166836d246fd0c0e29715f0f2381c94d37967ace4a2576f1dc105fa33efa0",
+    "mime": "image/png",
+    "file": "images/export-data/d457f6c20770-589166836d24.js"
+  },
+  "images/sheet-shape-study-hip-upper.png": {
+    "source_sha256": "826660c0471870f23d7035a7101f104fc730504f810fee3290792a3de13497e6",
+    "mime": "image/png",
+    "file": "images/export-data/d47944b51db4-826660c04718.js"
+  },
+  "images/sheet-shape-study-manga-ratios.png": {
+    "source_sha256": "440899c15a4de21e102fb056ead2f055cbb7ef157e21d48bd7fb80a5516177a8",
+    "mime": "image/png",
+    "file": "images/export-data/e6453f5f91ad-440899c15a4d.js"
+  },
+  "images/sheet-shape-study-manga-silhouettes.png": {
+    "source_sha256": "e46988536c798a6a966956163d44dd0abf42a4ad68d9b0801c75698ab0b12fc1",
+    "mime": "image/png",
+    "file": "images/export-data/9c8c8d6f4875-e46988536c79.js"
+  },
+  "images/sheet-shape-study-runway-broad.png": {
+    "source_sha256": "6046a6a32a34cf8972fe9a48491d2f2a1464767ab02696e2869de59787762a7b",
+    "mime": "image/png",
+    "file": "images/export-data/b57fa0d0b6ac-6046a6a32a34.js"
+  },
+  "images/sheet-shape-study-runway-leg.png": {
+    "source_sha256": "62550efac5cf933ee3acf10e01dbf9b3132f7928c0aec96899c898053234c3e3",
+    "mime": "image/png",
+    "file": "images/export-data/5216307ff79c-62550efac5cf.js"
+  },
+  "images/sheet-shape-study-runway-narrow.png": {
+    "source_sha256": "62e433c895d5e892ad44c1ce1edabae01846bb8fdad150462a461503a4026860",
+    "mime": "image/png",
+    "file": "images/export-data/e1046b497f7c-62e433c895d5.js"
+  },
+  "images/sheet-shape-study-runway-torso.png": {
+    "source_sha256": "1caba5eb9015a1932e79a4ee68b47cf189404ce06dde3abf75e98d68ebb58ad3",
+    "mime": "image/png",
+    "file": "images/export-data/795c4312c5b1-1caba5eb9015.js"
+  },
+  "images/sheet-shape-study-skin-deep.png": {
+    "source_sha256": "2032f9bdb757bab82fa46e0c0cf77a1a97ac8eaf21510f852452900864e9aa4a",
+    "mime": "image/png",
+    "file": "images/export-data/4f3761bec3be-2032f9bdb757.js"
+  },
+  "images/sheet-shape-study-skin-light.png": {
+    "source_sha256": "ae61fd68a2acd0a42799ee13c4c9a2fdfeb66f9c7667fee6667f6a0ac9576962",
+    "mime": "image/png",
+    "file": "images/export-data/d4cb494dd8d6-ae61fd68a2ac.js"
+  },
+  "images/sheet-shape-study-skin-medium.png": {
+    "source_sha256": "068a08eb96628edff0b4f40493ebfa8a5d1d2b3e960b9f9d0294eeed930443e2",
+    "mime": "image/png",
+    "file": "images/export-data/9446fc704241-068a08eb9662.js"
+  },
+  "images/sheet-shape-study-skin-region.png": {
+    "source_sha256": "be0193800164a16593e13d6c14393d0461adfed5a5132a4a39c868a818fb1537",
+    "mime": "image/png",
+    "file": "images/export-data/88b87303b12c-be0193800164.js"
+  },
   "images/sheet-shot-sizes-v66.png": {
     "source_sha256": "b38ebe924adb84c4a43112c670069c4e6ceaccf29da0ad5a96f350b1b6559608",
     "mime": "image/webp",

@@ -27133,6 +27133,414 @@
         "declared_inputs": [],
         "input_scope": "Text prompt only; the sheet is the exact generated file."
       }
+    },
+    {
+      "path": "images/sheet-shape-study-hip-projected.png",
+      "sha256": "589166836d246fd0c0e29715f0f2381c94d37967ace4a2576f1dc105fa33efa0",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-hip-projected",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "589166836d246fd0c0e29715f0f2381c94d37967ace4a2576f1dc105fa33efa0",
+        "status": "generated-file-match",
+        "board_id": "shape-study-hip-projected",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/0/prompt"
+        ],
+        "declared_inputs": [
+          {
+            "path": ".work/local-photoreal/assets/site-sheet-bo043-bo058.png",
+            "exists": true,
+            "sha256": "4f625e71f253888c6c0c0cfd60571803932d78c05b4bf57ae92b950440e9143b",
+            "generated_file_match": false,
+            "self_pointer": false,
+            "reference_entry": "BO051"
+          }
+        ],
+        "input_scope": "The sheet is the exact ImageGen output. Visual references are listed where used."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-hip-flat.png",
+      "sha256": "ed19070b2cb1fd3ba42920680cd64029daadefd296fcd6dbb9e69d7922cac8b2",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-hip-flat",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "ed19070b2cb1fd3ba42920680cd64029daadefd296fcd6dbb9e69d7922cac8b2",
+        "status": "generated-file-match",
+        "board_id": "shape-study-hip-flat",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/1/prompt"
+        ],
+        "declared_inputs": [
+          {
+            "path": ".work/local-photoreal/assets/site-sheet-bo043-bo058.png",
+            "exists": true,
+            "sha256": "4f625e71f253888c6c0c0cfd60571803932d78c05b4bf57ae92b950440e9143b",
+            "generated_file_match": false,
+            "self_pointer": false,
+            "reference_entry": "BO052"
+          }
+        ],
+        "input_scope": "The sheet is the exact ImageGen output. Visual references are listed where used."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-hip-upper.png",
+      "sha256": "826660c0471870f23d7035a7101f104fc730504f810fee3290792a3de13497e6",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-hip-upper",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "826660c0471870f23d7035a7101f104fc730504f810fee3290792a3de13497e6",
+        "status": "generated-file-match",
+        "board_id": "shape-study-hip-upper",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/2/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-hip-lower.png",
+      "sha256": "000c345b4936b34a39dc2b32e9629cc304fc1ec56fdd70babc4e4b1cdeb49eb1",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-hip-lower",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "000c345b4936b34a39dc2b32e9629cc304fc1ec56fdd70babc4e4b1cdeb49eb1",
+        "status": "generated-file-match",
+        "board_id": "shape-study-hip-lower",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/3/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-hip-indent.png",
+      "sha256": "cfd0d49aa06f949aab24380d42c2644f9fb0ff52689e5546f64ac9c8d975e39b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-hip-indent",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "cfd0d49aa06f949aab24380d42c2644f9fb0ff52689e5546f64ac9c8d975e39b",
+        "status": "generated-file-match",
+        "board_id": "shape-study-hip-indent",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/4/prompt",
+          "source/contributions/body-and-skin-comparisons.json#/boards/4/edit_prompt"
+        ],
+        "declared_inputs": [
+          {
+            "description": "ImageGen first draft, retained as an internal visual reference",
+            "sha256": "4c06f6abd811a3cb35b2f3b517647882d92fe66257a2b5515593a198d157fe99",
+            "generated_file_match": true,
+            "self_pointer": false
+          },
+          {
+            "description": "Original schematic drawing used as a silhouette guide",
+            "sha256": "4992b1bd66cf4ca821a6f0ef249792620db941e3355d3c01dc7bdb404b2af3b1",
+            "generated_file_match": false,
+            "self_pointer": false
+          }
+        ],
+        "input_scope": "The sheet is the exact ImageGen output. Visual references are listed where used."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-skin-light.png",
+      "sha256": "ae61fd68a2acd0a42799ee13c4c9a2fdfeb66f9c7667fee6667f6a0ac9576962",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-skin-light",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "ae61fd68a2acd0a42799ee13c4c9a2fdfeb66f9c7667fee6667f6a0ac9576962",
+        "status": "generated-file-match",
+        "board_id": "shape-study-skin-light",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/5/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-skin-medium.png",
+      "sha256": "068a08eb96628edff0b4f40493ebfa8a5d1d2b3e960b9f9d0294eeed930443e2",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-skin-medium",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "068a08eb96628edff0b4f40493ebfa8a5d1d2b3e960b9f9d0294eeed930443e2",
+        "status": "generated-file-match",
+        "board_id": "shape-study-skin-medium",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/6/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-skin-deep.png",
+      "sha256": "2032f9bdb757bab82fa46e0c0cf77a1a97ac8eaf21510f852452900864e9aa4a",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-skin-deep",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "2032f9bdb757bab82fa46e0c0cf77a1a97ac8eaf21510f852452900864e9aa4a",
+        "status": "generated-file-match",
+        "board_id": "shape-study-skin-deep",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/7/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-skin-region.png",
+      "sha256": "be0193800164a16593e13d6c14393d0461adfed5a5132a4a39c868a818fb1537",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-skin-region",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "be0193800164a16593e13d6c14393d0461adfed5a5132a4a39c868a818fb1537",
+        "status": "generated-file-match",
+        "board_id": "shape-study-skin-region",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/8/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-runway-narrow.png",
+      "sha256": "62e433c895d5e892ad44c1ce1edabae01846bb8fdad150462a461503a4026860",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-runway-narrow",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "62e433c895d5e892ad44c1ce1edabae01846bb8fdad150462a461503a4026860",
+        "status": "generated-file-match",
+        "board_id": "shape-study-runway-narrow",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/9/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-runway-broad.png",
+      "sha256": "6046a6a32a34cf8972fe9a48491d2f2a1464767ab02696e2869de59787762a7b",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-runway-broad",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "6046a6a32a34cf8972fe9a48491d2f2a1464767ab02696e2869de59787762a7b",
+        "status": "generated-file-match",
+        "board_id": "shape-study-runway-broad",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/10/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-runway-torso.png",
+      "sha256": "1caba5eb9015a1932e79a4ee68b47cf189404ce06dde3abf75e98d68ebb58ad3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-runway-torso",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "1caba5eb9015a1932e79a4ee68b47cf189404ce06dde3abf75e98d68ebb58ad3",
+        "status": "generated-file-match",
+        "board_id": "shape-study-runway-torso",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/11/prompt",
+          "source/contributions/body-and-skin-comparisons.json#/boards/11/edit_prompt"
+        ],
+        "declared_inputs": [
+          {
+            "description": "ImageGen first draft, retained as an internal visual reference",
+            "sha256": "a03f93511d7046f35125f4ab44ced1f926d4c7b453c9679dc705fe5b1eb8376a",
+            "generated_file_match": true,
+            "self_pointer": false
+          }
+        ],
+        "input_scope": "The sheet is the exact ImageGen output. Visual references are listed where used."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-runway-leg.png",
+      "sha256": "62550efac5cf933ee3acf10e01dbf9b3132f7928c0aec96899c898053234c3e3",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-runway-leg",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "62550efac5cf933ee3acf10e01dbf9b3132f7928c0aec96899c898053234c3e3",
+        "status": "generated-file-match",
+        "board_id": "shape-study-runway-leg",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/12/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-manga-ratios.png",
+      "sha256": "440899c15a4de21e102fb056ead2f055cbb7ef157e21d48bd7fb80a5516177a8",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-manga-ratios",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "440899c15a4de21e102fb056ead2f055cbb7ef157e21d48bd7fb80a5516177a8",
+        "status": "generated-file-match",
+        "board_id": "shape-study-manga-ratios",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/13/prompt",
+          "source/contributions/body-and-skin-comparisons.json#/boards/13/edit_prompt"
+        ],
+        "declared_inputs": [
+          {
+            "description": "ImageGen first draft, retained as an internal visual reference",
+            "sha256": "877fb512953af24836904607edcef3c280ad8935cab562f9394e2d9ff447e356",
+            "generated_file_match": true,
+            "self_pointer": false
+          }
+        ],
+        "input_scope": "The sheet is the exact ImageGen output. Visual references are listed where used."
+      }
+    },
+    {
+      "path": "images/sheet-shape-study-manga-silhouettes.png",
+      "sha256": "e46988536c798a6a966956163d44dd0abf42a4ad68d9b0801c75698ab0b12fc1",
+      "kind": "ai-generated-reference",
+      "status": "pending-owner-license",
+      "license": null,
+      "generation_job": "shape-study-manga-silhouettes",
+      "generation_tool": "built-in image_gen",
+      "model": null,
+      "generated_at": "2026-12-08",
+      "reviewed_at": "2026-12-08",
+      "evidence_ids": [],
+      "notes": "Fictional adult artistic figure reference for local preview.",
+      "provenance": {
+        "observed_sha256": "e46988536c798a6a966956163d44dd0abf42a4ad68d9b0801c75698ab0b12fc1",
+        "status": "generated-file-match",
+        "board_id": "shape-study-manga-silhouettes",
+        "prompt_sources": [
+          "source/contributions/body-and-skin-comparisons.json#/boards/14/prompt"
+        ],
+        "declared_inputs": [],
+        "input_scope": "Text prompt only; the sheet is the exact generated file."
+      }
     }
   ],
   "audit": {

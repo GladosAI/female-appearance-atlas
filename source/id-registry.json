@@ -30572,6 +30572,82 @@
     {
       "id": "FCA060",
       "source_key": "screen_casting|钟云岫|Yunxiu Zhong"
+    },
+    {
+      "id": "BO091",
+      "source_key": "body|臀部后凸轮廓·背面与斜后侧|Projected hip silhouette · rear and rear three-quarter"
+    },
+    {
+      "id": "BO092",
+      "source_key": "body|臀部平缓轮廓·背面与斜后侧|Flatter hip silhouette · rear and rear three-quarter"
+    },
+    {
+      "id": "BO093",
+      "source_key": "body|臀髋上部饱满|Upper-full hip silhouette"
+    },
+    {
+      "id": "BO094",
+      "source_key": "body|臀髋下部饱满|Lower-full hip silhouette"
+    },
+    {
+      "id": "BO095",
+      "source_key": "body|侧髋自然凹陷|Natural lateral hip indent"
+    },
+    {
+      "id": "SK026",
+      "source_key": "skin|浅肤色·中性光、暖光与侧光|Light skin · neutral, warm and side light"
+    },
+    {
+      "id": "SK027",
+      "source_key": "skin|中等肤色·中性光、暖光与侧光|Medium skin · neutral, warm and side light"
+    },
+    {
+      "id": "SK028",
+      "source_key": "skin|深肤色·中性光、暖光与侧光|Deep skin · neutral, warm and side light"
+    },
+    {
+      "id": "SD017",
+      "source_key": "skin_details|同人肤色·面颊、颈部、前臂与膝部|Skin across the same figure · cheek, neck, forearm and knee"
+    },
+    {
+      "id": "BO096",
+      "source_key": "body|秀场人物比例·高挑窄肩|Runway proportions · tall and narrow-shouldered"
+    },
+    {
+      "id": "BO097",
+      "source_key": "body|秀场人物比例·高挑宽肩|Runway proportions · tall and broad-shouldered"
+    },
+    {
+      "id": "BO098",
+      "source_key": "body|秀场人物比例·躯干偏长|Runway proportions · relatively long torso"
+    },
+    {
+      "id": "BO099",
+      "source_key": "body|秀场人物比例·腿段偏长|Runway proportions · relatively long legs"
+    },
+    {
+      "id": "XA016",
+      "source_key": "art_animation|约六头身成年漫画角色|Adult manga character · approximately six heads"
+    },
+    {
+      "id": "XA017",
+      "source_key": "art_animation|约七头身成年漫画角色|Adult manga character · approximately seven heads"
+    },
+    {
+      "id": "XA018",
+      "source_key": "art_animation|约七点五头身成年漫画角色|Adult manga character · approximately seven and a half heads"
+    },
+    {
+      "id": "XA019",
+      "source_key": "art_animation|同头身比漫画剪影·圆润|Equal-ratio manga silhouette · rounded"
+    },
+    {
+      "id": "XA020",
+      "source_key": "art_animation|同头身比漫画剪影·利落|Equal-ratio manga silhouette · streamlined"
+    },
+    {
+      "id": "XA021",
+      "source_key": "art_animation|同头身比漫画剪影·健壮|Equal-ratio manga silhouette · athletic"
     }
   ]
 }

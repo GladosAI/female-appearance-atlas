@@ -9867,7 +9867,28 @@
     "顾青予 · 影视选角照": "顧 青予・キャスティング写真",
     "段清翎 · 影视选角照": "段 清翎・キャスティング写真",
     "程晚笙 · 影视选角照": "程 晩笙・キャスティング写真",
-    "钟云岫 · 影视选角照": "鍾 雲岫・キャスティング写真"
+    "钟云岫 · 影视选角照": "鍾 雲岫・キャスティング写真",
+    "背面与斜后侧对照": "背面・斜め後方の比較",
+    "臀部后凸轮廓·后视补图": "後方への丸みがあるヒップ・背面の2方向",
+    "臀髋多视角": "ヒップの多方向比較",
+    "臀部平缓轮廓·后视补图": "なだらかなヒップ輪郭・背面の2方向",
+    "臀髋上部饱满": "上部に丸みのあるヒップ・4方向",
+    "臀髋下部饱满": "下部に丸みのあるヒップ・4方向",
+    "侧髋自然凹陷": "自然なくぼみのあるヒップ・4方向",
+    "浅肤同人三种光线": "明るい肌色・3種類の照明",
+    "光线下的肤色对照": "照明による肌色の比較",
+    "中等肤色同人三种光线": "中間の肌色・3種類の照明",
+    "深肤同人三种光线": "深い肌色・3種類の照明",
+    "脸颈前臂膝部色差": "頬、首、前腕、膝・部位の肌色",
+    "身体各部位肤色": "体の部位による肌色の違い",
+    "秀场人物比例·高挑窄肩": "ランウェイの人物・長身で肩幅が狭い",
+    "秀场人物比例": "ランウェイの人物比率",
+    "秀场人物比例·高挑宽肩": "ランウェイの人物・長身で肩幅が広い",
+    "秀场人物比例·躯干偏长": "ランウェイの人物・胴がやや長い",
+    "秀场人物比例·腿段偏长": "ランウェイの人物・脚がやや長い",
+    "成年漫画角色六、七与七点五头身对照": "成人漫画キャラクター・6、7、7.5頭身の比較",
+    "相同头身比的三种漫画剪影": "同じ頭身の3種類の漫画シルエット",
+    "同头身比的身体剪影": "同じ頭身での体のシルエット"
   },
   "entries": {
     "HC001": {
@@ -48211,6 +48232,101 @@
       "name": "鍾 雲岫",
       "description": "31歳の架空の中国人女性。角の丸い四角い顔、幅のある頬骨と柔らかく明瞭なあご、暖かみのある深い茶色の肌。やや離れた表情豊かなこげ茶色の目で、上まぶたの折り目がはっきりしている。濃く太い直線眉、中程度から少し幅広でまっすぐな鼻筋、自然にふっくらした唇。濃い色の細かなウェーブヘアを後ろへ流して低い位置でゆるくまとめ、こめかみに短いウェーブを残す。無地のくすんだモスグリーンのキャンバス作業ジャケットに、明るい黄土色の綿の丸首。アクセサリーは着けず、頬と唇に薄いメイクをし、自然な肌の質感を残す。落ち着いて地に足がつき、静かな存在感がある。災害後のコミュニティ群像劇向き。\n\n右下は映画風の演技クローズアップ。画面外の近所の人が、全員無事に自宅へ帰ったと伝える。眉がほどけ、小さく息を吸い、話し手を見ながら短く安堵の微笑みを浮かべる。屋外の背景や小道具、ほかの人物は映さない。",
       "design_tip": "架空の人物設定です。氏名、年齢、人物情報はいずれも架空で、ポートレートはAIで生成しています。"
+    },
+    "BO091": {
+      "name": "後方への丸みがあるヒップ輪郭・背面と斜め後方",
+      "description": "左は背面、右は斜め後方。BO051の側面と衣装をもとに、後方の丸みが太ももの裏側へどうつながるかを見る。",
+      "design_tip": "側面で後端を見つけてから、背面で見える幅と比べる。"
+    },
+    "BO092": {
+      "name": "なだらかなヒップ輪郭・背面と斜め後方",
+      "description": "左は背面、右は斜め後方。BO052の側面と衣装をもとに、後方への張り出しが控えめな輪郭と太もも上部へのゆるやかなつながりを見る。",
+      "design_tip": "立ち方を揃え、背面から見た幅と側面から見た奥行きを別々に描く。"
+    },
+    "BO093": {
+      "name": "上部に丸みのあるヒップ輪郭",
+      "description": "正面、側面、背面、斜め後方の順。外側の丸みはヒップ上部に寄り、下へ行くと太ももになだらかにつながる。",
+      "design_tip": "外側輪郭の最も広い位置を取り、腰や太ももの付け根との距離を見る。"
+    },
+    "BO094": {
+      "name": "下部に丸みのあるヒップ輪郭",
+      "description": "正面、側面、背面、斜め後方の順。外側の丸みは太もも上部に近く、ヒップの上端は比較的すっきりしている。",
+      "design_tip": "最も広い位置の高さと、太もも外側へのつながりを見る。"
+    },
+    "BO095": {
+      "name": "ヒップ側面の自然なくぼみ",
+      "description": "正面、側面、背面、斜め後方の順。ヒップ上外側と太もも外側の間が少しくぼみ、正面と背面で位置が分かりやすい。",
+      "design_tip": "くぼみを緩やかな連続線でつなぎ、上下のつながりを残す。"
+    },
+    "SK026": {
+      "name": "明るい肌色・中性光、暖色光、側光",
+      "description": "同じ架空の成人を、左から柔らかな中性光、暖かい室内光、補助光のある側光で見る。",
+      "design_tip": "額と頬の色温度の変化、側光での鼻筋と頬の明暗を見比べる。"
+    },
+    "SK027": {
+      "name": "中間の肌色・中性光、暖色光、側光",
+      "description": "同じ中間の肌色の架空の成人を、左から柔らかな中性光、暖かい室内光、補助光のある側光で見る。",
+      "design_tip": "中性光で肌の下地色を確認し、暖色光や側光で暖かくなる部分と中間色が残る部分を比べる。"
+    },
+    "SK028": {
+      "name": "深い肌色・中性光、暖色光、側光",
+      "description": "同じ深い肌色の架空の成人を、左から柔らかな中性光、暖かい室内光、補助光のある側光で見る。",
+      "design_tip": "額や頬骨の反射光の範囲を見て、側光の影にも見える色の階調を残す。"
+    },
+    "SD017": {
+      "name": "同じ人物の肌色・頬、首、前腕、膝",
+      "description": "4コマは頬とあご、首の側面、前腕、軽く曲げた膝の順。同じ架空の成人を中性の柔らかい光で撮り、色の変化と自然な肌理を見比べる。",
+      "design_tip": "共通のベース色を決めてから、部位ごとの色温度・明暗・肌理・反射を調整する。"
+    },
+    "BO096": {
+      "name": "ランウェイの体型・長身で肩幅が狭め",
+      "description": "左は同じ成人モデルの正面、右はランウェイでの歩行。狭めの肩線が右のノースリーブでも見える。",
+      "design_tip": "フラットシューズの立ち姿で肩幅と腰幅を比べ、服で肩線がどう見えるかを確認する。"
+    },
+    "BO097": {
+      "name": "ランウェイの体型・長身で肩幅が広め",
+      "description": "正面と、同じ成人モデルが構築的なジャケットで歩く姿。両方で肩幅と腰幅を比較できる。",
+      "design_tip": "自然な肩線の端を確認し、ジャケットがどこを広げているかを見る。"
+    },
+    "BO098": {
+      "name": "ランウェイの体型・胴がやや長め",
+      "description": "正面と、同じ成人モデルがロングラインのジャケットで歩く姿。自然な腰とヒップ、ジャケットの裾がつくる区切りを比べる。",
+      "design_tip": "肩・ヒップ・膝を目印に、体と服の区切りを見比べる。"
+    },
+    "BO099": {
+      "name": "ランウェイの体型・脚がやや長め",
+      "description": "正面と、同じ成人モデルがハイウエストパンツと短いジャケットで歩く姿。ヒップ・膝・靴底・ウエスト位置を見比べる。",
+      "design_tip": "フラットシューズの立ち姿で脚の区間を見て、短い上着と高めの腰位置の効果を比べる。"
+    },
+    "XA016": {
+      "name": "約6頭身の成人漫画キャラクター",
+      "description": "3コマの左。成人キャラクター・服・立ち方を揃え、全身に対する頭の割合が最も大きい。",
+      "design_tip": "赤土色・黄土色・青緑の目印は、肩・ヒップ・膝の高さを示す。"
+    },
+    "XA017": {
+      "name": "約7頭身の成人漫画キャラクター",
+      "description": "3コマの中央。同じ服と正面の自然な立ち姿で、頭・胴・脚の長さを比べる。",
+      "design_tip": "赤土色・黄土色・青緑の目印は、肩・ヒップ・膝の高さを示す。"
+    },
+    "XA018": {
+      "name": "約7.5頭身の成人漫画キャラクター",
+      "description": "3コマの右。頭の割合を少し小さくし、自然な胴の長さとヒップ・膝の位置を保つ。",
+      "design_tip": "赤土色・黄土色・青緑の目印は、肩・ヒップ・膝の高さを示す。"
+    },
+    "XA019": {
+      "name": "同じ頭身の漫画シルエット・丸み",
+      "description": "3コマの左。肩と胴の輪郭が柔らかく、ヒップから太ももへ丸みでつながる。",
+      "design_tip": "頭身を揃えたまま、体積が輪郭の外へどう広がるかを見る。"
+    },
+    "XA020": {
+      "name": "同じ頭身の漫画シルエット・すっきり",
+      "description": "3コマの中央。肩・ウエスト・ヒップのつながりがより直線的で、胴幅の変化も穏やか。",
+      "design_tip": "長く連続する線で体の塊を表し、同じ組の丸い輪郭と比べる。"
+    },
+    "XA021": {
+      "name": "同じ頭身の漫画シルエット・たくましい",
+      "description": "3コマの右。肩が広く、上腕と太ももの量感が明瞭。同じ立ち方とほぼ同じ頭身を保つ。",
+      "design_tip": "肩線の横への広がりと太ももの量感が、輪郭をどう変えるかを比べる。"
     }
   },
   "source_hashes": {
@@ -86400,6 +86516,101 @@
       "name": "d3f2958e74a22f6febea40d8837c0f78b4d59ded23bb792af1c18968af2f3f57",
       "description": "5d40b7b9dbd6f5fec41df8c8ab9031cfbaa1e3d7132abf8d3e9cdc47b11f2670",
       "design_tip": "4bf377b26bc0884e0dc28781aaf7556e7716d3bce68e6148bb7aeace56203f71"
+    },
+    "BO091": {
+      "name": "5003411e37b07459220e58032edba1ba35978241bd3e8b33d68276872f8f1881",
+      "description": "a241982b8e61606a758bc27a724c74fbd793daba6ec39fa34b39f4dabe278522",
+      "design_tip": "691f800a747b09a303dfc19b8a229731c2c07e6bf83fedfa051431e638c65785"
+    },
+    "BO092": {
+      "name": "3e874005701f1fef4e93ab2b8d93010606e3c216c2de1c7a2eb17deea97d6b7e",
+      "description": "8f4341db93a0b7bb3e4406bcdc5e90729b3e0773243f912ad5cb84300b8a56bc",
+      "design_tip": "832fd64468faa8b8e248620e74281bd2907a823b024bd49630dbf30cf5964087"
+    },
+    "BO093": {
+      "name": "dec5faf9f06a5bdae4b543c40de4fcf891295cb538535498dbd90da7e3d2d212",
+      "description": "9584a4618119d6ff9a401e96f2b3dcfcaa46d1fb415749e8bb80521a6f19d200",
+      "design_tip": "c8bc1ac1143f6e43f5ca8deff72cb07202e1a94fdc420ffdf08434132ca0db1b"
+    },
+    "BO094": {
+      "name": "ead3423e0667d10b2bc33ea69d8208acd2916fc85c25e66d6b9f71938aeb7c55",
+      "description": "6be3e62a3ef1ffe1789c48add41865bcb4cfb3d5be7dcf2a847c37749c8f0c54",
+      "design_tip": "14609bc72079fc2938cf7bfff69628687e11100351429cc5903cd1aa265e386b"
+    },
+    "BO095": {
+      "name": "4580d8ed0e6fd69c0b5f5382d4b06fec189c1910740fbab090291373fcc5ff1b",
+      "description": "c5c8e1a8497d804add6f9574c4464f0c594f460231acf6f56a48b891911ee4ec",
+      "design_tip": "f5460101b72f54098dced71211ce12412c9e4e9da7ab2a0273cf8fdd5c67d321"
+    },
+    "SK026": {
+      "name": "8279ae37995c4a725401c45edeb35f9eaf5fd2897123066b3de2a316b51b0fcc",
+      "description": "92083bb75c065175d958541a59bd50900f8c290cc7906d0bb7a8a34f0977794e",
+      "design_tip": "9e915944b712520d16c11dddadb6e587edcafca1bf990df2804d7250d5831ee9"
+    },
+    "SK027": {
+      "name": "bdf02a35be06638497a1fd9f87e9c2702c1a395058a9e2b6085ced6a5519bfe6",
+      "description": "e6c5e1effd7c90d8d71e8d839418cc3062a98b2df8d4516d94aff5d0cd48a4fa",
+      "design_tip": "1da27ad7d8713c8cfd3765554a853272d1b44ff49d0608a8386525dd14589c40"
+    },
+    "SK028": {
+      "name": "4206c0960dac8c320226dad02dd4bbe9710fb5f5411a6ed8f8b7d5f18a287291",
+      "description": "e2cc3d6f4a4965649d3c9f3a513f52724c72a0df335dc61cd9eab274593ae54b",
+      "design_tip": "9f6fcb4fa9f57d8f7248cac41e55175911c6af093ffcfc403ce45a96d3bae37a"
+    },
+    "SD017": {
+      "name": "bf72febe6ebce1443186e3eb88f355a147663bedee6cf6ea19a0f67ec70a008e",
+      "description": "6b5ee3d437d787498826dc535340495fb130f49b92df26debecf11bece352e21",
+      "design_tip": "34ef41d72abbc7b49502898c84070594760dcb8693ca7b6d2191faafa5574663"
+    },
+    "BO096": {
+      "name": "00ff9215b41d9e0a72937e0b0a293aa8e982bfcb9f6d2457aa1fd6dd2532fd4b",
+      "description": "3ac8083d5f748c791f4afe56c6f628767e64748a9c05b414b56b694441f3223b",
+      "design_tip": "ab4856ef5f3595b7df5286b4822ed2eba985b17afebc3a5ab7fe600b2a147953"
+    },
+    "BO097": {
+      "name": "c0db5533264566a749c98289a299be039269d3fb318b0f3be9a3132195fdb679",
+      "description": "5097ea0d979c34dce1bf940499bd1aee4e93642c3e907d5c8358ad2e667469cd",
+      "design_tip": "bbb6a798ed1ee6e048b866acb1bc5507d2028449448e58aa1d1417831995ff33"
+    },
+    "BO098": {
+      "name": "2e49d6b6716c2248b0d2ca9c8b01c30d3b0fb49052280b86b176fbf8f8af1638",
+      "description": "8a793a8738c0d01c98c0f71309796b121be96fe7567e0b7cc1b21fbf0773d2a0",
+      "design_tip": "fb9fc11729d0b67884bfaed96ead14a71338bdbbcebd86e0f9c30218197caad2"
+    },
+    "BO099": {
+      "name": "4207e23a25950d348c658ba7b132cb9725dc2d2f464841b586ddc146ca6f25c7",
+      "description": "f8dfdb9f05aee470c515f303e380f9f406b4d371d6ddde12411692940754092c",
+      "design_tip": "fa27f46055dccc3b782cf24d69803ded265e28fa768283dd01bee689ae7f0127"
+    },
+    "XA016": {
+      "name": "dcae83af54b7407ed5bd1d5c6ac6c78e9800633f6eaaaac6a494b609aec1686f",
+      "description": "4b3b84011308ee20383c78bde3f9ba9e40521f6bb2510be6fe51c86a74b68236",
+      "design_tip": "dac096352e4e5655865f62f583bee5c4146b1e8a251d65deddc2567d181c1da4"
+    },
+    "XA017": {
+      "name": "a7feb0619cc9b81268f530a490a11ab3fa855fe78f30ee323c1a6bfb3fc8ef5e",
+      "description": "3e542cc5838e85c83fe49e3f2e4943add91ddf72c966f03145e39d2dd24a0db8",
+      "design_tip": "dac096352e4e5655865f62f583bee5c4146b1e8a251d65deddc2567d181c1da4"
+    },
+    "XA018": {
+      "name": "b373223151f4bdbfa3a5e6172cb7e736e39f1757983f8b553bcd0b34c88c5df0",
+      "description": "6298327c3af030e290e3dd3e019c7166d313d2ca1e14d3b8a33e0e590ad670c6",
+      "design_tip": "dac096352e4e5655865f62f583bee5c4146b1e8a251d65deddc2567d181c1da4"
+    },
+    "XA019": {
+      "name": "06b6d994f4a356a6f87349ba7089193f28010dfd79caf214df4e6f0ac0e793f1",
+      "description": "3de28635cdd4d98e0cc4274cf2f0e2c30b15479f678be6364d8e090bb62ad916",
+      "design_tip": "ac1942400ce842e21b5a7c8c88a81430f0c1ea2945a2f1c147f0a75fceee16a4"
+    },
+    "XA020": {
+      "name": "ed9c29a95be02e56c6e1e7041cb7a70c26899fef5f1704c9bbbb26bb1597adbc",
+      "description": "19024fdd94420f576f3f3d722b485bf198eca2d0864f97a49accc9fd080fe049",
+      "design_tip": "bb3ae294a4aff27596e4f8da7f495e9a060379f52afdd6e9b8a3a71f75110c5d"
+    },
+    "XA021": {
+      "name": "b53ba83e149a4969cf4055877231b4a805d4f25f69367a20f6cd10eac59007b8",
+      "description": "a87858f75e8f1902f9347738228ac246a5e6b2eccccd41fb8eb05269324c0734",
+      "design_tip": "8f5b1e11ea207e56afd134b8d11ec2ffd2b79f57cd25b630bb8d986d3e42e7cf"
     }
   },
   "review": {
@@ -124589,6 +124800,101 @@
       "name": "draft",
       "description": "draft",
       "design_tip": "draft"
+    },
+    "BO091": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO092": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO093": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO094": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO095": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SK026": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SK027": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SK028": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "SD017": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO096": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO097": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO098": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "BO099": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA016": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA017": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA018": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA019": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA020": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
+    },
+    "XA021": {
+      "name": "draft",
+      "description": "draft",
+      "design_tip": "draft"
     }
   },
   "translation_provenance": {
@@ -125534,6 +125840,28 @@
     "顾青予 · 影视选角照": "draft",
     "段清翎 · 影视选角照": "draft",
     "程晚笙 · 影视选角照": "draft",
-    "钟云岫 · 影视选角照": "draft"
+    "钟云岫 · 影视选角照": "draft",
+    "背面与斜后侧对照": "draft",
+    "臀部后凸轮廓·后视补图": "draft",
+    "臀髋多视角": "draft",
+    "臀部平缓轮廓·后视补图": "draft",
+    "臀髋上部饱满": "draft",
+    "臀髋下部饱满": "draft",
+    "侧髋自然凹陷": "draft",
+    "浅肤同人三种光线": "draft",
+    "光线下的肤色对照": "draft",
+    "中等肤色同人三种光线": "draft",
+    "深肤同人三种光线": "draft",
+    "脸颈前臂膝部色差": "draft",
+    "身体各部位肤色": "draft",
+    "秀场人物比例·高挑窄肩": "draft",
+    "秀场人物比例": "draft",
+    "秀场人物比例·高挑宽肩": "draft",
+    "秀场人物比例·躯干偏长": "draft",
+    "秀场人物比例·腿段偏长": "draft",
+    "成年漫画角色六、七与七点五头身对照": "draft",
+    "头身比画风": "draft",
+    "相同头身比的三种漫画剪影": "draft",
+    "同头身比的身体剪影": "draft"
   }
 }

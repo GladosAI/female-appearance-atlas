@@ -2,7 +2,7 @@
 
 **女性角色外观图鉴**
 
-面向游戏与动漫角色设计。服装专辑包含 3445 条服装、护甲与套装参考。画风领域覆盖动画、游戏、摄影模拟、绘画和印刷等96种表现参考，并可切换全身图与人像近景。共 9 个领域、57 个分组、221 个类别和 7635 个词条，每个词条均有可点击图例。包含 848 张分类图页、六张服饰实物照片、220 个参考入口与 71 套造型组合。
+面向游戏与动漫角色设计。服装专辑包含 3445 条服装、护甲与套装参考。画风领域覆盖动画、游戏、摄影模拟、绘画和印刷等96种表现参考，并可切换全身图与人像近景。共 9 个领域、57 个分组、221 个类别和 7654 个词条，每个词条均有可点击图例。包含 863 张分类图页、六张服饰实物照片、220 个参考入口与 71 套造型组合。
 
 打开 [可搜索图鉴](../index.html) 查看卡片，按中文、英文、编号或描述搜索，并可将词条加入外观卡。发型、服饰和身体外观分开组织；头部视角、成年年龄表现与配色单列为创作参考，避免混作天然外貌分类。
 
@@ -30,7 +30,7 @@
 | 脸部与表情 | [头部视角与转向](#face_views) | 16 | 相同头部结构在不同角度的投影；用于设定对照而不是新增脸型。 |
 | 脸部与表情 | [脸部光照与明暗](#portrait_lighting) | 8 | 同一原创成年面孔、同一正面机位、发型与中性表情的8种布光示意；比较鼻影、眼窝、颊部明暗和轮廓光。切换分类图页可同时看整组。 |
 | 脸部与表情 | [虹膜与瞳孔](#eyes) | 32 | 虹膜是有颜色的部分，瞳孔是中央开口；自然观察与幻想形态分别标注。 |
-| 脸部与表情 | [肤色与外观细节](#skin) | 25 | 肤色与表面标记独立记录；保留正常纹理与多种年龄的可见特征。 |
+| 脸部与表情 | [肤色与外观细节](#skin) | 28 | 肤色与表面标记独立记录；保留正常纹理与多种年龄的可见特征。 |
 | 脸部与表情 | [眼影与晕染](#eyeshadow) | 16 | 16种眼影落色、层次与质感参考。单眼近景比较眼窝、眼尾、上下眼睑、截断式边界，以及哑光、细珠光、金属和亮片。虹膜与妆色分开观察。 |
 | 脸部与表情 | [眼线与眼尾画法](#eyeliner) | 16 | 16种眼线轮廓参考，比较贴根细线、粗细、延长方向、上扬下垂、双尾、留白与悬浮线；单眼近景保留内外眼角和完整眼尾。 |
 | 脸部与表情 | [完整眼妆组合](#eye_makeup) | 16 | 16种搭配眼影、眼线与睫毛的完整眼妆近景，含日常裸棕、玫瑰蜜桃、烟熏、复古、哥特与舞台图形。使用同一双眼视角比较整体配合。 |
@@ -42,7 +42,7 @@
 | 脸部与表情 | [疲劳不适与环境状态](#face_states) | 128 | 以眼睑、眉线、嘴角、肤色和汗滴表现疲劳、病中与环境状态；另有睡眠、昏迷、长眠剧情表演各16项。后者是非血腥角色设定，不能凭面部外观判断真实意识或生命状态。 |
 | 脸部与表情 | [妆面痕迹与覆盖物](#face_overlays) | 80 | 妆痕泪汗、污迹、眼罩绷带，以及口罩、防毒面具与一般面具的成年佩戴图例；比较覆盖区域、眼窗、滤盒和固定带。装饰面具与呼吸防护器分开标记。 |
 | 脸部与表情 | [眼色光效与机械面部](#face_augments) | 32 | 异色虹膜、目光光效和原创科幻义眼分列；机械面部以完整外壳、面板接缝与正常面孔组合。 |
-| 身体与动作 | [体型与比例](#body) | 86 | 并排比较虚构成年角色的身高、肩宽、胸围、腰围和臀围。罩杯采用日系华歌尔参考表。下方可浏览体型、比例和体态词条。 |
+| 身体与动作 | [体型与比例](#body) | 95 | 并排比较虚构成年角色的身高、肩宽、胸围、腰围和臀围。罩杯采用日系华歌尔参考表。下方可浏览体型、比例和体态词条。 |
 | 身体与动作 | [腿型与下肢比例](#leg_shapes) | 20 | 对照腿线、腿长比例、局部轮廓与足尖朝向。足尖朝向与膝踝对位分开，可按角色需要搭配。图例用于角色设计。 |
 | 身体与动作 | [年龄阶段与正侧面对照](#female_life_stages) | 96 | 站姿使用同一标尺比较正面和侧身，婴幼儿卧姿单独呈现。下方可浏览各年龄段的面容、全身轮廓与比例。 |
 | 身体与动作 | [成年年龄外观](#age) | 12 | 年龄感由骨架、软组织、皮肤和造型共同形成；每种年龄都可有多种体型。 |
@@ -54,7 +54,7 @@
 | 身体与动作 | [手部形态与握持](#hands) | 16 | 16项独立手部近景，分掌指结构与表面、握持与接触；比较掌型、指长、骨节、手背、拇指对指和接触点。完整保留相关指尖与物件。 |
 | 身体与动作 | [足部形态与绘画](#feet) | 52 | 成年女性足部的轮廓、趾端、趾甲、观察角度和动作参考；形态连续变化，名称描述画面，不作健康或测量标准。 |
 | 身体与动作 | [指甲形状与甲面造型](#nails) | 20 | 以成年手部近景展示；甲面贴合指端，不用指甲长度代替手指长度。 |
-| 身体与动作 | [皮肤局部纹理与痕迹](#skin_details) | 16 | 16项面颈、手部、四肢的自然局部纹理，包含毛孔、细纹、关节褶皱、细毛、雀斑、胎记与晒痕。细节略作放大便于绘画观察，不作医学诊断。 |
+| 身体与动作 | [皮肤局部纹理与痕迹](#skin_details) | 17 | 16项面颈、手部、四肢的自然局部纹理，包含毛孔、细纹、关节褶皱、细毛、雀斑、胎记与晒痕。细节略作放大便于绘画观察，不作医学诊断。 |
 | 身体与动作 | [皮肤装饰与妆面图案](#body_art) | 32 | 彩绘与纹身为成年角色的原创装饰示意；记录图案、位置、对称性和可见轮廓。 |
 | 服装单件与日常穿搭 | [上装](#tops) | 99 | 上装记录长度、松量、闭合方式与袖型；袖领细节在服装结构类组合。 |
 | 服装单件与日常穿搭 | [裙装与裤装](#bottoms) | 98 | 腰位、长度、裤腿或裙摆形状分开记录；活动范围由结构决定。 |
@@ -194,7 +194,7 @@
 | 材质、纹样与配色 | [印花表现方式](#print_styles) | 32 | 比较审美、线条、色块、笔触与表面效果；是可组合的视觉参考，图例不代表真实生产工艺配方。 |
 | 材质、纹样与配色 | [服装配色方案](#palettes) | 32 | 在一致服装上比较主辅重点色；每组有色块与应用图，比例可自由调整。 |
 | 画风与视觉表现 | [女性人物绘画过程](#figure_drawing_process) | 32 | 先看动态和承重，再搭体块、定位骨点、处理线条与透视。随后画五官、衣褶和明暗，最后用同一位拿书人物练习从草图到上色。词条详情包含观察要点和动手练习。 |
-| 画风与视觉表现 | [动漫与动画画风](#art_animation) | 15 | 比较动漫的线条、色块、人物比例与视觉语言；“头身比画风”提供风格化成年角色全身对照，比例是近似示意。 |
+| 画风与视觉表现 | [动漫与动画画风](#art_animation) | 21 | 比较动漫的线条、色块、人物比例与视觉语言；“头身比画风”提供风格化成年角色全身对照，比例是近似示意。 |
 | 画风与视觉表现 | [游戏与数字角色画风](#art_game) | 16 | 比较游戏原画、像素、三维角色与立绘。像素尺寸对照以16、32、64、128级模拟由粗到细的视觉效果，配图不是相应尺寸的原生像素素材。 |
 | 画风与视觉表现 | [各地漫画与动画表现](#art_comics) | 7 | 比较不同漫画出版传统和数字动画的线条、色彩与叙事习惯。 配图为原创生成的风格示意。 |
 | 画风与视觉表现 | [角色概念探索](#game_concept_exploration) | 8 | 用轮廓、形状、明暗、色彩和识别点探索同一角色的不同设计方案。每项是一个完整案例，内部备选与细节图保留在同一张图例中。 |
@@ -1614,6 +1614,12 @@
 
 肤色与表面标记独立记录；保留正常纹理与多种年龄的可见特征。
 
+![深肤同人三种光线](../images/sheet-shape-study-skin-deep.png)
+
+![浅肤同人三种光线](../images/sheet-shape-study-skin-light.png)
+
+![中等肤色同人三种光线](../images/sheet-shape-study-skin-medium.png)
+
 ![肤色与外观细节 肤色与底色](../images/sheet-sk001-sk008.png)
 
 ![肤色与外观细节 标记与质感](../images/sheet-sk009-sk024.png)
@@ -1647,6 +1653,9 @@
 | SK023 | 局部红润 | localized blush | 颊、耳或关节等区域有较暖颜色。 |
 | SK024 | 光泽皮肤 | dewy skin finish | 较集中高光强调皮肤表面光泽。 |
 | SK025 | 哑光皮肤 | matte skin finish | 高光柔化，体积主要靠明暗交界。 |
+| SK026 | 浅肤色·中性光、暖光与侧光 | Light skin · neutral, warm and side light | 同一浅肤色虚构成年人物，从左到右依次为中性柔光、暖室内光、带柔和补光的侧光。 |
+| SK027 | 中等肤色·中性光、暖光与侧光 | Medium skin · neutral, warm and side light | 同一中等肤色虚构成年人物，从左到右依次为中性柔光、暖室内光、带柔和补光的侧光。 |
+| SK028 | 深肤色·中性光、暖光与侧光 | Deep skin · neutral, warm and side light | 同一深肤色虚构成年人物，从左到右依次为中性柔光、暖室内光、带柔和补光的侧光。 |
 
 相关阅读：[How to Draw Expressive Faces](https://www.clipstudio.net/how-to-draw/archives/157239)、[How to draw people step by step](https://www.adobe.com/creativecloud/illustration/discover/how-to-draw-people.html)。
 
@@ -2523,6 +2532,24 @@
 
 ![体型与姿态示意](../images/body-pose.png)
 
+![臀部平缓轮廓·后视补图](../images/sheet-shape-study-hip-flat.png)
+
+![侧髋自然凹陷](../images/sheet-shape-study-hip-indent.png)
+
+![臀髋下部饱满](../images/sheet-shape-study-hip-lower.png)
+
+![臀部后凸轮廓·后视补图](../images/sheet-shape-study-hip-projected.png)
+
+![臀髋上部饱满](../images/sheet-shape-study-hip-upper.png)
+
+![秀场人物比例·高挑宽肩](../images/sheet-shape-study-runway-broad.png)
+
+![秀场人物比例·腿段偏长](../images/sheet-shape-study-runway-leg.png)
+
+![秀场人物比例·高挑窄肩](../images/sheet-shape-study-runway-narrow.png)
+
+![秀场人物比例·躯干偏长](../images/sheet-shape-study-runway-torso.png)
+
 ![体型与比例 体型](../images/sheet-bo009-bo014.png)
 
 ![体型与比例 绘画比例与局部](../images/sheet-bo019-bo026.png)
@@ -2623,6 +2650,15 @@
 | BO088 | 腰围88 cm·侧面 | adult body dimension waist_88 side | 25岁以上成年虚构角色，侧面直立；完整灰色不透明长袖运动上衣与长裤。身高165cm；肩宽38cm；胸围90cm；下胸围75cm；腰围88cm；臀围94cm；日系华歌尔表参考C75；上下胸围差15cm。同一组仅改变指定尺寸维度，图形为近似轮廓示意。 |
 | BO089 | 臀围86 cm·侧面 | adult body dimension hip_86 side | 25岁以上成年虚构角色，侧面直立；完整灰色不透明长袖运动上衣与长裤。身高165cm；肩宽38cm；胸围90cm；下胸围75cm；腰围70cm；臀围86cm；日系华歌尔表参考C75；上下胸围差15cm。同一组仅改变指定尺寸维度，图形为近似轮廓示意。 |
 | BO090 | 臀围110 cm·侧面 | adult body dimension hip_110 side | 25岁以上成年虚构角色，侧面直立；完整灰色不透明长袖运动上衣与长裤。身高165cm；肩宽38cm；胸围90cm；下胸围75cm；腰围70cm；臀围110cm；日系华歌尔表参考C75；上下胸围差15cm。同一组仅改变指定尺寸维度，图形为近似轮廓示意。 |
+| BO091 | 臀部后凸轮廓·背面与斜后侧 | Projected hip silhouette · rear and rear three-quarter | 左为正背面，右为斜后侧。参照 BO051 的侧身形状与衣着，观察臀部向后的圆弧怎样过渡到大腿后侧。 |
+| BO092 | 臀部平缓轮廓·背面与斜后侧 | Flatter hip silhouette · rear and rear three-quarter | 左为正背面，右为斜后侧。参照 BO052 的侧身形状与衣着，观察后侧投影较小的臀线和上段大腿的缓和过渡。 |
+| BO093 | 臀髋上部饱满 | Upper-full hip silhouette | 按正面、侧面、背面、斜后侧排列。较明显的外侧体积靠近胯部上缘，下方逐渐接入大腿。 |
+| BO094 | 臀髋下部饱满 | Lower-full hip silhouette | 按正面、侧面、背面、斜后侧排列。外侧轮廓在靠近上段大腿的位置更饱满，胯部上缘相对收窄。 |
+| BO095 | 侧髋自然凹陷 | Natural lateral hip indent | 按正面、侧面、背面、斜后侧排列。侧髋上缘与大腿外侧之间略向内收，正背面更方便看清它在轮廓中的位置。 |
+| BO096 | 秀场人物比例·高挑窄肩 | Runway proportions · tall and narrow-shouldered | 左为同一成年人物的平视正面，右为秀场步态。左图肩线收窄，右图无袖上衣让肩部边缘显露。 |
+| BO097 | 秀场人物比例·高挑宽肩 | Runway proportions · tall and broad-shouldered | 左为平视正面，右为同一成年人物穿结构肩西装走秀。两图都能观察肩线与胯部的宽度关系。 |
+| BO098 | 秀场人物比例·躯干偏长 | Runway proportions · relatively long torso | 左为平视正面，右为同一成年人物穿长线条西装走秀。观察自然腰线和胯部的位置，以及外套下摆改变的视觉分段。 |
+| BO099 | 秀场人物比例·腿段偏长 | Runway proportions · relatively long legs | 左为平视正面，右为同一成年人物穿高腰长裤和短外套走秀。对照胯、膝、鞋底与裤腰的位置。 |
 
 相关阅读：[Bring Energy and Life to Your Poses!](https://www.clipstudio.net/how-to-draw/archives/156164)、[How to draw people step by step](https://www.adobe.com/creativecloud/illustration/discover/how-to-draw-people.html)。
 
@@ -3593,6 +3629,8 @@
 
 ![面颈与手部纹理 · 8项观察](../images/sheet-sd001-sd008.png)
 
+![脸颈前臂膝部色差](../images/sheet-shape-study-skin-region.png)
+
 | 编号 | 中文 | English | 可见特征 |
 | --- | --- | --- | --- |
 | SD001 | 皮肤近景·鼻颊毛孔 | nose-cheek pore texture | 观察：毛孔密度与轻微高光；鼻翼旁与面颊局部。 |
@@ -3611,6 +3649,7 @@
 | SD014 | 皮肤近景·小腿细毛 | lower-leg fine-hair texture | 观察：细毛方向与胫骨转面；成年女性小腿局部。 |
 | SD015 | 皮肤近景·脚跟表面细纹 | heel surface-line texture | 观察：脚跟转面与日常细纹；成年脚跟后侧局部。 |
 | SD016 | 皮肤近景·虎口表面细纹 | thumb-web surface texture | 观察：虎口弧面与浅表细纹；成年手部局部。 |
+| SD017 | 同人肤色·面颊、颈部、前臂与膝部 | Skin across the same figure · cheek, neck, forearm and knee | 四格依次是面颊与下颌、颈侧、前臂和微弯的膝部。用同一虚构成年人物与中性柔光并排观察局部色差和自然纹理。 |
 
 相关阅读：[How to Draw Hands from Imagination – Step-by-Step](https://www.proko.com/course-lesson/how-to-draw-hands-from-imagination-step-by-step/)。
 
@@ -11115,6 +11154,10 @@
 
 ![成年角色头身比对照 · 人像近景](../images/sheet-art-v62-4-portrait-balanced-v2.png)
 
+![成年漫画角色六、七与七点五头身对照](../images/sheet-shape-study-manga-ratios.png)
+
+![相同头身比的三种漫画剪影](../images/sheet-shape-study-manga-silhouettes.png)
+
 | 编号 | 中文 | English | 可见特征 |
 | --- | --- | --- | --- |
 | XA001 | 赛璐璐动画上色 | cel shading | 清晰轮廓配合少量边界明确的平涂阴影，强调动画色块。 |
@@ -11132,6 +11175,12 @@
 | XA013 | 约三头身成人卡通 | three head tall adult cartoon proportions | 保留较大的头部与简化身体，整体约三头身。 |
 | XA014 | 约五头身风格化角色 | five head tall stylized proportions | 头部相对突出但四肢比Q版更舒展，整体约五头身。 |
 | XA015 | 约八头身写实角色 | eight head tall realistic character proportions | 用略小的头部表现约八头身。躯干保留自然长度，胯点在全身中段，膝位与站姿接近自然比例。 |
+| XA016 | 约六头身成年漫画角色 | Adult manga character · approximately six heads | 三格对照的左幅。沿用同一成年角色、服装和站姿，头部在全身中的占比最大。 |
+| XA017 | 约七头身成年漫画角色 | Adult manga character · approximately seven heads | 三格对照的中幅，用相同服装与平视站姿比较头部、躯干和腿的长度关系。 |
+| XA018 | 约七点五头身成年漫画角色 | Adult manga character · approximately seven and a half heads | 三格对照的右幅。头部所占比例略小，保留自然的躯干长度、胯点和膝位。 |
+| XA019 | 同头身比漫画剪影·圆润 | Equal-ratio manga silhouette · rounded | 三格对照的左幅。肩线和躯干边缘柔和，胯部与大腿的体积用圆弧过渡。 |
+| XA020 | 同头身比漫画剪影·利落 | Equal-ratio manga silhouette · streamlined | 三格对照的中幅。肩、腰、胯之间的连线较直，躯干两侧的宽度变化更小。 |
+| XA021 | 同头身比漫画剪影·健壮 | Equal-ratio manga silhouette · athletic | 三格对照的右幅。肩线较宽，手臂和大腿的体积更明确，仍共享同组的站姿和近似头身比。 |
 
 <a id="art_game"></a>
 

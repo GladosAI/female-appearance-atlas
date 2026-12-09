@@ -121,7 +121,7 @@
             "skin"
           ],
           "scope": "branch_eyes_skin",
-          "count": 57,
+          "count": 60,
           "category_count": 2
         },
         {
@@ -182,7 +182,7 @@
         }
       ],
       "scope": "topic_face_design",
-      "count": 942,
+      "count": 945,
       "category_count": 22
     },
     {
@@ -216,7 +216,7 @@
             "age"
           ],
           "scope": "branch_body_age",
-          "count": 214,
+          "count": 223,
           "category_count": 4
         },
         {
@@ -253,12 +253,12 @@
             "body_art"
           ],
           "scope": "branch_body_details",
-          "count": 136,
+          "count": 137,
           "category_count": 5
         }
       ],
       "scope": "topic_body_design",
-      "count": 802,
+      "count": 812,
       "category_count": 14
     },
     {
@@ -940,7 +940,7 @@
             "art_comics"
           ],
           "scope": "branch_art_animation_game",
-          "count": 38,
+          "count": 44,
           "category_count": 3
         },
         {
@@ -1062,7 +1062,7 @@
         }
       ],
       "scope": "topic_art_styles",
-      "count": 406,
+      "count": 412,
       "category_count": 40
     }
   ],
@@ -1624,7 +1624,7 @@
       "scene"
     ]
   },
-  "entry_count": 7635,
+  "entry_count": 7654,
   "category_count": 221,
   "section_count": 57,
   "category_paths": {
