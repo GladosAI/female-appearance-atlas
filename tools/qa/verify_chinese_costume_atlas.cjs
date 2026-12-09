@@ -81,7 +81,14 @@ async function checkReciprocalImages(page, catalog, local, hasImages) {
   await prompt.locator('summary').click();
   assert.equal(await prompt.locator('pre').textContent(), board.prompt);
  }
- if (local && hasImages) {
+ // The Pages build installs original images and uses HTTP for exports. A
+ // file:// export also needs the separate offline image data package.
+ const offlineExport = catalog.image_exports?.[board.image];
+ const hasOfflineExport = local && hasImages && offlineExport && await fs.stat(offlineExport).then(
+  stats => stats.isFile(),
+  error => { if (error.code === 'ENOENT') return false; throw error; },
+ );
+ if (hasOfflineExport) {
   const [download] = await Promise.all([
    page.waitForEvent('download'), dialog.locator('[data-image-export="download"]').click(),
   ]);
