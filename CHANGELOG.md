@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-10 · 内容 81.2 · GitHub 双风格离线补充包
+
+- 新增 [双风格离线补充包](https://github.com/GladosAI/female-appearance-atlas/releases/download/v81.2/female-appearance-atlas-style-offline.zip)，补齐 759 张风格图页的离线读取数据。与同版三个基础包合并后，双击 `index-styles.html` 即可切换风格、下载和复制图例。保留原入口 `index.html`。
+
 ## 2026-12-09 · 程序 0.6.3 · 内容 81.2
 
 - 图例详情按图像版本和视角提供可独立复用的生成提示词。所属总图可展开查看保存的完整生成与修图记录。

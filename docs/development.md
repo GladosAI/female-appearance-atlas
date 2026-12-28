@@ -26,7 +26,19 @@ Python 3.10+ 可构建和查询；页面浏览不需要 Python/Node。Node 22+ �
 
 先运行 `python tools/build_atlas.py --skip-package`，再运行 `python tools/build_local_photoreal.py`。双击根目录中的 `index-photoreal.html`，首次选择写实或绘画，之后可在右上角切换。卡片、分类图页和详情会优先显示所选风格，缺少时显示已有图例。详情也可单独切换，下载和复制跟随当前图片。
 
-线上版从 Release 读取同版的 `female-appearance-atlas-style-web.zip` 和 `CHECKSUMS.json`。运行 `python tools/release_atlas.py web --image-mode webp --output dist/site --style-archive <图像风格包> --checksums <校验清单>` 可复现包含双风格的部署。风格包保存审核后的 WebP 和图例映射。基础源码和原图资源仍可单独构建。
+<a id="offline-styles"></a>
+
+### 从 GitHub 资源制作双风格离线补充包
+
+1. 将同版的 `source`、`images`、`offline-copy` 三个 ZIP 合并解压。把同一图片资源版的 `female-appearance-atlas-style-web.zip` 和 `CHECKSUMS.json` 原样放在 `index.html` 旁边。无需解压网页资源。
+2. 在该目录运行 `python tools/prepare_offline_styles.py`。若使用较早的 81.2 源码包，先将仓库中的 [prepare_offline_styles.py](../tools/prepare_offline_styles.py) 保存到其 `tools` 文件夹。也可用 `--style-archive`、`--checksums` 指定已有文件，用 `--output` 指定新的输出目录。
+3. 将生成的 `dist/offline-styles/female-appearance-atlas-style-offline.zip` 解压到基础包的相同位置，合并 `female-appearance-atlas` 目录。双击新入口 `index-styles.html`，可切换风格、下载和复制图例。已有这个补充包的人只需执行本步。
+
+补充图沿用公开 WebP 的画质，导出的 PNG 由当前图页裁剪生成。基础版入口 `index.html` 和基础图页保持不变。若浏览器为不同入口分别保存外观卡，可从原入口导出再导入。
+
+### 运行双风格网页版
+
+线上版从 Release 读取同版的 `female-appearance-atlas-style-web.zip` 和 `CHECKSUMS.json`。运行 `python tools/release_atlas.py web --image-mode webp --output dist/site --style-archive female-appearance-atlas-style-web.zip --checksums CHECKSUMS.json` 可复现包含双风格的部署。网页版通过 HTTP 读取图页，直接双击时可能只能看图。已构建该目录时，在项目根目录运行 `python -m http.server 8000 --bind 127.0.0.1 --directory dist/site`，访问 <http://127.0.0.1:8000/> 即可在本机下载，结束后按 Ctrl+C。
 
 `tools/qa/` 中较早的版本专项脚本保留作回归资料，部分断言对应旧数量；默认 CI 运行当前工作流测试，不把全部历史专项混成一条命令。
 

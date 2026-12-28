@@ -26,12 +26,17 @@ def write_usage_readme(root):
 | --- | --- |
 | [源码与页面]({repository}/releases/latest/download/female-appearance-atlas-source.zip) | 必需，含index.html、程序、词条数据、文档与许可 |
 | [图片资源]({repository}/releases/download/{app['image_release']}/female-appearance-atlas-images.zip) | 必需，含图鉴原图；资源版{app['image_release']} |
-| [离线图片读取数据]({repository}/releases/download/{app['image_release']}/female-appearance-atlas-offline-copy.zip) | 本地双击时导出图片所需；资源版{app['image_release']}；通过HTTP访问可省略 |
-| [SHA-256校验清单]({repository}/releases/latest/download/CHECKSUMS.json) | 核对三个ZIP的大小与完整性 |
+| [离线图片读取数据]({repository}/releases/download/{app['image_release']}/female-appearance-atlas-offline-copy.zip) | 双击打开时用于下载和复制基础图页，不含补充风格图页 |
+| **[双风格离线补充包]({repository}/releases/download/{app['image_release']}/female-appearance-atlas-style-offline.zip)** | 双击切换写实与绘画、下载和复制图片。已有同版三个基础包只需补这一个 |
+| [SHA-256校验清单]({repository}/releases/download/{app['image_release']}/CHECKSUMS.json) | 核对同版资源包的大小与完整性 |
 
 ## 浏览与使用
 
-将三个ZIP解压到**同一个目标目录**，合并同名的`female-appearance-atlas`文件夹；打开该文件夹中的**index.html**，保留同层的`images/`目录。也可只获取源码与图片包，在该文件夹运行`python -m http.server 8000`后浏览http://127.0.0.1:8000/。普通浏览不需要Node或AI接口。
+**双风格离线版**下载上表四个 ZIP，解压到同一个位置，合并同名的 `female-appearance-atlas` 文件夹。双击 **`index-styles.html`** 即可切换风格、下载和复制图例，无需安装 Python。补充图页使用与网页版相同的 WebP 预览图，导出的 PNG 由对应图页裁剪生成。
+
+**已有基础版**只需补下第四个 ZIP，合并后确认 `index-styles.html` 和原来的 `index.html` 在同一层。原入口仍可浏览基础版。若新入口没有显示原收藏，请在原入口导出外观卡，再到新入口导入。
+
+**已用 [style-web 网页资源]({repository}/releases/download/{app['image_release']}/female-appearance-atlas-style-web.zip) 构建网页版**，能切换风格但提示“缺少离线图片数据”时，可在构建后的 `index.html` 所在目录运行 `python -m http.server 8000 --bind 127.0.0.1`，保持窗口开启，访问 <http://127.0.0.1:8000/>。也可[用已有资源制作离线补充包](docs/development.md#offline-styles)。普通离线用户无需下载 `style-web`。
 
 [打开总目录](index.html?view=directory) · [完整分类表](docs/directory.md) · [检索说明](docs/find-and-browse.md) · [视角与拍摄图鉴](index.html?section=branch_camera_viewpoints) · [游戏角色原稿方法](index.html?section=branch_game_character_design) · [场景与人物活动](index.html?section=branch_scene_character_design)
 
@@ -79,7 +84,7 @@ python tools/release_atlas.py web --image-mode webp --output dist/web-preview
 python tools/release_atlas.py packages --output dist/release-review
 ```
 
-在线站点使用免费 GitHub Pages，数据独立缓存，配图使用 WebP 预览版；原图保留在 Release。`.github/workflows/pages.yml` 在发布正式 Release 后校验图片包、构建和检查在线版，再部署；也可在 Actions 中手动运行。上述本地命令不执行部署或购买服务。三个离线ZIP解压到同一位置即可。完整说明见 [部署与成本](docs/deployment.md)，公开前执行 `python tools/validate_atlas.py --release`。
+在线站点使用免费 GitHub Pages，数据独立缓存，配图使用 WebP 预览版；原图保留在 Release。`.github/workflows/pages.yml` 在发布正式 Release 后校验图片包、构建和检查在线版，再部署；也可在 Actions 中手动运行。上述本地命令不执行部署或购买服务。完整说明见 [部署与成本](docs/deployment.md)，公开前执行 `python tools/validate_atlas.py --release`。
 
 ## 数据与文件
 
