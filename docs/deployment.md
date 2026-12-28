@@ -63,7 +63,9 @@ R2 可用于原图另存，当前 Standard 免费额度10GB-month、每月100万
 python tools/release_atlas.py packages --output dist/release-review
 ```
 
-生成 source、images、offline-copy 三个 ZIP 和 CHECKSUMS.json；三包解压到同一位置组合成完整本地图鉴。每个包必须小于 GitHub Release 的单文件2GiB限制。图片包包含当前图页和照片需要的原始文件，不重复分发未被引用的旧修订；源码包不含个人缓存、node_modules、原图和图片 sidecar，普通贡献者无需先克隆全部图片。
+生成 source、images、offline-copy 三个 ZIP 和 CHECKSUMS.json。三包解压到同一位置组成基础离线版。每个包必须小于 GitHub Release 的单文件2GiB限制。图片包包含当前图页和照片需要的原始文件，不重复分发未被引用的旧修订；源码包不含个人缓存、node_modules、原图和图片 sidecar，普通贡献者无需先克隆全部图片。
+
+发行双风格离线版时，另用同版 `style-web` 包和对应校验清单[制作离线补充包](development.md#offline-styles)，将生成的 `female-appearance-atlas-style-offline.zip` 大小和 SHA-256 加入发行校验清单。先将补充包解压到三包组成的基础版，在断网环境双击 `index-styles.html`，切换同一词条的写实和绘画图，分别下载，核对裁剪。网页构建通过 HTTP 检查无法覆盖双击文件时的导出问题。
 
 代码采用MIT，项目有权授权的素材与编辑内容采用CC BY-NC 4.0，第三方例外保留原条件。三个ZIP均附带许可正文、范围说明、第三方说明及逐项素材证据，单独取得图片资源包也能查清许可。公开发布前执行`python tools/validate_atlas.py --release`；发布清单分别记录代码与内容许可。工具不会自动push或部署。
 
@@ -83,8 +85,8 @@ GitHub Pages环境还需允许main分支以及正式版本标签app-v*和v*；�
 
 ## 通过网盘分享完整离线版
 
-按最新版源码包内 `RESOURCE-PACKS.json` 指定的版本获取资源。将官方发行的图片资源包、离线图片读取数据包先解压到同一位置，最后解压最新版源码与页面包并覆盖同名文件。三个 ZIP 都使用 `female-appearance-atlas/` 作为顶层文件夹，应合并到同一个文件夹，而不是再套三层包名目录。保留原图、`images/export-data/`、`data/`、`assets/`、文档及许可文件。
+按发行页 `RESOURCE-PACKS.json` 指定的版本获取资源。将官方发行的图片资源包、离线图片读取数据包先解压到同一位置，再解压匹配的源码与页面包并覆盖同名文件。三个 ZIP 都使用 `female-appearance-atlas/` 作为顶层文件夹，应合并到同一个文件夹。保留原图、`images/export-data/`、`data/`、`assets/`、文档及许可文件。
 
-确认完全解压后可双击 `female-appearance-atlas/index.html` 浏览、使用外观卡和导出提示词，再将整个文件夹压缩成一个“完整离线版”ZIP上传网盘。接收者下载、完整解压后打开 `index.html` 即可，无需安装 Node、Python 或运行构建命令；不要在压缩包预览窗口内打开HTML。
+基础版入口是 `index.html`。从 GitHub 资源组合双风格版时，另合并离线补充包，使用 `index-styles.html`。确认能浏览、使用外观卡、下载两种风格的图片和导出提示词后，再将整个文件夹压缩并注明入口。接收者完整解压后打开对应页面即可，无需安装 Node、Python 或运行构建命令。
 
 使用官方发行文件合并，不直接压缩含`.git`、`.work`和`node_modules`的开发目录。个人外观卡和历史保存在各自浏览器，不会自动包含在图鉴文件中；需要迁移时单独导出备份。完整离线包约数GB，外部相关阅读、反馈和GitHub链接仍需网络。

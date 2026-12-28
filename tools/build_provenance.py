@@ -41,8 +41,10 @@ def application_info(root, include_commit=False):
                     or not re.fullmatch('[0-9a-f]{64}', resources.get('inventory_sha256', ''))
                     or resources['inventory_sha256'] != resource_inventory_digest(root)):
                 raise ValueError('Registered resource pack is not proven compatible with this content revision')
-        expected={'female-appearance-atlas-images.zip','female-appearance-atlas-offline-copy.zip'}
-        if len(resources['assets'])!=len(expected) or {asset['file'] for asset in resources['assets']}!=expected:
+        base = {'female-appearance-atlas-images.zip', 'female-appearance-atlas-offline-copy.zip'}
+        styles = {'female-appearance-atlas-style-web.zip', 'female-appearance-atlas-style-offline.zip'}
+        names = {asset['file'] for asset in resources['assets']}
+        if len(resources['assets']) != len(names) or names not in (base, base | styles):
             raise ValueError('Incomplete resource pack registration')
         for asset in resources['assets']:
             url=f"https://github.com/GladosAI/female-appearance-atlas/releases/download/{release['image_release']}/{asset['file']}"

@@ -330,6 +330,18 @@
           "bytes": 1754896003,
           "sha256": "34ce6c0f01ef183e95b829cd54e9a5bbea7174e5567d411f7a58db1a278c4430",
           "url": "https://github.com/GladosAI/female-appearance-atlas/releases/download/v81.2/female-appearance-atlas-offline-copy.zip"
+        },
+        {
+          "file": "female-appearance-atlas-style-web.zip",
+          "bytes": 137581381,
+          "sha256": "6ecaefe8d8a60aaf7a8b2ac9707b75a8f4b6bc7dbb4674a3339ca8d20733350d",
+          "url": "https://github.com/GladosAI/female-appearance-atlas/releases/download/v81.2/female-appearance-atlas-style-web.zip"
+        },
+        {
+          "file": "female-appearance-atlas-style-offline.zip",
+          "bytes": 279784706,
+          "sha256": "55118fd6e0025dbf6934dddb6d010fd002524e52f3c16d6eeabe48c0204dc51b",
+          "url": "https://github.com/GladosAI/female-appearance-atlas/releases/download/v81.2/female-appearance-atlas-style-offline.zip"
         }
       ]
     }
